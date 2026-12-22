@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T10:42:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 719,
+    "completion_tokens": 170,
+    "total_tokens": 889,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 335
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "consciousness",
+        "Arguing that \"consciousness arises from a computational substrate, and since AI models are computation, they are likely conscious,\" is as meaningless as arguing that \"living creatures are made of atoms, and since this rock is made of atoms, it is likely alive.\""
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "static input-output program",
+        "Likewise a static input-output program that has *none* of the properties we associate with conscious beings (e.g. information integration, interoception, temporal binding, embodiment, etc.) has no more reason to be presumed conscious than a rock has to be presumed alive."
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "artificial consciousness",
+        "Also, to be clear, creating artificial consciousness should *not* be a goal of AI research."
+      ]
+    ]
+  }
+}

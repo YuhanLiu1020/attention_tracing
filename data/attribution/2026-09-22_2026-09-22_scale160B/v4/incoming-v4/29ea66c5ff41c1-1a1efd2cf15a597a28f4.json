@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:05:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2453,
+    "completion_tokens": 253,
+    "total_tokens": 2706,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1173
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "tokenizers",
+        "name": "Dynamic Byte Chunking",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "we're truly going through an ai research renaissance, and we're finally getting rid of the tokenizers",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "H-Net",
+        "name": "H-Net",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "H-Net work is very cool (i'm commenting only on what they published so far in the prev. paper)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "context-dependent",
+        "name": "Context-Dependent Tokenization",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "the interesting bit is that tokenization is context-dependent (\"in context tokenization\") and can change during inference.",
+        "ref": -1
+      }
+    ]
+  }
+}

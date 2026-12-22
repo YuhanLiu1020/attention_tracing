@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1977,
+    "completion_tokens": 37,
+    "total_tokens": 2014,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 185
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Chunkwise Linear Attention",
+        "将残差读写转化为分块线性注意力计算的模型内部结构变体。"
+      ]
+    ]
+  }
+}

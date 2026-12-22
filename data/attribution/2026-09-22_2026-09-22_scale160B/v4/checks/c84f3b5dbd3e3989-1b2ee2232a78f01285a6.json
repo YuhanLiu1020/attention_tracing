@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:09:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 505,
+    "completion_tokens": 182,
+    "total_tokens": 687,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 249
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Sovereign AI lab",
+        "If I had a dollar for every time a Sovereign AI lab raises funding from the government with past emphasis on developing new models, and then turns around to become an inference provider serving Chinese open source models, I'd have $4"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "inference provider",
+        "If I had a dollar for every time a Sovereign AI lab raises funding from the government with past emphasis on developing new models, and then turns around to become an inference provider serving Chinese open source models, I'd have $4"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Chinese open source models",
+        "If I had a dollar for every time a Sovereign AI lab raises funding from the government with past emphasis on developing new models, and then turns around to become an inference provider serving Chinese open source models, I'd have $4"
+      ]
+    ]
+  }
+}

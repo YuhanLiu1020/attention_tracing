@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:05:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 470,
+    "completion_tokens": 75,
+    "total_tokens": 545,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 214
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Real-world performance is nonlinear to FLOPS, HBM bandwidth, and model size. With the right optimizations, we can make it superlinear",
+        "Real-world performance is nonlinear to FLOPS, HBM bandwidth, and model size. With the right optimizations, we can make it superlinear"
+      ]
+    ]
+  }
+}

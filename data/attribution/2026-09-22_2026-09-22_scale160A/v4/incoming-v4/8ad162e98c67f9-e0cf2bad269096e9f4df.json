@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:02:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2121,
+    "completion_tokens": 68,
+    "total_tokens": 2189,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 841
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Open weights",
+        "name": "Open Weights",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Open weights = open training too",
+        "ref": -1
+      }
+    ]
+  }
+}

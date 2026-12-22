@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1951,
+    "completion_tokens": 87,
+    "total_tokens": 2038,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 671
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "information-theoretic lower bound",
+        "name": "Information-Theoretic Lower Bound",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Is there an information-theoretic lower bound on how many bits it takes to encode intelligence?",
+        "ref": -1
+      }
+    ]
+  }
+}

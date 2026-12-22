@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1956,
+    "completion_tokens": 28,
+    "total_tokens": 1984,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 164
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Governance",
+        "AI Overregulation",
+        "对人工智能监管规则过度扩张及其影响的讨论。"
+      ]
+    ]
+  }
+}

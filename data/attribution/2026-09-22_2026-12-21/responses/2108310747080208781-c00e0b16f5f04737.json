@@ -1,0 +1,61 @@
+{
+  "unit_id": "2108310747080208781",
+  "at": "2026-12-21T06:50:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1249,
+    "completion_tokens": 268,
+    "total_tokens": 1517,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 225
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI capex",
+        "name": "AI capex growth",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Meanwhile AI capex over the same period has been slightly super-exponential (i.e. the rate of growth itself is increasing).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "slightly sub-linear response",
+        "name": "sub-linear AI progress response to investment",
+        "sector": "industry",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "So if you model AI as a system that takes as input external investment and outputs AI progress, that system has a slightly sub-linear response.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "close the resource loop",
+        "name": "AI industry resource loop closure",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "To achieve sustained exponential progress, the AI industry will need to achieve matching exponential profits -- it will need to close the resource loop.",
+        "ref": -1
+      }
+    ]
+  }
+}

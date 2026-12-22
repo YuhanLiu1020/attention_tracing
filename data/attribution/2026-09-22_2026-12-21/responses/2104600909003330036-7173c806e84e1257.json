@@ -1,0 +1,47 @@
+{
+  "unit_id": "2104600909003330036",
+  "at": "2026-12-21T06:49:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1198,
+    "completion_tokens": 150,
+    "total_tokens": 1348,
+    "prompt_tokens_details": {
+      "cached_tokens": 896
+    },
+    "prompt_cache_hit_tokens": 896,
+    "prompt_cache_miss_tokens": 302
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Large Reasoning Model",
+        "name": "Large Reasoning Model",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Large Reasoning Model, the successor to LLMs that became mainstream in 2025.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "O1/O3",
+        "name": "O1/O3",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "O1/O3 were the first major instances.",
+        "ref": -1
+      }
+    ]
+  }
+}

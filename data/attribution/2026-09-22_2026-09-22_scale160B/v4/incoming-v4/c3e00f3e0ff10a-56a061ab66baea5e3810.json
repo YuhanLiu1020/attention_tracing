@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T14:55:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2353,
+    "completion_tokens": 636,
+    "total_tokens": 2989,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1073
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "evals",
+        "name": "Evaluation Workflow Design",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The workflow creates evals before looking at data, and has you correct its mistakes.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "evals",
+        "name": "Data-First Eval Scoping",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The evaluators it scoped were too broad, and bundled too many types of failures at once.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "annotation app",
+        "name": "Custom Annotation Tooling",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "You should create your own annotation app instead.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "coding agents",
+        "name": "Coding Agents",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "You are using coding agents after all (we did this in our livestream)!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "auto-eval approaches",
+        "name": "Automated Issue Discovery",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I was impressed by out of the box ability for issue discovery that other auto-eval approaches haven't been able to find!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "issue discovery",
+        "name": "One-Shot Issue Discovery",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "It's still better to look at your data iteratively with an agent, but this was the strongest performance I've seen with a more \"one-shot\" issue discovery approach.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "eval plugin thing",
+        "name": "eval plugin thing",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "This is a big improvement in terms of UX from their prior eval plugin thing",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "looking at data",
+        "name": "Iterative Data Review",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "the importance of looking at data, sampling intelligently, not saturating your own evals, etc.",
+        "ref": -1
+      }
+    ]
+  }
+}

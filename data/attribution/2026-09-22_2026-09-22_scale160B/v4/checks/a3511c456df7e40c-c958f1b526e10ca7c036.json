@@ -1,0 +1,68 @@
+{
+  "at": "2026-12-21T14:59:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 589,
+    "completion_tokens": 193,
+    "total_tokens": 782,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 205
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SSMs",
+        "SSMs had the nice asymptotics but kept missing out on the inference goodies Transformers get for free like spec decode and quantization."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "IO-aware trick",
+        "Same IO-aware trick behind FlashAttention, Mamba scan, paged KV."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Mamba scan",
+        "Same IO-aware trick behind FlashAttention, Mamba scan, paged KV."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "paged KV",
+        "Same IO-aware trick behind FlashAttention, Mamba scan, paged KV."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "caching the right thing",
+        "Turns out we were just not caching the right thing."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "memory IO",
+        "A lot of the big wins weren’t new architectures, just people taking memory IO seriously."
+      ]
+    ]
+  }
+}

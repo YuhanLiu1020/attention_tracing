@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:42:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 595,
+    "completion_tokens": 149,
+    "total_tokens": 744,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 211
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AI capex",
+        "Meanwhile AI capex over the same period has been slightly super-exponential (i.e. the rate of growth itself is increasing)."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "AI progress",
+        "Most measures of AI progress closely fit an exponential over the 2023-2026 period."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "super-exponential injection of *external* resources",
+        "But super-exponential injection of *external* resources is not sustainable in the long-term."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "close the resource loop",
+        "To achieve sustained exponential progress, the AI industry will need to achieve matching exponential profits -- it will need to close the resource loop."
+      ]
+    ]
+  }
+}

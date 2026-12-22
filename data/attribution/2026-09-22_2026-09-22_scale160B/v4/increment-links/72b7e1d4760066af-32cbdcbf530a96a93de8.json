@@ -1,0 +1,89 @@
+{
+  "at": "2026-12-21T16:07:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2275,
+    "completion_tokens": 288,
+    "total_tokens": 2563,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 483
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Recursive Agent Loops",
+        "单智能体通过递归调用自身循环创建并搜索新线程的运行机制。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Orchestration",
+        "Message Board Collaboration",
+        "多个智能体通过消息板共享信息并协作完成任务。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Orchestrator Pattern",
+        "由编排者智能体分工调度其他智能体或子任务的模式。"
+      ],
+      [
+        3,
+        "NEST",
+        "Reinforcement Learning",
+        "Alphazero Search Training",
+        "结合搜索与训练迭代优化策略的强化学习训练方式。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Orchestration",
+        "Parallel Subagent Search",
+        "并行调度多个子智能体执行搜索或浏览任务。"
+      ],
+      [
+        5,
+        "NEST",
+        "Coding Agents",
+        "Autonomous Coding Loops",
+        "智能体自主循环完成编码、提交、回退与验证。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Code Mode",
+        "以代码执行循环作为智能体与工具交互的运行模式。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Code Mode",
+        "以代码执行循环作为智能体与工具交互的运行模式。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "Autoresearch Loop",
+        "智能体自主测量改动并持续迭代研究的循环机制。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Harnesses",
+        "Optimization Loop",
+        "智能体按提示模板反复执行优化迭代的循环机制。"
+      ]
+    ]
+  },
+  "format_retry": "7842b9efe78487adec34494a5dceed8328acc998224face152c50df5487684c3.json"
+}

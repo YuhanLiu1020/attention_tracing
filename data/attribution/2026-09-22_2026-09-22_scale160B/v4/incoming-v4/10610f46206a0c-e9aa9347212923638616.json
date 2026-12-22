@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:03:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2215,
+    "completion_tokens": 281,
+    "total_tokens": 2496,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 935
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Reflex",
+        "name": "Reflex",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Presenting Reflex: Visually Grounded Reactive Humanoid Control at CoRL today! Our work explores  reactive tasks like catching a flying boxes with egocentric-vision from a real Unitee G1",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Visually Grounded Reactive Humanoid Control",
+        "name": "Visually Grounded Reactive Humanoid Control",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Presenting Reflex: Visually Grounded Reactive Humanoid Control at CoRL today!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "catching a flying boxes with egocentric-vision",
+        "name": "Egocentric Vision Catching",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our work explores  reactive tasks like catching a flying boxes with egocentric-vision from a real Unitee G1",
+        "ref": -1
+      }
+    ]
+  }
+}

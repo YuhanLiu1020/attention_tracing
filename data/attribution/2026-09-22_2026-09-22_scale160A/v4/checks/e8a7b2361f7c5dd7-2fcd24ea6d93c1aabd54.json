@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 524,
+    "completion_tokens": 97,
+    "total_tokens": 621,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 140
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Yab",
+        "Yab 确实是体验下来最丝滑的一个，就连 WebKit 最难受的触摸板返回动画也解决掉了 🤔"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "OrionBrowser",
+        "一直希望世界上有一个好用的 WebKit 浏览器，因此之前还连续赞助了 @OrionBrowser 一两年，谁料你们太不争气了，bug 就没断过 🤡"
+      ]
+    ]
+  }
+}

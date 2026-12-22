@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:22:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2136,
+    "completion_tokens": 567,
+    "total_tokens": 2703,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 856
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "a paper on how it works",
+        "name": "genome gazing",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "today we're sharing a paper on how it works (\"genome gazing,\" where Claude reads raw DNA directly), an open catalog of 270 conjectures, and up to $100M in grants for scientists who want to pursue them.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "genome gazing",
+        "name": "Genome Gazing",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "(\"genome gazing,\" where Claude reads raw DNA directly)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "dataset",
+        "surface": "open catalog of 270 conjectures",
+        "name": "Open Catalog of 270 Conjectures",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "an open catalog of 270 conjectures",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "discovery scales with model capability",
+        "name": "Agentic Discovery Scaling",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "1/ discovery scales with model capability: top-rated leads per token rose ~50x across six Claude models, in tests with no human input.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "it also scales with the size of the agent team",
+        "name": "Agent Team Scaling",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "2/ it also scales with the size of the agent team: we estimate a single agent would need about two months to match what 100 agents found in 24 hours.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "lab validation is now the bottleneck",
+        "name": "Lab Validation Bottleneck",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "3/ lab validation is now the bottleneck: agents logged ~2.3M leads. our scientists engaged with ~2,000 and curated 270. we have early lab evidence for four so far, and the rest still need to be tested.",
+        "ref": -1
+      }
+    ]
+  }
+}

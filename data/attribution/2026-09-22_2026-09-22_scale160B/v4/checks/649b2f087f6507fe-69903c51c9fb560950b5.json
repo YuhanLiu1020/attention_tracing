@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:09:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 458,
+    "completion_tokens": 31,
+    "total_tokens": 489,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 202
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "ERA5",
+        "we checked against ERA5 which while not perfect gives us some rough bounds"
+      ]
+    ]
+  }
+}

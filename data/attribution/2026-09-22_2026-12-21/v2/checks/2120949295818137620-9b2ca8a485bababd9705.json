@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T10:42:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 553,
+    "completion_tokens": 96,
+    "total_tokens": 649,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 169
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "automated red teaming",
+        "Today we’re sharing how we use automated red teaming at Anthropic."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "jailbreaks",
+        "We want to find strong jailbreaks early, so we can test and improve our safeguards."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "safeguards",
+        "We want to find strong jailbreaks early, so we can test and improve our safeguards."
+      ]
+    ]
+  }
+}

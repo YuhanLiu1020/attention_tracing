@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2217,
+    "completion_tokens": 225,
+    "total_tokens": 2442,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 425
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Economics",
+        "Model Pricing Reduction",
+        "模型服务价格下调及其对使用成本的影响。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "Frontier Model Evaluation Incentives",
+        "前沿模型提供或参与评测的激励与行为动机。"
+      ],
+      [
+        2,
+        "MERGE",
+        "AI Economics",
+        "AI Economics",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Model Evaluation",
+        "模型评测的质量、成本与审查方法。"
+      ],
+      [
+        4,
+        "NEST",
+        "AI Economics",
+        "Task Evaluation Cost",
+        "任务评测成本的变化与下降。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Model Evaluation",
+        "模型评测的质量、成本与审查方法。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Applications",
+        "Decision Models",
+        "面向决策任务的模型应用。"
+      ],
+      [
+        7,
+        "NEST",
+        "AI Economics",
+        "Token Value Comparability",
+        "不同提供方之间 token 价值单位的可比性。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Orchestration",
+        "Decision Model Subagent",
+        "由智能体调度决策模型子智能体完成任务。"
+      ],
+      [
+        9,
+        "NEST",
+        "Model Compression",
+        "Model Distillation",
+        "通过蒸馏将模型或配置迁移到更小目标。"
+      ]
+    ]
+  }
+}

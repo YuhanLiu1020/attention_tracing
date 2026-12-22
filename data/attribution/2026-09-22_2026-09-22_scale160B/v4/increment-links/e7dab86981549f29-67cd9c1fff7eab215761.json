@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:07:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2276,
+    "completion_tokens": 281,
+    "total_tokens": 2557,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 356
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Applications",
+        "Multi-Game Agent Memory",
+        "智能体在多个游戏任务中跨局保留并利用记忆的应用。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Built-in Tool Integration",
+        "智能体运行框架将内置工具接入并编排到工作流中的机制。"
+      ],
+      [
+        2,
+        "NEST",
+        "Edge Computing",
+        "Local GPU Memory Requirement",
+        "端侧本地运行模型时对 GPU 显存容量的需求约束。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Applications",
+        "Android App Control",
+        "智能体在 Android 设备上操作应用完成任务的场景应用。"
+      ],
+      [
+        4,
+        "NEST",
+        "Edge Computing",
+        "Hermes on Android",
+        "在 Android 端侧设备上部署和运行智能体的可行性。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Harnesses",
+        "Computer-Use Engine",
+        "驱动智能体操作计算机界面的执行引擎。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Applications",
+        "Computer-Use Agents",
+        "智能体自主操作计算机界面完成任务的场景应用。"
+      ],
+      [
+        7,
+        "NEST",
+        "Inference Efficiency",
+        "Computer-Use Latency",
+        "计算机操作智能体执行任务的延时与成本优化。"
+      ],
+      [
+        8,
+        "NEST",
+        "Inference Efficiency",
+        "Computer Use",
+        "计算机操作智能体执行速度与成本的优化。"
+      ],
+      [
+        9,
+        "NEST",
+        "Context Engineering",
+        "Markdown File Memory",
+        "以 Markdown 文件组织并传递智能体长期记忆的上下文机制。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:09:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 507,
+    "completion_tokens": 82,
+    "total_tokens": 589,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 251
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AgentX",
+        "The reason you see us unequivocally talk about @SemiAnalysis_  AgentX as _the_ benchmark to watch up because it directly translate to production performance: it requires real traffic shapes, measured acceptance rate, and in case of @deepseek_ai models, EPLB optimizations."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

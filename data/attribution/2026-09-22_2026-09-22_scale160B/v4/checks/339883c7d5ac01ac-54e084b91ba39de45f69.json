@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:02:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 477,
+    "completion_tokens": 60,
+    "total_tokens": 537,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 221
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "ProgramBench",
+        "Progress on ProgramBench is crazy!   When it was launched, every model had a flat 0% score and we were worried enough to introduce weaker metrics (\"almost resolved\" etc.), but things have certainly changed!"
+      ]
+    ]
+  }
+}

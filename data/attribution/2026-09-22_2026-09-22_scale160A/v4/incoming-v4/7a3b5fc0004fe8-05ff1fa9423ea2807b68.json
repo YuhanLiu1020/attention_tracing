@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1965,
+    "completion_tokens": 314,
+    "total_tokens": 2279,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 685
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Why can AI prove theorems and write code but can't clean your house, cook dinner, or learn to drive your car in 20 hours of practice like any teenager?",
+        "name": "Embodied Household Manipulation",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Why can AI prove theorems and write code but can't clean your house, cook dinner, or learn to drive your car in 20 hours of practice like any teenager?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Where is the domestic robot that can load your dishwasher and clean your house?",
+        "name": "Domestic Robot Capability Gap",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Where is the domestic robot that can load your dishwasher and clean your house?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "learn to drive your car in 20 hours of practice",
+        "name": "Sample-Efficient Skill Learning",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "can't clean your house, cook dinner, or learn to drive your car in 20 hours of practice like any teenager?",
+        "ref": -1
+      }
+    ]
+  }
+}

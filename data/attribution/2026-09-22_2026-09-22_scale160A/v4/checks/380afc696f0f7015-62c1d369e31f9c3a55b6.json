@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 502,
+    "completion_tokens": 88,
+    "total_tokens": 590,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 246
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GDN itself does not have the most optimal recurrence",
+        "GDN itself does not have the most optimal recurrence. That’s why we proposed GDN-2 which allows for better memory management among other things"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "GDN-2",
+        "That’s why we proposed GDN-2 which allows for better memory management among other things"
+      ]
+    ]
+  }
+}

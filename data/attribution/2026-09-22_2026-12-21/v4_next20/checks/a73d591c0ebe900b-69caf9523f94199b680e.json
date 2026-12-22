@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T13:21:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 499,
+    "completion_tokens": 62,
+    "total_tokens": 561,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 243
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "DeepInfer",
+        "DeepInfer is a powerful framework to compare against. \n\nIt's actually hard to beat them in apple-to-apple benchmark setting (on identical hardware, topology, parallelism and workload)."
+      ],
+      [
+        1,
+        "mention"
+      ]
+    ]
+  }
+}

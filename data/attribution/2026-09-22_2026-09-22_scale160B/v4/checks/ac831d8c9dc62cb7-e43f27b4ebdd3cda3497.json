@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:25:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 628,
+    "completion_tokens": 176,
+    "total_tokens": 804,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 244
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "experiment",
+        0,
+        "Astra xhigh@codex",
+        "6.3 Astra xhigh@codex: Got everything right except the first 2 characters, and finished in 15 mins (the fastest)."
+      ],
+      [
+        1,
+        "experiment",
+        0,
+        "Opus 5.5 Max@claude code",
+        "Opus 5.5 Max@claude code: Gave up after 40 mins, claiming it couldn't read it."
+      ],
+      [
+        2,
+        "experiment",
+        0,
+        "Carbon High@antigravity",
+        "Carbon High@antigravity: Only got 4 characters right."
+      ],
+      [
+        3,
+        "experiment",
+        0,
+        "Neon xhigh@antigravity",
+        "Neon xhigh@antigravity: The only model to get it 100% right, after nearly 2 hours of work. Super persistent."
+      ]
+    ]
+  }
+}

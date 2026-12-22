@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:23:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1953,
+    "completion_tokens": 183,
+    "total_tokens": 2136,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 673
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Transformer with fixed weights",
+        "name": "Fixed-Weight Transformer",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "The fact that you manage to construct a Transformer with fixed weights reimplementing the VM is cool!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "zero-Jacobian issues",
+        "name": "Zero-Jacobian Fine-Tuning",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I thought it could be nice to then fine-tune the weights, but I guess you then run into zero-Jacobian issues, making smoothing techniques necessary?",
+        "ref": -1
+      }
+    ]
+  }
+}

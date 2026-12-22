@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T15:23:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2240,
+    "completion_tokens": 663,
+    "total_tokens": 2903,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 960
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Neon",
+        "name": "Gemini 4 Neon",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I pointed Gemini 4 Neon at my Next.js blog and overnight it reduced my daily cost by 50% with one prompt “Make it faster, cheaper on @vercel , modern web standards and don't change how it looks.”",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "autonomous loop with subagents",
+        "name": "Autonomous Coding Loops",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Run an autonomous loop with subagents, git commits, auto-reverts on regressions, and before/after screenshot verification so the UI stays identical.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pixel-level desktop & mobile screenshots",
+        "name": "Screenshot Visual Regression",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "verifying every run with pixel-level desktop & mobile screenshots.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "static/SSG",
+        "name": "Static Site Generation",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "it converted accidentally dynamic routes to 100% static/SSG",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Speculation Rules",
+        "name": "Speculation Rules",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "and added Speculation Rules",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "cached Sharp AVIF/WebP + OG image pipeline",
+        "name": "Image Compression Pipeline",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "built a cached Sharp AVIF/WebP + OG image pipeline",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scoped CSS/JS per route",
+        "name": "Route Scoped Assets",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "scoped CSS/JS per route",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Modern Web Guidance",
+        "name": "Modern Web Guidance",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Optimize this Next.js blog for speed, lower Vercel costs, and Chrome's Modern Web Guidance (https://github.com/googlechrome/modern-web-guidance).",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "at": "2026-12-21T15:21:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2099,
+    "completion_tokens": 883,
+    "total_tokens": 2982,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 819
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Unsloth",
+        "name": "Unsloth",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We made GGUF training work in Unsloth with SSD, RAM aync offloading via CUDAStreams & multiple inflight layer prefetching!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GGUF training",
+        "name": "GGUF Training",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We made GGUF training work in Unsloth with SSD, RAM aync offloading via CUDAStreams & multiple inflight layer prefetching!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "SSD, RAM aync offloading via CUDAStreams",
+        "name": "CUDAStreams Offloading",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We made GGUF training work in Unsloth with SSD, RAM aync offloading via CUDAStreams & multiple inflight layer prefetching!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "multiple inflight layer prefetching",
+        "name": "Layer Prefetching",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We made GGUF training work in Unsloth with SSD, RAM aync offloading via CUDAStreams & multiple inflight layer prefetching!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Triton kernels",
+        "name": "Triton Kernels",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We also support all GGUF types via Triton kernels, and support fullgraph torch.compile, Flex Attention for Qwen4 QSA, DeepSeek's DSA, packing and more!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "fullgraph torch.compile",
+        "name": "Fullgraph torch.compile",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We also support all GGUF types via Triton kernels, and support fullgraph torch.compile, Flex Attention for Qwen4 QSA, DeepSeek's DSA, packing and more!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Flex Attention",
+        "name": "Flex Attention",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We also support all GGUF types via Triton kernels, and support fullgraph torch.compile, Flex Attention for Qwen4 QSA, DeepSeek's DSA, packing and more!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI models can write up Triton kernels",
+        "name": "AI-Generated Triton Kernels",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We're extremely impressed that AI models can write up Triton kernels that work well - some are now too complex to understand ourselves haha.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "auto derived Triton kernels",
+        "name": "Auto-Derived Triton Kernels",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We used to hand write and derive Triton and maths (we didn't trust AI to do it haha), but the amount of auto derived Triton kernels in Unsloth is approaching 90%!",
+        "ref": -1
+      }
+    ]
+  }
+}

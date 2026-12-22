@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T14:55:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2004,
+    "completion_tokens": 470,
+    "total_tokens": 2474,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 724
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "mini-swe-agent",
+        "name": "mini-swe-agent",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "So far we only tried mini-swe-agent, Claude Code, Codex, and some sequential agents.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude Code",
+        "name": "Claude Code",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "So far we only tried mini-swe-agent, Claude Code, Codex, and some sequential agents.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Codex",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "So far we only tried mini-swe-agent, Claude Code, Codex, and some sequential agents.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "harness research",
+        "name": "Agent Harnesses",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "definitely hyped for any new harness research that comes out of it!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "sequential agents",
+        "name": "Sequential Agents",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "So far we only tried mini-swe-agent, Claude Code, Codex, and some sequential agents.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Agents could totally run experiments",
+        "name": "Agent Experiment Execution",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Agents could totally run experiments (but ofc it's different from large customer data)",
+        "ref": -1
+      }
+    ]
+  }
+}

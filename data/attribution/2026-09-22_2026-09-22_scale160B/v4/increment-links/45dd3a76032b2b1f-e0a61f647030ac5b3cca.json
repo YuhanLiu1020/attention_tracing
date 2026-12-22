@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:06:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2314,
+    "completion_tokens": 258,
+    "total_tokens": 2572,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 394
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Model Pretraining",
+        "预训练阶段的设计、数据与训练配方，区别于后训练优化。"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Alignment",
+        "Human-AI Alignment",
+        "通过训练与干预使模型行为符合人类意图并保持人类控制。"
+      ],
+      [
+        2,
+        "NEST",
+        "Model Alignment",
+        "Alignment Bottleneck",
+        "对齐与安全需求成为预训练能力推进的约束瓶颈。"
+      ],
+      [
+        3,
+        "NEST",
+        "AI Safety",
+        "Safety Practice Sharing",
+        "实验室与学术界共享对齐和安全实践以促进能力研究。"
+      ],
+      [
+        4,
+        "NEST",
+        "AI Safety",
+        "Frontier Model Evaluation Norms",
+        "前沿模型开发者共同建立评测与红队安全案例的规范。"
+      ],
+      [
+        5,
+        "NEST",
+        "AI Safety",
+        "Safety Coordination Incentives",
+        "竞争激励下实验室间安全协调的动机与条件。"
+      ],
+      [
+        6,
+        "NEST",
+        "AI Safety",
+        "Perplexity-Based Safety Limits",
+        "以困惑度等测量设定开发者不得越过的共同安全上限。"
+      ],
+      [
+        7,
+        "NEST",
+        "AI Safety",
+        "Frontier Model Safety Testing",
+        "在人类参与下对前沿模型开展扩展性安全测试与防护。"
+      ],
+      [
+        8,
+        "NEST",
+        "Capability Evaluation",
+        "Misleading Model Rankings",
+        "误差棒与不确定性导致模型排名误导的评测问题。"
+      ]
+    ]
+  }
+}

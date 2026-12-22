@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:06:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2225,
+    "completion_tokens": 254,
+    "total_tokens": 2479,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 305
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Embodied Intelligence",
+        "Physical-World Capabilities",
+        "通用模型在物理世界中形成感知与行动能力的边界。"
+      ],
+      [
+        1,
+        "NEST",
+        "Robot Control",
+        "Real-World Closed-Loop Control",
+        "真实环境中感知—决策—执行闭环的鲁棒泛化控制。"
+      ],
+      [
+        2,
+        "NEST",
+        "Robot Control",
+        "Long-Horizon Robot Tasks",
+        "跨多步骤、长时间尺度的机器人灵巧操作与全身控制任务。"
+      ],
+      [
+        3,
+        "NEST",
+        "Robot Learning",
+        "X Adapt",
+        "从易得数据源适配并零样本部署到多样真实机器人的技能迁移。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Applications",
+        "Long-Horizon Tasks",
+        "需要长程规划与推理的智能体任务应用。"
+      ],
+      [
+        5,
+        "NEST",
+        "Robot Control",
+        "Decision Models",
+        "用于快速控制的决策模型机制。"
+      ],
+      [
+        6,
+        "NEST",
+        "Training Data",
+        "Road Work Hard Negatives",
+        "针对道路施工场景挖掘困难负样本以降低误报。"
+      ],
+      [
+        7,
+        "NEST",
+        "Training Data",
+        "Deer Detection Hard Negatives",
+        "针对鹿类目标挖掘困难负样本以降低误报。"
+      ],
+      [
+        8,
+        "NEST",
+        "Spatial Perception",
+        "Egocentric Vision",
+        "以第一人称视角进行空间感知与目标跟踪。"
+      ]
+    ]
+  }
+}

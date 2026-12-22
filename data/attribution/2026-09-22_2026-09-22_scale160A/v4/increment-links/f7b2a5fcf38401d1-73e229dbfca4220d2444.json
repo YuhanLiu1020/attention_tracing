@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2288,
+    "completion_tokens": 312,
+    "total_tokens": 2600,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 368
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "MERGE",
+        "Inference Efficiency",
+        "Speculative Decoding",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Inference Efficiency",
+        "Engram Lookup Tables",
+        "将推理中低算力查表结构置于SSD等外部存储以降低内存占用的机制。"
+      ],
+      [
+        2,
+        "NEST",
+        "Scaling Laws",
+        "Constant Inference Cost Scaling",
+        "在参数规模扩展时保持推理成本不随规模增长的成本约束扩展机制。"
+      ],
+      [
+        3,
+        "NEST",
+        "Inference Efficiency",
+        "MoE Offloading",
+        "将混合专家模型的部分专家或权重卸载到外部存储以降低推理内存占用的机制。"
+      ],
+      [
+        4,
+        "NEST",
+        "Model Compression",
+        "Quantization Formats",
+        "以不同位宽和格式表示模型权重以减少存储与计算需求的量化方案。"
+      ],
+      [
+        5,
+        "NEST",
+        "Inference Efficiency",
+        "Dynamic KV-Cache Balancing",
+        "在推理过程中动态分配和平衡KV缓存资源以优化服务效率的机制。"
+      ],
+      [
+        6,
+        "NEST",
+        "Inference Efficiency",
+        "LLM Dataset Batch Inference",
+        "面向数据集逐行处理的高吞吐批量LLM推理服务方式。"
+      ],
+      [
+        7,
+        "NEST",
+        "ML Systems",
+        "Cudastreams Offloading",
+        "利用CUDA流与异步预取在SSD和RAM间卸载训练数据的系统机制。"
+      ],
+      [
+        8,
+        "NEST",
+        "Inference Efficiency",
+        "Selectivity Estimation",
+        "为成本模型估计查询或访问选择性的方法。"
+      ],
+      [
+        9,
+        "NEST",
+        "Inference Efficiency",
+        "KV Cache Eviction",
+        "在推理中按策略淘汰KV缓存条目以控制缓存占用的机制。"
+      ]
+    ]
+  }
+}

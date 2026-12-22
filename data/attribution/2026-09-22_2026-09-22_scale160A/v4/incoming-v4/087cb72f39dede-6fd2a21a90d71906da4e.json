@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1954,
+    "completion_tokens": 92,
+    "total_tokens": 2046,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 674
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Nano banana 3",
+        "name": "Nano banana 3",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Nano banana 3 is rolling out to all plans of Antigravity with a nice easter egg 🍌",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 530,
+    "completion_tokens": 82,
+    "total_tokens": 612,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 146
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "MiniMax M3.1 Flash",
+        "Amazing @MiniMax_AI M3.1 Flash now gets amazing support on @vllm_project !"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "vllm_project",
+        "Amazing @MiniMax_AI M3.1 Flash now gets amazing support on @vllm_project !"
+      ]
+    ]
+  }
+}

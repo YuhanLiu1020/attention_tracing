@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T16:03:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 506,
+    "completion_tokens": 145,
+    "total_tokens": 651,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 250
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "mid-training",
+        "No SFT at all - the main thing we wanted to communicate here is that mid-training is necessary to unlock RL (RL on just the base model never improves above random accuracy)"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "RL",
+        "No SFT at all - the main thing we wanted to communicate here is that mid-training is necessary to unlock RL (RL on just the base model never improves above random accuracy)"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "SFT",
+        "No SFT at all - the main thing we wanted to communicate here is that mid-training is necessary to unlock RL (RL on just the base model never improves above random accuracy)"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:59:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1930,
+    "completion_tokens": 86,
+    "total_tokens": 2016,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 650
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "hillclimb",
+        "name": "Test-Time Compute Scaling",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "asked politely if they can free up some compute for it to hillclimb more with \"no pressure\"",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:24:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1977,
+    "completion_tokens": 31,
+    "total_tokens": 2008,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 185
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Information Security",
+        "Linux Exploitation Techniques",
+        "针对 Linux 系统漏洞的利用构造与攻击技术。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T14:55:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 484,
+    "completion_tokens": 41,
+    "total_tokens": 525,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 228
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GPT 6.3",
+        "GPT 6.3 is a model we worked hard for better ergonomics."
+      ],
+      [
+        1,
+        "unclear"
+      ]
+    ]
+  }
+}

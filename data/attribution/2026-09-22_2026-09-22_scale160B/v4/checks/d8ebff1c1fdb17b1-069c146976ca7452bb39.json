@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:07:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 473,
+    "completion_tokens": 58,
+    "total_tokens": 531,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 217
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "error analysis",
+        "Good video by @lotte_verheyden on how to sample data effectively for error analysis \n\nThis is an important subject because this helps you get maximum ROI out of looking at your data"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:21:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 488,
+    "completion_tokens": 31,
+    "total_tokens": 519,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 232
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "Claude Code",
+        "what was the friction you hit in Claude Code?"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

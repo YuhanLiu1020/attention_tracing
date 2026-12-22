@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 461,
+    "completion_tokens": 33,
+    "total_tokens": 494,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 205
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "small models",
+        "We havent really targeted small models but thinking of providing more eval support for it"
+      ]
+    ]
+  }
+}

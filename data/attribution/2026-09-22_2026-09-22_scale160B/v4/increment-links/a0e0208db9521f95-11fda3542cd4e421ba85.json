@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1970,
+    "completion_tokens": 23,
+    "total_tokens": 1993,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 178
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Reinforcement Learning",
+        "Approximate Policy Iteration",
+        ""
+      ]
+    ]
+  }
+}

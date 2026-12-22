@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:10:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1939,
+    "completion_tokens": 87,
+    "total_tokens": 2026,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 659
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "subagent options",
+        "name": "Subagent Delegation",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "neon and opus are still in the crew as subagent options for astra with our advanced delegation plugin",
+        "ref": -1
+      }
+    ]
+  }
+}

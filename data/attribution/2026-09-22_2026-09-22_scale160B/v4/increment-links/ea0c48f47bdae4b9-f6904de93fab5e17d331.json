@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:06:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2173,
+    "completion_tokens": 281,
+    "total_tokens": 2454,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Machine Intelligence",
+        "Physical Turing Test",
+        "以物理世界中的具身任务完成度作为智能体是否达到人类水平的判定标准。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "Agentic Verification",
+        "由智能体对候选修复或产出进行自动核验与评分的评测机制。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Verification Horizon",
+        "按任务可验证所需时间与并行扩展性划分任务价值与可验证性的边界。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Harnesses",
+        "Self-Verification Prompting",
+        "在单智能体运行中通过提示要求其自行检查并验证产出的机制。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Typo Recovery Robustness",
+        "智能体在输入出现拼写错误后仍能正确理解并恢复任务的鲁棒性。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Rubric Scoring",
+        "依据评分细则对真实场景任务表现进行结构化打分的评测方法。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "Grader Configuration Errors",
+        "评测器配置不当导致的评分错误及其对评测结果的影响。"
+      ],
+      [
+        7,
+        "NEST",
+        "Software Testing",
+        "Incorrect Test Assertions",
+        "测试断言本身错误导致的测试失效与误判问题。"
+      ],
+      [
+        8,
+        "NEST",
+        "Software Testing",
+        "Full Test Suite CI",
+        "在持续集成中对完整测试套件进行运行与验证的工程实践。"
+      ]
+    ]
+  }
+}

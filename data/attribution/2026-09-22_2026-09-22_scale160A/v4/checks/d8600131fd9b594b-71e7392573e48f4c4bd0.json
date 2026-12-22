@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-21T15:08:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 508,
+    "completion_tokens": 27,
+    "total_tokens": 535,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 252
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "agents",
+        "Also now perfect for agents to fix in one swoop."
+      ]
+    ]
+  },
+  "format_retry": "94eb8f2132cf51223b406635bc79f2a7eda7df876c9df7e902f5cdc879883d6d.json"
+}

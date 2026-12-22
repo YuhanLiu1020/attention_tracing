@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:41:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1383,
+    "completion_tokens": 236,
+    "total_tokens": 1619,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 231
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "compute demand",
+        "name": "compute demand",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The \"compute demand is about to collapse\" thesis from Wall Street misses the most basic reality of this market:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AGI/SI",
+        "name": "AGI/SI",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "1. AGI/SI is right around the corner.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ROI spreadsheet math",
+        "name": "ROI analysis",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "(Also yes, the spreadsheet math ROI checks out right now for most use cases, regardless.)",
+        "ref": -1
+      }
+    ]
+  }
+}

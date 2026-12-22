@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T10:42:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 688,
+    "completion_tokens": 200,
+    "total_tokens": 888,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 304
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "tiered access to frontier technology",
+        "I believe there must be a broader strategy that balances between private development and public oversight of AI models that offers tiered access to frontier technology to create a strong public lane for researchers and stakeholders outside of the big labs—creating an ecosystem where AI can be studied, run and built on."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "open science",
+        "As advances in AI race forward, and questions of access, safety, and accountability grow louder and more widespread, I find myself reflecting on the history of open science, and the future for AI models."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "public oversight of AI models",
+        "I believe there must be a broader strategy that balances between private development and public oversight of AI models that offers tiered access to frontier technology to create a strong public lane for researchers and stakeholders outside of the big labs—creating an ecosystem where AI can be studied, run and built on."
+      ]
+    ]
+  }
+}

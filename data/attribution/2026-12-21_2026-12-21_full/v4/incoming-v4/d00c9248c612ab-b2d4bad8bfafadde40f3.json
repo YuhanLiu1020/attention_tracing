@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-22T03:25:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1971,
+    "completion_tokens": 333,
+    "total_tokens": 2304,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 691
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Hermes Agent",
+        "name": "Hermes Agent",
+        "sector": "agents",
+        "leaf": "agent_applications",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "In the next update to Hermes Agent, you'll be able to do everything you could have done on Higgsfield with Seedance 2.5 through Nous Portal subscription -",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Seedance 2.5",
+        "name": "Seedance 2.5",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "you'll be able to do everything you could have done on Higgsfield with Seedance 2.5 through Nous Portal subscription -",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Higgsfield",
+        "name": "Higgsfield",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "you'll be able to do everything you could have done on Higgsfield with Seedance 2.5 through Nous Portal subscription -",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Nous Portal",
+        "name": "Nous Portal",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "through Nous Portal subscription -",
+        "ref": -1
+      }
+    ]
+  }
+}

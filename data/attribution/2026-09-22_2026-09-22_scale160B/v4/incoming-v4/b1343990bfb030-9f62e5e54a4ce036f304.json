@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:24:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1940,
+    "completion_tokens": 172,
+    "total_tokens": 2112,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 660
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "decision models",
+        "name": "Decision Models",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Internally, our usage of decision models keeps expanding to new applications across data, reinforcement learning, and evals.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "post-training stack",
+        "name": "Post-Training Stack",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I really believe they're now core infrastructure of a modern post-training stack thanks to their unique combination of low latency and generalizability.",
+        "ref": -1
+      }
+    ]
+  }
+}

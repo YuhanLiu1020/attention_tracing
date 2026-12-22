@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:58:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 485,
+    "completion_tokens": 91,
+    "total_tokens": 576,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 229
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Harness benchmarks",
+        "Harness benchmarks need a lot of work. It is hard to determine with the model-harness entanglement. We as a community should openly discuss this more to help build better harness benchmarks"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "model-harness entanglement",
+        "Harness benchmarks need a lot of work. It is hard to determine with the model-harness entanglement."
+      ]
+    ]
+  }
+}

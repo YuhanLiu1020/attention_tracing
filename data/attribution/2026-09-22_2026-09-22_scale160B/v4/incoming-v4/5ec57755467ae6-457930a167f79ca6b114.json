@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:23:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2043,
+    "completion_tokens": 238,
+    "total_tokens": 2281,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 763
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Neon",
+        "name": "Gemini 4 Neon",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You can now use your Google AI Ultra plan to try Gemini 4 Neon in 7 eligible coding agents",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Google AI Ultra plan",
+        "name": "Google AI Ultra plan",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You can now use your Google AI Ultra plan to try Gemini 4 Neon in 7 eligible coding agents",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "coding agents",
+        "name": "Coding Agents",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "try Gemini 4 Neon in 7 eligible coding agents",
+        "ref": -1
+      }
+    ]
+  }
+}

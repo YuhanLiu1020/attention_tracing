@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:05:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1946,
+    "completion_tokens": 190,
+    "total_tokens": 2136,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 666
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL env",
+        "name": "Reinforcement Learning Environments",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "you're aware of every single RL env, and crawled and purchased dataset that goes into making the next GPT model? at all stages of the training process?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "crawled and purchased dataset",
+        "name": "Training Data Provenance",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "you're aware of every single RL env, and crawled and purchased dataset that goes into making the next GPT model? at all stages of the training process?",
+        "ref": -1
+      }
+    ]
+  }
+}

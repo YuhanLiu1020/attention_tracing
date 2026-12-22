@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:40:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1282,
+    "completion_tokens": 91,
+    "total_tokens": 1373,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 258
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "recursive improvements with humans in the loop",
+        "name": "recursive self-improvement with human-in-the-loop",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "All labs are building recursive improvements with humans in the loop right now.",
+        "ref": -1
+      }
+    ]
+  }
+}

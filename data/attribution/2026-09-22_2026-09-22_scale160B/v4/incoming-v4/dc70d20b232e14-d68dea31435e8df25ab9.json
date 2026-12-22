@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:00:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1935,
+    "completion_tokens": 81,
+    "total_tokens": 2016,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 655
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inference efficiency",
+        "name": "Inference Efficiency",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "When we say we're pushing the frontier of inference efficiency we REALLY mean it",
+        "ref": -1
+      }
+    ]
+  }
+}

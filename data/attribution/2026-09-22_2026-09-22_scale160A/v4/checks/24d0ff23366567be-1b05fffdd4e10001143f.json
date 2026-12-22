@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:22:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 468,
+    "completion_tokens": 46,
+    "total_tokens": 514,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 212
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "eviction",
+        "None of this matters in the case of an eviction. And remember the kv cache gets piled up pretty quickly. But the state size is fixed."
+      ]
+    ]
+  }
+}

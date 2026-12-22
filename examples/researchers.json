@@ -1,0 +1,23 @@
+[
+  {
+    "id": "A",
+    "handle": "demo_A",
+    "institution": "Lab 1",
+    "verification_url": null,
+    "inclusion_reason": "虚构测试账号，不用于真实研究"
+  },
+  {
+    "id": "B",
+    "handle": "demo_B",
+    "institution": "Lab 1",
+    "verification_url": null,
+    "inclusion_reason": "虚构测试账号，不用于真实研究"
+  },
+  {
+    "id": "C",
+    "handle": "demo_C",
+    "institution": "Lab 2",
+    "verification_url": null,
+    "inclusion_reason": "虚构测试账号，不用于真实研究"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:03:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 511,
+    "completion_tokens": 102,
+    "total_tokens": 613,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 255
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Stochastic weight averaging (SWA)",
+        "Stochastic weight averaging (SWA) just keeps coming back, often rebranded as model merging. A simple equal average of params with constant LR is less sensitive to hypers, generalizes better, and is more adaptable to new settings."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "model merging",
+        "Stochastic weight averaging (SWA) just keeps coming back, often rebranded as model merging."
+      ]
+    ]
+  }
+}

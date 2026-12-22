@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:05:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2145,
+    "completion_tokens": 455,
+    "total_tokens": 2600,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 865
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "MKA (Multimodal Knowledge Agent)",
+        "name": "MKA (Multimodal Knowledge Agent)",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Today we're launching MKA (Multimodal Knowledge Agent) with @ArtificialAnlys, a benchmark for agents doing knowledge work on visually complex files.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Carbon",
+        "name": "Gemini 4 Carbon",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Carbon is #2 on quality, 3 points behind Claude Fable 5.2, at $6.29 per task vs $31.97.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Claude Fable 5.2",
+        "name": "Claude Fable 5.2",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Carbon is #2 on quality, 3 points behind Claude Fable 5.2, at $6.29 per task vs $31.97.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "visually complex files",
+        "name": "Visually Complex Files",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "a benchmark for agents doing knowledge work on visually complex files.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "private tasks",
+        "name": "Private Benchmark Tasks",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "200 tasks stay private with Artificial Analysis, so they can't leak into training data",
+        "ref": -1
+      }
+    ]
+  }
+}

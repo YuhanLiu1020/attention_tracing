@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1930,
+    "completion_tokens": 82,
+    "total_tokens": 2012,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 650
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT-6.3",
+        "name": "GPT-6.3",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "GPT-6.3 on persistent mode can make some truly incredible animations",
+        "ref": -1
+      }
+    ]
+  }
+}

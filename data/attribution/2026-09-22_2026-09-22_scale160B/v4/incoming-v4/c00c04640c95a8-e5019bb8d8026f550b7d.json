@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1940,
+    "completion_tokens": 80,
+    "total_tokens": 2020,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 660
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "intelligence benchmarks",
+        "name": "Intelligence Benchmarks",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "How good is your abliterated model though, on regular intelligence benchmarks?",
+        "ref": -1
+      }
+    ]
+  }
+}

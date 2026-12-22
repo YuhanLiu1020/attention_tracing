@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:02:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1939,
+    "completion_tokens": 154,
+    "total_tokens": 2093,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 659
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "higher refusal rate at higher reasoning effort",
+        "name": "Reasoning Effort Refusal Rate",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "question",
+        "stance": "unknown",
+        "relation": "unknown",
+        "evidence_quote": "Perhaps higher refusal rate at higher reasoning effort?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "bio tasks",
+        "name": "Bio Task Refusal Kinks",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "At least for bio tasks, this gives some more severe kinks",
+        "ref": -1
+      }
+    ]
+  }
+}

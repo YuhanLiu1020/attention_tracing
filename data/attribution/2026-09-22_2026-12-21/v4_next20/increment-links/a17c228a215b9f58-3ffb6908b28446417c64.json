@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2247,
+    "completion_tokens": 168,
+    "total_tokens": 2415,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 455
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Formal Verification",
+        "Lean Formalization",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Formal Verification",
+        "Formal Law Verification",
+        ""
+      ],
+      [
+        2,
+        "MERGE",
+        "Formal Verification",
+        "Formal Verification",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "AI Safety",
+        "Safeguards Jailbreaking Red-Teaming",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Robot Learning",
+        "Sim-to-Sim Gap",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "AI Safety",
+        "AI Red Teaming",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Robot Coordination",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Robot Control",
+        "Sequential Single-Robot Execution",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Evaluation",
+        "Robot Evaluation Reproducibility",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Robot Learning",
+        "Wire Harness Manipulation",
+        ""
+      ]
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:09:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1979,
+    "completion_tokens": 243,
+    "total_tokens": 2222,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 699
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Inkling",
+        "name": "Inkling",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Making visuals with Inkling from @thinkymachines  is seriously fun 🖼️ 📺",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Neuro-symbolic AI",
+        "name": "Neuro-symbolic AI",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Neuro-symbolic AI turn out to be the answer after all.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "code-based image/video generation",
+        "name": "Code-based Image Video Generation",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Perhaps the future of image/video generation isn’t pixels, it’s code.",
+        "ref": -1
+      }
+    ]
+  }
+}

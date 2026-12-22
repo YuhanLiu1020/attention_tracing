@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-22T03:25:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1993,
+    "completion_tokens": 168,
+    "total_tokens": 2161,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 201
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "modèles ouverts",
+        "name": "Open Model Distribution",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Elles interdiraient la distribution de modèles ouverts.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "regulations",
+        "name": "AI Regulation",
+        "sector": "industry",
+        "leaf": "policy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Le type de regulations que propose Amthropic ne serviront qu'à asseoir leur position dominante et leur contrôle de l'accès à l'information et à la connaissance.",
+        "ref": -1
+      }
+    ]
+  }
+}

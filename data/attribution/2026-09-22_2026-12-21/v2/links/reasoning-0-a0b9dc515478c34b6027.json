@@ -1,0 +1,138 @@
+{
+  "at": "2026-12-21T10:48:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1725,
+    "completion_tokens": 197,
+    "total_tokens": 1922,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 1085
+  },
+  "decision": {
+    "edges": [
+      [
+        0,
+        1,
+        "RELATED"
+      ],
+      [
+        2,
+        3,
+        "RELATED"
+      ],
+      [
+        4,
+        8,
+        "RELATED"
+      ],
+      [
+        5,
+        17,
+        "RELATED"
+      ],
+      [
+        6,
+        11,
+        "RELATED"
+      ],
+      [
+        7,
+        28,
+        "RELATED"
+      ],
+      [
+        9,
+        24,
+        "RELATED"
+      ],
+      [
+        10,
+        18,
+        "RELATED"
+      ],
+      [
+        12,
+        13,
+        "RELATED"
+      ],
+      [
+        12,
+        32,
+        "RELATED"
+      ],
+      [
+        13,
+        37,
+        "RELATED"
+      ],
+      [
+        16,
+        18,
+        "RELATED"
+      ],
+      [
+        16,
+        32,
+        "RELATED"
+      ],
+      [
+        18,
+        19,
+        "RELATED"
+      ],
+      [
+        18,
+        33,
+        "RELATED"
+      ],
+      [
+        20,
+        31,
+        "RELATED"
+      ],
+      [
+        20,
+        34,
+        "RELATED"
+      ],
+      [
+        22,
+        26,
+        "RELATED"
+      ],
+      [
+        22,
+        27,
+        "RELATED"
+      ],
+      [
+        23,
+        24,
+        "RELATED"
+      ],
+      [
+        26,
+        27,
+        "RELATED"
+      ],
+      [
+        29,
+        36,
+        "RELATED"
+      ],
+      [
+        30,
+        33,
+        "RELATED"
+      ],
+      [
+        32,
+        39,
+        "RELATED"
+      ]
+    ]
+  }
+}

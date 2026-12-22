@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-22T03:25:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2259,
+    "completion_tokens": 252,
+    "total_tokens": 2511,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 467
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Applications",
+        "Computer-Use Agents",
+        "智能体通过图形界面操作计算机完成任务的场景应用。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Applications",
+        "Computer Use",
+        "智能体直接操作计算机界面执行任务的通用能力。"
+      ],
+      [
+        2,
+        "MERGE",
+        "Post-Training Methods",
+        "Post-Training Methods",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Software Engineering",
+        "Software Complexity",
+        "软件系统复杂性的产生、累积与治理。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Applications",
+        "Simulation Generation",
+        "利用模型生成可执行仿真环境以支持训练与评测。"
+      ],
+      [
+        5,
+        "NEST",
+        "Training Data",
+        "Tabula Rasa Training",
+        "从零开始、不利用既有状态或历史数据的训练方式。"
+      ],
+      [
+        6,
+        "NEST",
+        "ML Systems",
+        "KV Caching",
+        "推理中缓存键值状态以减少重复计算的机制。"
+      ],
+      [
+        7,
+        "NEST",
+        "ML Systems",
+        "Data Movement Minimization",
+        "减少模型与数据系统间数据搬运的查询执行优化。"
+      ],
+      [
+        8,
+        "NEST",
+        "Inference Efficiency",
+        "Small Decision Models",
+        "用小型专用模型替代大模型处理简单决策以降低成本。"
+      ],
+      [
+        9,
+        "NEST",
+        "ML Systems",
+        "Declarative Data Systems",
+        "以声明式接口提供默认合理输出的数据系统。"
+      ]
+    ]
+  }
+}

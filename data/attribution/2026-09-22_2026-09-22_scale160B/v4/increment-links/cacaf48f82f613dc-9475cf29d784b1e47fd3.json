@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2214,
+    "completion_tokens": 281,
+    "total_tokens": 2495,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 294
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Test-Time Compute",
+        "Inference Scaling",
+        "在推理阶段按需扩展计算量以提升模型输出质量的策略。"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "Attention Quadratic Complexity",
+        "自注意力计算量随序列长度呈二次增长的结构性复杂度。"
+      ],
+      [
+        2,
+        "NEST",
+        "Model Architectures",
+        "Attention Quadratic Memory Scaling",
+        "自注意力中间张量显存随序列长度呈二次增长的结构性开销。"
+      ],
+      [
+        3,
+        "NEST",
+        "ML Systems",
+        "Attention Allocation Oom",
+        "训练或推理中注意力张量分配导致的显存耗尽故障。"
+      ],
+      [
+        4,
+        "NEST",
+        "ML Systems",
+        "Locality Domain",
+        "计算与访存局部性所覆盖的数据或地址范围。"
+      ],
+      [
+        5,
+        "NEST",
+        "ML Systems",
+        "Io-Aware Kernel Design",
+        "按内存读写代价设计算子与内核的优化方法。"
+      ],
+      [
+        6,
+        "NEST",
+        "Inference Efficiency",
+        "Ssm Inference Caching",
+        "状态空间模型推理中缓存状态以复用计算的机制。"
+      ],
+      [
+        7,
+        "NEST",
+        "ML Systems",
+        "Memory Io Optimization",
+        "减少内存读写流量与提升访存效率的系统优化。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "External Memory",
+        "智能体运行框架中用于持久保存和检索信息的外部存储。"
+      ],
+      [
+        9,
+        "NEST",
+        "ML Systems",
+        "Out-of-Memory Failures",
+        "工作负载超出可用内存而导致的运行失败。"
+      ]
+    ]
+  }
+}

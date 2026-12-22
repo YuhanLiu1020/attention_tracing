@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1930,
+    "completion_tokens": 156,
+    "total_tokens": 2086,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 650
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "mega kernel",
+        "name": "Mega Kernel",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Another mega kernel drop!\nOne kernel per layer. Up to 1000 token/s on muse spark open.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "instruction cache",
+        "name": "Instruction Cache",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The finding of instruction cache is very interesting.",
+        "ref": -1
+      }
+    ]
+  }
+}

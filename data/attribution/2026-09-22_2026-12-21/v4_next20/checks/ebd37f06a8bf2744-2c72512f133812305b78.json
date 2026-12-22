@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T13:21:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 599,
+    "completion_tokens": 171,
+    "total_tokens": 770,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 215
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Mistral Large 4 (ML4)",
+        "Today, we are launching a preview of our new model, Mistral Large 4 (ML4), aka le Chonk 🐈.\nML4 is a 1T-parameter model with 49B active parameters, trained natively with multimodal capabilities."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "trained natively with multimodal capabilities",
+        "ML4 is a 1T-parameter model with 49B active parameters, trained natively with multimodal capabilities."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "RL run",
+        "The RL run behind this preview is still in flight and shows no sign of saturation -- we will release a final version before the end of the month along with the weights of the model."
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:24:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 569,
+    "completion_tokens": 194,
+    "total_tokens": 763,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 185
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Live",
+        "Today we are rolling out Gemini 4 Live and Gemini 4 Live Translate🚀\n\n- 3x faster time to first audio (0.39s) and 2x faster translation\n- Proactive Video, background thinking, and live tool updates\n- 70+ languages, 2,000+ voices, echo reduction\n\nNow in AI Studio and Gemini API."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Gemini 4 Live Translate",
+        "Today we are rolling out Gemini 4 Live and Gemini 4 Live Translate🚀\n\n- 3x faster time to first audio (0.39s) and 2x faster translation\n- Proactive Video, background thinking, and live tool updates\n- 70+ languages, 2,000+ voices, echo reduction\n\nNow in AI Studio and Gemini API."
+      ]
+    ]
+  }
+}

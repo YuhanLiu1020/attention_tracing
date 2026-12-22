@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T10:41:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1332,
+    "completion_tokens": 475,
+    "total_tokens": 1807,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 180
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "@vllm_project",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "@raydistributed along with @vllm_project and @sgl_project",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "@sgl_project",
+        "name": "SGLang",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "@raydistributed along with @vllm_project and @sgl_project",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "KV cache",
+        "name": "KV cache",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "How inference engine optimizations work (KV cache, paged attention, prefix caching, continuous batching)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "paged attention",
+        "name": "paged attention",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "How inference engine optimizations work (KV cache, paged attention, prefix caching, continuous batching)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "prefix caching",
+        "name": "prefix caching",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "How inference engine optimizations work (KV cache, paged attention, prefix caching, continuous batching)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "continuous batching",
+        "name": "continuous batching",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "How inference engine optimizations work (KV cache, paged attention, prefix caching, continuous batching)",
+        "ref": -1
+      }
+    ]
+  }
+}

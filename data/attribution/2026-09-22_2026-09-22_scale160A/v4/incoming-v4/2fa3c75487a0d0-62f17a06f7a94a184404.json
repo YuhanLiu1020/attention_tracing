@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1921,
+    "completion_tokens": 94,
+    "total_tokens": 2015,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 641
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "looped model",
+        "name": "Looped Model Architectures",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "What's the rationale for a looped model at this scale? On fresh data it doesn't add knowledge, just more compute per token.",
+        "ref": -1
+      }
+    ]
+  }
+}

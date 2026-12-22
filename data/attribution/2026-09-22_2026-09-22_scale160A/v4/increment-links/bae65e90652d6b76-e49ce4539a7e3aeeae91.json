@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1968,
+    "completion_tokens": 32,
+    "total_tokens": 2000,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 176
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Reinforcement Learning",
+        "Sample Efficiency",
+        "强化学习在有限交互样本下达到目标性能的效率边界。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T14:54:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2064,
+    "completion_tokens": 413,
+    "total_tokens": 2477,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 784
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "OPT-175b",
+        "name": "OPT-175b",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "Including OPT-175b which was essentially an open source version of GPT-3.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Galactica",
+        "name": "Galactica",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "Then there was Galactica (October 2022), Llama-1, Llama-2.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Llama-1",
+        "name": "Llama-1",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "Then there was Galactica (October 2022), Llama-1, Llama-2.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Llama-2",
+        "name": "Llama-2",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "My only contribution was to push for the open-sourcing of Llama-2, which jumpstarted the open source AI industry.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open-sourcing",
+        "name": "Open Source",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "My only contribution was to push for the open-sourcing of Llama-2, which jumpstarted the open source AI industry.",
+        "ref": -1
+      }
+    ]
+  }
+}

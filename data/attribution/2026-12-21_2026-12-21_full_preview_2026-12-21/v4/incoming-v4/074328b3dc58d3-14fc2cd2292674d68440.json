@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T17:02:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1977,
+    "completion_tokens": 288,
+    "total_tokens": 2265,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 697
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "gpt astra",
+        "name": "gpt astra",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Astra really works great for me in hermes replaced opus with it just this week entirely",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "opus",
+        "name": "opus",
+        "sector": "other",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "replaced opus with it just this week entirely",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "hermes",
+        "name": "hermes",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Astra really works great for me in hermes replaced opus with it just this week entirely",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "grokbot",
+        "name": "grokbot",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Have you tried grokbot with gpt astra?",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:24:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1951,
+    "completion_tokens": 169,
+    "total_tokens": 2120,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 671
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "built in tools",
+        "name": "Built-in Tool Integration",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "instead of the auths though should use the built in tools and pipe them into your workflows",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "https://pen.dev",
+        "name": "pen.dev",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "we are doing that with https://pen.dev for imagen with the built in image gen tool to work on a canvas ux their plugin adds",
+        "ref": -1
+      }
+    ]
+  }
+}

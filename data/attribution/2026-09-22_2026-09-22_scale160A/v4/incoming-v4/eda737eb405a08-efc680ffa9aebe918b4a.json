@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1951,
+    "completion_tokens": 81,
+    "total_tokens": 2032,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 671
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Antigravity harness",
+        "name": "Agent Harnesses",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Glad to see the improvement purely through switching to the Antigravity harness.",
+        "ref": -1
+      }
+    ]
+  }
+}

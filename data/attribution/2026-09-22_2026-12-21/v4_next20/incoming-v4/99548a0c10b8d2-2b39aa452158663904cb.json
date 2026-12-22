@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1927,
+    "completion_tokens": 81,
+    "total_tokens": 2008,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 647
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "how training works",
+        "name": "Real-Time Training Limitation",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "This is a result of how training works. You cant train on real time",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:06:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2234,
+    "completion_tokens": 242,
+    "total_tokens": 2476,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 314
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Capability Evaluation",
+        "Model Customizability",
+        "模型在特定任务或产品中可被定制调整的程度。"
+      ],
+      [
+        1,
+        "NEST",
+        "Post-Training Methods",
+        "LoRA Fine-Tuning",
+        "对已完成后训练的模型进行低秩适配微调。"
+      ],
+      [
+        2,
+        "NEST",
+        "ML Systems",
+        "Model Flops Utilization",
+        "训练或推理中模型浮点运算利用率指标。"
+      ],
+      [
+        3,
+        "NEST",
+        "Model Architectures",
+        "Dynamic Model Depth",
+        "按输入或阶段动态调整模型层数与深度的结构。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Third-Party Model Selection Reliance",
+        "依赖第三方评测选择模型而非针对自身任务评测。"
+      ],
+      [
+        5,
+        "NEST",
+        "ML Systems",
+        "Whole Model Megakernels",
+        "将整模型计算融合为单一内核的运行时优化。"
+      ],
+      [
+        6,
+        "NEST",
+        "ML Systems",
+        "Whole Model Fusion",
+        "将整模型算子融合为统一计算图的优化。"
+      ],
+      [
+        7,
+        "NEST",
+        "Model Alignment",
+        "Stop-Gradient Moment Matching",
+        "用停止梯度构造矩匹配方向的后训练方法。"
+      ],
+      [
+        8,
+        "NEST",
+        "Model Alignment",
+        "Moment Matching",
+        "通过匹配分布矩约束模型行为的训练方法。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:06:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1993,
+    "completion_tokens": 48,
+    "total_tokens": 2041,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 201
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Scaling Laws",
+        "Overtrained Regime",
+        "在推理算力受限而非训练算力受限时，最优训练数据量显著高于常规计算最优配比所形成的规模区间。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:24:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1928,
+    "completion_tokens": 147,
+    "total_tokens": 2075,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 648
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "/review",
+        "name": "Automated Code Review",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I already use /review with astra all the time, so- I can.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "review route",
+        "name": "Review Routing",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "It automates my /review with the review route",
+        "ref": -1
+      }
+    ]
+  }
+}

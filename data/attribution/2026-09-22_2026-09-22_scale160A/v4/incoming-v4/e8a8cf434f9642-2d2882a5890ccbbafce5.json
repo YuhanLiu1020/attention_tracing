@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1941,
+    "completion_tokens": 165,
+    "total_tokens": 2106,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 149
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "PAL-C#",
+        "name": "PAL-C#",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "New RiSE blog post just dropped: introducing PAL-C#",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "C# verifier",
+        "name": "C# Program Verification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Try out the C# verifier as part of advent of code Dec. 12-23...day one is open!",
+        "ref": -1
+      }
+    ]
+  }
+}

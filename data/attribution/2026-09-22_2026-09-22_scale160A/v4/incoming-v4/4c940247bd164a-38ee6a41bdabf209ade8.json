@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2048,
+    "completion_tokens": 256,
+    "total_tokens": 2304,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 768
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "search",
+        "name": "Discrete Token Search",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It performs inference by search, which is what I've been advocating for years.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "the search is performed in discrete token space, which works for math and code but not so well for everything else",
+        "name": "Discrete Token Search Limits",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But the search is performed in discrete token space, which works for math and code but not so well for everything else.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "auto-regressive LLM",
+        "name": "Autoregressive LLM",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "context",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "It is far from an auto-regressive LLM.",
+        "ref": -1
+      }
+    ]
+  }
+}

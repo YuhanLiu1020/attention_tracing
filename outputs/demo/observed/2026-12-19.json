@@ -1,0 +1,91 @@
+{
+  "as_of": "2026-12-19",
+  "mode": "observed",
+  "mapping": [
+    {
+      "event_id": 1,
+      "researcher_id": "A",
+      "institution": "Lab 1",
+      "target_id": "openvla",
+      "name": "OpenVLA",
+      "day": "2026-11-19",
+      "url": "https://example.org/synthetic/demo-1",
+      "evidence": "How does OpenVLA handle reflections?",
+      "relation": "unknown",
+      "depth": 2,
+      "rn": 1,
+      "week_no": 4
+    },
+    {
+      "event_id": 2,
+      "researcher_id": "B",
+      "institution": "Lab 1",
+      "target_id": "openvla",
+      "name": "OpenVLA",
+      "day": "2026-11-27",
+      "url": "https://example.org/synthetic/demo-2",
+      "evidence": "I tested OpenVLA under low light.",
+      "relation": "unknown",
+      "depth": 3,
+      "rn": 1,
+      "week_no": 3
+    },
+    {
+      "event_id": 3,
+      "researcher_id": "A",
+      "institution": "Lab 1",
+      "target_id": "openvla",
+      "name": "OpenVLA",
+      "day": "2026-12-03",
+      "url": "https://example.org/synthetic/demo-3",
+      "evidence": "What explains OpenVLA errors on transparent objects?",
+      "relation": "unknown",
+      "depth": 2,
+      "rn": 1,
+      "week_no": 2
+    },
+    {
+      "event_id": 4,
+      "researcher_id": "C",
+      "institution": "Lab 2",
+      "target_id": "openvla",
+      "name": "OpenVLA",
+      "day": "2026-12-09",
+      "url": "https://example.org/synthetic/demo-4",
+      "evidence": "Does OpenVLA generalize to new grippers?",
+      "relation": "unknown",
+      "depth": 2,
+      "rn": 1,
+      "week_no": 1
+    },
+    {
+      "event_id": 6,
+      "researcher_id": "A",
+      "institution": "Lab 1",
+      "target_id": "openvla",
+      "name": "OpenVLA",
+      "day": "2026-12-18",
+      "url": "https://example.org/synthetic/demo-6",
+      "evidence": "I tested OpenVLA with a moving camera.",
+      "relation": "unknown",
+      "depth": 3,
+      "rn": 1,
+      "week_no": 0
+    },
+    {
+      "event_id": 7,
+      "researcher_id": "B",
+      "institution": "Lab 1",
+      "target_id": "openvla",
+      "name": "OpenVLA",
+      "day": "2026-12-19",
+      "url": "https://example.org/synthetic/demo-7",
+      "evidence": "We tested OpenVLA in outdoor scenes.",
+      "relation": "unknown",
+      "depth": 3,
+      "rn": 1,
+      "week_no": 0
+    }
+  ],
+  "candidates": []
+}

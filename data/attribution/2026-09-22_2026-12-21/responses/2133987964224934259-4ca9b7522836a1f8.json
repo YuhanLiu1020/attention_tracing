@@ -1,0 +1,89 @@
+{
+  "unit_id": "2133987964224934259",
+  "at": "2026-12-21T06:49:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1403,
+    "completion_tokens": 454,
+    "total_tokens": 1857,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 379
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "WildTrack3D",
+        "name": "WildTrack3D",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Building WildTrack3D made one thing clear to us: Real-to-Sim-to-Real with GPT can be the next major source for 3D model training.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Real-to-Sim-to-Real",
+        "name": "Real-to-Sim-to-Real",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Real-to-Sim-to-Real with GPT can be the next major source for 3D model training.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT",
+        "name": "GPT",
+        "sector": "agents",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "GPT coding agents are now realistic enough to synthesize diverse 3D worlds in Blender with exact 3D labels",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "synthesize diverse 3D worlds in Blender with exact 3D labels",
+        "name": "synthetic 3D world generation",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "GPT coding agents are now realistic enough to synthesize diverse 3D worlds in Blender with exact 3D labels",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "zero-shot 3D tracking on unseen real videos",
+        "name": "zero-shot 3D tracking",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "mixing them into WildTrack3D directly improves zero-shot 3D tracking on unseen real videos",
+        "ref": -1
+      }
+    ]
+  }
+}

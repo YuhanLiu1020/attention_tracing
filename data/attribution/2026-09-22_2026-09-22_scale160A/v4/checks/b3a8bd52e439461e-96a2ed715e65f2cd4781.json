@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-21T16:03:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 662,
+    "completion_tokens": 198,
+    "total_tokens": 860,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 406
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "RL environments",
+        "Most open source RL environments tend to live on two extremes of a spectrum:"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "huge gap in the middle",
+        "We found that there's a huge gap in the middle, especially for those wanting to improve the coding capabilities of models <10B parameters."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        ">5k RL environments",
+        "Today we're filling that gap by releasing >5k RL environments that are specifically designed for real-world data science tasks and are a great testbed for developing the next variant of GRPO or OPSD ;)"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "real-world data science tasks",
+        "Today we're filling that gap by releasing >5k RL environments that are specifically designed for real-world data science tasks and are a great testbed for developing the next variant of GRPO or OPSD ;)"
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "context"
+      ]
+    ]
+  }
+}

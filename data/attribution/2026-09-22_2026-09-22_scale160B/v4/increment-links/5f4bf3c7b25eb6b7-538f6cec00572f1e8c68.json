@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2218,
+    "completion_tokens": 217,
+    "total_tokens": 2435,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 298
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Scaling Laws",
+        "Spatial Intelligence Scaling",
+        "模型空间智能能力随参数与数据规模扩展的规律。"
+      ],
+      [
+        1,
+        "NEST",
+        "Embodied Intelligence",
+        "Spatial Reasoning Emergence",
+        "空间推理与具身能力在超大规模模型中出现的能力涌现。"
+      ],
+      [
+        2,
+        "NEST",
+        "Embodied Intelligence",
+        "Embodied Intelligence Scaling",
+        "具身智能能力随模型规模扩展的规律。"
+      ],
+      [
+        3,
+        "NEST",
+        "Generative Media",
+        "3D Generation",
+        "三维内容的生成与建模。"
+      ],
+      [
+        4,
+        "NEST",
+        "Machine Intelligence",
+        "AI Moral Status",
+        "人工智能道德地位与道德考量。"
+      ],
+      [
+        5,
+        "MERGE",
+        "Formal Verification",
+        "AI-Assisted Formal Methods",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Spatial Perception",
+        "Audio Spatial Intelligence",
+        "音频空间信息的感知与理解。"
+      ],
+      [
+        7,
+        "MERGE",
+        "Open Research",
+        "Open Source",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Open Research",
+        "Open Weight Models",
+        "开放模型权重的共享与使用。"
+      ],
+      [
+        9,
+        "MERGE",
+        "Open Research",
+        "Open Source",
+        ""
+      ]
+    ]
+  }
+}

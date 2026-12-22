@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:06:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1966,
+    "completion_tokens": 89,
+    "total_tokens": 2055,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 686
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "benchmarks",
+        "name": "Benchmark Score Validity",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The output of a benchmark is usually a score purporting to represent “the truth” and aggressively marketed to normies",
+        "ref": -1
+      }
+    ]
+  }
+}

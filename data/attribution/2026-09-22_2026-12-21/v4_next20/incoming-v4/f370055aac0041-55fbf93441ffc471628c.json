@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T13:17:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1934,
+    "completion_tokens": 246,
+    "total_tokens": 2180,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 654
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "human-in-the-loop coding agents",
+        "name": "Human-in-the-Loop Coding Agents",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I think people underestimate the difficulty in going from human-in-the-loop coding agents to ultra long horizon software factories",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "ultra long horizon software factories",
+        "name": "Long-Horizon Software Automation",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "the difficulty in going from human-in-the-loop coding agents to ultra long horizon software factories",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "tail risk scenarios",
+        "name": "Tail Risk Management",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "managing the tail risk scenarios to keep them working effectively and securely",
+        "ref": -1
+      }
+    ]
+  }
+}

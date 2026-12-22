@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:06:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2214,
+    "completion_tokens": 242,
+    "total_tokens": 2456,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 294
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Pseudo Gradient Updates",
+        "用最终方向作为伪梯度更新权重的训练方法。"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Compression",
+        "LoRA Weight Deletion",
+        "删除 LoRA 权重以减少模型存储或计算需求。"
+      ],
+      [
+        2,
+        "NEST",
+        "Inference Efficiency",
+        "Weight Memory Dominance",
+        "推理中权重内存占用主导而非 logits 的资源分析。"
+      ],
+      [
+        3,
+        "MERGE",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement",
+        ""
+      ],
+      [
+        4,
+        "MERGE",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Post-Training Methods",
+        "LoRA Adapter",
+        "训练 LoRA 适配器以适配下游任务的参数高效方法。"
+      ],
+      [
+        6,
+        "NEST",
+        "Post-Training Methods",
+        "LoRA Fine-Tuning",
+        "使用 LoRA 对模型进行监督微调的后训练方法。"
+      ],
+      [
+        7,
+        "NEST",
+        "Post-Training Methods",
+        "Small Decision Models",
+        "经微调后用于决策任务的小型模型。"
+      ],
+      [
+        8,
+        "NEST",
+        "Post-Training Methods",
+        "Weight Decay",
+        "通过权重衰减正则化训练过程的优化方法。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:24:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 493,
+    "completion_tokens": 33,
+    "total_tokens": 526,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 237
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Carbon",
+        "especially given Carbon is in the same family and much better."
+      ],
+      [
+        1,
+        "unclear"
+      ]
+    ]
+  }
+}

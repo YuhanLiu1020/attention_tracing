@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:10:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2009,
+    "completion_tokens": 409,
+    "total_tokens": 2418,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 729
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Nemotron 4 Lighting",
+        "name": "Nemotron 4 Lighting",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "The Nemotron and Mistral teams worked together to jointly define and pretrain the Nemotron 4 Lighting and Super base models.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Nemotron 4 Super",
+        "name": "Nemotron 4 Super",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "The Nemotron and Mistral teams worked together to jointly define and pretrain the Nemotron 4 Lighting and Super base models.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Nemochonks",
+        "name": "Nemochonks",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Mistral then posttrained these base models to make the Nemochonks.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Nemotron 4 Ultra",
+        "name": "Nemotron 4 Ultra",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "Next: Nemotron 4 Ultra 💪",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open model frontier",
+        "name": "Open Model Frontier",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The @MistralAI Nemochonks are pushing out the open model frontier in all directions!",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T16:03:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 556,
+    "completion_tokens": 92,
+    "total_tokens": 648,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 172
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "Carbon-X",
+        "We trained a model called Carbon-X on FineDNA and it performs well on specialised tasks like variant effect prediction"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "gpt-6.1-sol",
+        "If you want something more general, I'd currently suggest gpt-6.1-sol: it was by far the least likely to refuse legitimate requests :)"
+      ]
+    ]
+  }
+}

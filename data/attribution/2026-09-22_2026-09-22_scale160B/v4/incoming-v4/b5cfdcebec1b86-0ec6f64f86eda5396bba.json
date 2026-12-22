@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1921,
+    "completion_tokens": 95,
+    "total_tokens": 2016,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 641
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "training recipe",
+        "name": "Post-Training Methods",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The training recipe helps model perform well in complex engineering tasks on large codebase with conflicting information, dead code paths, and numerous internal/external dependencies.",
+        "ref": -1
+      }
+    ]
+  }
+}

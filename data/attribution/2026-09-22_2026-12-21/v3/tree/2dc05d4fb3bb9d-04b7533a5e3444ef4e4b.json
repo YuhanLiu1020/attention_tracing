@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-21T11:33:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1318,
+    "completion_tokens": 148,
+    "total_tokens": 1466,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 934
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Coding Agents",
+        "Software Engineering Automation"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "End-to-End Model"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Applications",
+        "System 0 1 2"
+      ],
+      [
+        3,
+        "NEST",
+        "ML Systems",
+        "Automation Bottleneck Displacement"
+      ],
+      [
+        4,
+        "NEST",
+        "ML Systems",
+        "Production System Migration"
+      ],
+      [
+        5,
+        "NEST",
+        "Coding Agents",
+        "Software Engineering"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Orchestration",
+        "OCR Motion Planner Pipeline"
+      ],
+      [
+        7,
+        "NEST",
+        "Edge Computing",
+        "Edge-Cloud Hybrid System"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Applications",
+        "System 2"
+      ],
+      [
+        9,
+        "NEST",
+        "Edge Computing",
+        "Edge Deployment"
+      ]
+    ]
+  }
+}

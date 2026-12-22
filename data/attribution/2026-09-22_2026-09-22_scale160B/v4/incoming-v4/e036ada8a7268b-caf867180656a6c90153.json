@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:03:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2182,
+    "completion_tokens": 430,
+    "total_tokens": 2612,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 902
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "benchmarks",
+        "name": "Benchmark Moral Hazard",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "This invites moral hazard when publishing a benchmark, and understandably shines a light on motivations and incentives at play, even if there are good intentions.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "benchmarks",
+        "name": "Benchmark Vendor Selection",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Much of the frustration stems from the unreasonable sway benchmarks have on vendor selection: nobody looks behind the top level score!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "benchmarks of benchmarks",
+        "name": "Benchmark Meta-Evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Also sometimes \"benchmarks of benchmarks\" are slop.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "traces from 3-5 failing tasks",
+        "name": "Failure Trace Inspection",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "if you are relying on benchmarks the least you should do is look at the traces from 3-5 failing tasks and try to make an informed decision yourself.",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "topic",
+        "surface": "product specific evals",
+        "name": "Product-Specific Evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "You need to use your own product specific evals to know if something really works rather than an abstract benchmark.",
+        "ref": -1
+      }
+    ]
+  }
+}

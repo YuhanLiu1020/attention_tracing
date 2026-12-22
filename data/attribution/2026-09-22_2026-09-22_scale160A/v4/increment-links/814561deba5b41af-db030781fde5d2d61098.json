@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2256,
+    "completion_tokens": 288,
+    "total_tokens": 2544,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048
+    },
+    "prompt_cache_hit_tokens": 2048,
+    "prompt_cache_miss_tokens": 208
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Compute Infrastructure",
+        "Hardware Virtualization",
+        "以硬件虚拟化机制隔离计算资源与执行环境的技术。"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Safety",
+        "Hardware Virtualization Isolation",
+        "通过硬件虚拟化隔离宿主与执行环境以降低安全风险。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Harnesses",
+        "Sandbox Runtime Policy Tradeoff",
+        "在沙箱运行时中权衡策略支持与运行性能的设计取舍。"
+      ],
+      [
+        3,
+        "NEST",
+        "Compute Infrastructure",
+        "Hardware Virtualization",
+        "以硬件虚拟化机制隔离计算资源与执行环境的技术。"
+      ],
+      [
+        4,
+        "NEST",
+        "Compute Infrastructure",
+        "Microvm Boot Latency",
+        "通过精简客户机与模拟设备降低微虚拟机启动延迟。"
+      ],
+      [
+        5,
+        "NEST",
+        "ML Systems",
+        "Cross-Hardware Compilation",
+        "将程序编译到多种硬件目标平台的编译能力。"
+      ],
+      [
+        6,
+        "NEST",
+        "Edge Computing",
+        "Mobile CPU GPU Inference",
+        "在移动端 CPU 与 GPU 上执行模型推理的部署优化。"
+      ],
+      [
+        7,
+        "NEST",
+        "Compute Infrastructure",
+        "Multi-Vendor GPU Support",
+        "对多个厂商 GPU 及设备分配进行统一支持。"
+      ],
+      [
+        8,
+        "NEST",
+        "Edge Computing",
+        "Cellular Baseband Power Drain",
+        "移动设备蜂窝基带无法休眠导致的功耗问题。"
+      ],
+      [
+        9,
+        "NEST",
+        "Edge Computing",
+        "Cross-Region Cdn Latency",
+        "跨区域 CDN 解析与内容加载造成的网络延迟。"
+      ]
+    ]
+  }
+}

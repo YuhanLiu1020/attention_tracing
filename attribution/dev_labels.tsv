@@ -1,0 +1,41 @@
+tweet_id	name	kind	action
+2102817220267250035	WildDet3D	model	discuss
+2105336278699180278	ProgramBench	benchmark	discuss
+2105348156183486860	ProgramBench	benchmark	discuss
+2105670833574465933	SWE-sweep	benchmark	discuss
+2105670852922802271	SWE-sweep	benchmark	-
+2105733876358238534	Claude Code	product	-
+2105767501716176904	Claude Code	product	experiment
+2105767501716176904	Codex	product	experiment
+2106116057622856137	SGLang	project	-
+2109096597011534242	JAX	project	-
+2109096597011534242	KerasHub	project	-
+2110050795890827756	Claude Code	product	-
+2110756584611516512	Gakku	product	discuss
+2110889410615234942	SGLang	project	discuss
+2111128797181567466	ASPIRE	project	discuss
+2112578975268814924	ProgramBench	benchmark	-
+2112597587987689912	Flora	model	build
+2115096322894147910	ProgramBench	benchmark	discuss
+2115096326643830988	ProgramBench	benchmark	-
+2120364413735895510	SGLang	project	adopt
+2121273075362906406	DeepSeek 4.1 flash max	model	experiment
+2123898321647571442	NVIDIA	company	discuss
+2123898321647571442	Claude Code	product	-
+2125266557786034410	Siren	project	discuss
+2127826606022685128	GPT Image 2.5	model	build
+2128589344755896759	WildDet3D	model	-
+2128915000324714919	JAX	project	discuss
+2129830610885878130	SGLang v1.0	project	-
+2130364010222797031	Atlas	model	build
+2130701155009450433	Keras	project	discuss
+2130729152181645548	Nscale	company	discuss
+2131505248628027721	GPT-6.3	model	build
+2132228212935774233	Keras	project	adopt
+2132228212935774233	MLX	project	adopt
+2132484177106747633	Claude Code	product	-
+2132521173002940853	SWE-sweep	benchmark	-
+2133202146048753985	WildTrack3D	model	build
+2133202159550288015	WildTrack3D	model	-
+2133621725829202237	Gemini 4 Neon	model	discuss
+2133987964224934259	WildTrack3D-2M	dataset	build

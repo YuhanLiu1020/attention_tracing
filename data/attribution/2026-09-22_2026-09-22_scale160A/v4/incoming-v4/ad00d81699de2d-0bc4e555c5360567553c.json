@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:21:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2064,
+    "completion_tokens": 550,
+    "total_tokens": 2614,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 784
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "This paper",
+        "name": "This paper",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "This paper is proposing a very similar mechanism to FG²-GDN+. And like FG²-GDN+, they both kill a useful capability which is writing to a channel without erasing it first (it should actually credit FG²-GDN+ for its entire formulation but it does not).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "writing to a channel without erasing it first",
+        "name": "Non-destructive Channel Write",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "they both kill a useful capability which is writing to a channel without erasing it first",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "FG²-GDN+",
+        "name": "FG²-GDN+",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "We actually have comparisons against FG²-GDN+ which clearly shows its degradation due to the above limitation.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GDN-2 3B Nemotron 3 Nano style  latent MoE",
+        "name": "GDN-2 3B Nemotron 3 Nano style latent MoE",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "we will release a GDN-2 3B Nemotron 3 Nano style  latent MoE trained for 1T tokens with 128k context length very soon.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "KDA",
+        "name": "KDA",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "This model beats both KDA and GDN counterparts in internal evaluations.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GDN",
+        "name": "GDN",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "This model beats both KDA and GDN counterparts in internal evaluations.",
+        "ref": -1
+      }
+    ]
+  }
+}

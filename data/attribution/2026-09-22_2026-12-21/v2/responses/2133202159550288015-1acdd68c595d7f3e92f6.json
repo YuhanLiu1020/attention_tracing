@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:40:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1414,
+    "completion_tokens": 243,
+    "total_tokens": 1657,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 262
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "wildtrack3d",
+        "name": "wildtrack3d",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Code https://github.com/weikaih04/wildtrack3d",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "Paper https://arxiv.org/abs/2612.12963",
+        "name": "arXiv:2612.12963",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Paper https://arxiv.org/abs/2612.12963",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "dataset",
+        "surface": "data",
+        "name": "wildtrack3d data",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Weights of every stage, data, demo https://huggingface.co/collections/weikaih/wildtrack3d",
+        "ref": -1
+      }
+    ]
+  }
+}

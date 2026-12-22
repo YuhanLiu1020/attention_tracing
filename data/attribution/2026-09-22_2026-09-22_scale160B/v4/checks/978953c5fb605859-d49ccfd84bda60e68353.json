@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:01:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 499,
+    "completion_tokens": 42,
+    "total_tokens": 541,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 243
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "SWE-fficiency",
+        "Super happy to see @18jeffreyma's SWE-fficiency gaining traction!"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:41:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1394,
+    "completion_tokens": 194,
+    "total_tokens": 1588,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 242
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "lossless 12-bit quant from BF16",
+        "name": "lossless 12-bit quantization from BF16",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Introducing NyoomFloat12, a hardware-friendly lossless 12-bit quant from BF16 (accepted to #neurips2026)!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "BF16 LLMs",
+        "name": "BF16 LLM weight redundancy",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "In BF16 LLMs four of the bits that are the same for 99.7% of the weights.",
+        "ref": -1
+      }
+    ]
+  }
+}

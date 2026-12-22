@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T13:16:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1953,
+    "completion_tokens": 170,
+    "total_tokens": 2123,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 673
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Most benchmarks have moved into the training set this year",
+        "name": "Benchmark Contamination",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Most benchmarks have moved into the training set this year",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "It can no longer be assumed that a public benchmark has not been trained on",
+        "name": "Public Benchmark Contamination",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "It can no longer be assumed that a public benchmark has not been trained on",
+        "ref": -1
+      }
+    ]
+  }
+}

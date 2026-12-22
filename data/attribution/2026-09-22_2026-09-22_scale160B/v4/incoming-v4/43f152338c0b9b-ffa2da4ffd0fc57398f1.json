@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:00:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1936,
+    "completion_tokens": 94,
+    "total_tokens": 2030,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 144
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agents",
+        "name": "Agent Harnesses",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The interface is built for agents. You can ask the agent to roll it back or (as intended) the agent can notice the degradation and roll it back itself",
+        "ref": -1
+      }
+    ]
+  }
+}

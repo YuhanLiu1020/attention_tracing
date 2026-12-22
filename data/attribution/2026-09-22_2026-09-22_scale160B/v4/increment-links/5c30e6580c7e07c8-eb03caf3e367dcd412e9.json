@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:06:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2183,
+    "completion_tokens": 223,
+    "total_tokens": 2406,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 263
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Software Engineering",
+        "Model-Specific Code Isolation",
+        "将特定模型相关代码与其他代码隔离的工程实践。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Self-Describing Agent Tools",
+        "供智能体发现和调用、能自述用法与行为的工具接口。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Tool Call Overhead",
+        "智能体工具调用次数或调用开销的评测。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Tool Call Efficiency",
+        "智能体以更少工具调用完成任务的效率评测。"
+      ],
+      [
+        4,
+        "NEST",
+        "AI Safety",
+        "Remote Code Execution Risk",
+        "模型或智能体执行远程代码带来的安全风险。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Harnesses",
+        "Code Mode",
+        "智能体在受控代码沙箱中编写并执行代码的运行模式。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Typed Code Sandbox",
+        "为智能体提供类型约束的代码执行沙箱。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Shell Tool Use",
+        "智能体通过 shell 工具执行命令的交互方式。"
+      ]
+    ]
+  }
+}

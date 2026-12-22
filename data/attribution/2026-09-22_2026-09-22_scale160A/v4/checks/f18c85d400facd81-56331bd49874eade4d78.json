@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T14:53:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 653,
+    "completion_tokens": 175,
+    "total_tokens": 828,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 269
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "PD Disagg",
+        "This is such an interesting analysis of PD Disagg from a quantitative view."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "interruption between prefill and decode batches",
+        "Most people know the speedup of PD disagg comes from the removal of interruption between prefill and decode batches."
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "PD Disagg",
+        "Still, I think the most important function of PD Disagg is to respect the difference computing pattern between prefill workload and decode workload."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "EP size",
+        "a classic example would be a small EP size on Prefill combined with a large EP size on decode..."
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "CP on prefill and TP on decode",
+        "In some other cases we need CP on prefill and TP on decode."
+      ]
+    ]
+  }
+}

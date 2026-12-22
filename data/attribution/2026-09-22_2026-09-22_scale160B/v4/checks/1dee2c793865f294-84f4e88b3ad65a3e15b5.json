@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:24:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 522,
+    "completion_tokens": 101,
+    "total_tokens": 623,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 138
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Pretraining data can play a large role in misalignment",
+        "Pretraining data can play a large role in misalignment"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "spontaneous misalignment",
+        "\"spontaneous misalignment\" refers to where models produce misaligned outputs unrelated to anything in the prompt."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Filtering pretraining data",
+        "Filtering pretraining data helps, but it's only a partial fix"
+      ]
+    ]
+  }
+}

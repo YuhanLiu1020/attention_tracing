@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:42:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 505,
+    "completion_tokens": 88,
+    "total_tokens": 593,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 249
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Physical Turing Test",
+        "It is increasingly clear that humanity will solve the Riemann hypothesis before we pass the Physical Turing Test - you come back to a clean home after a wild Sunday party, and you can't tell whether a human or a robot did the job."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Moravec's paradox",
+        "We are not Moravec's paradox-pilled enough."
+      ]
+    ]
+  }
+}

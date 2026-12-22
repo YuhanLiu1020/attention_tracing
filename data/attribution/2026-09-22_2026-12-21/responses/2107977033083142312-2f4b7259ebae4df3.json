@@ -1,0 +1,117 @@
+{
+  "unit_id": "2107977033083142312",
+  "at": "2026-12-21T06:50:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1286,
+    "completion_tokens": 518,
+    "total_tokens": 1804,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 262
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT variants",
+        "name": "GPT variants",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I’ve been experimenting with GPT variants for Blender and 3D generation.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Astra",
+        "name": "Astra",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The gap is striking: Astra > Sol >> Luna.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Sol",
+        "name": "Sol",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The gap is striking: Astra > Sol >> Luna.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Luna",
+        "name": "Luna",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "mention",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The gap is striking: Astra > Sol >> Luna.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "spatial intelligence",
+        "name": "spatial intelligence scaling",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "question",
+        "stance": "unknown",
+        "relation": "unknown",
+        "evidence_quote": "could scale be a key missing ingredient for spatial intelligence?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "spatial reasoning and embodied intelligence",
+        "name": "spatial reasoning and embodied intelligence at scale",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "question",
+        "stance": "unknown",
+        "relation": "unknown",
+        "evidence_quote": "Are there spatial reasoning and embodied intelligence capabilities that only emerge at 100B+ or even trillion-parameter scale?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scale",
+        "name": "parameter scaling for CV and robotics",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "question",
+        "stance": "unknown",
+        "relation": "unknown",
+        "evidence_quote": "Should we start exploring 1T+ parameter models for CV and robotics?",
+        "ref": -1
+      }
+    ]
+  }
+}

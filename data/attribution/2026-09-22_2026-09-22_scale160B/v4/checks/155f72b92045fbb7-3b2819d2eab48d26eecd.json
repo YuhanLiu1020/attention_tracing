@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:06:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 469,
+    "completion_tokens": 31,
+    "total_tokens": 500,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 213
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LLM as a Judge",
+        "LLM as a Judge without any calibration with human labels"
+      ]
+    ]
+  }
+}

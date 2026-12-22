@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 470,
+    "completion_tokens": 48,
+    "total_tokens": 518,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 214
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "DNA <> natural language mixture",
+        "We did run ablations on finding the right DNA <> natural language mixture - maybe @LoubnaBenAllal1 can share more details?"
+      ]
+    ]
+  }
+}

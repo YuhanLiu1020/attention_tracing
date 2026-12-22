@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:04:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1995,
+    "completion_tokens": 77,
+    "total_tokens": 2072,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 203
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Compression",
+        "NVFP4 Quantization",
+        "在 NVIDIA 硬件上以 NVFP4 低精度格式压缩模型权重与激活的量化方法。"
+      ],
+      [
+        1,
+        "NEST",
+        "Inference Efficiency",
+        "Request Routing",
+        "在推理服务中按请求特征分配计算资源或模型实例以提升吞吐与利用率的调度机制。"
+      ]
+    ]
+  }
+}

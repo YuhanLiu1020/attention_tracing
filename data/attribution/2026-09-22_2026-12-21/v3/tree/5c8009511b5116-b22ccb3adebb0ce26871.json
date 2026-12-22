@@ -1,0 +1,72 @@
+{
+  "at": "2026-12-21T11:33:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1322,
+    "completion_tokens": 130,
+    "total_tokens": 1452,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 938
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Open Research",
+        "Open-Source Progress"
+      ],
+      [
+        1,
+        "NEST",
+        "Open Research",
+        "Open Sourcing"
+      ],
+      [
+        2,
+        "NEST",
+        "Theoretical Computer Science",
+        "Mean-Payoff Games"
+      ],
+      [
+        3,
+        "NEST",
+        "Theoretical Computer Science",
+        "Parity Games"
+      ],
+      [
+        4,
+        "NEST",
+        "Open Research",
+        "Open Vision-Language Model"
+      ],
+      [
+        5,
+        "NEST",
+        "Open Research",
+        "Supplementary Appendix Material"
+      ],
+      [
+        6,
+        "NEST",
+        "Open Research",
+        "Open VLA Release"
+      ],
+      [
+        7,
+        "NEST",
+        "Open Research",
+        "Open Source"
+      ],
+      [
+        8,
+        "NEST",
+        "Open Research",
+        "Open Science"
+      ]
+    ]
+  }
+}

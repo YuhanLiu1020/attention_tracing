@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-21T15:10:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 576,
+    "completion_tokens": 53,
+    "total_tokens": 629,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 192
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "adopt",
+        0,
+        "astra 6.3",
+        "I officially use @OpenAI's astra 6.3 as my primary model now."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

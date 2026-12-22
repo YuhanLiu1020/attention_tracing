@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:25:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 502,
+    "completion_tokens": 76,
+    "total_tokens": 578,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 246
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "built in tools",
+        "instead of the auths though should use the built in tools and pipe them into your workflows"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "pen.dev",
+        "we are doing that with https://pen.dev for imagen with the built in image gen tool to work on a canvas ux their plugin adds"
+      ]
+    ]
+  }
+}

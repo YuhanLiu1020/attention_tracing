@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:07:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 609,
+    "completion_tokens": 42,
+    "total_tokens": 651,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 225
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Evals for AI Engineers",
+        "So we wrote Evals for AI Engineers to make these fundamentals more accessible to everyone."
+      ]
+    ]
+  }
+}

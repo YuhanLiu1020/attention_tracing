@@ -1,0 +1,44 @@
+{
+  "at": "2026-12-21T10:42:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 621,
+    "completion_tokens": 102,
+    "total_tokens": 723,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 237
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "poor transfer",
+        "For years, thousands of navigation and 3D papers have built on them and shown poor transfer."
+      ],
+      [
+        4,
+        "build",
+        0,
+        "Complete3D",
+        "We're taking our first step with Complete3D. Put in an imperfectly scanned 3D room, and Complete3D completes and fixes its structure and geometry while following the original layout."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:08:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1973,
+    "completion_tokens": 241,
+    "total_tokens": 2214,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 693
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "global eviction rates",
+        "name": "Shared Cache Eviction Contention",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Our cache storage is actually a shared resource so the more in demand a model is, the more it will affect global eviction rates.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "caching storage increase",
+        "name": "Cache Storage Capacity Expansion",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "The caching storage increase is actually a pretty material datacenter change which takes time.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Neon",
+        "name": "Neon",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "most critical for Neon, which is our fastest growing model!",
+        "ref": -1
+      }
+    ]
+  }
+}

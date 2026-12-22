@@ -1,0 +1,44 @@
+{
+  "at": "2026-12-21T15:08:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 611,
+    "completion_tokens": 149,
+    "total_tokens": 760,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 227
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Hydrogen",
+        "We're launching Gemini 4 Hydrogen to all paid users on Antigravity (will expand to more users over time). It’s a great model - faster, more efficient, and better than Gemini 3.8 Flash on most evals."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Orchestrator",
+        "We’re also launching Orchestrator in the Antigravity dropdown which allows both Carbon and Hydrogen to work to complete  your tasks. We’ve found that it consumes 24% less quota and gets the same tasks done 19% faster."
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "unclear"
+      ]
+    ]
+  }
+}

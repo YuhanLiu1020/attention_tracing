@@ -1,0 +1,18 @@
+{
+  "unit_id": "2133296098672328911",
+  "at": "2026-12-21T06:50:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1216,
+    "completion_tokens": 6,
+    "total_tokens": 1222,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 192
+  },
+  "decision": {
+    "targets": []
+  }
+}

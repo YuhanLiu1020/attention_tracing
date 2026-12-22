@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T10:40:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1351,
+    "completion_tokens": 350,
+    "total_tokens": 1701,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 199
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Neon",
+        "name": "Gemini 4 Neon",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Neon is claiming up to 39% on SWE-sweep, blowing all previous results out of the water.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "SWE-sweep",
+        "name": "SWE-sweep",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Neon is claiming up to 39% on SWE-sweep, blowing all previous results out of the water.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "harness",
+        "name": "agent harness dependence",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Very interesting that it strongly depends on the harness (the 12.8% with mini-swe-agent are not that big of a leap).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "mini-swe-agent",
+        "name": "mini-swe-agent",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "the 12.8% with mini-swe-agent are not that big of a leap",
+        "ref": -1
+      }
+    ]
+  }
+}

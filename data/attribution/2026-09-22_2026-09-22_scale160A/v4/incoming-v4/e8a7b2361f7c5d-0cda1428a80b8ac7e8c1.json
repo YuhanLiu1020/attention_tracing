@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:08:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1960,
+    "completion_tokens": 175,
+    "total_tokens": 2135,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 680
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Yab",
+        "name": "Yab",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Yab 确实是体验下来最丝滑的一个，就连 WebKit 最难受的触摸板返回动画也解决掉了 🤔",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "OrionBrowser",
+        "name": "OrionBrowser",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "之前还连续赞助了 @OrionBrowser 一两年，谁料你们太不争气了，bug 就没断过 🤡",
+        "ref": -1
+      }
+    ]
+  }
+}

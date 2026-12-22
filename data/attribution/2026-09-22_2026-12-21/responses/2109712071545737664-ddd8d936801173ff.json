@@ -1,0 +1,75 @@
+{
+  "unit_id": "2109712071545737664",
+  "at": "2026-12-21T06:50:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1308,
+    "completion_tokens": 304,
+    "total_tokens": 1612,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 284
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "AlphaProof Nexus",
+        "name": "AlphaProof Nexus",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Back in May, we released the AlphaProof Nexus paper as a preprint.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI-aided formal methods",
+        "name": "AI-aided formal methods",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We clearly demonstrated the value of AI-aided formal methods and open datasets like Formal Conjectures in research math.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "formal proof assistants",
+        "name": "formal proof assistants",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "formal proof assistants are an essential trust substrate for AI-for-math",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open datasets",
+        "name": "open datasets for research math",
+        "sector": "math",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "open datasets like Formal Conjectures in research math",
+        "ref": -1
+      }
+    ]
+  }
+}

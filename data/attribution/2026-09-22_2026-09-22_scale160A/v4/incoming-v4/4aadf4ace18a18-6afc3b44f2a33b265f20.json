@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T14:54:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1945,
+    "completion_tokens": 531,
+    "total_tokens": 2476,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 665
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ultra-low-bit quantization",
+        "name": "Ultra-Low-Bit Quantization",
+        "sector": "foundation",
+        "leaf": "model_compression",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Keras now supports ultra-low-bit quantization.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "TernaryDense",
+        "name": "Ternary Dense Layers",
+        "sector": "foundation",
+        "leaf": "model_compression",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "You can use TernaryDense, 2-bit packing, and GPTQ/AWQ quantization to reduce memory overhead and accelerate inference for any KerasHub model.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "2-bit packing",
+        "name": "2-Bit Weight Packing",
+        "sector": "foundation",
+        "leaf": "model_compression",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "You can use TernaryDense, 2-bit packing, and GPTQ/AWQ quantization to reduce memory overhead and accelerate inference for any KerasHub model.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GPTQ/AWQ quantization",
+        "name": "GPTQ AWQ Quantization",
+        "sector": "foundation",
+        "leaf": "model_compression",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "You can use TernaryDense, 2-bit packing, and GPTQ/AWQ quantization to reduce memory overhead and accelerate inference for any KerasHub model.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Keras",
+        "name": "Keras",
+        "sector": "foundation",
+        "leaf": "model_compression",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Keras now supports ultra-low-bit quantization.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "KerasHub",
+        "name": "KerasHub",
+        "sector": "foundation",
+        "leaf": "model_compression",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "You can use TernaryDense, 2-bit packing, and GPTQ/AWQ quantization to reduce memory overhead and accelerate inference for any KerasHub model.",
+        "ref": -1
+      }
+    ]
+  }
+}

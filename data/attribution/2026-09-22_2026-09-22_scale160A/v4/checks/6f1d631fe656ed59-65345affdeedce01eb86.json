@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:21:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 536,
+    "completion_tokens": 111,
+    "total_tokens": 647,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 152
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "MAX",
+        "MAX🧑‍🚀 was opened a few days ago and Apurva is already blazing an incredible trail. Great perf on mobile CPU and GPU, beating llama.cpp."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "mobile CPU and GPU",
+        "Great perf on mobile CPU and GPU, beating llama.cpp."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "multiple vendors GPUs",
+        "Also support for multiple vendors GPUs, and getting the right device/desktop split."
+      ]
+    ]
+  }
+}

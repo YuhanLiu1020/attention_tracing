@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T10:40:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1391,
+    "completion_tokens": 361,
+    "total_tokens": 1752,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 239
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "AlphaProof Nexus",
+        "name": "AlphaProof Nexus",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Back in May, we released the AlphaProof Nexus paper as a preprint. Following peer review, it has now appeared in @ScienceMagazine.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI-aided formal methods",
+        "name": "AI-aided formal methods",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We clearly demonstrated the value of AI-aided formal methods and open datasets like Formal Conjectures in research math.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "dataset",
+        "surface": "Formal Conjectures",
+        "name": "Formal Conjectures",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We clearly demonstrated the value of AI-aided formal methods and open datasets like Formal Conjectures in research math.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "formal proof assistants",
+        "name": "formal proof assistants",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "These developments only strengthen my conviction that formal proof assistants are an essential trust substrate for AI-for-math, and  that meaningful progress in this field requires genuine collaboration with mathematical communities.",
+        "ref": -1
+      }
+    ]
+  }
+}

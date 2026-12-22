@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T16:05:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2156,
+    "completion_tokens": 486,
+    "total_tokens": 2642,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 876
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Harness²",
+        "name": "Harness²",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "The @GoogleResearch team released Harness², a framework that allows improve an harness around a frozen model.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "harness",
+        "name": "Agent Harnesses",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Can Agents improve their own harness on unseen tasks?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "WorkBuddy-Bench",
+        "name": "WorkBuddy-Bench",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Gemini 3.5 Flash +8.4 on WorkBuddy-Bench and +7.5 on JobBench.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "JobBench",
+        "name": "JobBench",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Gemini 3.5 Flash +8.4 on WorkBuddy-Bench and +7.5 on JobBench.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 3.5 Flash",
+        "name": "Gemini 3.5 Flash",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Gemini 3.5 Flash improves on all 3 benchmarks when editing its own harness.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Skills and scripts",
+        "name": "Agent Skills",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Skills and scripts drive ~50% of edits; dropping skills costs 5.3 pts.",
+        "ref": -1
+      }
+    ]
+  }
+}

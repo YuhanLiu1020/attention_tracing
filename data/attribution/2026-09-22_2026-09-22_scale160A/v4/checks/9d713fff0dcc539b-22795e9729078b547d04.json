@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:21:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 553,
+    "completion_tokens": 112,
+    "total_tokens": 665,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 169
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Carbon",
+        "Fast follow launch of Gemini 4 Carbon. It’s already #1 on Artificial Analysis’ new index."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Antigravity",
+        "More importantly, people have really enjoyed using it internally on Antigravity to solve their hardest tasks."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Fairwind Program",
+        "Because of that, we’re expanding access to the Fairwind Program before wider availability in Antigravity."
+      ]
+    ]
+  }
+}

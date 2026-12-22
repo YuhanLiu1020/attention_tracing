@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2059,
+    "completion_tokens": 318,
+    "total_tokens": 2377,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 779
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ECC",
+        "name": "Elliptic Curve Cryptography",
+        "sector": "safety",
+        "leaf": "cryptography",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "ECC has been broken / weakened. Anything at or below 256 bit should be considered insecure and crackable with very reasonable amounts of compute, making attacks not only theoretically feasible but practical.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "open-source progress",
+        "name": "Open Source",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We're now seeing trickle of open-source progress towards the results that the labs reached about a month ago. This was inevitable.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "paper",
+        "surface": "Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+        "name": "Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+        "sector": "safety",
+        "leaf": "cryptography",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+        "ref": -1
+      }
+    ]
+  }
+}

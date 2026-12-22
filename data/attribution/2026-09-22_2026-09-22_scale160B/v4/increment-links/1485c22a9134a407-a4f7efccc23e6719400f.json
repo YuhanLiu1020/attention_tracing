@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T16:06:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2106,
+    "completion_tokens": 107,
+    "total_tokens": 2213,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 186
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Open Research",
+        "Open Weights",
+        "开放模型权重的发布与共享。"
+      ],
+      [
+        1,
+        "MERGE",
+        "Open Research",
+        "Open Source",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Open Research",
+        "Chinese Open Source Models",
+        "中国开源模型的发布与共享。"
+      ],
+      [
+        3,
+        "NEST",
+        "Open Research",
+        "Timestamped Preprints",
+        "带时间戳预印本的持续更新与公开。"
+      ],
+      [
+        4,
+        "NEST",
+        "Open Research",
+        "Open Source Repositories",
+        "开源代码仓库的公开与共享。"
+      ]
+    ]
+  }
+}

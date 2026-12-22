@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-21T16:04:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2193,
+    "completion_tokens": 222,
+    "total_tokens": 2415,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 273
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Pretraining Curriculum",
+        "预训练阶段按数据来源与能力目标安排训练顺序的课程设计。"
+      ],
+      [
+        1,
+        "NEST",
+        "Post-Training Methods",
+        "Pretraining Ladder",
+        "按数据源分层追踪损失并据此调整预训练进程的阶梯式训练安排。"
+      ],
+      [
+        2,
+        "NEST",
+        "Post-Training Methods",
+        "Unified Training Schedule",
+        "将预训练与后续训练统一为单一可分支计划的训练日程设计。"
+      ],
+      [
+        3,
+        "NEST",
+        "Post-Training Methods",
+        "Base Checkpoint Branching",
+        "从基础检查点分叉出不同产品训练路径的检查点管理机制。"
+      ],
+      [
+        4,
+        "NEST",
+        "Post-Training Methods",
+        "General Capability Pretraining",
+        "先通用能力后产品特定能力的预训练阶段排序策略。"
+      ],
+      [
+        5,
+        "NEST",
+        "Post-Training Methods",
+        "Context Length Curriculum",
+        "在单一训练过程中逐步增加上下文长度的课程安排。"
+      ],
+      [
+        6,
+        "NEST",
+        "Post-Training Methods",
+        "LLM Pre-Training",
+        "现代大语言模型预训练阶段的完整流程与训练安排。"
+      ]
+    ]
+  }
+}

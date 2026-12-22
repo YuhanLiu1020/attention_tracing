@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:05:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 492,
+    "completion_tokens": 43,
+    "total_tokens": 535,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 236
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "success rate is around 50ish according our tests",
+        "success rate is around 50ish according our tests, but vary depands on different distance"
+      ]
+    ]
+  }
+}

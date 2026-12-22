@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:07:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 524,
+    "completion_tokens": 70,
+    "total_tokens": 594,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 140
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "mini-frontier-lab",
+        "Super challenging benchmark: mini-frontier-lab gives agents 50h on 8 H200s to do pre-training, mid-training, SFT, RL and RLHF one after another for a real end-to-end RSI eval!"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:55:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 660,
+    "completion_tokens": 164,
+    "total_tokens": 824,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 276
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "auto-regressive token predictor",
+        "An auto-regressive token predictor produces one token after another and terminates the string with an <end-of-sentence> token."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Once the <eos> token is produced, there is no going back.",
+        "Once the <eos> token is produced, there is no going back."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "inference-by-search",
+        "But then, that's no-longer auto-regressive prediction but ibference-by-search, which one thing I've advocated for."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "abstract representation space",
+        "Of course, I have also said that, for many problems, this search should take place in abstract representation space, not discrete token space."
+      ]
+    ]
+  }
+}

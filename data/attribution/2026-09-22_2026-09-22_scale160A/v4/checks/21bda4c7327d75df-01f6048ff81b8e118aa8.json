@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T15:09:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 577,
+    "completion_tokens": 64,
+    "total_tokens": 641,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 193
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "transformer arch",
+        "everyone uses some modified version of the same transformer arch"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "BPE algo",
+        "even the tokenizer you \"trained\" the BPE algo is written by someone"
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:03:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 702,
+    "completion_tokens": 209,
+    "total_tokens": 911,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 318
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "query planning & processing",
+        "we need to innovate at all layers — interface, query planning & processing, and even the storage engine."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "LLM as judge",
+        "There are entirely new types of queries that cannot be expressed in trad SQL or your favorite Observability QL (eg LLM as judge, AI functions)."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "store, write, and scan trace data",
+        "We don’t know how to store, write, and scan trace data."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "sandbox state",
+        "In the limit, trace data includes sandbox state as well."
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "agent trace analytics",
+        "Another hot take I have is that agent self-improvement is not the biggest market for agent trace analytics."
+      ],
+      [
+        5,
+        "discuss",
+        1,
+        "agent self-improvement",
+        "Another hot take I have is that agent self-improvement is not the biggest market for agent trace analytics."
+      ]
+    ]
+  }
+}

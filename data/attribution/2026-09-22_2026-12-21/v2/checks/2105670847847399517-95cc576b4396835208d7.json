@@ -1,0 +1,44 @@
+{
+  "at": "2026-12-21T10:42:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 664,
+    "completion_tokens": 89,
+    "total_tokens": 753,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 280
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "how agents read a lot of files and yet fix few bugs",
+        "See our paper to learn more about\n- how agents read a lot of files and yet fix few bugs"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "test time compute scaling",
+        "- how much we can gain with simple test time compute scaling"
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:09:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1954,
+    "completion_tokens": 165,
+    "total_tokens": 2119,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 162
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Antigravity",
+        "name": "Antigravity",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "you can now go to settings and enable visualizing context window usage and quota in Antigravity!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "context window usage",
+        "name": "Context Window Usage",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Larger context window doesn't mean better quality and can purely increase quota usage but we wanted to increase transparency in the app.",
+        "ref": -1
+      }
+    ]
+  }
+}

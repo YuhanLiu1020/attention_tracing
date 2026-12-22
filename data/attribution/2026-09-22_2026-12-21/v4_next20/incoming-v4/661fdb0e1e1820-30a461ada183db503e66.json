@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T13:16:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1960,
+    "completion_tokens": 227,
+    "total_tokens": 2187,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 680
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "academic verification at scale",
+        "name": "Academic Verification at Scale",
+        "sector": "industry",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But this solves the symptoms of the system, not the underlying problem of academic verification at scale",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "formal reviewer rating system",
+        "name": "Formal Reviewer Rating System",
+        "sector": "industry",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "It might be easy to looks at this and say we should have a formal reviewer rating system.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "lean",
+        "name": "Lean Formalization",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Maybe we should just convert all papers to lean",
+        "ref": -1
+      }
+    ]
+  }
+}

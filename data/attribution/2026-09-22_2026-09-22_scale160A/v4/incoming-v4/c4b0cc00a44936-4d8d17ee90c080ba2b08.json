@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:54:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2131,
+    "completion_tokens": 332,
+    "total_tokens": 2463,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 851
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "generic world model",
+        "name": "Generic World Models",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "By that time, your generic world model is good enough that you merely need about 20 hours of practice to learn to drive.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "driving training data",
+        "name": "Driving Training Data",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I bet you that the amount of driving training data used by FSD is way more than 20 hours.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "FSD",
+        "name": "FSD",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I bet you that the amount of driving training data used by FSD is way more than 20 hours.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "human genome",
+        "name": "Human Genome Information Capacity",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "There simply isn't enough information in the genome to store behavioral information for all the things humans can do.",
+        "ref": -1
+      }
+    ]
+  }
+}

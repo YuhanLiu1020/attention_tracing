@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T16:02:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2236,
+    "completion_tokens": 709,
+    "total_tokens": 2945,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 956
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "the harness controls the agent loop, so the trainer never sees the exact tokens the model produced",
+        "name": "Harness Token Visibility",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "the harness controls the agent loop, so the trainer never sees the exact tokens the model produced",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "training the model with RL inside the harnesses themselves",
+        "name": "In-Harness Reinforcement Learning",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our new technical deep dive shows how to fix this by training the model with RL inside the harnesses themselves:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "LFM2.5-2.6B",
+        "name": "LFM2.5-2.6B",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Training LFM2.5-2.6B across four harnesses took it from 42% → 54% on held-out tasks, with gains in every harness and 31% fewer tool calls on tasks it already solved 🔥",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "Mini-SWE-Agent",
+        "name": "Mini-SWE-Agent",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "before any training, LFM2.5-2.6B solved 62% of tasks in Mini-SWE-Agent but only 33% in Claude Code 😢",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude Code",
+        "name": "Claude Code",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "before any training, LFM2.5-2.6B solved 62% of tasks in Mini-SWE-Agent but only 33% in Claude Code 😢",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "OpenEnv",
+        "name": "OpenEnv",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "a capture proxy in OpenEnv that records tokens + logprobs from harnesses",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "TRL",
+        "name": "TRL",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "TRL's super fast async GRPO trainer",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "OpenCode",
+        "name": "OpenCode",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Training in OpenCode alone mostly improved ... OpenCode 😅",
+        "ref": -1
+      }
+    ]
+  }
+}

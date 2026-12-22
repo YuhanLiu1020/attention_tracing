@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1935,
+    "completion_tokens": 100,
+    "total_tokens": 2035,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 143
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "simplified technical english (ASD STE100)",
+        "name": "Simplified Technical English",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We just direct simplified technical english (ASD STE100) in the system prompt of prime agent and it stopped my complaints about neuralese",
+        "ref": -1
+      }
+    ]
+  }
+}

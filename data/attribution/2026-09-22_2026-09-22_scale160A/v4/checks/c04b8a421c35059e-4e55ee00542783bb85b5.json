@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-21T14:54:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 681,
+    "completion_tokens": 134,
+    "total_tokens": 815,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 297
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        2,
+        "FSD",
+        "There are situations in which FSD will screw up and you'll have to take over."
+      ],
+      [
+        1,
+        "discuss",
+        3,
+        "FSD",
+        "If you know when to take over, FSD is useful and relatively safe."
+      ],
+      [
+        2,
+        "discuss",
+        4,
+        "FSD",
+        "Again, evaluation agencies rate FSD at Level 2 and 17 year-olds at Level 5."
+      ],
+      [
+        3,
+        "unclear"
+      ],
+      [
+        4,
+        "adopt",
+        5,
+        "FSD",
+        "Before you say that I don't know what I'm talking about, I own a recent Tesla S with FSD."
+      ]
+    ]
+  }
+}

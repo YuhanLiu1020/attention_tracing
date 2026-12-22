@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:22:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 511,
+    "completion_tokens": 45,
+    "total_tokens": 556,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 255
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "#paperclip",
+        "Amazed that #paperclip has run >25M scientific queries for researchers in 100+ countries 🤯"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

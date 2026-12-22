@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:31:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 259,
+    "completion_tokens": 8,
+    "total_tokens": 267,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 259
+  },
+  "decision": {
+    "term": "Proactive Bug Detection"
+  }
+}

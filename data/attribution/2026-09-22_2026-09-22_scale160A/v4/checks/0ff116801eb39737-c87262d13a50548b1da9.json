@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:09:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 536,
+    "completion_tokens": 118,
+    "total_tokens": 654,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 152
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AGY",
+        "Resetting Gemini quota on AGY for all users 🚀"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Gemini 3.8 Flash",
+        "Some of the models like Gemini 3.8 Flash and Argon are leaving AGY."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Argon",
+        "Some of the models like Gemini 3.8 Flash and Argon are leaving AGY."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Neon",
+        "consolidate capacity around the models you love like Neon."
+      ]
+    ]
+  }
+}

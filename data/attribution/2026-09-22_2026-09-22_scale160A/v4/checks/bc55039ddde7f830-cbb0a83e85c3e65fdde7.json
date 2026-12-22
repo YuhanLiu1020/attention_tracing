@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 527,
+    "completion_tokens": 93,
+    "total_tokens": 620,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 143
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GDN-2 update rule",
+        "GDN-2 update rule allows this. With erase near 1 and write near 0, the update clears what the key reads and commits nothing, which one tied gate can't do."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "S-NIAH-3",
+        "forcing the two gates equal costs 4.6 points on S-NIAH-3."
+      ]
+    ]
+  }
+}

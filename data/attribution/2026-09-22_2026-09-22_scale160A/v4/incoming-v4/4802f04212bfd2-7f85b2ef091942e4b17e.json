@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T16:02:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2110,
+    "completion_tokens": 497,
+    "total_tokens": 2607,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 830
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "formal languages like Lean",
+        "name": "Lean4 Consistency",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I didn't realise that we don't yet have a proof of Lean4's consistency, and that there are some \"sea monsters\" concerning its type theory (basically bugs that you can't systematically squash)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "testing whether Lean code runs safely triggers the cybersecurity guardrails of Codex / Claude",
+        "name": "Lean Code Safety Testing",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "testing whether Lean code runs safely triggers the cybersecurity guardrails of Codex / Claude",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Codex",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "testing whether Lean code runs safely triggers the cybersecurity guardrails of Codex / Claude",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude",
+        "name": "Claude",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "testing whether Lean code runs safely triggers the cybersecurity guardrails of Codex / Claude",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Leanstral",
+        "name": "Leanstral",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "IMO this is a pretty good opportunity for @MistralAI's Leanstral :)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "formally verified",
+        "name": "Formal Verification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "it does show that getting to a future where most software is formally verified won't be a simple task at all.",
+        "ref": -1
+      }
+    ]
+  }
+}

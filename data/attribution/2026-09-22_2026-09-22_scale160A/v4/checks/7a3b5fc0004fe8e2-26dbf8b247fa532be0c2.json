@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T14:55:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 539,
+    "completion_tokens": 113,
+    "total_tokens": 652,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 155
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "clean your house",
+        "Where is the domestic robot that can load your dishwasher and clean your house?"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "clean your house",
+        "Where is the domestic robot that can load your dishwasher and clean your house?"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "learn to drive your car in 20 hours of practice",
+        "Why can AI prove theorems and write code but can't clean your house, cook dinner, or learn to drive your car in 20 hours of practice like any teenager?"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:04:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1930,
+    "completion_tokens": 166,
+    "total_tokens": 2096,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 138
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "When an agent can’t tell which earlier change introduced a constraint it must now satisfy",
+        "name": "Agent Constraint Attribution",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "When an agent can’t tell which earlier change introduced a constraint it must now satisfy",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "User modelling pomdp",
+        "name": "User Modelling POMDP",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "User modelling pomdp —> model capability issue",
+        "ref": -1
+      }
+    ]
+  }
+}

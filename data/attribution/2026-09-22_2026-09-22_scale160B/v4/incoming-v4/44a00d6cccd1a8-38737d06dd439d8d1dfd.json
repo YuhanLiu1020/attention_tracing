@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1960,
+    "completion_tokens": 91,
+    "total_tokens": 2051,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 680
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pre-training",
+        "name": "Model Pre-Training",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It was really mind-blowing when I heard from the pre-training team that this model only took 3 days to pre-train.",
+        "ref": -1
+      }
+    ]
+  }
+}

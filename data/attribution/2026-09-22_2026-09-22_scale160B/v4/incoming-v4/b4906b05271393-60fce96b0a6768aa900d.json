@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1934,
+    "completion_tokens": 90,
+    "total_tokens": 2024,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 654
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GLM 5.3 flash",
+        "name": "GLM 5.3 flash",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Better than GLM 5.3 flash and 20M+ RL rollouts.",
+        "ref": -1
+      }
+    ]
+  }
+}

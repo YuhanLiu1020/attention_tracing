@@ -1,0 +1,44 @@
+{
+  "at": "2026-12-21T14:55:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 650,
+    "completion_tokens": 98,
+    "total_tokens": 748,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 266
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Llama-2",
+        "My only contribution was to push for the open-sourcing of Llama-2, which jumpstarted the open source AI industry."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "open source",
+        "My only contribution was to push for the open-sourcing of Llama-2, which jumpstarted the open source AI industry."
+      ]
+    ]
+  }
+}

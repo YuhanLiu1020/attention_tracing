@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T13:16:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1991,
+    "completion_tokens": 243,
+    "total_tokens": 2234,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 839
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT-6 Sol",
+        "name": "GPT-6 Sol",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "GPT-6 Sol and Luna are out, and they are better AND 50% cheaper than 5.6.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Luna",
+        "name": "Luna",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Luna is now $0.10 input / $0.50 output per 1M tokens.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "price cut",
+        "name": "Model Pricing Reduction",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "This is on top of the 80% price cut to Luna we made at the end of July.",
+        "ref": -1
+      }
+    ]
+  }
+}

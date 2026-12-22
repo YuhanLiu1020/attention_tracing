@@ -1,0 +1,33 @@
+{
+  "unit_id": "2105815044776964559",
+  "at": "2026-12-21T06:50:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1297,
+    "completion_tokens": 70,
+    "total_tokens": 1367,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 145
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "gpt models",
+        "name": "GPT models",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "generally gpt models are better so far",
+        "ref": -1
+      }
+    ]
+  }
+}

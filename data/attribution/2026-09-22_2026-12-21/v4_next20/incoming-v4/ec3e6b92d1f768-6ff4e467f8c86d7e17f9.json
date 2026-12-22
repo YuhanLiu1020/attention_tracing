@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:16:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1914,
+    "completion_tokens": 77,
+    "total_tokens": 1991,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 634
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "multi agent harness",
+        "name": "Multi-Agent Harnesses",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We are the OG multi agent harness from our original release",
+        "ref": -1
+      }
+    ]
+  }
+}

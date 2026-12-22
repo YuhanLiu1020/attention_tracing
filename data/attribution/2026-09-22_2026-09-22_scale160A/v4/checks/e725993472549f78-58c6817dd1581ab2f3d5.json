@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 496,
+    "completion_tokens": 79,
+    "total_tokens": 575,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 240
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Antigravity",
+        "Small but highly requested feature - you can now go to settings and enable visualizing context window usage and quota in Antigravity!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "context window usage",
+        "Small but highly requested feature - you can now go to settings and enable visualizing context window usage and quota in Antigravity!"
+      ]
+    ]
+  }
+}

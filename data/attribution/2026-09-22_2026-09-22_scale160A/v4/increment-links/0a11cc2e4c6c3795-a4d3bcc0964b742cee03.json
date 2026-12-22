@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:05:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1975,
+    "completion_tokens": 44,
+    "total_tokens": 2019,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 183
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Co-Designed Training",
+        "训练阶段与模型或系统设计协同优化的后训练方法，区别于固定模型后的常规后训练配方。"
+      ]
+    ]
+  }
+}

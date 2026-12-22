@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:10:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1942,
+    "completion_tokens": 80,
+    "total_tokens": 2022,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 662
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Nemotron 4",
+        "name": "Nemotron 4",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Very excited about Nemotron 4: much smarter, much faster.",
+        "ref": -1
+      }
+    ]
+  }
+}

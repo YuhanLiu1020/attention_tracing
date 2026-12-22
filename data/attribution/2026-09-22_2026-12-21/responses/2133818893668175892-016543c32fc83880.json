@@ -1,0 +1,47 @@
+{
+  "unit_id": "2133818893668175892",
+  "at": "2026-12-21T06:49:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1243,
+    "completion_tokens": 184,
+    "total_tokens": 1427,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 219
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "speculative decoding",
+        "name": "speculative decoding",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It’s pretty cool how even after everyone has been using speculative decoding for years, principled analysis of the basic math behind the sampling algorithm yields new insights.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "principled analysis of the basic math behind the sampling algorithm",
+        "name": "sampling algorithm math analysis",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "principled analysis of the basic math behind the sampling algorithm yields new insights",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:10:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1938,
+    "completion_tokens": 213,
+    "total_tokens": 2151,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 658
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vllm_project",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "@nvidia NIM has been building on top of @vllm_project for as long as I can tell! We continue to collaborate deeply with the team and enable enterprises to deploy vLLM via NIM.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "NIM",
+        "name": "NIM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "@nvidia NIM has been building on top of @vllm_project for as long as I can tell! We continue to collaborate deeply with the team and enable enterprises to deploy vLLM via NIM.",
+        "ref": -1
+      }
+    ]
+  }
+}

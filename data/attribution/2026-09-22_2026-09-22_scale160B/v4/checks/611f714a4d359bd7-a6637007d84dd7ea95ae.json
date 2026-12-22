@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T15:05:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 571,
+    "completion_tokens": 50,
+    "total_tokens": 621,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 187
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "private games",
+        "These private games go over classical gaming genres and are a set of OOD held out games to mitigate training leakage"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "unclear"
+      ]
+    ]
+  }
+}

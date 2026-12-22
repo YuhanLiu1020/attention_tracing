@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:07:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 490,
+    "completion_tokens": 97,
+    "total_tokens": 587,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 234
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "how to look at data properly",
+        "The book is focused on parts that won’t be obsolete like how to look at data properly, how to test LLM judges or decision models etc"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "how to test LLM judges",
+        "The book is focused on parts that won’t be obsolete like how to look at data properly, how to test LLM judges or decision models etc"
+      ]
+    ]
+  }
+}

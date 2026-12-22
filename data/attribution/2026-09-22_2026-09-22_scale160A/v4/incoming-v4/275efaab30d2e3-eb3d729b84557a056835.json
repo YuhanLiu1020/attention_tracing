@@ -1,0 +1,144 @@
+{
+  "at": "2026-12-21T15:21:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2516,
+    "completion_tokens": 765,
+    "total_tokens": 3281,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1236
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "co-designed training",
+        "name": "Co-Designed Training",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I want to propose a new paradigm for this, which I'm calling “co-designed training”.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pretraining and posttraining",
+        "name": "Pretraining Posttraining Integration",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Apart from midtraining, the two sides still don't plan anything together.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "midtraining",
+        "name": "Midtraining",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Midtraining is the same loss, you just start mixing cleaner, more instruction-shaped data into the end of the run.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "SFT",
+        "name": "Supervised Fine-Tuning",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "SFT is the same loss again on prompt/response pairs, and usually you only count the loss on the response tokens.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "limited context during pretraining",
+        "name": "Pretraining Context Length",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Part of it really is the limited context during pretraining, and I get that long sequences are expensive.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "SWE-bench",
+        "name": "SWE-bench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Something like SWE-bench is long-horizon, way more steps and tool calls than fit in a pretraining context that's something like 8k tokens for most of the run.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agentic tasks",
+        "name": "Agentic Tasks",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "This matters most for agentic tasks.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "tool calling",
+        "name": "Tool Calling",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Then a good chunk of posttraining goes into teaching chat formats and tool calling, stuff the model could have picked up almost for free earlier.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "data schedule",
+        "name": "Training Data Schedule",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "The difference is that the whole data schedule gets planned as one thing, from the first pretraining token to the last RL episode, and both teams get judged on the final model, since that's the one people actually use.",
+        "ref": -1
+      }
+    ]
+  }
+}

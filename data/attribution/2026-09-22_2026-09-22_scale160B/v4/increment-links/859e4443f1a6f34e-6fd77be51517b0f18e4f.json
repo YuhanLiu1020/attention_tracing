@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2247,
+    "completion_tokens": 173,
+    "total_tokens": 2420,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 327
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "MERGE",
+        "Test-Time Compute",
+        "Test-Time Compute Scaling",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Test-Time Compute",
+        "Reasoning Effort Levels",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Test-Time Compute",
+        "Test-Time Search",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Test-Time Compute",
+        "Thinking Effort Control",
+        ""
+      ],
+      [
+        4,
+        "MERGE",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Information Security",
+        "Polynomial Time Integer Factoring",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Model Alignment",
+        "Goal Guarding Reasoning",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Reasoning Models",
+        "System 1 Fast Model",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Reasoning Models",
+        "System 2 Slow Reasoning",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Robot Control",
+        "Real-Time Embodied Latency",
+        ""
+      ]
+    ]
+  }
+}

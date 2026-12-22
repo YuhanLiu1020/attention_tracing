@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:21:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 506,
+    "completion_tokens": 46,
+    "total_tokens": 552,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 250
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "voice-native research agent",
+        "Great work by @BarteldsMartijn @federicobianchy building a voice-native research agent!"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

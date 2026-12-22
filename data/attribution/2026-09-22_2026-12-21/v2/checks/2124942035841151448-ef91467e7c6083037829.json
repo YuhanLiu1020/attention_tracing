@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T10:42:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 640,
+    "completion_tokens": 206,
+    "total_tokens": 846,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 256
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "on-the-fly situation modeling",
+        "The first one is on-the-fly situation modeling. In humans, this is known as fluid intelligence. In modern AI, this is implemented via reasoning chain generation or program generation."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "offline mining of a long buffer of past experiences",
+        "The second one is offline mining of a long buffer of past experiences to extract the reusable abstractions that enable on-the-fly situation modeling."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "fluid intelligence",
+        "In humans, this is known as fluid intelligence. In modern AI, this is implemented via reasoning chain generation or program generation."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "pre-training and post-training",
+        "In modern AI, this is pre-training and post-training."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "no fluid intelligence",
+        "Up until late 2024, AI only had the second phase -- no fluid intelligence, only storage and retrieval of patterns seen at training time."
+      ]
+    ]
+  }
+}

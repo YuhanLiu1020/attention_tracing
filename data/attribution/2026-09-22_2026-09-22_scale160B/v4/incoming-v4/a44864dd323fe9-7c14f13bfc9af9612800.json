@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:00:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1980,
+    "completion_tokens": 311,
+    "total_tokens": 2291,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 188
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agent harnesses",
+        "name": "Agent Harnesses",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The idea that smarter models will make agent harnesses obsolete is aging poorly.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Prime Agent",
+        "name": "Prime Agent",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "there's still much to explore by scaling compute and memory in Prime Agent.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scaling compute and memory",
+        "name": "Agent Compute Memory Scaling",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "there's still much to explore by scaling compute and memory in Prime Agent.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "long-horizon tasks",
+        "name": "Long-Horizon Agent Tasks",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "what's next for agents in SWE, autoresearch, long-horizon tasks (and games :))",
+        "ref": -1
+      }
+    ]
+  }
+}

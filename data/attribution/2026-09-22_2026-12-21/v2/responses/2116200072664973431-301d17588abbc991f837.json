@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:40:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1320,
+    "completion_tokens": 79,
+    "total_tokens": 1399,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 168
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "I3L",
+        "name": "I3L",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our latest work in closing the last-mile gap on long horizon robotics tasks.",
+        "ref": -1
+      }
+    ]
+  }
+}

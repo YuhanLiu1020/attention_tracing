@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-21T15:23:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 562,
+    "completion_tokens": 54,
+    "total_tokens": 616,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 178
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Together Compiler",
+        "I’m proud to announce Together Compiler, a continuous optimization system for the age of polymorphic inference!"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

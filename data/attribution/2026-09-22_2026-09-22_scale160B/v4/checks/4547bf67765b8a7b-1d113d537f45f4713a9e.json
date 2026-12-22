@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:23:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 824,
+    "completion_tokens": 272,
+    "total_tokens": 1096,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 440
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "RSI",
+        "It is a fairly common claim that aligning current models is tractable but aligning models during RSI is an open problem"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "human labor is bounded in quantity and quality",
+        "I think the key property that makes alignment more worrying with more powerful AIs is that human labor is bounded in quantity and quality, so therefore a much bigger fraction of the checks-and-balances for alignment of more powerful AIs is owned by other AIs."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "checks-and-balances",
+        "We need be worried both about the capability and alignment of those checks-and-balances AIs; both incapable or unaligned AIs doing checks-and-balances work will miss details or exaggerate severity of issues (FPs and FNs)"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "alignment",
+        "From this perspective both now and in future we need to train AIs that are more capable at check-and-balances and are aligned."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "model organisms research",
+        "Additionally, many details of the alignment story may be wrong, and so with pause/slowdown we get tons of time for model organisms research, testing of new alignment training techniques, ... -- I would say this is \"shovel-ready\" rn too"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1255,
+    "completion_tokens": 102,
+    "total_tokens": 1357,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 231
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "https://ideadetector.ai",
+        "name": "ideadetector.ai",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Met the creator of https://ideadetector.ai\nwhich doesn't just tell you whether the words are slop, but the core ideas behind the text as well.",
+        "ref": -1
+      }
+    ]
+  }
+}

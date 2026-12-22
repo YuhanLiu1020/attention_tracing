@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:22:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 527,
+    "completion_tokens": 141,
+    "total_tokens": 668,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 143
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "fine tuning models for data processing",
+        "Yeah fine tuning models for data processing is on the roadmap :-)"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "qwen 3.8 27b",
+        "I find qwen 3.8 27b quite good, as well as qwen4 35b a3b (both of which are in quail)!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "qwen4 35b a3b",
+        "I find qwen 3.8 27b quite good, as well as qwen4 35b a3b (both of which are in quail)!"
+      ]
+    ]
+  }
+}

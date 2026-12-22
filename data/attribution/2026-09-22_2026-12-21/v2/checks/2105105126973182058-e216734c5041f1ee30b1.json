@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T10:42:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 476,
+    "completion_tokens": 42,
+    "total_tokens": 518,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 220
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "self-retrospection",
+        "Surprising finding: self-retrospection alone can teach a model about the task, with no direct reward or labels."
+      ]
+    ]
+  }
+}

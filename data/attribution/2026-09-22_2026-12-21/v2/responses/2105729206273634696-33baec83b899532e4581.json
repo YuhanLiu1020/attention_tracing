@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T10:41:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1399,
+    "completion_tokens": 426,
+    "total_tokens": 1825,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 247
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inductive paradigm",
+        "name": "inductive paradigm",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It's the switch from a transductive paradigm (intuit the answer to the query) to an inductive paradigm (intuit the program/instructions that produce the answer to the query).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "test-time induction",
+        "name": "test-time induction",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "they perform test-time induction, i.e. test-time prediction of a NL program / reasoning chain.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "fluid intelligence",
+        "name": "fluid intelligence",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "This unlocks entirely new capabilities -- in particular fluid intelligence. Base LLMs, to this day, have ~0 fluid intelligence. LRMs have substantial levels of fluid intelligence.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "ARC 1",
+        "name": "ARC 1",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The performance of LLMs on ARC 1 (a benchmark from 2019) remains ~10-15% today.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LRMs",
+        "name": "LRMs",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Meanwhile LRMs the same size or smaller saturated ARC 1 in 2025.",
+        "ref": -1
+      }
+    ]
+  }
+}

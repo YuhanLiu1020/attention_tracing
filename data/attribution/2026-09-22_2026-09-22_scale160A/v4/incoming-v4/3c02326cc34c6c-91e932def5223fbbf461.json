@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:03:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1970,
+    "completion_tokens": 159,
+    "total_tokens": 2129,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 690
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agents continually fixing broken evals",
+        "name": "Coding Agents",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "it would be pretty great if well resourced companies like yours had agents continually fixing broken evals.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RSI",
+        "name": "Recursive Self-Improvement",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Success here would also be an early sign of RSI :)",
+        "ref": -1
+      }
+    ]
+  }
+}

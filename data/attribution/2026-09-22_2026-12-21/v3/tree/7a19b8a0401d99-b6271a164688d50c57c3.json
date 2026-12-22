@@ -1,0 +1,72 @@
+{
+  "at": "2026-12-21T11:33:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1288,
+    "completion_tokens": 139,
+    "total_tokens": 1427,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 904
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Robot Control",
+        "Tiny Detection Grounding Models"
+      ],
+      [
+        1,
+        "NEST",
+        "Robot Control",
+        "Robot Box Catching Reliability"
+      ],
+      [
+        2,
+        "NEST",
+        "Robot Learning",
+        "Robot Skill Library"
+      ],
+      [
+        3,
+        "NEST",
+        "Robot Control",
+        "Whole-Body Catching Reinforcement Learning"
+      ],
+      [
+        4,
+        "NEST",
+        "Robot Control",
+        "Closed-Loop Visuomotor Control"
+      ],
+      [
+        5,
+        "NEST",
+        "Robot Learning",
+        "Cross-Domain Robot Adaptation"
+      ],
+      [
+        6,
+        "NEST",
+        "Robot Control",
+        "Live Throws"
+      ],
+      [
+        7,
+        "NEST",
+        "Robot Learning",
+        "RGB-D History Representation Learning"
+      ],
+      [
+        8,
+        "NEST",
+        "Robot Learning",
+        "Box Dynamics Inference"
+      ]
+    ]
+  }
+}

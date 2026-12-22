@@ -1,0 +1,121 @@
+{
+  "start": "2026-12-21T18:11:18Z",
+  "mode": "demo",
+  "online": false,
+  "until": null,
+  "status": "completed",
+  "result": {
+    "mode": "completed_day_replay",
+    "before": {
+      "day": "2026-12-19",
+      "preview": false,
+      "watch_gate": {
+        "min_active": 4,
+        "min_breadth": 3,
+        "min_momentum": 2.0,
+        "min_delta": 0.1,
+        "cooldown": 5,
+        "repeat_multiple": 2.0
+      },
+      "members": 160,
+      "posting": 130,
+      "contributing": 94,
+      "posts": 7260,
+      "events": 1977,
+      "topics": 44,
+      "signals": {
+        "pit3": [
+          23,
+          0
+        ],
+        "pit7": [
+          5,
+          0
+        ],
+        "3": [
+          30,
+          0
+        ],
+        "7": [
+          8,
+          1
+        ],
+        "observed": [
+          0,
+          0
+        ]
+      },
+      "simulation": {
+        "events": 1608,
+        "topics": 38,
+        "contributing": 88
+      }
+    },
+    "after": {
+      "day": "2026-12-20",
+      "preview": false,
+      "watch_gate": {
+        "min_active": 4,
+        "min_breadth": 3,
+        "min_momentum": 2.0,
+        "min_delta": 0.1,
+        "cooldown": 5,
+        "repeat_multiple": 2.0
+      },
+      "members": 160,
+      "posting": 130,
+      "contributing": 94,
+      "posts": 7382,
+      "events": 2007,
+      "topics": 44,
+      "signals": {
+        "pit3": [
+          23,
+          0
+        ],
+        "pit7": [
+          5,
+          0
+        ],
+        "3": [
+          30,
+          0
+        ],
+        "7": [
+          8,
+          1
+        ],
+        "observed": [
+          0,
+          0
+        ]
+      },
+      "simulation": {
+        "events": 1628,
+        "topics": 38,
+        "contributing": 88,
+        "batch_events": 20
+      },
+      "batch_posts": 122,
+      "batch_authors": 18,
+      "batch_events": 30,
+      "observed": "2026-12-21T18:05:47Z",
+      "pages": 360,
+      "outcomes": {
+        "crossed_start": 157,
+        "timeline_end": 3
+      },
+      "replay": true,
+      "pending": [
+        "2134483877737697428",
+        "2134661689328959565"
+      ]
+    },
+    "reused_posts": 120,
+    "pending": [
+      "2134483877737697428",
+      "2134661689328959565"
+    ]
+  },
+  "finish": "2026-12-21T18:11:28Z"
+}

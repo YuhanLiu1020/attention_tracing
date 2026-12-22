@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1934,
+    "completion_tokens": 80,
+    "total_tokens": 2014,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 654
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Hallucination claim checker",
+        "name": "Hallucination Claim Checking",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Hallucination claim checker over trained in later RL steps",
+        "ref": -1
+      }
+    ]
+  }
+}

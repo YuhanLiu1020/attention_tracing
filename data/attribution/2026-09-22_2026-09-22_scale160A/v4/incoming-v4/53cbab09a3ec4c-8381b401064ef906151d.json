@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1959,
+    "completion_tokens": 166,
+    "total_tokens": 2125,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 167
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LLMs",
+        "name": "LLM Public Access",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "It's as if you were asking in 2021 \"is there an LLM the public can play with?\"",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "feverish research activities",
+        "name": "LLM Research Activity",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "But there had been feverish research activities on the topic for years before that.",
+        "ref": -1
+      }
+    ]
+  }
+}

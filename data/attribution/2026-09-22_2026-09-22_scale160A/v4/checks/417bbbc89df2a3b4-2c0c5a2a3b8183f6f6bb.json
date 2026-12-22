@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:22:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 483,
+    "completion_tokens": 40,
+    "total_tokens": 523,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 227
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "cognitive security",
+        "We discuss cognitive security--how to measure and protect human cognitive processes from hazardous influence at #NeurIPS2026."
+      ]
+    ]
+  }
+}

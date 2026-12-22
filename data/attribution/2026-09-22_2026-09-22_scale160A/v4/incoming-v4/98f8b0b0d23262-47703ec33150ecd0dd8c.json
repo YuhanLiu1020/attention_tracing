@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:03:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1968,
+    "completion_tokens": 106,
+    "total_tokens": 2074,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 688
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "small models on the Hub are used as proxies for integration tests in some open source projects",
+        "name": "Small Model Integration Testing",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We often find small models on the Hub are used as proxies for integration tests in some open source projects and perhaps that's happening here too?",
+        "ref": -1
+      }
+    ]
+  }
+}

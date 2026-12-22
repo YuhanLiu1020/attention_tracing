@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:05:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 491,
+    "completion_tokens": 86,
+    "total_tokens": 577,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 235
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Institutions are autonomous",
+        "Institutions are autonomous and represent a charter of beliefs that are allow the agents to progress without drifting from their original charter decades later."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "drifting from their original charter",
+        "Institutions are autonomous and represent a charter of beliefs that are allow the agents to progress without drifting from their original charter decades later."
+      ]
+    ]
+  }
+}

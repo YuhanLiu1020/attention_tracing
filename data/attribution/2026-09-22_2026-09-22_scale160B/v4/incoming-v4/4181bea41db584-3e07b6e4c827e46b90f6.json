@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:24:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1983,
+    "completion_tokens": 202,
+    "total_tokens": 2185,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 703
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "systems language with a proof-assistant compiler",
+        "name": "Proof-Assistant Compilers",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I'm starting to see why one might want to create a systems language with a proof-assistant compiler.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "proof that the index is in-bounds and the memory is still allocated",
+        "name": "Proof-Carrying Memory Safety",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "You can pass proofs around for anything you care about, e.g. pass a pointer+index and a proof that the index is in-bounds and the memory is still allocated.",
+        "ref": -1
+      }
+    ]
+  }
+}

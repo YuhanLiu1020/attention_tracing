@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2017,
+    "completion_tokens": 98,
+    "total_tokens": 2115,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 737
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "real-world learning",
+        "name": "Real-World Learning",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "What's difficult is to reproduce is the kind of real-world learning that takes place in a baby cat, octopus, or cuckoo bird that never meets its parents.",
+        "ref": -1
+      }
+    ]
+  }
+}

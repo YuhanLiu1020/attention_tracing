@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T13:17:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1919,
+    "completion_tokens": 158,
+    "total_tokens": 2077,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 639
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Models need to be better trained to use harness features like memory.",
+        "name": "Harness Feature Training",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Models need to be better trained to use harness features like memory.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "harness features like memory",
+        "name": "Agent Memory",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Models need to be better trained to use harness features like memory.",
+        "ref": -1
+      }
+    ]
+  }
+}

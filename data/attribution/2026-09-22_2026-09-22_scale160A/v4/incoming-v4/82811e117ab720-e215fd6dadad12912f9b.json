@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:54:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2285,
+    "completion_tokens": 337,
+    "total_tokens": 2622,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1005
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "energy-based models",
+        "name": "Energy-Based Models",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Everything can be understood within the unified framework of energy-based models, including classification, regression, structured prediction, unsupervised and self-supervised learning (clustering, auto-encoders, denoising AE, variational AE, Siamese nets, joint embedding, JEPA, diffusion models,...).",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "EBMs",
+        "name": "Energy-Based Models",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "EBMs are *MORE GENERAL* than probabilistic models.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "partition function",
+        "name": "Partition Function Computation",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "That requires a convergent and computable partition function!",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "probabilistic models",
+        "name": "Probabilistic Models",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Probabilistic models are a special case of EBMs in which:",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T14:54:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 789,
+    "completion_tokens": 253,
+    "total_tokens": 1042,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 405
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        1,
+        "p(doom) estimates are all pulled out of their authors' back ends.",
+        "p(doom) estimates are all pulled out of their authors' back ends."
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "The catastrophe scenarios (extinction, employment apocalypse, etc) are totally ridiculous for anyone who understands how thing work in the real world.",
+        "The catastrophe scenarios (extinction, employment apocalypse, etc) are totally ridiculous for anyone who understands how thing work in the real world."
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "In the real world, intelligence is not synonymous with power and dominance.",
+        "In the real world, intelligence is not synonymous with power and dominance."
+      ],
+      [
+        3,
+        "discuss",
+        3,
+        "I have made detailed technical proposals for AI architectures that can be made safe by satisfying safety guardrails at inference time.",
+        "I have made detailed technical proposals for AI architectures that can be made safe by satisfying safety guardrails at inference time."
+      ],
+      [
+        4,
+        "build",
+        3,
+        "I call it Objective-Driven AI Architecture.",
+        "I have made detailed technical proposals for AI architectures that can be made safe by satisfying safety guardrails at inference time.\nI call it Objective-Driven AI Architecture."
+      ]
+    ]
+  }
+}

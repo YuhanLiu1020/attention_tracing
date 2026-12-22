@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-21T16:06:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 695,
+    "completion_tokens": 144,
+    "total_tokens": 839,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 311
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "EmbeddingGemma 2",
+        "EmbeddingGemma 2 is out! Our first native multimodal embeddings built on Gemma 4 under Apache 2.0. 🤗 Embeds 100+ languages, code, images, audio, and video into one vector."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "MTEB Code",
+        "📈 +14% jump on MTEB Code"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Matryoshka",
+        "🪆 Matryoshka: 768d, 512d, 256d, or 128d"
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "context"
+      ]
+    ]
+  }
+}

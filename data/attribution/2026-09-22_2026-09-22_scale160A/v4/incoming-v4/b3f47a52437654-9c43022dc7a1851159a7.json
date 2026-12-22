@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:21:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1979,
+    "completion_tokens": 411,
+    "total_tokens": 2390,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 699
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Inkling 2 Mini",
+        "name": "Inkling 2 Mini",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We made Inkling 2 Mini finetuning in Unsloth up to 3x faster and use 50% less VRAM!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Unsloth",
+        "name": "Unsloth",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We made Inkling 2 Mini finetuning in Unsloth up to 3x faster and use 50% less VRAM!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "FlexAttention",
+        "name": "FlexAttention",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "> FlexAttention for SWA & sink attn",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Gradient checkpointing",
+        "name": "Gradient Checkpointing",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "> Gradient checkpointing for looped layers - layers 6-17 run 3x forwards - their residuals are now recomputed",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Fused CE",
+        "name": "Fused Cross-Entropy",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "> Fused CE with final logit softcap",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1986,
+    "completion_tokens": 224,
+    "total_tokens": 2210,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 706
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "search process",
+        "name": "Search-Guided Sampling",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "But if you use this curve as a sampling guide in a search process, then you're doing search, you're no longer interpolating at all.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Theorem proving",
+        "name": "Theorem Proving",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Theorem proving is search.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Reasoning chain generation",
+        "name": "Reasoning Chain Generation",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Reasoning chain generation is search.",
+        "ref": -1
+      }
+    ]
+  }
+}

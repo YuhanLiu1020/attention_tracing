@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:21:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1934,
+    "completion_tokens": 144,
+    "total_tokens": 2078,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 654
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "private information do they leak unnecessarily",
+        "name": "Assistant Privacy Leakage",
+        "sector": "safety",
+        "leaf": "privacy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "And how much private information do they leak unnecessarily?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Our new project",
+        "name": "Our new project",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Our new project investigates this and more!",
+        "ref": -1
+      }
+    ]
+  }
+}

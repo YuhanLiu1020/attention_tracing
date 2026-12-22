@@ -1,0 +1,82 @@
+{
+  "at": "2026-12-21T15:07:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 942,
+    "completion_tokens": 283,
+    "total_tokens": 1225,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 558
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "How much should we trust AI benchmarks?",
+        "How much should we trust AI benchmarks? It’s well known that sometimes those involved with making benchmarks sell data which invites moral hazard."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "moral hazard",
+        "It’s well known that sometimes those involved with making benchmarks sell data which invites moral hazard."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Benchmark overfitting and commercial incentives",
+        "43:15 Benchmark overfitting and commercial incentives"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "misleading model rankings",
+        "1:20:57 Error bars, uncertainty, and misleading model rankings"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Evals vs. benchmarks, and what makes a useful evaluation",
+        "09:50 Evals vs. benchmarks, and what makes a useful evaluation"
+      ],
+      [
+        5,
+        "context"
+      ],
+      [
+        6,
+        "context"
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "agent trajectories",
+        "Aside from looking at more agent trajectories than anyone I know, he’s audited and fixed major issues in countless benchmarks, including the most popular ones."
+      ],
+      [
+        8,
+        "discuss",
+        0,
+        "Can we trust commercial benchmark providers?",
+        "49:56 Can we trust commercial benchmark providers?"
+      ],
+      [
+        9,
+        "discuss",
+        0,
+        "Public benchmarks, private holdouts, and overfitting",
+        "1:00:29 Public benchmarks, private holdouts, and overfitting"
+      ]
+    ]
+  }
+}

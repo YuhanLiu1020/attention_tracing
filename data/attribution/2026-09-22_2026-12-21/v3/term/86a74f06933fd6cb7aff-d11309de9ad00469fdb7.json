@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:32:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 389,
+    "completion_tokens": 8,
+    "total_tokens": 397,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 261
+  },
+  "decision": {
+    "term": "Harness Ablation"
+  }
+}

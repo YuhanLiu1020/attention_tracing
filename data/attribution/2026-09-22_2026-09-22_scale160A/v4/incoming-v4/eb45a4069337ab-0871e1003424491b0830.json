@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:08:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2013,
+    "completion_tokens": 332,
+    "total_tokens": 2345,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 733
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "continuous diffusion language models",
+        "name": "Continuous Diffusion Language Models",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Excited to share our work on the first large-scale (3B/8B) continuous diffusion language models!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "masked dLMs",
+        "name": "Masked Diffusion Language Models",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "we achieve competitive pass@1 and superior pass@k reasoning w.r.t. masked dLMs",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "single/few-step decoding",
+        "name": "Few-Step Decoding",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "This is an important step toward single/few-step decoding and efficient RL post-training at scale.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL post-training",
+        "name": "RL Post-Training",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "This is an important step toward single/few-step decoding and efficient RL post-training at scale.",
+        "ref": -1
+      }
+    ]
+  }
+}

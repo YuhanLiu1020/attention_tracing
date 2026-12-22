@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 487,
+    "completion_tokens": 50,
+    "total_tokens": 537,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 231
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "correlates",
+        "Do you know how well this metric correlates with fairly different models? (e.g. Microsoft models.) I'd worry about correlations holding within a company but not across companies"
+      ]
+    ]
+  }
+}

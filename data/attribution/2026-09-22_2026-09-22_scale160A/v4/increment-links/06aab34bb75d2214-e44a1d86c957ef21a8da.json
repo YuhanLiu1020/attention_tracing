@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1965,
+    "completion_tokens": 37,
+    "total_tokens": 2002,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 173
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Capability Evaluation",
+        "Specialised Science Models",
+        "面向自然科学等专业领域的专用模型能力与表现，区别于通用模型能力度量。"
+      ]
+    ]
+  }
+}

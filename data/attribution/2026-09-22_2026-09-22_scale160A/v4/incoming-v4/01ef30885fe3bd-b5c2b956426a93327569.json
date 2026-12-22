@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1928,
+    "completion_tokens": 81,
+    "total_tokens": 2009,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 648
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "analogical reasoning",
+        "name": "Analogical Reasoning",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Increasing LLM creativity through analogical reasoning is accepted by #neurips2026!",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:53:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1963,
+    "completion_tokens": 172,
+    "total_tokens": 2135,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 683
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LLM-based AI systems",
+        "name": "LLM Knowledge Retrieval",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "LLM-based AI systems are great at storing and retrieving existing knowledge (previously produced by humans).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "inventing new solutions to new problems",
+        "name": "Novel Problem Solving",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "That helps with scholarship, but it is not the same as inventing new solutions to new problems.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:32:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 415,
+    "completion_tokens": 8,
+    "total_tokens": 423,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 159
+  },
+  "decision": {
+    "term": "Open VLA Release"
+  }
+}

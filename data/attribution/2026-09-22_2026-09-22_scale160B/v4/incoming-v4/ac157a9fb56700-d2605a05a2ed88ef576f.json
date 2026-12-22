@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:02:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1959,
+    "completion_tokens": 193,
+    "total_tokens": 2152,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 679
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "private evals",
+        "name": "Product-Specific Private Evals",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "More product specific private evals are what’s needed.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "relying way too heavily on a third parties to make decisions about what model to choose",
+        "name": "Third-Party Model Selection Reliance",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I think people are relying way too heavily on a third parties to make decisions about what model to choose, when they should be doing more evals on their specific products and tasks.",
+        "ref": -1
+      }
+    ]
+  }
+}

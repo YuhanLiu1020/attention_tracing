@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2264,
+    "completion_tokens": 238,
+    "total_tokens": 2502,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 344
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Economics",
+        "Frontier Model Cost",
+        "前沿模型在科学等大规模应用中的使用成本与可负担性。"
+      ],
+      [
+        1,
+        "MERGE",
+        "Inference Efficiency",
+        "Polymorphic Inference",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "AI Economics",
+        "Frontier Model Providers",
+        "前沿模型供应商的供给、接入与多供应商使用。"
+      ],
+      [
+        3,
+        "NEST",
+        "Inference Efficiency",
+        "Prefill Compute Cost",
+        "推理预填充阶段的计算成本及其对首 token 延迟的影响。"
+      ],
+      [
+        4,
+        "NEST",
+        "ML Systems",
+        "Mega Kernel",
+        "按层融合的大规模推理内核实现与吞吐优化。"
+      ],
+      [
+        5,
+        "MERGE",
+        "Inference Efficiency",
+        "Inference Efficiency",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Capability Evaluation",
+        "Frontier-Level Performance",
+        "达到前沿水平的模型能力表现与竞争格局。"
+      ],
+      [
+        7,
+        "NEST",
+        "Inference Efficiency",
+        "TTFT Latency Optimization",
+        "首 token 延迟的推理优化。"
+      ],
+      [
+        8,
+        "NEST",
+        "AI Economics",
+        "Token Demand",
+        "经济体中 token 使用需求及其成本约束。"
+      ],
+      [
+        9,
+        "NEST",
+        "AI Economics",
+        "Token Spend ROI",
+        "token 支出的投资回报与预算决策。"
+      ]
+    ]
+  }
+}

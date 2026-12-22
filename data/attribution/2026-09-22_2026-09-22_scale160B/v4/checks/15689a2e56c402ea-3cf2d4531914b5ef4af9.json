@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T16:06:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 781,
+    "completion_tokens": 253,
+    "total_tokens": 1034,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 397
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini API CLI",
+        "Did you know you can use the Gemini API CLI together with your coding agent to test multimodal features like voice and audio?"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "multimodal features like voice and audio",
+        "Did you know you can use the Gemini API CLI together with your coding agent to test multimodal features like voice and audio?"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Chrome with --use-file-for-fake-audio-capture=voice.wav%noloop",
+        "Use Chrome with --use-file-for-fake-audio-capture=voice.wav%noloop"
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "npx skills add google-gemini/gemini-skills --skill gemini-api-cli -y",
+        "Install npx skills add google-gemini/gemini-skills --skill gemini-api-cli -y and test the voice or audio feature in this project end-to-end without a physical mic."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "getUserMedia streams the WAV from 0.0s",
+        "Click the mic button via Playwright or browser-use so getUserMedia streams the WAV from 0.0s"
+      ]
+    ]
+  }
+}

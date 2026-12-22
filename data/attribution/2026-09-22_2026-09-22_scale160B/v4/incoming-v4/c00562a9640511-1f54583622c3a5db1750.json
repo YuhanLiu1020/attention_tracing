@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T15:05:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2422,
+    "completion_tokens": 94,
+    "total_tokens": 2516,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 630
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "surface": "training on an RLM",
+        "name": "RLM Training",
+        "evidence_quote": "im curious if you tried training on an RLM or if there are differences between your method and an RLM (with inboxes) setup",
+        "ref": -1
+      }
+    ]
+  },
+  "format_retry": "79a236884b2444c771c80504cb503a031a4b0809da2dd78ddb192ae368c013e4.json"
+}

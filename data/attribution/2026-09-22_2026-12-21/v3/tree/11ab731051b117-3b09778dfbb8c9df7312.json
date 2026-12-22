@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T11:34:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 793,
+    "completion_tokens": 48,
+    "total_tokens": 841,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 409
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "MERGE",
+        "Bug Detection",
+        "Proactive Bug Detection"
+      ],
+      [
+        1,
+        "NEST",
+        "Coding Agents",
+        "Agent Bug Fixing"
+      ],
+      [
+        2,
+        "MERGE",
+        "Bug Detection",
+        "Proactive Bug Detection"
+      ]
+    ]
+  }
+}

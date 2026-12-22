@@ -1,0 +1,1152 @@
+{
+  "bcherny": {
+    "affiliation": "Anthropic",
+    "user_id": "159337660",
+    "bio_sha256": "1931b0eb618e789bfd8d5e225cdfe5f2a893bf056652990bb15482290db95d95"
+  },
+  "dpkingma": {
+    "affiliation": "Anthropic",
+    "user_id": "25263396",
+    "bio_sha256": "60c15bce78a0e41e5b0031eecf0eeaf19d79abf58d6a3845c8064f6b589c6b9e"
+  },
+  "maxgmcg": {
+    "affiliation": "Anthropic",
+    "user_id": "1983252123501686784",
+    "bio_sha256": "eae143dd5011719583a0e76c09bd43fd7a39b46740ce45e407706d79f9ae79b7"
+  },
+  "ma_tay_": {
+    "affiliation": "Anthropic",
+    "user_id": "1170605562679021569",
+    "bio_sha256": "0b377734752011e7984b1ba1327d7058fec88bfd72e8bcb6f9bcfffd3a823233"
+  },
+  "andy_l_jones": {
+    "affiliation": "Anthropic",
+    "user_id": "857827716",
+    "bio_sha256": "750dcb7cd091f38359575dbb25d2d5a55db111f5a1173afa8c5e58bfca802235"
+  },
+  "etash_guha": {
+    "affiliation": "Anthropic",
+    "user_id": "2944501279",
+    "bio_sha256": "03db77b58fe896dde9b2a1c2bc55a35fa0c5605aa2ed70c7eee63c86cab10697"
+  },
+  "haileysch__": {
+    "affiliation": "Anthropic",
+    "user_id": "1539065191622709249",
+    "bio_sha256": "ef1d6d0486d52f25cc99e6b38f5334e4e95b0677a484cc594d69871fe2f8e8d9"
+  },
+  "saffronhuang": {
+    "affiliation": "Anthropic",
+    "user_id": "1388103817",
+    "bio_sha256": "b0f51d1983c481f669265a2d8739d03870a4e2d834f218597bb90faea1ddc888"
+  },
+  "nottombrown": {
+    "affiliation": "Anthropic",
+    "user_id": "51590414",
+    "bio_sha256": "2168cd44e2a38543ca4559a5caee3c0703aba1f16f04897699fbef18fcff0eda"
+  },
+  "alextamkin": {
+    "affiliation": "Anthropic",
+    "user_id": "846245360",
+    "bio_sha256": "f151d96c211056b4d890417029d6d08fd8c8f02ee1f71370cfa5aaa839fee6b9"
+  },
+  "anton_bakhtin": {
+    "affiliation": "Anthropic",
+    "user_id": "1162053955876261888",
+    "bio_sha256": "2b6ec5b15a6031396235c19ef643127e0c3aa03c5273aba470033bfd7dc3817d"
+  },
+  "arianaazarbal": {
+    "affiliation": "Anthropic",
+    "user_id": "2003253853408370688",
+    "bio_sha256": "61f257becc98037464105101691a94b5c7684e177ba0aab56729c4e5f10b1f53"
+  },
+  "craigcitro": {
+    "affiliation": "Anthropic",
+    "user_id": "94276164",
+    "bio_sha256": "c4e4c535993ed82041ca9744b2f8d4dbff73e45d4910d3e65578844f347ac2c2"
+  },
+  "d_m_ziegler": {
+    "affiliation": "Anthropic",
+    "user_id": "277774588",
+    "bio_sha256": "9e48b4333bbc9b3e193af66ba77f111518b67621847c6aaceb909d7b513e1cb2"
+  },
+  "kandouss": {
+    "affiliation": "Anthropic",
+    "user_id": "308306041",
+    "bio_sha256": "57805e310f211530c3ec6926de32af9abfe9734fe32eb33c75f139c117bfe595"
+  },
+  "mgdurrant": {
+    "affiliation": "Anthropic",
+    "user_id": "930488076618555392",
+    "bio_sha256": "7d476a57cdfa166f6a3a650431602c07431f8b135253ed5d9e4984a9843789c3"
+  },
+  "evanhub": {
+    "affiliation": "Anthropic",
+    "user_id": "138923554",
+    "bio_sha256": "c1d376f68043bcd57f397b5bee934fecf23de137910f91dab33be4106e73f93f"
+  },
+  "jack_w_lindsey": {
+    "affiliation": "Anthropic",
+    "user_id": "1081396966410670080",
+    "bio_sha256": "caf4063932fa07d11c07049e55145c53752c51a03117aa4ba0777b17a90f15c5"
+  },
+  "janleike": {
+    "affiliation": "Anthropic",
+    "user_id": "710610891058716673",
+    "bio_sha256": "fa6acf39a653590bed187b6279b413697d1d95356bb55a87eb0604cd9ffa4ec0"
+  },
+  "neilhoulsby": {
+    "affiliation": "Anthropic",
+    "user_id": "560668519",
+    "bio_sha256": "a6c53fc5515a3c0e4784f64b35a2dcec8cd7d910ef61952c0e1dc019c0b4c1a1"
+  },
+  "nikiparmar09": {
+    "affiliation": "Anthropic",
+    "user_id": "1698006024",
+    "bio_sha256": "e3c065966f0aa99aa7b146607ed733347397d171589bf16a21a18434c3178ae3"
+  },
+  "sleepinyourhat": {
+    "affiliation": "Anthropic",
+    "user_id": "338526004",
+    "bio_sha256": "ed2582a0daea516f8c673b8652574172db4d0b53de367da130a3cf51f621bb3c"
+  },
+  "unixpickle": {
+    "affiliation": "OpenAI",
+    "user_id": "376494033",
+    "bio_sha256": "a1b3d5f3366f5cc3d177d132895b6428132136a1b53a4bba5ba899b29506a22c"
+  },
+  "boyuanchen0": {
+    "affiliation": "OpenAI",
+    "user_id": "1355227492655587328",
+    "bio_sha256": "2857bdf06c77a2c71c1a16f88c7a5ab85ed1fba5caa132ef08f993121cef8292"
+  },
+  "kerksta": {
+    "affiliation": "OpenAI",
+    "user_id": "1549187718",
+    "bio_sha256": "b095149d070707a632350fc9b203d3386b55c64a10c18b7e799784efe1d8dcf6"
+  },
+  "alisawuffles": {
+    "affiliation": "OpenAI",
+    "user_id": "1197247629136203776",
+    "bio_sha256": "bf91df037fd42253ffd6668d67a963eb43ab106b356ada8bc0554d65369005e8"
+  },
+  "markchen90": {
+    "affiliation": "OpenAI",
+    "user_id": "1273327266957688832",
+    "bio_sha256": "e3650854aff2969a72a31aac70ebb30fd1ba61b30b7d29530b59d10499412d37"
+  },
+  "prafdhar": {
+    "affiliation": "OpenAI",
+    "user_id": "2684358913",
+    "bio_sha256": "cc7385f3c4c37cacbb184b287ead82b918248e6ce0943a35fbdabd32cc76f2b9"
+  },
+  "sebastienbubeck": {
+    "affiliation": "OpenAI",
+    "user_id": "452384386",
+    "bio_sha256": "b84edb9e7042ea7107076da73392f9c77014f48e066ceee91ee0ebf5fed39063"
+  },
+  "abshkbh": {
+    "affiliation": "OpenAI",
+    "user_id": "2432398968",
+    "bio_sha256": "41d49af741a590c7c50402a0b7d250fad16c34335fccf8f5b7de92028cb62e1b"
+  },
+  "ionescuac": {
+    "affiliation": "OpenAI",
+    "user_id": "157099754",
+    "bio_sha256": "49e0f10bb648bbf6f635f4781d58944089763d16521a653e64716cc53b09dc08"
+  },
+  "spitzbits": {
+    "affiliation": "OpenAI",
+    "user_id": "2054404410038509569",
+    "bio_sha256": "36a8865ca0af118efbbbe84456331b55780efc09697c59ba1fca105bef3ee60a"
+  },
+  "kaicathyc": {
+    "affiliation": "OpenAI",
+    "user_id": "1181779988",
+    "bio_sha256": "f5105ddd9899edeb382fd30519f4bbe2dc45e05b64c28747309dde1aa2cb1a06"
+  },
+  "kundan2510": {
+    "affiliation": "OpenAI",
+    "user_id": "563492461",
+    "bio_sha256": "31d032c3695a4457b356f0fb10f6c614ecd12de240db53aeb6b86a96998fce70"
+  },
+  "yotamnitzan": {
+    "affiliation": "OpenAI",
+    "user_id": "1291746503015510016",
+    "bio_sha256": "a2f47992acfaee46f3a87f83a737e8445fa5ad4201d99a7727cffa93e632330e"
+  },
+  "samuelmlsmith": {
+    "affiliation": "OpenAI",
+    "user_id": "1351138240603025410",
+    "bio_sha256": "90c5042ef6095a0959680739e84387a7bc48601a27fd5606f496d170e82f5778"
+  },
+  "_dsevero": {
+    "affiliation": "Meta AI",
+    "user_id": "260276386",
+    "bio_sha256": "5e256953678f18e57210912eb4fc17c02f0facd6d091507a9c3a6deee60a1d73"
+  },
+  "filipradenovic": {
+    "affiliation": "Meta AI",
+    "user_id": "1004491099010785280",
+    "bio_sha256": "e0be52eefb2d598c05b65e8c0e650e984b7422dac5fb68db8cd59b112551f307"
+  },
+  "haithamkhedr": {
+    "affiliation": "Meta AI",
+    "user_id": "177695786",
+    "bio_sha256": "f611667ad4bb4f5334f384a4111ff9a1d3b9e7e091ba669b5bc808eed5c19d9e"
+  },
+  "itai_gat": {
+    "affiliation": "Meta AI",
+    "user_id": "916335261004517376",
+    "bio_sha256": "99383d9cd42ad2379276e595c5278b84568227bd82d98e798a5484883b7c759a"
+  },
+  "__niki_howe__": {
+    "affiliation": "Meta AI",
+    "user_id": "1088565549473452033",
+    "bio_sha256": "e8b9d06d6507f2f3c43b13dbe9f768941b8100d8d098151e436fe052beff68bb"
+  },
+  "xuyilun2": {
+    "affiliation": "Meta AI",
+    "user_id": "1045335730610827264",
+    "bio_sha256": "61960d39dca0e548af6560090903f11087b5d40cd8a316549f168f7ca4da26a0"
+  },
+  "akhilmathurs": {
+    "affiliation": "Meta AI",
+    "user_id": "896724155843973120",
+    "bio_sha256": "0680526ea35d960670d669ed57d647aad25f3e0835e13ea160172327ef5c0674"
+  },
+  "andr3ygr": {
+    "affiliation": "Meta AI",
+    "user_id": "51504491",
+    "bio_sha256": "9da64184f8237989c5d176109d5806b34c4808cb2c73a8aae6c39da594c8b8f3"
+  },
+  "yujielu_10": {
+    "affiliation": "Meta AI",
+    "user_id": "1155303718901997571",
+    "bio_sha256": "aacfe0cc4e937d399faa3283cb38081561c9565a17fdaa960a2d7751fd23aa41"
+  },
+  "alex_h_miller": {
+    "affiliation": "Meta AI",
+    "user_id": "42264340",
+    "bio_sha256": "0e503582876e194c7ff2f8fbba7959daf1aad81018fbba6bf5992f0f96e4e8a8"
+  },
+  "mattdeitke": {
+    "affiliation": "Meta AI",
+    "user_id": "1536942398747443200",
+    "bio_sha256": "db3c1edb64ef423a47ca5a2d74373cb77630986bec36efd79884b270404f79f2"
+  },
+  "danning_x": {
+    "affiliation": "Meta AI",
+    "user_id": "1531261162666438656",
+    "bio_sha256": "c1c026b8810669bf7c107518111aede6ab6b45041ef37709689751535afea021"
+  },
+  "dayal_kalra": {
+    "affiliation": "Meta AI",
+    "user_id": "1287454128067682304",
+    "bio_sha256": "459b764b4304a77d150d301ac3e9666eb0888b824e236f66021afc5aea5f2cec"
+  },
+  "lotfisanae": {
+    "affiliation": "Meta AI",
+    "user_id": "1295112168342532096",
+    "bio_sha256": "cab12b83a90de2168af06c85862f02173bc8d21d3fc8689436ef4742e6d7211b"
+  },
+  "tianheyu": {
+    "affiliation": "Meta AI",
+    "user_id": "1265567258786566144",
+    "bio_sha256": "ccbd66e8cb5f5318e6fc20021b3410e0ae63c0ebfee9eb30d1b9149d2b79969b"
+  },
+  "_tim_brooks": {
+    "affiliation": "Meta AI",
+    "user_id": "1572277146261032966",
+    "bio_sha256": "4a7bd2cf2e659888dc13207318b5020046a906099a6b0ec91493d2af222264ab"
+  },
+  "frankyuewu1": {
+    "affiliation": "Meta AI",
+    "user_id": "1187500436678266880",
+    "bio_sha256": "4ba2c0813c7f43c4763b475b835f371ced86ef22921bf00e24efc2f95ec9cd56"
+  },
+  "zilinxiao2": {
+    "affiliation": "Meta AI",
+    "user_id": "1543580045691613184",
+    "bio_sha256": "d8c36f4a75f5873539b32331e897da9e3bc241be26eab8e7f8d2f6f6d72709b3"
+  },
+  "denny_zhou": {
+    "affiliation": "Meta AI",
+    "user_id": "1651242848",
+    "bio_sha256": "8a54f86ef9db85f1fd7439b6ea28b564b4cffeed135a7a67dd13d5aec58da0f6"
+  },
+  "shengjia_zhao": {
+    "affiliation": "Meta AI",
+    "user_id": "793288660040896512",
+    "bio_sha256": "dbcd131678c4265de720807709a6b7abe66848460fe19dda958f624fb1aed615"
+  },
+  "thomasscialom": {
+    "affiliation": "Meta AI",
+    "user_id": "942694791707545600",
+    "bio_sha256": "ef3ba76583220d16d6334922d3f51877bd101d1df4c648a733758673de81a70b"
+  },
+  "nlpxuhui": {
+    "affiliation": "Meta AI",
+    "user_id": "1177300366620184576",
+    "bio_sha256": "d92151fcf6e1f84295ce9cb0756173752cc055b20e2f62970e1a854655069db3"
+  },
+  "yuxiangwei9": {
+    "affiliation": "Meta AI",
+    "user_id": "1449574367076110338",
+    "bio_sha256": "9fe61b307666727e018c1d78099ef6dbd8b9b86d7143ddf8c50099e2fe2358b4"
+  },
+  "kalpeshk2011": {
+    "affiliation": "Google DeepMind",
+    "user_id": "1438835354",
+    "bio_sha256": "156d546d2b219523b178a3d40ba1dd565fa30b85efff12e8cb622d856b0257b4"
+  },
+  "kusichan": {
+    "affiliation": "Google DeepMind",
+    "user_id": "166500725",
+    "bio_sha256": "e22495c211265a06512960bb1bd805ac8417e828e7b7bb82224bcb716876180c"
+  },
+  "arvind_io": {
+    "affiliation": "Google DeepMind",
+    "user_id": "467069651",
+    "bio_sha256": "4be1dda1bf3aea8b207ad5428159506d6c7099d17c5ad59d214fc5a74d022289"
+  },
+  "ferranalet": {
+    "affiliation": "Google DeepMind",
+    "user_id": "297454616",
+    "bio_sha256": "0836609765d2215801b87a16819eb11795fcb54560464ce359a8be783c188213"
+  },
+  "gargi_balasu": {
+    "affiliation": "Google DeepMind",
+    "user_id": "1144556445570146305",
+    "bio_sha256": "c59ec23ed33de89e606c8c0c95ce8bf6d7c50a8888b3a95680b0680895d5ec93"
+  },
+  "hannahsheahan": {
+    "affiliation": "Google DeepMind",
+    "user_id": "1654119518",
+    "bio_sha256": "7446746dad47c2064629e70bced59b460c2bc602ba2dc0c861a773b1f4ab8198"
+  },
+  "martin_kukla": {
+    "affiliation": "Google DeepMind",
+    "user_id": "750141463",
+    "bio_sha256": "4b4b731866741076dd974a8a555f812dbc21d1c7c71a44f402ca412ffd36cb7b"
+  },
+  "salah_zaiem": {
+    "affiliation": "Google DeepMind",
+    "user_id": "4714674563",
+    "bio_sha256": "f92f3a88fc5b8e139d5cdcf84569af09f64afd575b0713646318d10d6a876bbb"
+  },
+  "smi_abd": {
+    "affiliation": "Google DeepMind",
+    "user_id": "3091761880",
+    "bio_sha256": "b60cdbea6178cc2c9356297171add05e7f7706bf7aebdc8b205ca77169ed25e7"
+  },
+  "sshkhr16": {
+    "affiliation": "Google DeepMind",
+    "user_id": "981917818214952960",
+    "bio_sha256": "ad6a158cd49aafe68e84c4e435ceef7c25aa0542e430496ba4cf1aabbca05e89"
+  },
+  "shuangl13799063": {
+    "affiliation": "Google DeepMind",
+    "user_id": "1216564582539579393",
+    "bio_sha256": "b4eb19c11c773cb0cdd9258e480a428957488584dce3b5d7af7636bee8283dbb"
+  },
+  "raspstephan": {
+    "affiliation": "Google DeepMind",
+    "user_id": "1064069189143601153",
+    "bio_sha256": "8f7d1405165d98e827c4a449b0465ad910c9c844dc9e2932f51f36699f80b20f"
+  },
+  "sumanthd17": {
+    "affiliation": "Google DeepMind",
+    "user_id": "1064862862152069121",
+    "bio_sha256": "3e7b415f4fb6494bae0720f54148534ecbebdd90f3649e7d7cb837d89155a754"
+  },
+  "wfwhitney": {
+    "affiliation": "Google DeepMind",
+    "user_id": "5025111",
+    "bio_sha256": "0816b6947f6772dc5d755332010d6d3f0d651694412dc8c7bafd3e622653041a"
+  },
+  "megha__joshi": {
+    "affiliation": "Google DeepMind",
+    "user_id": "1945354331429203968",
+    "bio_sha256": "e95e8c8dbc606cfc41b3568c5e6d85dae835d3ced69582c1e5bbf5bdcfb7e348"
+  },
+  "_mohansolo": {
+    "affiliation": "Google DeepMind",
+    "user_id": "1086145626633494528",
+    "bio_sha256": "9ff8adcc137e86213a64c63c962e5afff24466aaeab1fc8f6aa750705b352aa9"
+  },
+  "apaszke": {
+    "affiliation": "Google DeepMind",
+    "user_id": "2786323310",
+    "bio_sha256": "4456db26b8061ec9ca1e39a3ccaa00cd81b0fb4b98beb211612e65e536a19bc6"
+  },
+  "conglongli": {
+    "affiliation": "Google DeepMind",
+    "user_id": "1340458987058184192",
+    "bio_sha256": "bdb606a70ef93f6a72b0f21f7635761c9b23c116d5ca3963e0d0fc0b7fa8dfc7"
+  },
+  "osanseviero": {
+    "affiliation": "Google DeepMind",
+    "user_id": "207744565",
+    "bio_sha256": "54820754946434c41ec585d4f11e2d50c0bc42a7c4f3fca1a73f8305f8f9876d"
+  },
+  "backpropper": {
+    "affiliation": "Google DeepMind",
+    "user_id": "521240283",
+    "bio_sha256": "d4cea1942f40069c0733dfdfdcf4722b8724a2b3c27debed2eb4b8a3adbc49ca"
+  },
+  "acouintel": {
+    "affiliation": "Google DeepMind",
+    "user_id": "744256054465302532",
+    "bio_sha256": "4e8752c6000da67de79e0b7c777caa6d12a72c27266c3c654e2b65d4fb22095a"
+  },
+  "randomlywalking": {
+    "affiliation": "Google DeepMind",
+    "user_id": "21815759",
+    "bio_sha256": "6e5174942b899fc75661615d037f676d581b4999b72e407a6169bf197e12928b"
+  },
+  "elanrosenfeld": {
+    "affiliation": "Google DeepMind",
+    "user_id": "1045447599090794497",
+    "bio_sha256": "434ef13029ae137f553f2e4cd9b5d4e91d87e387e12c4ac28ace9f88beba6a32"
+  },
+  "eleni30fillou": {
+    "affiliation": "Google DeepMind",
+    "user_id": "940940098190921730",
+    "bio_sha256": "426f688fb6bc90217912fa38f8408886b8d5d9b2b99978735cd646219f9abff9"
+  },
+  "felixaxelgimeno": {
+    "affiliation": "Google DeepMind",
+    "user_id": "2645793014",
+    "bio_sha256": "3730783ad443d5c46d24bbe70d765a5766efcfba94699472032315551cd9be63"
+  },
+  "hanna_mao": {
+    "affiliation": "Google DeepMind",
+    "user_id": "3350275522",
+    "bio_sha256": "5df10949e2e4aaf27e4eae07d6a8f0b970abcdc4c3219ca42ac14467725dd78a"
+  },
+  "heiga_zen": {
+    "affiliation": "Google DeepMind",
+    "user_id": "769188626324398080",
+    "bio_sha256": "45fc3d4948917ec70e682ff17faacdd21e0d66810c2ccd8e7cc834d54996c353"
+  },
+  "kldivergence": {
+    "affiliation": "Google DeepMind",
+    "user_id": "32513057",
+    "bio_sha256": "b2a391db8297d80df4233b3dca441732c3f65bcd189f27086daa58bf6886797b"
+  },
+  "matejbalog": {
+    "affiliation": "Google DeepMind",
+    "user_id": "272381515",
+    "bio_sha256": "2d64cd2148830db79dc77f5bf485781d85d6f4c26824c3d5ec4a3d2e936088a1"
+  },
+  "mblondel_ml": {
+    "affiliation": "Google DeepMind",
+    "user_id": "46791955",
+    "bio_sha256": "f378df06ffd622e951c74db99bdb68b69c189a9d0fea07dfd611c65c1eaad153"
+  },
+  "babaeizadeh": {
+    "affiliation": "Google DeepMind",
+    "user_id": "48125186",
+    "bio_sha256": "586c6612a4a730987ada1f29bdad3b097195cb6dd655db4b716ea940239ac272"
+  },
+  "mohito1905": {
+    "affiliation": "Google DeepMind",
+    "user_id": "164135176",
+    "bio_sha256": "c2b597d4ba43a5afbf4c3e0a2136006988da9183b4193bbb679ee0e5b8bd2581"
+  },
+  "ptrkprz": {
+    "affiliation": "Google DeepMind",
+    "user_id": "1734208975267082240",
+    "bio_sha256": "6664a78093d3f18ebd1e517b8f8ed59fb15c4fd468b9de547534dd6a26158973"
+  },
+  "raiahadsell": {
+    "affiliation": "Google DeepMind",
+    "user_id": "844953243931291648",
+    "bio_sha256": "f068983b38e7eb583d50752e318b0916164ed137a57784a07f10fc6eabcf9874"
+  },
+  "froystig": {
+    "affiliation": "Google DeepMind",
+    "user_id": "14295070",
+    "bio_sha256": "80a328b3add4f0f8c73bb49fc0879f0153bfb634cdccf0b8a55e1d736f69362f"
+  },
+  "shanelegg": {
+    "affiliation": "Google DeepMind",
+    "user_id": "37254334",
+    "bio_sha256": "9d6fd03e774069a7771e0b02216fe353d505771f207dc7ff1d75e85d99e0a7d2"
+  },
+  "tnsainath": {
+    "affiliation": "Google DeepMind",
+    "user_id": "216361110",
+    "bio_sha256": "033ff89927362f2b8a101bad92936a00f0914c0eefd320acffd5803914792194"
+  },
+  "weixi_feng": {
+    "affiliation": "Google DeepMind",
+    "user_id": "1581139363143958528",
+    "bio_sha256": "4713d508fb4fee55dc25916c5900f481c04fa7244b929c4c7a19a4c1b8c21ee8"
+  },
+  "barret_zoph": {
+    "affiliation": "Google DeepMind",
+    "user_id": "795089712864051200",
+    "bio_sha256": "5b3660111fa93597579653c5c2a3afd95e652699c6a75c1a514d640d18cd5163"
+  },
+  "koraykv": {
+    "affiliation": "Google DeepMind",
+    "user_id": "915239533",
+    "bio_sha256": "1e7e33574fdc867c7470ea5debac7d7a4afa12f576231110da91e1ad8002f307"
+  },
+  "tianlinliu0121": {
+    "affiliation": "Google DeepMind",
+    "user_id": "1092476232",
+    "bio_sha256": "dd787e73e9f55e6d6250135cde8084bfdaeb265e3a128b1d53422fdfade86bb3"
+  },
+  "yitayml": {
+    "affiliation": "Google DeepMind",
+    "user_id": "790033937531703296",
+    "bio_sha256": "1a5122d1c99dcdbe66a9f4847a0cbe63cfb2356ef9ab5fbb58ed74fb246f60bf"
+  },
+  "llm_wizard": {
+    "affiliation": "NVIDIA",
+    "user_id": "1401910925288955913",
+    "bio_sha256": "0506d1d058ae0ea42f70c38ff450c49fd8cd243122706f3ef76f2743291faacc"
+  },
+  "cmhungsteven": {
+    "affiliation": "NVIDIA",
+    "user_id": "329683616",
+    "bio_sha256": "4214c034397120792feb06587fd2a21bbc52b2e2eda628e60526a1b51ee5f7fb"
+  },
+  "rhachiuma": {
+    "affiliation": "NVIDIA",
+    "user_id": "1173306687530373127",
+    "bio_sha256": "dee5132349bffc42a8226ce50d1eb2c752fed14d530d2b65fde8ed6dbb292fae"
+  },
+  "fenchri": {
+    "affiliation": "NVIDIA",
+    "user_id": "560230793",
+    "bio_sha256": "5cf6e0deff568b697b80208ff21b7f672d5a7f1aa2441ebf88922847eba73a7f"
+  },
+  "robert_mchardy": {
+    "affiliation": "NVIDIA",
+    "user_id": "97500261",
+    "bio_sha256": "a94ce18f21f698f35d7c6e92339d49dae3a892c0e255a6163327eecf707a0e5f"
+  },
+  "_saurabh": {
+    "affiliation": "NVIDIA",
+    "user_id": "17696643",
+    "bio_sha256": "0fea03da1a53f2aa0adefbb588f670a1eb6d31685d8b9dc82f090a2871b2553a"
+  },
+  "ahatamiz1": {
+    "affiliation": "NVIDIA",
+    "user_id": "3239181216",
+    "bio_sha256": "6a1b157cb7b7fa312867dd6ed884bf2d63072aabd747449a7ee034be8b57671b"
+  },
+  "luke_ch_song": {
+    "affiliation": "NVIDIA",
+    "user_id": "889704918176546817",
+    "bio_sha256": "351112a72ceeeb8acc6c30d8972afb502cf60bcf3b31e228387cd2ceb703a4e2"
+  },
+  "karsten_kreis": {
+    "affiliation": "NVIDIA",
+    "user_id": "1402885929937915905",
+    "bio_sha256": "d2081ae66b4d09fa9fa531f6433f97c7d719d5b13ad8259757a9e14fd026ec4d"
+  },
+  "mardanimorteza": {
+    "affiliation": "NVIDIA",
+    "user_id": "1301749487912714240",
+    "bio_sha256": "ac965ab34c58413deed40c2df3be293d0c4d43f7cfd63097c81518d9bf6eb5a5"
+  },
+  "oharub": {
+    "affiliation": "NVIDIA",
+    "user_id": "1385045528",
+    "bio_sha256": "4310b5ba5bcbbc936fea24b9f631e0530dd400a343f0ce0ac62a51a3e92b8041"
+  },
+  "tingwuwang": {
+    "affiliation": "NVIDIA",
+    "user_id": "1005213785509060609",
+    "bio_sha256": "97f9662416b994ac25f5704733849bc1f0dc5ab2987fb9b7dae18cf64d4bb706"
+  },
+  "tomasgeffner": {
+    "affiliation": "NVIDIA",
+    "user_id": "1152591872650567680",
+    "bio_sha256": "034f04466c85e65cd1c88e218a8dfb04bfc882f116233d1d311e9f25566c6f35"
+  },
+  "yogeshbalaji95": {
+    "affiliation": "NVIDIA",
+    "user_id": "2604687852",
+    "bio_sha256": "30c8e598ed1e00a7fcc106ecdc2dc7e28b89afb2a4f6fc4758e97a4f2d0fab84"
+  },
+  "oxer22": {
+    "affiliation": "NVIDIA",
+    "user_id": "1433727800578617353",
+    "bio_sha256": "f6b71b3cc5da8882e84ba6ad33ad43f84d5b8b24b6184cdf1fbb389485fe8a3a"
+  },
+  "alokpathy": {
+    "affiliation": "NVIDIA",
+    "user_id": "3617455694",
+    "bio_sha256": "6955deaa180001a89deaf3632893553344f75f1da1b8dda2321ae5dee43d40ae"
+  },
+  "ctnzr": {
+    "affiliation": "NVIDIA",
+    "user_id": "257642411",
+    "bio_sha256": "c8ab323e684b547a1a05a71686431ff1ed9aacfeeaee8b66f16b7ef0c735542d"
+  },
+  "alxnails": {
+    "affiliation": "RadixArk",
+    "user_id": "1573577042",
+    "bio_sha256": "2b280d7997b72989875da1bf5e3f2ac784b3cef394e7583652507bb5a495fa7a"
+  },
+  "mick_qian": {
+    "affiliation": "RadixArk",
+    "user_id": "1992900283551354880",
+    "bio_sha256": "e63a479d208669f70d2388cd394b5f3ea62047fbcd106d1a5d67f9e5ec8259c8"
+  },
+  "ying11231": {
+    "affiliation": "RadixArk",
+    "user_id": "1385650483801382912",
+    "bio_sha256": "4498bef2b8b936b4db8a92035a8641fc9cef952f02d77675f386c8e46ef4b0ee"
+  },
+  "david_r_so": {
+    "affiliation": "Microsoft AI",
+    "user_id": "1237901532760178688",
+    "bio_sha256": "563c82d66231f77c2d2176fe377db7939924c59d572b457fbd99dbcf16609ef4"
+  },
+  "dongho_lee_": {
+    "affiliation": "Microsoft AI",
+    "user_id": "1155943178710634497",
+    "bio_sha256": "843054ce8f8868dbcc31cccee2a07457d1be1c070b80d777a5200577c3629637"
+  },
+  "behlharkirat": {
+    "affiliation": "Microsoft AI",
+    "user_id": "1298996727924441089",
+    "bio_sha256": "77996abf4d0661a9b60dbc317a5ca060038f0cea438d006ff8842ced5a8155f0"
+  },
+  "mv_zhukova": {
+    "affiliation": "Microsoft AI",
+    "user_id": "1373344937983537157",
+    "bio_sha256": "b0a682dadfd38279bc23a06a9cf255db5d32df9dcd51c6dc5cf96cff24f83e30"
+  },
+  "akashmittal1795": {
+    "affiliation": "Microsoft AI",
+    "user_id": "4600825574",
+    "bio_sha256": "be143dc1d73ec5ee5ff1001d81cd41798c7db2ea8ea140c65cff2598952fbd83"
+  },
+  "mechanicaldirk": {
+    "affiliation": "Microsoft AI",
+    "user_id": "1025514502803009536",
+    "bio_sha256": "136ebcb3a5174b70d044fa132f966eb8b3f75ded1914c95222fd4e684583532c"
+  },
+  "kylelostat": {
+    "affiliation": "Microsoft AI",
+    "user_id": "1080639531429183488",
+    "bio_sha256": "679efa4b98a9eb2ae06d8f96e99cf63842bb6d3f00e7335e3c38ee7320b2fc56"
+  },
+  "kevinkaichuang": {
+    "affiliation": "Microsoft Research",
+    "user_id": "795701305691910144",
+    "bio_sha256": "84ad580247fdd9049d18913ff35859beeb13468535f9131b26e7b6fbb3f82b72"
+  },
+  "adamefoster": {
+    "affiliation": "Microsoft Research",
+    "user_id": "2889866883",
+    "bio_sha256": "7be2f76ce8f378dc94847883e0c7914456727424a37c493001971f7fc2aac47c"
+  },
+  "avapamini": {
+    "affiliation": "Microsoft Research",
+    "user_id": "2767612503",
+    "bio_sha256": "b474155ec85e70e6f019fed384db38273ebd29699c2b1c9a0e3f291bf3dbc10b"
+  },
+  "keven_yang_3": {
+    "affiliation": "DeepSeek / RUC",
+    "user_id": "1802924914716086272",
+    "bio_sha256": "8a0735b48f8a80f9bfa5001a043d9655e4f85a786d42ecf33aa7781d35f836df"
+  },
+  "zizhpan": {
+    "affiliation": "DeepSeek",
+    "user_id": "1496348031494819842",
+    "bio_sha256": "4dff74a970c239f5b39cd810c8f274c278e935e53c3313f10d297d551c895ece"
+  },
+  "victor207755822": {
+    "affiliation": "DeepSeek",
+    "user_id": "1730414609306353664",
+    "bio_sha256": "3ce972979ee39be925f1256b59313e04ced9351cd796c0674c1586170f0c23d8"
+  },
+  "sybilhyz": {
+    "affiliation": "DeepSeek",
+    "user_id": "1495389414658293764",
+    "bio_sha256": "dde5f1c50f06ebc80bfa2221b1f05f567d12a3b4d8bfed373976a0133075ea8c"
+  },
+  "pigjunebaba": {
+    "affiliation": "DeepSeek",
+    "user_id": "1181110542536073216",
+    "bio_sha256": "9bf29744bd383d6ecbc9ae12aad7eec8e6f16fca2a99552f57093b426336c7ec"
+  },
+  "zdaxie": {
+    "affiliation": "DeepSeek",
+    "user_id": "1677270954370822147",
+    "bio_sha256": "1650113c1bf8152014849ad4cac90e44566c5e2f1d7cb62e948b325b777ed436"
+  },
+  "zhs05232838": {
+    "affiliation": "DeepSeek",
+    "user_id": "1187046037099147265",
+    "bio_sha256": "47531ce22cf80c41c56c7e796cdf896dae4da58bebd15d2f2e6584c0bd08af67"
+  },
+  "longtonylian": {
+    "affiliation": "Thinking Machines Lab",
+    "user_id": "1543413137033945088",
+    "bio_sha256": "6f200fdcb875c51544925f6b0ccab31ee0e5f7f43d5c7334c787cea750974a5a"
+  },
+  "chhillee": {
+    "affiliation": "Thinking Machines Lab",
+    "user_id": "117233133",
+    "bio_sha256": "eb458d4a34f332238560b75870cc906c299f26ad6d9b0b66b4250e448eaab0ef"
+  },
+  "zhongruiqi": {
+    "affiliation": "Thinking Machines Lab",
+    "user_id": "786979414030581760",
+    "bio_sha256": "4b58b7f4395461d45b6e9ac93cd9f8ff528273f56451a91550fa9f96c2811eac"
+  },
+  "victorialinml": {
+    "affiliation": "Thinking Machines Lab",
+    "user_id": "225054090",
+    "bio_sha256": "23d2072b0e7f5f6b059983bbb7026b54c9918307ec5eea609d904df40f0e25b7"
+  },
+  "ggerganov": {
+    "affiliation": "Hugging Face",
+    "user_id": "3300401027",
+    "bio_sha256": "b8c69f2dc56f92d101eddc26fd13d03c4101160e98277bce7a0bf8d636ca50e9"
+  },
+  "thom_wolf": {
+    "affiliation": "Hugging Face",
+    "user_id": "246939962",
+    "bio_sha256": "6623b080956ccc116ea73387ed05d7142187f5632ea77088716bd628bda69c87"
+  },
+  "edwardbeeching": {
+    "affiliation": "Hugging Face",
+    "user_id": "162341412",
+    "bio_sha256": "b6c522b5ac42432018ea762e878359a4a067f55d8337181d1167285fb52bc7f9"
+  },
+  "lvwerra": {
+    "affiliation": "Hugging Face",
+    "user_id": "1105171148382326789",
+    "bio_sha256": "fa277e63f7b45f76966f0fb33d433a1df7477740bda688b93d448baa0282a4fd"
+  },
+  "_lewtun": {
+    "affiliation": "Hugging Face",
+    "user_id": "1029493180704714753",
+    "bio_sha256": "1fe52ac0d58379e568b64bced6303da95c47a0b98c2f51e6ce8f5d7cbe89b9df"
+  },
+  "qgallouedec": {
+    "affiliation": "Hugging Face",
+    "user_id": "1127913981526540288",
+    "bio_sha256": "e6dac145277ebae13d8bfe9ae2ccf1b1fd721527b50e9251aece3ccee18b4c0b"
+  },
+  "alexsablay": {
+    "affiliation": "Mistral AI",
+    "user_id": "788131002027765760",
+    "bio_sha256": "2cb0e8bddd76f53f6d3579403de3aac80f9a9d94e4c25f9ac58a8e8bf275115a"
+  },
+  "cisne_hug": {
+    "affiliation": "Mistral AI",
+    "user_id": "754503403326189569",
+    "bio_sha256": "47dd0a0a390b2e9e5aad6df0993905100614448d0806fc52695163f76a2be3f6"
+  },
+  "aidangomez": {
+    "affiliation": "Cohere",
+    "user_id": "610552974",
+    "bio_sha256": "5298e91d7bd51f567631a202bbdcb4abb6208b779cfdd05ed20e9498ed9af940"
+  },
+  "alexrs95": {
+    "affiliation": "Cohere",
+    "user_id": "62323966",
+    "bio_sha256": "cea6d5d15a833baaf84fddbb56f37cc198d13620ebbed6189a260384d20c5bdd"
+  },
+  "clifapt": {
+    "affiliation": "Cohere",
+    "user_id": "1271198582150922241",
+    "bio_sha256": "8203abf68100711768e6b027e2649534b6e1069db371b7800d93b6ea0f8a48cc"
+  },
+  "mhrnz_m": {
+    "affiliation": "Cohere",
+    "user_id": "1135914484277686272",
+    "bio_sha256": "303ca824e514efbea92cdd47eac06debc79d9630f97b38b342afa979d5d27796"
+  },
+  "nils_reimers": {
+    "affiliation": "Cohere",
+    "user_id": "763665948268265473",
+    "bio_sha256": "ffd64ea265bfa32e1855a2660cfb5bdc276826160e11644752c79e7fae8074b9"
+  },
+  "jeejeeleee": {
+    "affiliation": "Inferact",
+    "user_id": "1035145026072801280",
+    "bio_sha256": "c070445594b35e5e41ad113c7a1997c52f153e62a0817d15dabd952444f3c80d"
+  },
+  "jiangyun_zhu": {
+    "affiliation": "Inferact",
+    "user_id": "2109307661267369984",
+    "bio_sha256": "142dd0019a7bc8d06c8cd8efe249bd60c8ff5145f39d875eca42a1f690ad8a3a"
+  },
+  "simon_mo_": {
+    "affiliation": "Inferact",
+    "user_id": "1016136948845502465",
+    "bio_sha256": "b4e8577bc88cf43c5ef4eac4a49e624890ac94da320e66af490e223ff36f00bf"
+  },
+  "yifandotqiao": {
+    "affiliation": "Inferact",
+    "user_id": "1618500147343917058",
+    "bio_sha256": "6effe75fc1ceb6172dd7a9b3b879a488fbb8596debd0a7b09edf351e0509a508"
+  },
+  "bugenzhao": {
+    "affiliation": "Inferact",
+    "user_id": "367469804",
+    "bio_sha256": "7b5fe2f190b6af92b23fb8c24361e8b68c16a12058e728411a5a847b10f67409"
+  },
+  "rchpmv": {
+    "affiliation": "Inferact",
+    "user_id": "1628965094",
+    "bio_sha256": "8ef31d3d6bdebd269f63a6b79fbf3bb19226333d83da552e1dc8f04812f7bbb8"
+  },
+  "jeffdean": {
+    "affiliation": "Discovery Loop",
+    "user_id": "911297187664949248",
+    "bio_sha256": "1041ca0b3ddc8a839e75464176670d5d6333833181d556cf0e6eb4ebf0171f3f"
+  },
+  "quocleix": {
+    "affiliation": "Discovery Loop",
+    "user_id": "989251872107085824",
+    "bio_sha256": "6768186464bb59ca33b52cdbc5d086276fe38edc9eacc08a0fcca088db78ec43"
+  },
+  "johannes_hage": {
+    "affiliation": "Prime Intellect",
+    "user_id": "844885422803243008",
+    "bio_sha256": "d5f765b15d0df771f7610ecd9e2966d8917ebe66f772dc4efc30e9aeb9c06b4e"
+  },
+  "samsja19": {
+    "affiliation": "Prime Intellect",
+    "user_id": "1241357619400491008",
+    "bio_sha256": "58dc1ccb58c2c56f824b15d782fc74e2135eac8203a6d6593ea873a31161e77c"
+  },
+  "ppwwyyxx": {
+    "affiliation": "Moonshot AI",
+    "user_id": "151853620",
+    "bio_sha256": "301c8a83baabf295065565ac74666abe0b0853bc4319be82d647112a3f066912"
+  },
+  "jianlin_s": {
+    "affiliation": "Moonshot AI",
+    "user_id": "1893313742374625280",
+    "bio_sha256": "5f7add54bb0c9a3211fcbb500fdae9dac4004a63259a354f2ee888e27ff95c98"
+  },
+  "yzhang_cs": {
+    "affiliation": "Moonshot AI",
+    "user_id": "1629698842647203841",
+    "bio_sha256": "bb6e2ec637ac635d9d1ab5d1cd75d9d0bb30a81c48f072c182cbc3b35d9092d8"
+  },
+  "dannydriess": {
+    "affiliation": "Physical Intelligence",
+    "user_id": "1425030305501663282",
+    "bio_sha256": "4bd4fc5ebe9580f6d68c83112e0c76e6078d43fa4424b36c90e70dd530621838"
+  },
+  "kvablack": {
+    "affiliation": "Physical Intelligence",
+    "user_id": "971126551692697601",
+    "bio_sha256": "e93c1c8f982d4b2595996d638152ba650f4364028f04fe2b354fb3ab5c65b91f"
+  },
+  "gigant_theo": {
+    "affiliation": "Nous Research",
+    "user_id": "1517256873791086594",
+    "bio_sha256": "48fde8abb10cc119eef91f1b7be23703a24012e05d5313684d543260fa6df016"
+  },
+  "theemozilla": {
+    "affiliation": "Nous Research",
+    "user_id": "17763307",
+    "bio_sha256": "6d001e4924bd9bb51ab3009ebcd1cb8ff8c57acca3fe3416afdfbd13b037a0fd"
+  },
+  "teknium": {
+    "affiliation": "Nous Research",
+    "user_id": "1365020011123773442",
+    "bio_sha256": "ee9d92da2417642ec19cd90ab021437ff80622e656840b88d00e4513110cd8a3"
+  },
+  "_brettlarsen": {
+    "affiliation": "Arcee AI",
+    "user_id": "2603927055",
+    "bio_sha256": "38d3a4f69fe43633c5ef63f3385a3afb33a5a6173e7ea024459ec9f1d870f241"
+  },
+  "chargoddard": {
+    "affiliation": "Arcee AI",
+    "user_id": "24101247",
+    "bio_sha256": "dadfd642cd970f2ea25ce3bdffbd693159a7b9c990ae4a22c9adf792ec64349d"
+  },
+  "paulfryzel": {
+    "affiliation": "Perplexity",
+    "user_id": "18595921",
+    "bio_sha256": "9e70c9bbf4b20b73cde1170899d98ce789db8544787753cce2d513006636e724"
+  },
+  "irfansharifm": {
+    "affiliation": "Cursor",
+    "user_id": "892877006",
+    "bio_sha256": "c2b04ac4af656158b3092c74c4fd139852c0c8bfd8ba0508ac0e2769453c1a35"
+  },
+  "fanjia_yan": {
+    "affiliation": "UC Berkeley",
+    "user_id": "1520825657541812224",
+    "bio_sha256": "ba906f4db40436d0ab65e4f728f58b720943f60106722d6c2e2e799314789740"
+  },
+  "hwchase17": {
+    "affiliation": "LangChain",
+    "user_id": "2728439146",
+    "bio_sha256": "ed17587a9e8f0b1e0a028a1330306a005cc9f135a336246c72f45e0164446549"
+  },
+  "scottwu46": {
+    "affiliation": "Cognition",
+    "user_id": "967200699896352768",
+    "bio_sha256": "5697c42d876d74b8cceaf9c1dabf4a5e1fa2e3b61ce03c91d1d56dc74cb322ea"
+  },
+  "yiliang114": {
+    "affiliation": "Alibaba Cloud",
+    "user_id": "1199285793564479488",
+    "bio_sha256": "fec703d5a4657fa904b317e3f622e06f7221f06a54dfcdfd70c8f638aa416e83"
+  },
+  "clattner_llvm": {
+    "affiliation": "Qualcomm / Modular",
+    "user_id": "2543588034",
+    "bio_sha256": "984438852c8ec5de2ab70d05a7c896ad5d40f8e6127baf0bd3b696cfb15b43a1"
+  },
+  "danielhanchen": {
+    "affiliation": "Unsloth",
+    "user_id": "717359704226172928",
+    "bio_sha256": "7a45c8169b33d5cae638d52d4dba936518a8a92458305120b3717231c0e2eab2"
+  },
+  "zhyncs42": {
+    "affiliation": "Together AI / LightSeek",
+    "user_id": "1760723449503469569",
+    "bio_sha256": "35c4ffa5363d6b7ea956f31e3ab24086728cb5779f923f66293219328ea49eeb"
+  },
+  "andrewgwils": {
+    "affiliation": "Perplexity / NYU",
+    "user_id": "2800204849",
+    "bio_sha256": "64e64aa3b5dde8ef97618bced82535907ee5dc57c24dc6fc71dbc631296ec13d"
+  },
+  "demishassabis": {
+    "affiliation": "Google DeepMind / Alphabet / Isomorphic Labs",
+    "user_id": "1482581556",
+    "bio_sha256": "6189197b4b370f44e44216452054e4ed80d0f65acbb41865864e3784c89f8998"
+  },
+  "seullee05": {
+    "affiliation": "KAIST / NVIDIA",
+    "user_id": "1594899717825368072",
+    "bio_sha256": "94611c908c1c66cbe863639b1416a4d990133b0225ba1859a8d81ad77a453a05"
+  },
+  "zac_espinosa": {
+    "affiliation": "UW",
+    "user_id": "1317708286532087808",
+    "bio_sha256": "65b0b9519be88e491675e7c1f3a00ca879cd7a1713bf31029d4f528f3ca4a1e9"
+  },
+  "amamansinghal": {
+    "affiliation": "NYU Langone",
+    "user_id": "1470785635019538434",
+    "bio_sha256": "fae7f63e50790b42b82b817505243cc3e96970e5057bb1c639362b43610d05f0"
+  },
+  "danqi_chen": {
+    "affiliation": "Princeton / Noeri",
+    "user_id": "96570221",
+    "bio_sha256": "d09740b57a2131cbb1cb7a4651ecf979c602ff3d99bc62ef765711cf45cd6618"
+  },
+  "ilyasut": {
+    "affiliation": "SSI",
+    "user_id": "1720046887",
+    "bio_sha256": "f3ba11e2a7d2cc1127d22669020b9a886f4cdfeb7ae0be015250deb88583400c"
+  },
+  "_jasonwei": {
+    "affiliation": "Mercor",
+    "user_id": "1319101874532978690",
+    "bio_sha256": "0b325fb4cd8012325730a649cc43ace5bb6756c1f6c8c05484c20dec4dfbab5d"
+  },
+  "maximelabonne": {
+    "affiliation": "Liquid AI",
+    "user_id": "923114064460558336",
+    "bio_sha256": "4d765d2be7528dd1997543e693e53cc847c3203343e99a07a81c92b2e76d3033"
+  },
+  "natolambert": {
+    "affiliation": "Trillium Labs",
+    "user_id": "2939913921",
+    "bio_sha256": "ae4fcc1097e75ee6224fa3fb78eb4ccb0c0f3556ab3425043a1924ff2052e9ae"
+  },
+  "oddqueue": {
+    "affiliation": "Yonsei University",
+    "user_id": "1759374944121831424",
+    "bio_sha256": "337ca3f236ca9cd19bf6e9b12389ab925a28912ec3ba0624f707374fe21c56e6"
+  },
+  "bclavie": {
+    "affiliation": "Mixedbread",
+    "user_id": "719967950527205376",
+    "bio_sha256": "9b418184874a05effab9b544e8ba41828afc009b8113242a6ed403234bc0ed6c"
+  },
+  "mbodhisattwa": {
+    "affiliation": "Ai2",
+    "user_id": "3835292774",
+    "bio_sha256": "1e6f2b4928e0cb367c2c59cd90355d631a0b23be6e8ebae799485426bd046b7f"
+  },
+  "huang_chao4969": {
+    "affiliation": "HKU",
+    "user_id": "1716707587171975168",
+    "bio_sha256": "966c54a7750125f3aa52df23268b774d2f8a61707bed76977ddf902b26d9fff5"
+  },
+  "ellev3n11": {
+    "affiliation": "SpaceXSI",
+    "user_id": "1300805399508066305",
+    "bio_sha256": "09446a5dc7befbb4c76bae95a40ac86d5249df43e09a1d7f2c4347f8580b30a7"
+  },
+  "jerryjliu0": {
+    "affiliation": "LlamaIndex",
+    "user_id": "369777416",
+    "bio_sha256": "59215ec516011a8d725d3d80a18b06b4c9207ea8bfa0ac2f15dc72f39945b69e"
+  },
+  "jobergum": {
+    "affiliation": "Hornet",
+    "user_id": "58198840",
+    "bio_sha256": "112ae0a9b92720d68fea2ebec09135e928b9e18ca321d996e440f400b44c7317"
+  },
+  "matei_zaharia": {
+    "affiliation": "Databricks / UC Berkeley",
+    "user_id": "201130645",
+    "bio_sha256": "b71141de5eeae7cc5234d07920c94d72394ac64ea6f8df756245e1de1ef6747d"
+  },
+  "richardczl": {
+    "affiliation": "LMSYS / SGLang",
+    "user_id": "1524622862040018944",
+    "bio_sha256": "bc2f0007c2eafae65f27d405bffe2ae37d68e0d26abcea95c3c6e5f6633e875d"
+  },
+  "tim_dettmers": {
+    "affiliation": "Carnegie Mellon / Ai2",
+    "user_id": "872274950",
+    "bio_sha256": "88d67caf9f772201b0207e3893334514d7ef59e644a05a4e3cc6128391e004d5"
+  },
+  "yuchenj_uw": {
+    "affiliation": "Databricks",
+    "user_id": "800854096219471872",
+    "bio_sha256": "59fffcad818989f39a3da222fba64264c29b6e2c08fbc7b75bc15ac7b4112224"
+  },
+  "alupsasca": {
+    "affiliation": "OpenAI / Vanderbilt",
+    "user_id": "1254129404030136320",
+    "bio_sha256": "daad28506d43a544d9033caa2f75b1577f94fe32a4a4acd9c35555b90cf80b96"
+  },
+  "cwolferesearch": {
+    "affiliation": "Netflix",
+    "user_id": "1425585940542763010",
+    "bio_sha256": "b6bb7b0cc61cc352b892b926926b1b7edf01cfa1409d1b7dc560a16685c0689e"
+  },
+  "chelseabfinn": {
+    "affiliation": "Stanford / Physical Intelligence",
+    "user_id": "2577596593",
+    "bio_sha256": "18cdce5bffadc05bd337e14e704730ffffb3bf4dafc423898e3610e889200a30"
+  },
+  "chrmanning": {
+    "affiliation": "Stanford / AIX Ventures",
+    "user_id": "2815077014",
+    "bio_sha256": "0e1e83c7df11cd2aaca037db5759bceba4b4572c9d355760f64d3bd386f60a73"
+  },
+  "jurafsky": {
+    "affiliation": "Stanford",
+    "user_id": "14968475",
+    "bio_sha256": "09c40c16955cfb70a2ff52afff557e3e02dab1583c219fca1a34a06a6daee00b"
+  },
+  "hardmaru": {
+    "affiliation": "Sakana AI",
+    "user_id": "2895499182",
+    "bio_sha256": "6e8ba0bab3997b0028c0e9be509818e01cc684c1548fcbcf5170cc7d1c69d2cb"
+  },
+  "dorsasadigh": {
+    "affiliation": "Google DeepMind / Stanford（休假）",
+    "user_id": "2364317023",
+    "bio_sha256": "62822f1a426814b45b6c354f6133460d5c6679c508c537671660d0824c0b9d95"
+  },
+  "hugo_larochelle": {
+    "affiliation": "Mila / Adaption",
+    "user_id": "3333052551",
+    "bio_sha256": "bbf600c9708f145b49afc13bc6cdabc67910b3d1b747281868ad8c4fa290fc03"
+  },
+  "jacob_d_kahn": {
+    "affiliation": "Meta AI / Penn",
+    "user_id": "606987777",
+    "bio_sha256": "d980fea208b0d7152b30f1644c53e2f3fa3970e143952adaa76a9bec52e5e2f3"
+  },
+  "joellepineau": {
+    "affiliation": "Cohere / McGill / Mila",
+    "user_id": "1098965645079834625",
+    "bio_sha256": "ced45585ece08f90b42d34d699fd38a0245126864340a8ca16c4168da5df6ee7"
+  },
+  "julberner": {
+    "affiliation": "NVIDIA / Caltech",
+    "user_id": "1039458967112613888",
+    "bio_sha256": "3b5e303c3783c79bc5c97af1efb102d703f2cab3d517fcff5eaee7e3c770a841"
+  },
+  "milindtambe_ai": {
+    "affiliation": "Harvard / Google DeepMind",
+    "user_id": "950266191523676160",
+    "bio_sha256": "2e390837ceaffb0c33bc95a29e8b7aeb9dfc1a6be8b65d182abb79eacf50ea36"
+  },
+  "orlitany": {
+    "affiliation": "Technion / NVIDIA",
+    "user_id": "974805197636755456",
+    "bio_sha256": "ccf45836370eab71d8a929550ab3624830c2699f293fd595601d33a765dc0b51"
+  },
+  "richardsocher": {
+    "affiliation": "Recursive / You.com",
+    "user_id": "1442906958",
+    "bio_sha256": "cbe455b52a80d8e89cd62824c9c21e522514ce910d094f7e2c0fdae8de87abb2"
+  },
+  "svlevine": {
+    "affiliation": "UC Berkeley / Physical Intelligence",
+    "user_id": "990433714948661250",
+    "bio_sha256": "e062eab11705efe94e168463f4175a5d21f3a66601b648f6f40774f697e94f45"
+  },
+  "yeewhye": {
+    "affiliation": "Oxford / Google DeepMind",
+    "user_id": "824669300699070465",
+    "bio_sha256": "5c460bdcec6cd0b5ba5271362dca768a8f314dc7e86b1815202e9cf4ec4984d7"
+  },
+  "yukez": {
+    "affiliation": "UT Austin / NVIDIA",
+    "user_id": "15751831",
+    "bio_sha256": "8dc633b3b8507c5f00c5693c4475f5e3ee368a79103e6b7b4a98395e8b7487a1"
+  },
+  "hendrycks": {
+    "affiliation": "Center for AI Safety",
+    "user_id": "68538286",
+    "bio_sha256": "e1d9dcbfd96d4873b30d6be8e042afee899cfe3a68b00d565ccaaefff083f83e"
+  },
+  "hannahajishirzi": {
+    "affiliation": "Microsoft AI",
+    "user_id": "1098819287446253569",
+    "bio_sha256": "5b703e19ec8bf954028688bd0c8761b25cacce8f767678141979916e21630c82"
+  },
+  "i_beltagy": {
+    "affiliation": "Ai2 / SpiffyAI",
+    "user_id": "417436602",
+    "bio_sha256": "7d72af11750351ff6491abf9e17d32ea139bf6cbc5afe4089cc512c0c59386fb"
+  },
+  "laurence_ai": {
+    "affiliation": "University of Bristol",
+    "user_id": "1131602344200810503",
+    "bio_sha256": "fe125a46e708258bb390e893bc44775b43c48035165b63b40d45c3dc3e3b9bf8"
+  },
+  "oriolvinyalsml": {
+    "affiliation": "Discovery Loop / 224 Ventures",
+    "user_id": "3918111614",
+    "bio_sha256": "ad1c606b3002171d27fef33a5c0c40db032821453817266eaf919bad37b44e8e"
+  },
+  "pavel_izmailov": {
+    "affiliation": "Anthropic / NYU",
+    "user_id": "118745813",
+    "bio_sha256": "8c90d0d5cd5ce32b7e0d0b26ae49596f1bfc70ab3de06eb922fc9f0e23cfc58d"
+  },
+  "percyliang": {
+    "affiliation": "Stanford / Together AI",
+    "user_id": "86481377",
+    "bio_sha256": "efde3c6a2ac5af6d77accb7d7218d293a9b34c4991ed21595c0b15b9611dd1af"
+  },
+  "woj_zaremba": {
+    "affiliation": "OpenAI Foundation",
+    "user_id": "977687191202693125",
+    "bio_sha256": "9125762a787d6c1a97795516b32211ccd86569b43b2947c91357e631edd2511d"
+  }
+}

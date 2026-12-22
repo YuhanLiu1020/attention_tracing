@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:24:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2011,
+    "completion_tokens": 180,
+    "total_tokens": 2191,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 731
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Muse Video 2",
+        "name": "Muse Video 2",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We released Muse Video 2 and Muse Image 2 today, our most capable models yet for creating and editing video and images.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Muse Image 2",
+        "name": "Muse Image 2",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We released Muse Video 2 and Muse Image 2 today, our most capable models yet for creating and editing video and images.",
+        "ref": -1
+      }
+    ]
+  }
+}

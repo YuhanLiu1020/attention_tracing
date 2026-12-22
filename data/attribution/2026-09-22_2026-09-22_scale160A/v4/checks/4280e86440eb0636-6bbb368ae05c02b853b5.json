@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T15:21:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 533,
+    "completion_tokens": 88,
+    "total_tokens": 621,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 149
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Looped transformer meets agent swarm",
+        "Looped transformer meets agent swarm.\n\nOur new @Neurips2026 paper shows how to loop compute across multiple agents."
+      ],
+      [
+        1,
+        "unclear"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "latent thoughts",
+        "Different LLMs recursively share latent thoughts w/ each other. Better performance with up to 75% fewer tokens."
+      ]
+    ]
+  }
+}

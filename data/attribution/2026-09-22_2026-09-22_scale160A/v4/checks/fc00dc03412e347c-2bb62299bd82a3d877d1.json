@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 603,
+    "completion_tokens": 120,
+    "total_tokens": 723,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 219
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gakku",
+        "Gakku is an AI mentoring app for K-12 students. Rather than doing the work for them, the voice chat coach guides students through 10 min essay writing \"missions\" that cover brainstorming, drafting, and revising."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "conversational AI",
+        "I truly believe conversational AI will drive the biggest educational leap of our generation. 1-on-1 tutoring is the gold standard for education, but it doesn't scale. AI can change that with truly active conversational learning."
+      ]
+    ]
+  }
+}

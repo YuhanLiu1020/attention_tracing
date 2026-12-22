@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:42:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 569,
+    "completion_tokens": 147,
+    "total_tokens": 716,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 185
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Switch from transductive paradigm to inductive paradigm",
+        "1. Switch from transductive paradigm to inductive paradigm (by far the biggest jump)"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Symbolic tool use, code execution, harnesses",
+        "2. Symbolic tool use, code execution, harnesses"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Training models on code execution & harnesses",
+        "3. Training models on code execution & harnesses, so that they start to encode symbolic behavior"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "symbolic affinity",
+        "Current AI systems have the highest degree of symbolic affinity of any AI approach from the past 20 years (aside from symbolic learning itself)"
+      ]
+    ]
+  }
+}

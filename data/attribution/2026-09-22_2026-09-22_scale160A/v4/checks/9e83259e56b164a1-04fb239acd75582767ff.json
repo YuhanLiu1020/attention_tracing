@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:53:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 531,
+    "completion_tokens": 86,
+    "total_tokens": 617,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 147
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "démonstration formelle est largement automatisée",
+        "C'est une nouvelle ère qui s'ouvre pour les mathématiques.\nUne ère où la démonstration formelle est largement automatisée et où l'accent sera reporté sur le développement de nouveaux concepts, nouvelles abstractions, nouvelles définitions, et nouvelles conjectures."
+      ]
+    ]
+  }
+}

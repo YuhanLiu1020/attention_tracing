@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T13:17:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2021,
+    "completion_tokens": 357,
+    "total_tokens": 2378,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 741
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "bitter lesson",
+        "name": "Bitter Lesson",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I think a lot of people forget that bitter lesson -pilled doesn't mean \"everything will be solved by training\".\n\nRather, methods that scale with computation are ultimately more effective in the long-run",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "training on certain thought patterns",
+        "name": "Thought Pattern Training",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The point of training on certain thought patterns is to amortize inference through an expensive \"one-time\" training cost",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "amortize inference",
+        "name": "Inference Amortization",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The point of training on certain thought patterns is to amortize inference through an expensive \"one-time\" training cost",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scale up inference",
+        "name": "Test-Time Compute Scaling",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You need smart ways to scale up inference before it can be later amortized. Then REPEAT.",
+        "ref": -1
+      }
+    ]
+  }
+}

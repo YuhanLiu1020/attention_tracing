@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:40:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1389,
+    "completion_tokens": 70,
+    "total_tokens": 1459,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 237
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "gpt models",
+        "name": "GPT models",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "but looks like gpt models will be ahead",
+        "ref": -1
+      }
+    ]
+  }
+}

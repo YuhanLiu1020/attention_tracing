@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:05:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 627,
+    "completion_tokens": 116,
+    "total_tokens": 743,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 243
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GG Agents",
+        "Introducing a new competition: GG Agents\n\nGeneralist Gaming Agents evaluates an agent's ability to play real-time games, leveraging continual learning across private unseen games"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "continual learning",
+        "Generalist Gaming Agents evaluates an agent's ability to play real-time games, leveraging continual learning across private unseen games"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Small open source models",
+        "Do agents generalize in games? Small open source models definitely do not!"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

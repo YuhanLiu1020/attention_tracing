@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2218,
+    "completion_tokens": 246,
+    "total_tokens": 2464,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 298
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Training Data",
+        "Byte-Level Tokenization",
+        "以字节序列直接作为训练输入、去除分词器的数据表示方法。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "Product-Specific Private Evals",
+        "面向具体产品、由企业私有构建的任务评测。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Private Model Evaluation",
+        "企业基于自有评测对模型进行私有评估与决策。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Evaluation Cost",
+        "评测耗时与资源开销对评测可行性的限制。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Private Task-Specific Evaluation",
+        "针对企业特定任务构建的私有评测。"
+      ],
+      [
+        5,
+        "NEST",
+        "Reasoning Models",
+        "Thinking Levels",
+        "推理模型可配置的多档思考深度设置。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "Failure Trace Inspection",
+        "检查失败任务轨迹以辅助评测判断。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Evaluation",
+        "Product-Specific Evaluation",
+        "面向具体产品效果的自有评测。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Evaluation",
+        "Success Rate Evaluation",
+        "以任务成功率度量智能体表现的评测。"
+      ],
+      [
+        9,
+        "NEST",
+        "Post-Training Methods",
+        "Sequence-Level Losses",
+        "在序列整体层面设计的训练损失。"
+      ]
+    ]
+  }
+}

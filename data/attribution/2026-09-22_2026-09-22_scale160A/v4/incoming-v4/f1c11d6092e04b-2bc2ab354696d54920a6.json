@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:08:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1972,
+    "completion_tokens": 285,
+    "total_tokens": 2257,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 692
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "new evals",
+        "name": "new evals",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Always great to see new evals where the highest score is less than 15%.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Argon",
+        "name": "Argon",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "cool to see the jump from Argon to Carbon",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Carbon",
+        "name": "Carbon",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "cool to see the jump from Argon to Carbon",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini models",
+        "name": "Gemini models",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "how cost effective the Gemini models are for their level of performance",
+        "ref": -1
+      }
+    ]
+  }
+}

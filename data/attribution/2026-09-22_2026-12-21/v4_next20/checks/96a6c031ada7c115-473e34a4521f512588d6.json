@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:21:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 499,
+    "completion_tokens": 69,
+    "total_tokens": 568,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 243
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "open source evals",
+        "We need a new license for open source evals that requires acknowledgment if you trained on it"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "trained on it",
+        "We need a new license for open source evals that requires acknowledgment if you trained on it"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1947,
+    "completion_tokens": 80,
+    "total_tokens": 2027,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 667
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "remote agents",
+        "name": "remote agents",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Just rolled out remote agents in Antigravity so now you can just fire and forget anywhere.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "at": "2026-12-21T15:06:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2306,
+    "completion_tokens": 777,
+    "total_tokens": 3083,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1026
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI benchmarks",
+        "name": "AI Benchmark Reliability",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "How much should we trust AI benchmarks? It’s well known that sometimes those involved with making benchmarks sell data which invites moral hazard.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "moral hazard",
+        "name": "Benchmark Data Moral Hazard",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "It’s well known that sometimes those involved with making benchmarks sell data which invites moral hazard.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Benchmark overfitting",
+        "name": "Benchmark Overfitting",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "43:15 Benchmark overfitting and commercial incentives",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "misleading model rankings",
+        "name": "Misleading Model Rankings",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "1:20:57 Error bars, uncertainty, and misleading model rankings",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Evals vs. benchmarks",
+        "name": "Evaluation Design",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "09:50 Evals vs. benchmarks, and what makes a useful evaluation",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "AutomationBench",
+        "name": "AutomationBench",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "16:37 Florian’s audit of AutomationBench and OfficeQA Pro V2",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "OfficeQA Pro V2",
+        "name": "OfficeQA Pro V2",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "16:37 Florian’s audit of AutomationBench and OfficeQA Pro V2",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agent trajectories",
+        "name": "Agent Trajectory Analysis",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Aside from looking at more agent trajectories than anyone I know, he’s audited and fixed major issues in countless benchmarks, including the most popular ones.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "commercial benchmark providers",
+        "name": "Commercial Benchmark Providers",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "49:56 Can we trust commercial benchmark providers?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "public benchmarks",
+        "name": "Public Benchmarks",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "1:00:29 Public benchmarks, private holdouts, and overfitting",
+        "ref": -1
+      }
+    ]
+  }
+}

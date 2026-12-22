@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 543,
+    "completion_tokens": 41,
+    "total_tokens": 584,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 159
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "transparency",
+        "Excellent analysis and I strongly agree with transparency being crucial at a time when whole economies and people’s livelihoods are at stake:"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:05:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 485,
+    "completion_tokens": 50,
+    "total_tokens": 535,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 229
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GPT-6.2 Astra",
+        "GPT-6.2 Astra is amazing. For $20/month, you can now access a model that surpasses top human intelligence in some domains."
+      ]
+    ]
+  }
+}

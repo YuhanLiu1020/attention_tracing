@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2024,
+    "completion_tokens": 197,
+    "total_tokens": 2221,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 744
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open foundation models",
+        "name": "Open Foundation Models",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Same with open foundation models : it takes money, data, compute, and expertise to train it, which governments + industry + academia can collaborate on through a confederation like Tapestry.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "fine-tune it for their own applications",
+        "name": "Foundation Model Fine-Tuning",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "But then, anyone can find-tune it for their own applications, languages, value systems, cultural biases, political opinions, and centers of interest.",
+        "ref": -1
+      }
+    ]
+  }
+}

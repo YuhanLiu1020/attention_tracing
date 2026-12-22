@@ -1,0 +1,47 @@
+{
+  "unit_id": "2133270964821688718",
+  "at": "2026-12-21T06:49:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1203,
+    "completion_tokens": 156,
+    "total_tokens": 1359,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 179
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "mini",
+        "name": "mini-swe-agent",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "we'll add an official variant to it very soon just so there's a a point of reference",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "compaction",
+        "name": "context compaction",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "everyone can easily add compaction to mini, but we'll add an official variant to it very soon",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-21T15:21:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 664,
+    "completion_tokens": 60,
+    "total_tokens": 724,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 280
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "CORAL",
+        "Our new @NatureGenet paper introduces #CORAL🦍, a probabilistic deep generative model that bridges them."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "context"
+      ]
+    ]
+  }
+}

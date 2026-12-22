@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T16:05:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2102,
+    "completion_tokens": 461,
+    "total_tokens": 2563,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 822
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "EmbeddingGemma 2",
+        "name": "EmbeddingGemma 2",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "EmbeddingGemma 2 is out! Our first native multimodal embeddings built on Gemma 4 under Apache 2.0.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemma 4",
+        "name": "Gemma 4",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "built on Gemma 4 under Apache 2.0",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "MTEB Code",
+        "name": "MTEB Code",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "+14% jump on MTEB Code",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Matryoshka",
+        "name": "Matryoshka Embeddings",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Matryoshka: 768d, 512d, 256d, or 128d",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Sentence Transformers",
+        "name": "Sentence Transformers",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Available in Sentence Transformers and LiteRT-LM",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "LiteRT-LM",
+        "name": "LiteRT-LM",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Available in Sentence Transformers and LiteRT-LM",
+        "ref": -1
+      }
+    ]
+  }
+}

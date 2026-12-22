@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:08:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1947,
+    "completion_tokens": 464,
+    "total_tokens": 2411,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 667
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Argon",
+        "name": "Argon",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We’re doubling the context window for Argon, Carbon, and Hydrogen in Antigravity.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Carbon",
+        "name": "Carbon",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We’re doubling the context window for Argon, Carbon, and Hydrogen in Antigravity.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Hydrogen",
+        "name": "Hydrogen",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We’re doubling the context window for Argon, Carbon, and Hydrogen in Antigravity.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Antigravity",
+        "name": "Antigravity",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We’re doubling the context window for Argon, Carbon, and Hydrogen in Antigravity.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "context window",
+        "name": "Context Window Expansion",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We’re doubling the context window for Argon, Carbon, and Hydrogen in Antigravity.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "compaction",
+        "name": "Context Compaction",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Lots of work to make this happen but you should now see compaction go down by 3.5x per user turn!",
+        "ref": -1
+      }
+    ]
+  }
+}

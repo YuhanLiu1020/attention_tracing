@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:05:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1922,
+    "completion_tokens": 94,
+    "total_tokens": 2016,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 642
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "align the prose/style of the model",
+        "name": "Model Alignment",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I bet we could make a plugin that auto-research's a way to align the prose/style of the model to a given set of writings",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:04:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1959,
+    "completion_tokens": 325,
+    "total_tokens": 2284,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 167
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "benchmark is open source",
+        "name": "Benchmark Contamination",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "If your benchmark is open source, it is in the training set.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "roguelike and at least semi privatized",
+        "name": "Private Dynamic Benchmarks",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "All benchmarks moving forward must be roguelike and at least semi privatized (if not fully)",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "open source the benchmark",
+        "name": "Open Benchmark Training",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "If you want a model to learn a capability —> open source the benchmark",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "eval an agent’s OOD capability",
+        "name": "Agent OOD Evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "If you want to eval an agent’s OOD capability —> keep it closed",
+        "ref": -1
+      }
+    ]
+  }
+}

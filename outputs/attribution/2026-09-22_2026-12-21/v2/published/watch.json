@@ -1,0 +1,128 @@
+[
+  {
+    "dimension": "subsector",
+    "focus_id": "agents/orchestration",
+    "label": "agents/orchestration",
+    "active_authors": 9,
+    "share": 0.09259259259259259,
+    "breadth": 3,
+    "baseline": 0.034722222222222224,
+    "baseline_breadth": 0.75,
+    "observed_weeks": 4,
+    "day": "2026-11-13",
+    "mode": "published",
+    "momentum": 0.057870370370370364,
+    "breadth_delta": 2.25,
+    "conversations": 3,
+    "non_own": 2,
+    "ready": true,
+    "evidence": [
+      {
+        "focus_id": "agents/orchestration",
+        "first_at": "2026-11-09T17:23:10Z",
+        "handle": "fchollet",
+        "conversation_id": "2119843249980662241",
+        "url": "https://x.com/fchollet/status/2119843249980662241",
+        "action": "discuss",
+        "relation": "unknown",
+        "evidence_quote": "Sam and his team are working on a super exciting idea: autonomous businesses.",
+        "event_id": "v2-2119843249980662241-0",
+        "created_at": "2026-11-09T17:23:10Z"
+      },
+      {
+        "focus_id": "agents/orchestration",
+        "first_at": "2026-11-10T16:07:43Z",
+        "handle": "DrJimFan",
+        "conversation_id": "2120186651741655428",
+        "url": "https://x.com/DrJimFan/status/2120186651741655428",
+        "action": "discuss",
+        "relation": "own",
+        "evidence_quote": "Unified Cognition: native integrations with frontier agents for advanced physical reasoning, robust error recovery, and safety monitoring.",
+        "event_id": "v2-2120186651741655428-4",
+        "created_at": "2026-11-10T16:07:43Z"
+      },
+      {
+        "focus_id": "agents/orchestration",
+        "first_at": "2026-11-13T16:33:57Z",
+        "handle": "klieret",
+        "conversation_id": "2121273075362906406",
+        "url": "https://x.com/klieret/status/2121280418213159252",
+        "action": "discuss",
+        "relation": "external",
+        "evidence_quote": "also tested some multiagent scaling since then (and obviously that helps, but it's diminishing returns)",
+        "event_id": "v2-2121280418213159252-5",
+        "created_at": "2026-11-13T16:33:57Z"
+      }
+    ],
+    "level": "watch",
+    "explanation": {
+      "summary": "fchollet 讨论 Sam 团队的 autonomous businesses，DrJimFan 谈 Unified Cognition 与前沿 agent 的原生集成，klieret 提到多 agent 扩展收益递减，三者分属不同细分议题。",
+      "why": "可验证多 agent 扩展的收益递减是否在具体任务中复现，以及前沿 agent 原生集成对错误恢复的实际影响。",
+      "risk": "这些讨论可能被误读为同一 orchestration 趋势或已被采用，实际只是零散观点。"
+    },
+    "explained_at": "2026-12-21T11:02:35Z"
+  },
+  {
+    "dimension": "subsector",
+    "focus_id": "reasoning/reasoning",
+    "label": "reasoning/reasoning",
+    "active_authors": 6,
+    "share": 0.2833333333333333,
+    "breadth": 3,
+    "baseline": 0.0625,
+    "baseline_breadth": 0.75,
+    "observed_weeks": 4,
+    "day": "2026-12-03",
+    "mode": "published",
+    "momentum": 0.22083333333333333,
+    "breadth_delta": 2.25,
+    "conversations": 3,
+    "non_own": 2,
+    "ready": true,
+    "evidence": [
+      {
+        "focus_id": "reasoning/reasoning",
+        "first_at": "2026-12-01T18:06:10Z",
+        "handle": "BoyuanChen0",
+        "conversation_id": "2127826606022685128",
+        "url": "https://x.com/BoyuanChen0/status/2127826606022685128",
+        "action": "discuss",
+        "relation": "own",
+        "evidence_quote": "For the past several months, I've been on OpenAI's RSI team, working to accelerate scientific discovery.",
+        "event_id": "v2-2127826606022685128-2",
+        "created_at": "2026-12-01T18:06:10Z"
+      },
+      {
+        "focus_id": "reasoning/reasoning",
+        "first_at": "2026-12-01T21:31:49Z",
+        "handle": "fchollet",
+        "conversation_id": "2127878358855999952",
+        "url": "https://x.com/fchollet/status/2127878358855999952",
+        "action": "discuss",
+        "relation": "unknown",
+        "evidence_quote": "My general take is that if the system in question lacks cognitive autonomy, and if the understanding of the problem setup lies substantially with the humans",
+        "event_id": "v2-2127878358855999952-0",
+        "created_at": "2026-12-01T21:31:49Z"
+      },
+      {
+        "focus_id": "reasoning/reasoning",
+        "first_at": "2026-12-03T20:40:56Z",
+        "handle": "klieret",
+        "conversation_id": "2128590329620439146",
+        "url": "https://x.com/klieret/status/2128590329620439146",
+        "action": "discuss",
+        "relation": "unknown",
+        "evidence_quote": "Scaling up test-time compute with multi-agent systems helps, but not all multi-agents are equally cost efficient",
+        "event_id": "v2-2128590329620439146-2",
+        "created_at": "2026-12-03T20:40:56Z"
+      }
+    ],
+    "level": "watch",
+    "explanation": {
+      "summary": "六位作者在四周内围绕推理展开讨论，涉及OpenAI RSI团队的科学发现加速、系统认知自主性与人类对问题设定的理解，以及多智能体系统扩展测试时计算时的成本效率差异。",
+      "why": "可跟进验证多智能体系统扩展测试时计算时，成本效率差异是否与系统认知自主性程度相关。",
+      "risk": "这些讨论分属不同具体议题，可能被误读为同一趋势或已被采用的方案。"
+    },
+    "explained_at": "2026-12-21T11:02:36Z"
+  }
+]

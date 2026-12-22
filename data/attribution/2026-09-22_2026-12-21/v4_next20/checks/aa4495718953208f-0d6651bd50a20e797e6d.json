@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T13:21:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 538,
+    "completion_tokens": 112,
+    "total_tokens": 650,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 282
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "interactive systems",
+        "agreed on vision and especially video and extensions to interactive systems (eg jev)."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "frontier models",
+        "No incentive for frontier models to provide or eval on these types of things (nor are they particularly good at it) as they have incentive for all behavior to be driven directly from the model."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "harnesses",
+        "-- which makes plenty of space for all of us to push harnesses forward"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:21:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1946,
+    "completion_tokens": 163,
+    "total_tokens": 2109,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 666
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "Collaborative Intelligence Benchmark",
+        "name": "Collaborative Intelligence Benchmark",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We introduce the Collaborative Intelligence Benchmark: Can agents resist unsafe pressure, report misconduct by other agents, keep teams on track and take initiative?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "team conflicts",
+        "name": "Multi-Agent Team Conflict",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Turn out even frontier models struggle to handle team conflicts.",
+        "ref": -1
+      }
+    ]
+  }
+}

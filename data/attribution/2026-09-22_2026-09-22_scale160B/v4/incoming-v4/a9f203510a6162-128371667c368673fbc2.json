@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:05:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2035,
+    "completion_tokens": 158,
+    "total_tokens": 2193,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 755
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Hermes Agent v1.0",
+        "name": "Hermes Agent v1.0",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "After almost a year of development, we are finally releasing Hermes Agent v1.0",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "unified gateway",
+        "name": "Unified Gateway Architecture",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "a bunch of underlying architectural changes like the unified gateway",
+        "ref": -1
+      }
+    ]
+  }
+}

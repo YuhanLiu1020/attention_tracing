@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:01:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2032,
+    "completion_tokens": 358,
+    "total_tokens": 2390,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 240
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open source codebases",
+        "name": "Open Source Vulnerability Discovery",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We are now allocating a significant amount of our frontier compute towards discovering and patching vulnerabilities in open source codebases, fully pro bono.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "local privilege escalation (LPE) vulnerabilities",
+        "name": "Linux Privilege Escalation Vulnerabilities",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Before AI, security researchers might discover ~20 local privilege escalation (LPE) vulnerabilities in Linux in a typical year.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "upcoming frontier cyber model",
+        "name": "upcoming frontier cyber model",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "In one week's time, our upcoming frontier cyber model was able to find ~1000 LPE vulnerabilities using about $1M of tokens.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Linux exploitation techniques",
+        "name": "Linux Exploitation Techniques",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "In the process, it was able to discover at least 10 novel classes of Linux exploitation techniques.",
+        "ref": -1
+      }
+    ]
+  }
+}

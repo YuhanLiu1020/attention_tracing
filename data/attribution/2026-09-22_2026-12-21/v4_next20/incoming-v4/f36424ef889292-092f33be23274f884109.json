@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T13:17:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1925,
+    "completion_tokens": 161,
+    "total_tokens": 2086,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 645
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Diffusion LLM",
+        "name": "Diffusion LLM",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Diffusion LLM could fill the worker role",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "smart orchestrator / architect model",
+        "name": "Orchestrator Architect Models",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I’ve often wanted to pair a smart orchestrator / architect model with a super fast worker model.",
+        "ref": -1
+      }
+    ]
+  }
+}

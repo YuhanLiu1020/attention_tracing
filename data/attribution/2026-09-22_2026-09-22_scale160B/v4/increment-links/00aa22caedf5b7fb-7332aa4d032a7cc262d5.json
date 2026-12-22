@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T16:06:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2038,
+    "completion_tokens": 103,
+    "total_tokens": 2141,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 246
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Inference Efficiency",
+        "TPU Megakernel",
+        "面向 TPU 的融合推理内核，将多算子合并以减少启动与访存开销。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Sandbox Multiplexing",
+        "在多个智能体沙箱间复用与调度执行资源以提升利用率。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Safety",
+        "Sandbox Secret Exposure",
+        "智能体沙箱中环境变量或密钥被依赖读取并泄露的风险。"
+      ]
+    ]
+  }
+}

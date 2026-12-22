@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:05:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2103,
+    "completion_tokens": 520,
+    "total_tokens": 2623,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 823
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini Decisions API",
+        "name": "Gemini Decisions API",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our new Gemini Decisions API, powered by Gemini Decision 1, evaluates text, images, video, PDFs, or audio across up to 256K tokens against up to 1,000 isolated questions with 0 output tokens billed.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini Decision 1",
+        "name": "Gemini Decision 1",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our new Gemini Decisions API, powered by Gemini Decision 1, evaluates text, images, video, PDFs, or audio across up to 256K tokens against up to 1,000 isolated questions with 0 output tokens billed.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "product",
+        "surface": "Gemini Managed Agents",
+        "name": "Gemini Managed Agents",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Gemini Managed Agents now supports self-hosted environments. We run model inference and the agent loop on Google infrastructure while bash commands and file edits execute inside your compute over outbound HTTPS.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "self-hosted environments",
+        "name": "Self-Hosted Agent Environments",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini Managed Agents now supports self-hosted environments. We run model inference and the agent loop on Google infrastructure while bash commands and file edits execute inside your compute over outbound HTTPS.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "project",
+        "surface": "gemini-api CLI",
+        "name": "gemini-api CLI",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Test it locally in TypeScript with our open-source gemini-api CLI, or deploy on Modal, E2B, Cloudflare, Daytona, Fly, Vercel, or Cloud Run:",
+        "ref": -1
+      }
+    ]
+  }
+}

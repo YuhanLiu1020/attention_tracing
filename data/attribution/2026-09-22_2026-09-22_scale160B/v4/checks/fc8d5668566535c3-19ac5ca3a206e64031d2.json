@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:10:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 581,
+    "completion_tokens": 125,
+    "total_tokens": 706,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 197
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Mistral 5 Nano",
+        "Mistral 5 Nano: the size is close to ideal for fine-tuning. and the model card even says you can \"fine-tune locally\"."
+      ],
+      [
+        1,
+        "unclear"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "vLLM",
+        "No transformers support, not even a config.json. Just a vLLM fork."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "model-as-a-service clause",
+        "But there was time to write a custom license with a model-as-a-service clause and a $1B revenue cap."
+      ]
+    ]
+  }
+}

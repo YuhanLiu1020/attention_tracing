@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2228,
+    "completion_tokens": 270,
+    "total_tokens": 2498,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 308
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Theorem Proving",
+        "Navier-Stokes Problem",
+        "针对纳维-斯托克斯方程这一具体数学命题的证明或求解问题。"
+      ],
+      [
+        1,
+        "NEST",
+        "Inference Efficiency",
+        "Evaluation Period Compression",
+        "通过更快推理芯片压缩评测周期以支持长时程任务测试。"
+      ],
+      [
+        2,
+        "NEST",
+        "Inference Efficiency",
+        "Latency Variability",
+        "推理延时波动对模型输出质量的影响。"
+      ],
+      [
+        3,
+        "NEST",
+        "Embodied Intelligence",
+        "Physical Agentic Tasks",
+        "在三维物理环境中由智能体完成的具身任务。"
+      ],
+      [
+        4,
+        "NEST",
+        "Model Architectures",
+        "Vision-Native System 1 Models",
+        "原生视觉输入、快速反应式推理的模型架构。"
+      ],
+      [
+        5,
+        "NEST",
+        "Capability Evaluation",
+        "Vision Capability",
+        "模型视觉理解能力的表现与比较。"
+      ],
+      [
+        6,
+        "NEST",
+        "Multimodal Learning",
+        "Multimodal Vision Input",
+        "文本与视觉联合输入的多模态处理。"
+      ],
+      [
+        7,
+        "NEST",
+        "Multimodal Learning",
+        "Vision Input Performance",
+        "加入视觉输入对文本任务性能的提升。"
+      ],
+      [
+        8,
+        "NEST",
+        "Inference Efficiency",
+        "Vision Input Cost",
+        "额外视觉输入下的推理速度与成本。"
+      ],
+      [
+        9,
+        "NEST",
+        "Multimodal Learning",
+        "Multimodal Input Necessity",
+        "判断视觉输入对当前任务是否必要。"
+      ]
+    ]
+  }
+}

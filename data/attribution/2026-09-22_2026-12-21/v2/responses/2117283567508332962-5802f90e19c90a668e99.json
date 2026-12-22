@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T10:41:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1563,
+    "completion_tokens": 525,
+    "total_tokens": 2088,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 411
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "Dialectics of Alignment: Harnessing Unsafe Knowledge for Dynamic Safety Routing",
+        "name": "Dialectics of Alignment: Harnessing Unsafe Knowledge for Dynamic Safety Routing",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our answer is yes, and I'm thrilled to share that this work has been accepted at #NeurIPS2026!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "alignment",
+        "name": "alignment by erasure",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Yet most alignment today works by erasure: filter out unsafe data and train the model to refuse.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "refusing",
+        "name": "refusal as safety",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But refusing is not the same as being safe. A refusal leaves people with nothing to act on, and it can push them toward riskier, unmoderated sources exactly when they need guidance most.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "unsafe data",
+        "name": "unsafe data for safety training",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "unsafe data is abundant and packed with real domain knowledge, while safe, genuinely helpful answers are scarce and costly to curate.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "safe router",
+        "name": "safety routing",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "So, just keep the unsafe model's knowledge and use a safe router to steer it toward safe responses.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "Unsafe models",
+        "name": "unsafe models retaining more knowledge",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Unsafe models often know more, but they're unsafe.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1995,
+    "completion_tokens": 202,
+    "total_tokens": 2197,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 715
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "lossless 12-bit quant",
+        "name": "Lossless 12-bit Quantization",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Introducing NyoomFloat12, a hardware-friendly lossless 12-bit quant from BF16 (accepted to #neurips2026)!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "BF16 LLMs",
+        "name": "BF16 LLM Weight Compression",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "In BF16 LLMs four of the bits that are the same for 99.7% of the weights. So you can compress BF16 -> 12-bit with minimal overhead.",
+        "ref": -1
+      }
+    ]
+  }
+}

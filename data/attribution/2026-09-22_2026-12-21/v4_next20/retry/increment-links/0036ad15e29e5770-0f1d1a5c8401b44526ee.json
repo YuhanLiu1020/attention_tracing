@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2257,
+    "completion_tokens": 158,
+    "total_tokens": 2415,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 2129
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Context Engineering",
+        "Simplified Technical English",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Inference Efficiency",
+        "Memory IO Optimization",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Harnesses",
+        "External Memory",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "ML Systems",
+        "Out-of-Memory Failures",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Orchestration",
+        "Parallel Computation Scaling",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Compute Memory Scaling",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Memory",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Memory Task Design",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Context Engineering",
+        "AST Technical English Prompting",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Applications",
+        "Game-Playing Agent Memory",
+        ""
+      ]
+    ]
+  }
+}

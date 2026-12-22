@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1999,
+    "completion_tokens": 34,
+    "total_tokens": 2033,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 207
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Economics",
+        "Generative AI Adoption",
+        "生成式 AI 在用户群体中的使用普及与付费转化情况。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:04:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2203,
+    "completion_tokens": 161,
+    "total_tokens": 2364,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 283
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "LLM Fine-Tuning",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "ML Systems",
+        "Weight Synchronization",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Model Architectures",
+        "Fast-Weight State",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Post-Training Methods",
+        "Pretraining Posttraining Integration",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Post-Training Methods",
+        "Supervised Fine-Tuning",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Post-Training Methods",
+        "Weight Averaging",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Post-Training Methods",
+        "Schedule-Free Optimizers",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Post-Training Methods",
+        "Learning Rate Cooldown",
+        ""
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 534,
+    "completion_tokens": 80,
+    "total_tokens": 614,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 150
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "NeurIPS2026 paper",
+        "Our #NeurIPS2026 paper finds LLM latents that resemble dopamine neurons: they spike when a step goes better than expected and dip when model makes a mistake."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "built-in process reward",
+        "They can serve as built-in process reward to improve reasoning."
+      ]
+    ]
+  }
+}

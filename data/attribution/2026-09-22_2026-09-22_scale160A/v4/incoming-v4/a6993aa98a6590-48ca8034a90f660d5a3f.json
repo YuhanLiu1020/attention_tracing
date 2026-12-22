@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T14:53:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2052,
+    "completion_tokens": 426,
+    "total_tokens": 2478,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 772
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scalar measure of intelligence",
+        "name": "Scalar Intelligence Measure",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "There is no accepted scalar measure of intelligence. So statements like \"a million times smarter\" are at best qualitative, and at worst false.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "intelligence",
+        "name": "Machine Intelligence",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "In the real world, intelligence is not everythin A virus is \"a million times stupider than you\" but can still kill you.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI",
+        "name": "AI Capability Claims",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "AI is nowhere near \"a million times smarter\" than individual humanslet alone all of humanity, let alone humanity augmented with \"good\" AI.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "subservient to humans",
+        "name": "AI Subservience",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We build AI. We can build it to be subservient to humans.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "desire for freedom",
+        "name": "AI Autonomy Motivation",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The desire for freedom is feature of human nature that is NOT associated with intelligence. Neither is the desire to dominate.",
+        "ref": -1
+      }
+    ]
+  }
+}

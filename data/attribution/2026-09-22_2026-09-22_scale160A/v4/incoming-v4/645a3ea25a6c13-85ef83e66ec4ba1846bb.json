@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:53:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2247,
+    "completion_tokens": 192,
+    "total_tokens": 2439,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 967
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "general reasoning",
+        "name": "Domain Skill Transfer",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The prevailing hypothesis was that learning formal logic and algorithmic structures through computer programming would act as a form of mental gymnastics that could upgrade general reasoning, planning, and novel problem-solving abilities. But foundational research, followed by subsequent meta-analyses, demonstrated that this does not happen.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "general intelligence",
+        "name": "General Intelligence",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "General intelligence seems to be a fundamental property of the brain rather than a skill you can train.",
+        "ref": -1
+      }
+    ]
+  }
+}

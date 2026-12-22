@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:21:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2344,
+    "completion_tokens": 326,
+    "total_tokens": 2670,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1064
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "harness memory",
+        "name": "Harness Memory Limits",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Harness memory re-reads its notes at every step, so the kv cache grows with everything it has picked up.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "fast-weight state",
+        "name": "Fast-Weight State",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Every token applies a learning step to a fast-weight state, and you can just simply read it back.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "delta-rule linear-attention layer",
+        "name": "Delta-Rule Linear Attention",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "At its simplest form, it is just a delta-rule linear-attention layer.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "frozen model",
+        "name": "Frozen Model Learning Limits",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "They make the prompt better but the learner is still the same frozen model.",
+        "ref": -1
+      }
+    ]
+  }
+}

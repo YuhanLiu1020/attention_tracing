@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T14:55:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 520,
+    "completion_tokens": 54,
+    "total_tokens": 574,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 136
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Galactica",
+        "The deluge of vitriol on the Galactica science-writing demo in October 2022 (weeks before ChatGPT) sure didn't help."
+      ]
+    ]
+  }
+}

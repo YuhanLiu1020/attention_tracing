@@ -1,0 +1,144 @@
+{
+  "at": "2026-12-22T03:25:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2398,
+    "completion_tokens": 675,
+    "total_tokens": 3073,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1118
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Ada",
+        "name": "Ada",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Happy to see OpenAI making progress on core AI R&D capabilities with their new model Ada!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "core AI R&D capabilities",
+        "name": "AI Research Automation",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "they describe how Ada is advancing on core research tasks -> making NanoGPT training faster, developing better pretraining recipes autonomously, and executing on research ideas.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Codex",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Codex became my go-to model two months ago for anything research/development related.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Claude",
+        "name": "Claude",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "mixed",
+        "relation": "external",
+        "evidence_quote": "The reason was that Claude couldn’t solve a fairly simple research problem.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Astra",
+        "name": "Astra",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Recalling that they’d mentioned nerfing the model, I gave Astra a go, and it solved it in five minutes.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Claude",
+        "name": "Claude",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "I still use Claude to fetch messages from Slack, build visualizations/dashboards, and handle other such quotidian tasks",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "plurality",
+        "name": "Model Plurality",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "This is why we need plurality.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "democratize AI",
+        "name": "AI Democratization",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We need to completely democratize AI.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Nemotron",
+        "name": "Nemotron",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "(that's why we're pushing so hard at Nemotron to build this)",
+        "ref": -1
+      }
+    ]
+  }
+}

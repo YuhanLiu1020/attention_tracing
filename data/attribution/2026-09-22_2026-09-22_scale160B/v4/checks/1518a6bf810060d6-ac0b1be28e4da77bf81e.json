@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:24:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 470,
+    "completion_tokens": 36,
+    "total_tokens": 506,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 214
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "FP64",
+        "why did you use FP64 in the kernel success criteria, as opposed to e.g. BF16?"
+      ]
+    ]
+  }
+}

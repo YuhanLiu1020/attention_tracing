@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:41:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1281,
+    "completion_tokens": 220,
+    "total_tokens": 1501,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 257
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Large Reasoning Model",
+        "name": "Large Reasoning Model",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Large Reasoning Model, the successor to LLMs that became mainstream in 2025.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "O1/O3",
+        "name": "O1/O3",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "O1/O3 were the first major instances.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LLMs",
+        "name": "LLM",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "No one uses LLMs these days, especially not for coding.",
+        "ref": -1
+      }
+    ]
+  }
+}

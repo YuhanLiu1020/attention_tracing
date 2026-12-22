@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T16:02:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2045,
+    "completion_tokens": 453,
+    "total_tokens": 2498,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 765
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "TRL",
+        "name": "TRL",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "TRL has day-0 support to post-train Le Chonk on a single node 🤯",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Le Chonk",
+        "name": "Le Chonk",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "TRL has day-0 support to post-train Le Chonk on a single node 🤯",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LoRA SFT",
+        "name": "LoRA SFT",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "LoRA SFT on a 1T-parameter model, training adapters on top of FP8 weights:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "FP8 weights",
+        "name": "FP8 Weight Training",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "training adapters on top of FP8 weights:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Expert parallelism + FSDP",
+        "name": "Expert Parallelism FSDP",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "🔀 Expert parallelism + FSDP",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Open weights",
+        "name": "Open Weights",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Open weights = open training after all ;)",
+        "ref": -1
+      }
+    ]
+  }
+}

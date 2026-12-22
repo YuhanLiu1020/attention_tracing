@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2191,
+    "completion_tokens": 253,
+    "total_tokens": 2444,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 399
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Research Economics",
+        "Citation-Based Metrics",
+        "以论文引用量或数量衡量研究影响力的指标，区别于研发资源投入与产出。"
+      ],
+      [
+        1,
+        "NEST",
+        "Open Research",
+        "Open Source Evals",
+        "以开放许可共享评测集与评测方法，区别于开放模型权重。"
+      ],
+      [
+        2,
+        "MERGE",
+        "Open Research",
+        "Open Source",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Inference Efficiency",
+        "Expert Parallelism",
+        "按专家维度切分模型并行执行以优化推理资源利用。"
+      ],
+      [
+        4,
+        "NEST",
+        "Inference Efficiency",
+        "Context Parallelism",
+        "按上下文序列维度切分计算以优化推理资源利用。"
+      ],
+      [
+        5,
+        "NEST",
+        "Inference Efficiency",
+        "Tensor Parallelism",
+        "按张量维度切分模型计算以优化推理资源利用。"
+      ],
+      [
+        6,
+        "NEST",
+        "Model Architectures",
+        "State Space Models",
+        "以状态空间递推替代注意力机制的序列模型结构。"
+      ],
+      [
+        7,
+        "MERGE",
+        "Open Research",
+        "Open Source",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Learning Generalization",
+        "Weight Programming Generalization",
+        "通过权重编程使模型泛化到未见任务或游戏。"
+      ],
+      [
+        9,
+        "NEST",
+        "Model Architectures",
+        "Looped Models",
+        "通过循环复用层或计算步骤的模型结构。"
+      ]
+    ]
+  }
+}

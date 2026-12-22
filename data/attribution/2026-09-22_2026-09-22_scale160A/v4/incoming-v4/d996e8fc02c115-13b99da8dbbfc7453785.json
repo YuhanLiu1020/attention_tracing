@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:53:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1957,
+    "completion_tokens": 142,
+    "total_tokens": 2099,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 677
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "grounding",
+        "name": "Sensory Grounding",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Intelligence needs grounding.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "iterated contact with reality",
+        "name": "Reality Feedback Bottleneck",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The bottleneck is iterated contact with reality.",
+        "ref": -1
+      }
+    ]
+  }
+}

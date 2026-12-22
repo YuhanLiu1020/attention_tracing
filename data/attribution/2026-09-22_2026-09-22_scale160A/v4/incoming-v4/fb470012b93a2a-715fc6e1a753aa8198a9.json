@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1951,
+    "completion_tokens": 104,
+    "total_tokens": 2055,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 671
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "cwwh_note.pdf",
+        "name": "cwwh_note.pdf",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Really awesome result from Son+Claude. I could not find the error during my PhD. Turns out they lost a factor of 1/2 🫠",
+        "ref": -1
+      }
+    ]
+  }
+}

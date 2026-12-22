@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:23:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 498,
+    "completion_tokens": 93,
+    "total_tokens": 591,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 242
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "physical-world capabilities",
+        "The bigger story isn’t the benchmark itself, but the emergence of physical-world capabilities in general-purpose models."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "robust generalization",
+        "The next frontier: robust generalization and closed-loop control in the real world."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "closed-loop control",
+        "The next frontier: robust generalization and closed-loop control in the real world."
+      ]
+    ]
+  }
+}

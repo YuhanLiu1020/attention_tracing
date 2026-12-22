@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:10:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 461,
+    "completion_tokens": 54,
+    "total_tokens": 515,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 205
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "google",
+        "google gives bad subs compared to openai, basically not a choice"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "openai",
+        "google gives bad subs compared to openai, basically not a choice"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "at": "2026-12-21T10:42:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 607,
+    "completion_tokens": 35,
+    "total_tokens": 642,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 223
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1968,
+    "completion_tokens": 41,
+    "total_tokens": 2009,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 176
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Hyperparameter Sensitivity",
+        "训练后优化阶段对学习率、权重衰减等超参数配置的敏感性与调参边界。"
+      ]
+    ]
+  }
+}

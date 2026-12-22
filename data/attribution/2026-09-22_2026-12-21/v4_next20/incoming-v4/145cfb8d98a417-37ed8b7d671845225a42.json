@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1923,
+    "completion_tokens": 78,
+    "total_tokens": 2001,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 643
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "One agent that plays many games with memory",
+        "name": "Game-Playing Agent Memory",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "One agent that plays many games with memory.",
+        "ref": -1
+      }
+    ]
+  }
+}

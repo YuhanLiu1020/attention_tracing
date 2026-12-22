@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1947,
+    "completion_tokens": 94,
+    "total_tokens": 2041,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 667
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "cache hit rate",
+        "name": "Cache Hit Rate",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "either the output tokens are too low or something is clearly messed up on the cache hit rate. Can anyone from the cursor team take a look?",
+        "ref": -1
+      }
+    ]
+  }
+}

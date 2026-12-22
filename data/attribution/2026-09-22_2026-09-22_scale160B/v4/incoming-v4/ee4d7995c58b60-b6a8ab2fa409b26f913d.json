@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1951,
+    "completion_tokens": 88,
+    "total_tokens": 2039,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 159
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "training LLMs",
+        "name": "LLM Training",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "I'm sitting on an unreleased paper on training LLMs to be SoTA at Pokemon Battling in showdown gen9ou",
+        "ref": -1
+      }
+    ]
+  }
+}

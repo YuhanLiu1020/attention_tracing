@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-22T03:25:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1977,
+    "completion_tokens": 535,
+    "total_tokens": 2512,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 185
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "grokbot",
+        "name": "grokbot",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Have you tried grokbot with gpt astra?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "gpt astra",
+        "name": "gpt astra",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Have you tried grokbot with gpt astra?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Hermes",
+        "name": "Hermes",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "What makes you think it's specific to Hermes?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "grok",
+        "name": "grok",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Can you try grok or claude (whatever model who knows what they serve at any given time) with hermes and compare apples to apples?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "claude",
+        "name": "claude",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Can you try grok or claude (whatever model who knows what they serve at any given time) with hermes and compare apples to apples?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Astra",
+        "name": "Astra",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Astra really works great for me in hermes replaced opus with it just this week entirely",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "opus",
+        "name": "opus",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Astra really works great for me in hermes replaced opus with it just this week entirely",
+        "ref": -1
+      }
+    ]
+  }
+}

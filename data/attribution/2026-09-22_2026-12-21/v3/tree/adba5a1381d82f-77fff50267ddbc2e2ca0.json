@@ -1,0 +1,72 @@
+{
+  "at": "2026-12-21T11:33:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1237,
+    "completion_tokens": 130,
+    "total_tokens": 1367,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 853
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Evaluation",
+        "Single Agent Performance"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "Empirical Decision Testing"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Typo Recovery"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Applications",
+        "Agent Decision Acceleration"
+      ],
+      [
+        4,
+        "NEST",
+        "AI Safety",
+        "Answer Optimization"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Harness Instability"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "Rubrics Scoring"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harness Dependence"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "Minimal Shell Harness"
+      ]
+    ]
+  }
+}

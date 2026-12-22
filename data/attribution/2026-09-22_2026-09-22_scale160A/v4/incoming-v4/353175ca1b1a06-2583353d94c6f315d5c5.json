@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1953,
+    "completion_tokens": 99,
+    "total_tokens": 2052,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 673
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inductive reasoning",
+        "name": "Inductive Reasoning Paradigm",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "It should not matter how the inductive reasoning is encoded. What matters is that you train the model to be inductive and that you let it perform induction at test time.",
+        "ref": -1
+      }
+    ]
+  }
+}

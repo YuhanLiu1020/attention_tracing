@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:10:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1902,
+    "completion_tokens": 87,
+    "total_tokens": 1989,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 622
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Step 5 Pro",
+        "name": "Step 5 Pro",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Step 5 Pro is a big step for StepFun and will make it step far 🚀🚀🚀",
+        "ref": -1
+      }
+    ]
+  }
+}

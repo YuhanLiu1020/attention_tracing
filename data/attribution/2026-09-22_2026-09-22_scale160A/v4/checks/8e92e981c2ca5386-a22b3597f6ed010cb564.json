@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:22:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 742,
+    "completion_tokens": 262,
+    "total_tokens": 1004,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 358
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "genome gazing",
+        "today we're sharing a paper on how it works (\"genome gazing,\" where Claude reads raw DNA directly)"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "genome gazing",
+        "today we're sharing a paper on how it works (\"genome gazing,\" where Claude reads raw DNA directly)"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "open catalog of 270 conjectures",
+        "an open catalog of 270 conjectures, and up to $100M in grants for scientists who want to pursue them."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "discovery scales with model capability",
+        "1/ discovery scales with model capability: top-rated leads per token rose ~50x across six Claude models, in tests with no human input."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "it also scales with the size of the agent team",
+        "2/ it also scales with the size of the agent team: we estimate a single agent would need about two months to match what 100 agents found in 24 hours."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "lab validation is now the bottleneck",
+        "3/ lab validation is now the bottleneck: agents logged ~2.3M leads. our scientists engaged with ~2,000 and curated 270."
+      ]
+    ]
+  }
+}

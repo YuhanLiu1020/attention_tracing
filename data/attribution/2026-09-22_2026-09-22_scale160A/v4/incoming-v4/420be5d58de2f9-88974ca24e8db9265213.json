@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T14:53:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2080,
+    "completion_tokens": 431,
+    "total_tokens": 2511,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 800
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RLVR",
+        "name": "RLVR",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "What if the jagged frontier is mainly math + code (which you can push arbitrarily far with RLVR), and everything else starts to plateau because it is still bottlenecked by human generated data?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "human generated data",
+        "name": "Human Generated Data Bottleneck",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "everything else starts to plateau because it is still bottlenecked by human generated data?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "non-verifiable areas",
+        "name": "Non-Verifiable Task Performance",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Model performance in non-verifiable areas has kept improving steadily, albeit much slower than for math and code.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "G",
+        "name": "Generalization from RLVR",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Rephrased: does G \"emerge\" from math + code RLVR? Or do you only get higher math + code skill and nothing else?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "math + code problem solving",
+        "name": "Math and Code Problem Solving",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Maybe G is a skill and it is isomorphic to math + code problem solving?",
+        "ref": -1
+      }
+    ]
+  }
+}

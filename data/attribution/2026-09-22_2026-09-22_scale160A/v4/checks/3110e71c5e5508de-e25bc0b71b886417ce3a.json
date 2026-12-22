@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T16:03:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 747,
+    "completion_tokens": 195,
+    "total_tokens": 942,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 363
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "scaling laws",
+        "Thanksgiving project: scaling laws for @__alpoge__'s proof of the Riemann Hypothesis"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Lean formalization",
+        "The Lean formalization has ~175k files, which amounts to  ~300M tokens, perfect for a nanochat-sized study :)"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "compute-optimal model",
+        "The compute-optimal model has ~25M parameters and writes Lean a lot like the proof."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Opus 5.5",
+        "it was an interesting experience to see that Opus 5.5 + HF Jobs can execute research ideas end-to-end in just a few hours."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "HF Jobs",
+        "it was an interesting experience to see that Opus 5.5 + HF Jobs can execute research ideas end-to-end in just a few hours."
+      ]
+    ]
+  }
+}

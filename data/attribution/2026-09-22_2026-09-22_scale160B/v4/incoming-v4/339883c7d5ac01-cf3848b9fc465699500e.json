@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:00:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1949,
+    "completion_tokens": 107,
+    "total_tokens": 2056,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 669
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "ProgramBench",
+        "name": "ProgramBench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Progress on ProgramBench is crazy!   When it was launched, every model had a flat 0% score and we were worried enough to introduce weaker metrics (\"almost resolved\" etc.), but things have certainly changed!",
+        "ref": -1
+      }
+    ]
+  }
+}

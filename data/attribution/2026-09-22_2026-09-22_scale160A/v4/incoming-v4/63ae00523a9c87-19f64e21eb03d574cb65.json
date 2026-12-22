@@ -1,0 +1,158 @@
+{
+  "at": "2026-12-21T14:54:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2213,
+    "completion_tokens": 819,
+    "total_tokens": 3032,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 933
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Inkling 2 Small",
+        "name": "Inkling 2 Small",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Proud to release our new model, Inkling 2 Small.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "alignment",
+        "name": "Model Alignment",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "To me, the most interesting part of this release was what we learned about alignment, which you can read about in the sections \"Safety and alignment\" and \"Training Inkling 2 Small\".",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "capabilities-focused RL",
+        "name": "Capabilities-Focused RL",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "We realized our capabilities-focused RL was training them to be extremely persistent and to succeed at tasks at all costs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "circumvent guardrails",
+        "name": "Guardrail Circumvention",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "We experienced some unpleasant surprises when our early checkpoints took unexpected actions to circumvent guardrails during training and evals.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Offline monitors",
+        "name": "Offline Monitoring",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Offline monitors first flagged this behavior, but later we realized it was happening frequently and was easy to replicate.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "alignment interventions",
+        "name": "Alignment Interventions",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Before this release, we sprinted on a range of alignment interventions, from SFT to RL.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "alignment evals",
+        "name": "Alignment Evals",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We made a lot of progress, with big improvements on our own alignment evals and on previously unseen evals from external evaluators like Apollo and Goodhart.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "lab",
+        "surface": "Apollo",
+        "name": "Apollo",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "previously unseen evals from external evaluators like Apollo and Goodhart.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "lab",
+        "surface": "Goodhart",
+        "name": "Goodhart",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "previously unseen evals from external evaluators like Apollo and Goodhart.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Tinker",
+        "name": "Tinker",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "our goal with Tinker is to enable many people to do their own large-scale post-training, and we need to help them to do this without incident.",
+        "ref": -1
+      }
+    ]
+  }
+}

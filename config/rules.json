@@ -1,0 +1,8 @@
+{
+  "rule_id": "collective_v1",
+  "min_researchers": 3,
+  "min_institutions": 2,
+  "min_days": 2,
+  "min_increase": 2,
+  "min_multiple": 2
+}

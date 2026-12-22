@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:25:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 554,
+    "completion_tokens": 117,
+    "total_tokens": 671,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 170
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Muse Video 2",
+        "We released Muse Video 2 and Muse Image 2 today, our most capable models yet for creating and editing video and images. Muse Video 2 brings multi-shot generation up to 30 seconds, seamless video extension and natural-language video-to-video editing in a single model."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Muse Image 2",
+        "Muse Image 2 advances text-to-image realism, precise editing and identity preservation across turns, and the two are built to work together."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T14:54:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 598,
+    "completion_tokens": 98,
+    "total_tokens": 696,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 214
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        3,
+        "Llama-4 was a disappointment, largely because time pressure made the team overly conservative.",
+        "Llama-4 was a disappointment, largely because time pressure made the team overly conservative."
+      ],
+      [
+        1,
+        "discuss",
+        4,
+        "My new company is focusing on world models and doing fine, thank you very much.",
+        "My new company is focusing on world models and doing fine, thank you very much."
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

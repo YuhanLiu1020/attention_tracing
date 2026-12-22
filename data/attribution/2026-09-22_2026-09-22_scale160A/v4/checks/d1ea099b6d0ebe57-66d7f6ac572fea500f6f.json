@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T14:55:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 661,
+    "completion_tokens": 178,
+    "total_tokens": 839,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 277
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "auto-regressive",
+        "I made statements about the limitations of *auto-regressive* LLMs."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "generative architectures",
+        "My current statement is about the limitations of *generative architectures*, particularly generative architectures that operate in discrete symbol space, of which LLMs are a prime example."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "high-dimensional, continuous, and noisy real-world signals",
+        "These architectures simply do not handle high-dimensional, continuous, and noisy real-world signals very well."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "non-generative",
+        "For this you need *non-generative* architectures operating in continuous space, such as JEPA."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "discrete token paradigm",
+        "But this progress will come by moving away from the LLM / generative / discrete token paradigm."
+      ]
+    ]
+  }
+}

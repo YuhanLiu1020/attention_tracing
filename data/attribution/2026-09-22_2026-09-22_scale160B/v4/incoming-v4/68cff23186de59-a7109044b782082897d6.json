@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:06:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1953,
+    "completion_tokens": 138,
+    "total_tokens": 2091,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 161
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "code mode",
+        "name": "Code Mode",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "yep code mode is steadily being adopted. prime agent did it first.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "prime agent",
+        "name": "prime agent",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "prime agent did it first.",
+        "ref": -1
+      }
+    ]
+  }
+}

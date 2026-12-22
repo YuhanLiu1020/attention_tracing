@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1946,
+    "completion_tokens": 102,
+    "total_tokens": 2048,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 666
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Self-Improving Agents",
+        "name": "Self-Improving Agents",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Looking forward to giving a talk on Self-Improving Agents via Prime Agent and the Continual Harness tomorrow at this COLM 2026 Social at 1PM",
+        "ref": -1
+      }
+    ]
+  }
+}

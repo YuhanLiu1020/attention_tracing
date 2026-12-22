@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T10:41:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1734,
+    "completion_tokens": 673,
+    "total_tokens": 2407,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 582
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "AlphaProof Code",
+        "name": "AlphaProof Code",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "This proof was done using AlphaProof Code, our new AI framework for formal specification and verification.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "formally verifying a real-world implementation of the #Signal cryptographic protocol at the machine-code level",
+        "name": "machine-code-level formal verification of cryptographic protocol implementations",
+        "sector": "safety",
+        "leaf": "cryptography",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "formally verifying a real-world implementation of the #Signal cryptographic protocol at the machine-code level.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "formal software verification",
+        "name": "formal software verification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I started working on formal software verification 20+ years ago as a grad student.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI for mathematical reasoning",
+        "name": "AI for mathematical reasoning",
+        "sector": "math",
+        "leaf": "math_reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Thanks to progress in AI for mathematical reasoning, we don’t have to make that choice any more.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "human-AI collaboration",
+        "name": "human-AI collaboration in formal verification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Proofs are now largely automated, but human experts will need to decide what is proved with AI assistance.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "preventable code bugs",
+        "name": "preventable code bugs",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Most cyberattacks, including the AI-powered ones recently in the news, happen because of preventable code bugs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agents for formal code analysis",
+        "name": "agents for formal code analysis",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I expect that agents for formal code analysis will eliminate these bugs one category at a time.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Lean specs and proofs",
+        "name": "Lean specs and proofs",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We have released all our Lean specs and proofs and plan to work with the open-source community on improving them.",
+        "ref": -1
+      }
+    ]
+  }
+}

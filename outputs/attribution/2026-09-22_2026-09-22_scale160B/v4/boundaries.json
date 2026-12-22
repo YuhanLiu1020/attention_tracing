@@ -1,0 +1,732 @@
+[
+  {
+    "name": "AI Economics",
+    "canonical_key": "aieconomics",
+    "definition": "AI 产品和基础设施投入、市场需求、使用成本及经济回报。",
+    "top": [
+      "AI Buildout",
+      "AI Capital Expenditure",
+      "Automation Bottleneck Displacement",
+      "Datacenter Capex",
+      "Inference Economics"
+    ],
+    "target": "AI Economics",
+    "clear": true,
+    "excludes": "保留 AI Economics，排除仅讨论模型能力或治理制度的内容，归到 Capability Evaluation 或 AI Governance。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "AI Governance",
+    "canonical_key": "aigovernance",
+    "definition": "公共监督、制度建设、责任划分及模型访问政策。",
+    "top": [
+      "Public AI Oversight",
+      "Tiered Model Access"
+    ],
+    "target": "AI Governance",
+    "clear": true,
+    "excludes": "保留 AI Governance，排除模型行为风险防护，归到 AI Safety。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "AI Safety",
+    "canonical_key": "aisafety",
+    "definition": "模型或智能体行为带来的风险、监测、评估与防护。",
+    "top": [
+      "AI Safeguards",
+      "Adaptive Attacker",
+      "Automated Red Teaming",
+      "Gradual Disempowerment",
+      "Guardrail Circumvention"
+    ],
+    "target": "AI Safety",
+    "clear": true,
+    "excludes": "保留 AI Safety，排除通过训练干预对齐模型行为，归到 Model Alignment。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Agent Applications",
+    "canonical_key": "agentapplications",
+    "definition": "智能体在具体业务、教育、决策和研究场景中的任务应用。",
+    "top": [
+      "Agent Decision Acceleration",
+      "Agentic Research",
+      "Autonomous Businesses",
+      "Computer-Use Agents",
+      "Conversational Learning"
+    ],
+    "target": "Agent Applications",
+    "clear": true,
+    "excludes": "保留 Agent Applications，排除智能体评测方法，归到 Agent Evaluation。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Agent Evaluation",
+    "canonical_key": "agentevaluation",
+    "definition": "智能体在任务中的评测方法、表现和可比性。",
+    "top": [
+      "Agent Evaluation Data",
+      "Agent Harness Instability",
+      "Evaluation Cost Efficiency",
+      "Low Benchmark Scores",
+      "Rubric Scoring"
+    ],
+    "target": "Agent Evaluation",
+    "clear": true,
+    "excludes": "保留 Agent Evaluation，排除通用模型能力度量，归到 Capability Evaluation。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Agent Harnesses",
+    "canonical_key": "agentharnesses",
+    "definition": "单个智能体与工具和执行环境交互的运行框架。",
+    "top": [
+      "Agent Scaffolding",
+      "Agent Harness Dependence",
+      "Agent Harness Fragility",
+      "Harness Ablation",
+      "Minimal Shell Harness"
+    ],
+    "target": "Agent Harnesses",
+    "clear": true,
+    "excludes": "保留 Agent Harnesses，排除多智能体协调调度，归到 Agent Orchestration。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Agent Orchestration",
+    "canonical_key": "agentorchestration",
+    "definition": "多个智能体或子任务的分工、协调、调度与扩展。",
+    "top": [
+      "Multi-Agent Scaling",
+      "General-Purpose Agent Scaling",
+      "Multi-Agent Coordination",
+      "Multi-Agent Systems",
+      "Role-Based Agent Organization"
+    ],
+    "target": "Agent Orchestration",
+    "clear": true,
+    "excludes": "保留 Agent Orchestration，排除单智能体运行框架，归到 Agent Harnesses。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Bug Detection",
+    "canonical_key": "bugdetection",
+    "definition": "在软件中发现、识别和定位缺陷的任务。",
+    "top": [
+      "Proactive Bug Detection",
+      "Repository Bug Detection",
+      "Bug Detection Cost",
+      "Bug Detection False Positives",
+      "Preventable Code Bugs"
+    ],
+    "target": "Bug Detection",
+    "clear": true,
+    "excludes": "保留 Bug Detection，排除软件测试基准与覆盖指标，归到 Software Testing。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Capability Evaluation",
+    "canonical_key": "capabilityevaluation",
+    "definition": "对通用模型能力、进步速度及能力边界进行度量。",
+    "top": [
+      "AI Progress Measurement",
+      "ECI Measurement Scale",
+      "Error Rate Halving Time",
+      "Human-Level Generality Evaluation",
+      "Jagged Capability Frontier"
+    ],
+    "target": "Capability Evaluation",
+    "clear": true,
+    "excludes": "保留 Capability Evaluation，排除智能体任务评测，归到 Agent Evaluation。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Coding Agents",
+    "canonical_key": "codingagents",
+    "definition": "以智能体为主体自主完成代码理解、生成和修改。",
+    "top": [
+      "Agent Bug Fixing",
+      "GPT Coding Agents",
+      "LRM Code Quality"
+    ],
+    "target": "Coding Agents",
+    "clear": true,
+    "excludes": "保留 Coding Agents，排除缺陷发现任务本身，归到 Bug Detection。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Compute Infrastructure",
+    "canonical_key": "computeinfrastructure",
+    "definition": "底层芯片、算力集群、数据中心和资源供给。",
+    "top": [
+      "Compute Capacity Oversupply",
+      "Compute Demand",
+      "Deployment Friction",
+      "GPU Spot Prices",
+      "HBM DRAM Production"
+    ],
+    "target": "Compute Infrastructure",
+    "clear": true,
+    "excludes": "保留 Compute Infrastructure，排除推理延时与吞吐优化，归到 Inference Efficiency。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Context Engineering",
+    "canonical_key": "contextengineering",
+    "definition": "模型或智能体可见上下文的组织、压缩、存储与传递。",
+    "top": [
+      "Context Compaction",
+      "Isolated Agent Chats",
+      "KV Cache Streaming",
+      "Per-Role Agent Context"
+    ],
+    "target": "Context Engineering",
+    "clear": true,
+    "excludes": "保留 Context Engineering，排除模型内部架构，归到 Model Architectures。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Continual Learning",
+    "canonical_key": "continuallearning",
+    "definition": "系统跨时间阶段不断吸收新知识并保持既有能力。",
+    "top": [
+      "Multi-Timescale Learning",
+      "Offline Experience Mining"
+    ],
+    "target": "Continual Learning",
+    "clear": true,
+    "excludes": "保留 Continual Learning，排除推理时额外计算策略，归到 Test-Time Compute。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Edge Computing",
+    "canonical_key": "edgecomputing",
+    "definition": "端侧设备的本地计算部署、机载算力与端云协同。",
+    "top": [
+      "Edge Deployment",
+      "Edge-Cloud Hybrid System",
+      "Onboard Compute"
+    ],
+    "target": "Edge Computing",
+    "clear": true,
+    "excludes": "保留 Edge Computing，排除数据中心算力供给，归到 Compute Infrastructure。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Embodied Intelligence",
+    "canonical_key": "embodiedintelligence",
+    "definition": "具身系统在物理环境中融合感知、认知与行动的能力。",
+    "top": [
+      "Causal Reasoning",
+      "Hierarchical Robot Cognition",
+      "Moravec Paradox",
+      "Physical Task Hallucination",
+      "Physical Turing Test"
+    ],
+    "target": "Embodied Intelligence",
+    "clear": true,
+    "excludes": "保留 Embodied Intelligence，排除实时运动控制机制，归到 Robot Control。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Formal Verification",
+    "canonical_key": "formalverification",
+    "definition": "用形式规范与逻辑方法验证系统或程序是否满足给定性质。",
+    "top": [
+      "AI-Assisted Formal Methods",
+      "Formal Code Analysis Agents",
+      "Formal Software Verification",
+      "Human-AI Formal Verification",
+      "Machine-Code Formal Verification"
+    ],
+    "target": "Formal Verification",
+    "clear": true,
+    "excludes": "保留 Formal Verification，排除数学命题证明搜索，归到 Theorem Proving。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Generative Media",
+    "canonical_key": "generativemedia",
+    "definition": "图像、视频、音频、三维内容的合成与生成控制。",
+    "top": [
+      "AI-Generated Animation",
+      "Compositional Binding",
+      "Native 3D Flow Matching"
+    ],
+    "target": "Generative Media",
+    "clear": true,
+    "excludes": "保留 Generative Media，排除跨模态联合表示学习，归到 Multimodal Learning。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Inference Efficiency",
+    "canonical_key": "inferenceefficiency",
+    "definition": "固定任务或目标质量下的推理延时、吞吐量和资源优化。",
+    "top": [
+      "Speculative Decoding",
+      "Autoregressive Decoding Cascading Errors",
+      "Inference Speedup",
+      "KV Cache Memory Growth",
+      "Mega Kernel"
+    ],
+    "target": "Inference Efficiency",
+    "clear": true,
+    "excludes": "保留 Inference Efficiency，排除推理时搜索采样策略，归到 Test-Time Compute。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Information Security",
+    "canonical_key": "informationsecurity",
+    "definition": "数字系统、账号、密码协议与信息资产的安全保障。",
+    "top": [
+      "Concrete Security Definitions",
+      "Elliptic Curve Cryptography",
+      "GitHub Account Name-Squatting",
+      "secp256k1 Curve",
+      "Vulnerable Cryptocurrency Wallets"
+    ],
+    "target": "Information Security",
+    "clear": true,
+    "excludes": "保留 Information Security，排除模型行为安全防护，归到 AI Safety。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Learning Generalization",
+    "canonical_key": "learninggeneralization",
+    "definition": "已有学习结果对新任务、新领域的泛化与迁移能力。",
+    "top": [
+      "Inductive Reasoning Paradigm",
+      "Mathematical Skill Transfer",
+      "Far Transfer",
+      "General Reasoning Transfer",
+      "Low Generalization Approaches"
+    ],
+    "target": "Learning Generalization",
+    "clear": true,
+    "excludes": "保留 Learning Generalization，排除跨时间持续学习，归到 Continual Learning。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "ML Systems",
+    "canonical_key": "mlsystems",
+    "definition": "机器学习工作负载所依赖的软件运行时、框架、编译和后端。",
+    "top": [
+      "Backend-Agnostic Implementations",
+      "Custom Training",
+      "Graph Neural Libraries",
+      "Instruction Cache",
+      "MLX Backend"
+    ],
+    "target": "ML Systems",
+    "clear": true,
+    "excludes": "保留 ML Systems，排除模型压缩与量化，归到 Model Compression。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Machine Consciousness",
+    "canonical_key": "machineconsciousness",
+    "definition": "人工系统是否存在主观体验、感受和意识的问题。",
+    "top": [
+      "AI Sentience",
+      "Artificial Consciousness"
+    ],
+    "target": "Machine Consciousness",
+    "clear": true,
+    "excludes": "保留 Machine Consciousness，排除通用智能性质讨论，归到 Machine Intelligence。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Machine Intelligence",
+    "canonical_key": "machineintelligence",
+    "definition": "智能的通用性质、认知能力、适应性和自主性。",
+    "top": [
+      "Fluid Intelligence",
+      "Cognitive Autonomy",
+      "General Intelligence",
+      "Online Model Adaptation",
+      "Programming Cognition"
+    ],
+    "target": "Machine Intelligence",
+    "clear": true,
+    "excludes": "保留 Machine Intelligence，排除主观体验问题，归到 Machine Consciousness。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Model Alignment",
+    "canonical_key": "modelalignment",
+    "definition": "通过训练和干预让模型行为满足预期目标、规则和偏好。",
+    "top": [
+      "Alignment Evaluation",
+      "Alignment Interventions",
+      "Alignment Scaling",
+      "Safety Routing",
+      "Unsafe Model Knowledge Retention"
+    ],
+    "target": "Model Alignment",
+    "clear": true,
+    "excludes": "保留 Model Alignment，排除模型行为风险监测防护，归到 AI Safety。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Model Architectures",
+    "canonical_key": "modelarchitectures",
+    "definition": "模型内部的网络结构、信息表示和生成计算路径。",
+    "top": [
+      "Autoregressive Sampling",
+      "End-to-End Model",
+      "Large Language Models",
+      "Looped Language Models",
+      "Model Integration"
+    ],
+    "target": "Model Architectures",
+    "clear": true,
+    "excludes": "保留 Model Architectures，排除推理效率优化，归到 Inference Efficiency。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Model Compression",
+    "canonical_key": "modelcompression",
+    "definition": "通过压缩表示、量化或精简权重减少模型本身的存储或计算需求。",
+    "top": [
+      "2-Bit Packing",
+      "BF16 Weight Redundancy",
+      "GPTQ AWQ Quantization",
+      "Lossless 12-Bit Quantization",
+      "Ternary Dense Layers"
+    ],
+    "target": "Model Compression",
+    "clear": true,
+    "excludes": "保留 Model Compression，排除推理时计算优化，归到 Inference Efficiency。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Multimodal Learning",
+    "canonical_key": "multimodallearning",
+    "definition": "模型跨不同模态建立联合表示、理解与交互的学习过程。",
+    "top": [
+      "Multimodal Models",
+      "Real-Time Multimodal Interaction"
+    ],
+    "target": "Multimodal Learning",
+    "clear": true,
+    "excludes": "保留 Multimodal Learning，排除图像视频音频内容生成，归到 Generative Media。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Open Research",
+    "canonical_key": "openresearch",
+    "definition": "研究成果、数据、权重的开放共享和研究透明度。",
+    "top": [
+      "Open Source",
+      "Open Science",
+      "Open VLA Release",
+      "Open Vision-Language Model",
+      "Open Source Progress"
+    ],
+    "target": "Open Research",
+    "clear": true,
+    "excludes": "保留 Open Research，排除研发成本与投入，归到 Research Economics。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Post-Training Methods",
+    "canonical_key": "posttrainingmethods",
+    "definition": "预训练后优化模型的阶段设计、训练组合与配方。",
+    "top": [
+      "Code Execution Training",
+      "LLM Post-Training",
+      "Training Stage Comparison"
+    ],
+    "target": "Post-Training Methods",
+    "clear": true,
+    "excludes": "保留 Post-Training Methods，排除强化学习奖励优化方法，归到 Reinforcement Learning。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Quantum Information",
+    "canonical_key": "quantuminformation",
+    "definition": "量子信息表示、几何、纠缠及相关物理性质。",
+    "top": [
+      "Distance-Weighted Entanglement",
+      "Euclidean Tensor Geometry",
+      "Quantum Entanglement"
+    ],
+    "target": "Quantum Information",
+    "clear": true,
+    "excludes": "保留 Quantum Information，排除经典密码协议安全，归到 Information Security。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Reasoning Models",
+    "canonical_key": "reasoningmodels",
+    "definition": "能够进行多步推理的模型及其推理机制和能力特点。",
+    "top": [
+      "Large Reasoning Models",
+      "Discrete Reasoning",
+      "High-Level Reasoning Latency",
+      "Math Code Capability",
+      "Online Situation Modeling"
+    ],
+    "target": "Reasoning Models",
+    "clear": true,
+    "excludes": "保留 Reasoning Models，排除推理时额外计算策略，归到 Test-Time Compute。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Recursive Self-Improvement",
+    "canonical_key": "recursiveselfimprovement",
+    "definition": "系统通过自评、反馈和改进自身形成的迭代过程。",
+    "top": [
+      "Human-Guided Self-Improvement",
+      "Model Self-Retrospection",
+      "Model Self-Verification",
+      "Recursive Self-Improvement Bottleneck",
+      "Recursive Self-Improvement Evaluation"
+    ],
+    "target": "Recursive Self-Improvement",
+    "clear": true,
+    "excludes": "保留 Recursive Self-Improvement，排除跨时间持续学习，归到 Continual Learning。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Reinforcement Learning",
+    "canonical_key": "reinforcementlearning",
+    "definition": "通过奖励信号和交互优化策略的学习方法。",
+    "top": [
+      "Capabilities-Focused Reinforcement Learning",
+      "Dense Progress Rewards",
+      "Verifiable Reward Learning"
+    ],
+    "target": "Reinforcement Learning",
+    "clear": true,
+    "excludes": "保留 Reinforcement Learning，排除预训练后训练配方，归到 Post-Training Methods。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Research Economics",
+    "canonical_key": "researcheconomics",
+    "definition": "研发活动的资源投入、成本、产出和持续性。",
+    "top": [
+      "External Resource Injection",
+      "Research Costs",
+      "Research Investment",
+      "Resource Loop Closure"
+    ],
+    "target": "Research Economics",
+    "clear": true,
+    "excludes": "保留 Research Economics，排除 AI 产品与基础设施经济回报，归到 AI Economics。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Robot Control",
+    "canonical_key": "robotcontrol",
+    "definition": "将感知和规划变成实时运动、反馈和执行的控制机制。",
+    "top": [
+      "Closed-Loop Visuomotor Control",
+      "Egocentric Vision Reactive Catching",
+      "Hierarchical Robot Control",
+      "High-Frequency Robot Control",
+      "Live Throw Testing"
+    ],
+    "target": "Robot Control",
+    "clear": true,
+    "excludes": "保留 Robot Control，排除机器人技能学习，归到 Robot Learning。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Robot Learning",
+    "canonical_key": "robotlearning",
+    "definition": "从数据、仿真和交互中获得或迁移机器人技能。",
+    "top": [
+      "Box Dynamics Inference",
+      "Cross-Domain Robot Adaptation",
+      "RGB-D History Representation Learning",
+      "Robot Skill Library",
+      "Robotic Systems"
+    ],
+    "target": "Robot Learning",
+    "clear": true,
+    "excludes": "保留 Robot Learning，排除实时运动控制，归到 Robot Control。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Scaling Laws",
+    "canonical_key": "scalinglaws",
+    "definition": "模型性能与计算量、参数量或数据量之间的规模关系。",
+    "top": [
+      "AI Capability Scaling",
+      "Compute Multiplier",
+      "Data Compute Scaling",
+      "Frontier Training Compute",
+      "Scalable Methods"
+    ],
+    "target": "Scaling Laws",
+    "clear": true,
+    "excludes": "保留 Scaling Laws，排除推理时计算扩展策略，归到 Test-Time Compute。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Software Engineering",
+    "canonical_key": "softwareengineering",
+    "definition": "软件开发流程、工程实践及其自动化和维护。",
+    "top": [
+      "Bug Fixing",
+      "Manual Coding",
+      "Real-World Bug Resolution",
+      "Software Engineering Automation"
+    ],
+    "target": "Software Engineering",
+    "clear": true,
+    "excludes": "保留 Software Engineering，排除缺陷发现任务，归到 Bug Detection。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Software Testing",
+    "canonical_key": "softwaretesting",
+    "definition": "用测试、评测基准与覆盖指标验证软件或修复质量。",
+    "top": [
+      "Bug Fixing Benchmarks",
+      "Overly Specific Tests",
+      "Partial Resolution Metric",
+      "Regression Test Coverage",
+      "Test Set Regression"
+    ],
+    "target": "Software Testing",
+    "clear": true,
+    "excludes": "保留 Software Testing，排除缺陷发现与定位任务，归到 Bug Detection。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Spatial Perception",
+    "canonical_key": "spatialperception",
+    "definition": "机器对空间几何、物体位置、场景和运动的感知与理解。",
+    "top": [
+      "3D Grounding",
+      "Robotic 3D Perception",
+      "2D Projection",
+      "3D Input Representation",
+      "3D Object Tracking"
+    ],
+    "target": "Spatial Perception",
+    "clear": true,
+    "excludes": "保留 Spatial Perception，排除具身认知与行动能力，归到 Embodied Intelligence。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Test-Time Compute",
+    "canonical_key": "testtimecompute",
+    "definition": "在推理时投入额外搜索或采样计算以提升答案质量的策略。",
+    "top": [
+      "Test-Time Compute Scaling",
+      "Test-Time Induction",
+      "Gumbel Sampling",
+      "Reasoning Effort Parameter",
+      "Search-Guided Sampling"
+    ],
+    "target": "Test-Time Compute",
+    "clear": true,
+    "excludes": "保留 Test-Time Compute，排除推理效率优化，归到 Inference Efficiency。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Theorem Proving",
+    "canonical_key": "theoremproving",
+    "definition": "数学命题的证明搜索、构造及证明助手。",
+    "top": [
+      "Automated Theorem Proving",
+      "Formal Proof Assistants",
+      "Lean Specs Proofs",
+      "Mathematical Reasoning AI"
+    ],
+    "target": "Theorem Proving",
+    "clear": true,
+    "excludes": "保留 Theorem Proving，排除形式化验证系统性质，归到 Formal Verification。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Theoretical Computer Science",
+    "canonical_key": "theoreticalcomputerscience",
+    "definition": "计算问题本身的形式模型、复杂性与算法理论。",
+    "top": [
+      "Mean-Payoff Games",
+      "Parity Games"
+    ],
+    "target": "Theoretical Computer Science",
+    "clear": true,
+    "excludes": "保留 Theoretical Computer Science，排除量子信息物理性质，归到 Quantum Information。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "Training Data",
+    "canonical_key": "trainingdata",
+    "definition": "训练材料的采集、合成、质量、覆盖和污染。",
+    "top": [
+      "Data Efficiency Gap",
+      "Human-Generated Data Bottleneck",
+      "Question Answering Data",
+      "Real-to-Sim-to-Real Data",
+      "Training Data Contamination"
+    ],
+    "target": "Training Data",
+    "clear": true,
+    "excludes": "保留 Training Data，排除后训练阶段设计，归到 Post-Training Methods。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  },
+  {
+    "name": "World Models",
+    "canonical_key": "worldmodels",
+    "definition": "建立可预测环境状态及行动后果的模型。",
+    "top": [
+      "World Action Model"
+    ],
+    "target": "World Models",
+    "clear": true,
+    "excludes": "保留 World Models，排除空间几何感知，归到 Spatial Perception。",
+    "merge_reason": "",
+    "reviewed_at": "2026-12-21T11:56:50Z"
+  }
+]

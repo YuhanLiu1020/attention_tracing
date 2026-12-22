@@ -1,0 +1,82 @@
+{
+  "at": "2026-12-21T16:07:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2345,
+    "completion_tokens": 159,
+    "total_tokens": 2504,
+    "prompt_tokens_details": {
+      "cached_tokens": 2176
+    },
+    "prompt_cache_hit_tokens": 2176,
+    "prompt_cache_miss_tokens": 169
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Inference Efficiency",
+        "Inference Caching",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Inference Efficiency",
+        "Inference Caching",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Inference Efficiency",
+        "In-Register Bit-Shift Dequantization",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Inference Efficiency",
+        "Lpt Indirect MoE Scheduling",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Inference Efficiency",
+        "Expert Load-Imbalance Tail Latency",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Inference Efficiency",
+        "Native Metal Speculative Decoding",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "ML Systems",
+        "Custom Metal C Kernels",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Inference Efficiency",
+        "LoRA Inference",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "ML Systems",
+        "Training Production Loop",
+        ""
+      ]
+    ]
+  },
+  "format_retry": "efb62b480e8b38b84958b17410d757b59a48f989da37a51c49d577a2cb7c1c76.json"
+}

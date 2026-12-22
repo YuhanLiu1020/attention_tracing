@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:05:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2193,
+    "completion_tokens": 390,
+    "total_tokens": 2583,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 913
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini Decisions API",
+        "name": "Gemini Decisions API",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Excited to announce the Gemini Decisions API, a new API for yes/no, multiple choice, and rubric questions, powered by our new Gemini Decision 1 model.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini Decision 1",
+        "name": "Gemini Decision 1",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "powered by our new Gemini Decision 1 model.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Gemini Decision 1",
+        "name": "Gemini Decision 1",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I helped design, build, and evaluate the API and Gemini Decision 1.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "product",
+        "surface": "Gemini Decisions API",
+        "name": "Gemini Decisions API",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I helped design, build, and evaluate the API and Gemini Decision 1.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "lab",
+        "surface": "Google DeepMind",
+        "name": "Google DeepMind",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "Gemini Decision started organically inside Google DeepMind.",
+        "ref": -1
+      }
+    ]
+  }
+}

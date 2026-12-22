@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:23:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1992,
+    "completion_tokens": 251,
+    "total_tokens": 2243,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 712
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Potion",
+        "name": "Potion",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "In 2009, _why the lucky stiff made Potion, a nifty little language inspired by Ruby, Io and Lua, and a virtual machine to run it.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "TypeScript reimplementation",
+        "name": "potion-ts",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Here's a TypeScript reimplementation demoing the cool features it had.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "LLMs",
+        "name": "LLM-Assisted Language Prototyping",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "With LLMs being so good at coding, prototyping new programming languages is now easier than ever...",
+        "ref": -1
+      }
+    ]
+  }
+}

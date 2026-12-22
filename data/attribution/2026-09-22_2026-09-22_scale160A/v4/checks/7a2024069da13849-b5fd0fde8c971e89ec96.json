@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:08:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 484,
+    "completion_tokens": 50,
+    "total_tokens": 534,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 228
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "swarms",
+        "The alpha from using swarms is ridiculous. We have folks using swarms of 100s of agents to build large systems and products from scratch with a single prompt."
+      ]
+    ]
+  }
+}

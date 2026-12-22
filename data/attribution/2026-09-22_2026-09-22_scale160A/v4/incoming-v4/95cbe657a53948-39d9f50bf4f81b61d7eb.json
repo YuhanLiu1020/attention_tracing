@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:21:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2039,
+    "completion_tokens": 449,
+    "total_tokens": 2488,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 759
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Mojo🔥",
+        "name": "Mojo",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I was able to dive deep into Mojo🔥 from a PL design perspective, talking about its approach to parametric metaprogramming, dependent types, symbolic constraints on functions, ergonomic static memory safety, and more.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "parametric metaprogramming",
+        "name": "Parametric Metaprogramming",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "talking about its approach to parametric metaprogramming, dependent types, symbolic constraints on functions, ergonomic static memory safety, and more.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "dependent types",
+        "name": "Dependent Types",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "talking about its approach to parametric metaprogramming, dependent types, symbolic constraints on functions, ergonomic static memory safety, and more.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "static memory safety",
+        "name": "Static Memory Safety",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "talking about its approach to parametric metaprogramming, dependent types, symbolic constraints on functions, ergonomic static memory safety, and more.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open source",
+        "name": "Open Source",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It is fully open source and easy to use, check it out at https://mojolang.org/ !",
+        "ref": -1
+      }
+    ]
+  }
+}

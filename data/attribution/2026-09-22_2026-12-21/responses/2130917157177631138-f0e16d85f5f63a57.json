@@ -1,0 +1,47 @@
+{
+  "unit_id": "2130917157177631138",
+  "at": "2026-12-21T06:49:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1551,
+    "completion_tokens": 153,
+    "total_tokens": 1704,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 527
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "RoboDLSS",
+        "name": "RoboDLSS",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Trying RoboDLSS on some humanoid traj now!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "existing methods are either unstable or unrealistic",
+        "name": "simulation realism and stability",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "existing methods are either unstable or unrealistic",
+        "ref": -1
+      }
+    ]
+  }
+}

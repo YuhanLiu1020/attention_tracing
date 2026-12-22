@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1911,
+    "completion_tokens": 80,
+    "total_tokens": 1991,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 631
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Inkling 2 Small",
+        "name": "Inkling 2 Small",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Inkling 2 Small's weights are out:",
+        "ref": -1
+      }
+    ]
+  }
+}

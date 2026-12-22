@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:22:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2139,
+    "completion_tokens": 483,
+    "total_tokens": 2622,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 859
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "co-designed training",
+        "name": "Co-Designed Training",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "First, different time scales is the design to go with co-design imo.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "posttraining",
+        "name": "Post-Training Methods",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "nothing in the current proposal slows posttraining. Tens of teams can keep iterating on SFT in parallel and failing fast.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pretraining mix",
+        "name": "Pretraining Data Mix",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "in co-designed training those fast experiments are how you decide what goes into the next pretraining mix.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "SFT",
+        "name": "Supervised Fine-Tuning",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "SFT is the same next-token loss as pretraining, so what those teams are really tuning is data.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pretraining curriculum",
+        "name": "Pretraining Curriculum",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "So I am suggesting we should make the pretraining curriculum based on this data.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "data mixes",
+        "name": "Training Data",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You can fail fast on pretraining choices too, on small models. That's already how data mixes are being picked.",
+        "ref": -1
+      }
+    ]
+  }
+}

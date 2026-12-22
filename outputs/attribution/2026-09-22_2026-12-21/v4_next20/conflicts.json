@@ -1,0 +1,120 @@
+[
+  {
+    "name": "Training Data",
+    "canonical_key": "actionnativetraining",
+    "concept_id": "source-inc-cfcc69a5a6eaa28a3e6229c5",
+    "term": "Training Data",
+    "standard": "Action-Native Training",
+    "parent": "Training Data",
+    "term_id": "prior-actionnativetraining",
+    "events": [
+      {
+        "event_id": "inc-cfcc69a5a6eaa28a3e6229c5",
+        "researcher_id": "xid_1172321171670360064",
+        "handle": "SurajNair_1",
+        "conversation_id": "2133257900521070753",
+        "tweet_id": "2133257902416896031",
+        "created_at": "2026-12-16T17:48:12Z",
+        "available_at": "2026-12-16T17:48:13Z",
+        "url": "https://x.com/SurajNair_1/status/2133257902416896031",
+        "surface": "diverse, high quality data",
+        "evidence_quote": "We're again seeing diverse, high quality data and action-native training produce some pretty neat emergent behaviors",
+        "action": "discuss",
+        "kind": "topic"
+      }
+    ],
+    "operation": "NEST",
+    "proposal": [
+      "NEST",
+      "Training Data",
+      "Action-Native Training"
+    ],
+    "retrieved": [
+      {
+        "name": "Post-Training Methods"
+      },
+      {
+        "name": "Training Data"
+      },
+      {
+        "name": "Robot Learning"
+      },
+      {
+        "name": "Robot Control"
+      },
+      {
+        "name": "AI-Assisted Formal Methods"
+      },
+      {
+        "name": "Test-Time Compute Scaling"
+      },
+      {
+        "name": "Open Source"
+      }
+    ],
+    "term_source": "new_batch",
+    "cluster": "57e51f2c80d2695f-807d05b1ba86efcc6c75",
+    "why": "",
+    "extracted_at": "2026-12-21T13:21:35Z",
+    "linked_at": "2026-12-21T13:22:45Z"
+  },
+  {
+    "name": "Action-Native Training",
+    "canonical_key": "actionnativetraining",
+    "concept_id": "source-inc-e0787564488f6db7e1a52b5f",
+    "term": "Action-Native Training",
+    "standard": "Action-Native Training",
+    "parent": "Robot Learning",
+    "term_id": "prior-actionnativetraining",
+    "events": [
+      {
+        "event_id": "inc-e0787564488f6db7e1a52b5f",
+        "researcher_id": "xid_1172321171670360064",
+        "handle": "SurajNair_1",
+        "conversation_id": "2133257900521070753",
+        "tweet_id": "2133257902416896031",
+        "created_at": "2026-12-16T17:48:12Z",
+        "available_at": "2026-12-16T17:48:13Z",
+        "url": "https://x.com/SurajNair_1/status/2133257902416896031",
+        "surface": "action-native training",
+        "evidence_quote": "We're again seeing diverse, high quality data and action-native training produce some pretty neat emergent behaviors",
+        "action": "discuss",
+        "kind": "topic"
+      }
+    ],
+    "operation": "NEST",
+    "proposal": [
+      "NEST",
+      "Robot Learning",
+      "Action-Native Training"
+    ],
+    "retrieved": [
+      {
+        "name": "Post-Training Methods"
+      },
+      {
+        "name": "Training Data"
+      },
+      {
+        "name": "Robot Learning"
+      },
+      {
+        "name": "Robot Control"
+      },
+      {
+        "name": "AI-Assisted Formal Methods"
+      },
+      {
+        "name": "Test-Time Compute Scaling"
+      },
+      {
+        "name": "Open Source"
+      }
+    ],
+    "term_source": "new_batch",
+    "cluster": "70610c13ebed734b-61e3370780bcb2d32755",
+    "why": "",
+    "extracted_at": "2026-12-21T13:21:35Z",
+    "linked_at": "2026-12-21T13:22:48Z"
+  }
+]

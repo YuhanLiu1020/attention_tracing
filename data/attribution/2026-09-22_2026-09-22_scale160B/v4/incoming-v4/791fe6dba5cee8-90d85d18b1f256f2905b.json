@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:24:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2079,
+    "completion_tokens": 267,
+    "total_tokens": 2346,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 799
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "spontaneous misalignment",
+        "name": "Spontaneous Misalignment",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "However we do see a somewhat predictable pattern in the plot on the right where spontaneous misalignment specifically scales fairly closely with the compute spent training on higher risk data.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "filtering",
+        "name": "Pretraining Data Filtering",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "own",
+        "evidence_quote": "We are definitely not fully filtering things out, and we see bad behaviour reduction but it's not fully effective as mentioned in OP",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "goal guarding",
+        "name": "Goal Guarding",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "unknown",
+        "relation": "own",
+        "evidence_quote": "I think it is possible goal guarding has reduced a bit too after filtering but the evidence is early days so not in the post",
+        "ref": -1
+      }
+    ]
+  }
+}

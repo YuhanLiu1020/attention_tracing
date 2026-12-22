@@ -1,0 +1,47 @@
+{
+  "unit_id": "2105755200841736376",
+  "at": "2026-12-21T06:50:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1266,
+    "completion_tokens": 162,
+    "total_tokens": 1428,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 242
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "training and inference",
+        "name": "training and inference",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "It's the training and inference that differ (and the weights, as a result of training), which is what matters.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "architecture",
+        "name": "model architecture as compute substrate",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The architecture is only a compute substrate (a universal one, at that).",
+        "ref": -1
+      }
+    ]
+  }
+}

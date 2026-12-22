@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1934,
+    "completion_tokens": 72,
+    "total_tokens": 2006,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 654
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "polymorphic inference",
+        "name": "Polymorphic Inference",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "question",
+        "stance": "unknown",
+        "relation": "unknown",
+        "evidence_quote": "what is polymorphic inference",
+        "ref": -1
+      }
+    ]
+  }
+}

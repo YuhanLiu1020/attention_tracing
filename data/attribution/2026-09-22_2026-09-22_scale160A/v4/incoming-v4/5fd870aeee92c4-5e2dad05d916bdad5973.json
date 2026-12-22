@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1921,
+    "completion_tokens": 87,
+    "total_tokens": 2008,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 641
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "dropout",
+        "name": "Dropout Regularization",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "My guess is that stuff like dropout is actually useful to reduce overfitting when you’re doing multiple training epochs.",
+        "ref": -1
+      }
+    ]
+  }
+}

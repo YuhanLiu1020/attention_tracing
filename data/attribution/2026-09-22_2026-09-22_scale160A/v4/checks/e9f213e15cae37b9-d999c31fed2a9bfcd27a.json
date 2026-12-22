@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:09:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 519,
+    "completion_tokens": 93,
+    "total_tokens": 612,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 135
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AGY harness",
+        "We've optimized the AGY harness even more in the new release."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Neon",
+        "On Neon, it now consumes 12% less quota per task and finishes tasks 17% faster!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Antigravity",
+        "We are relentlessly making Antigravity better, cheaper, and faster for our users."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:59:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 508,
+    "completion_tokens": 31,
+    "total_tokens": 539,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 252
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "judge",
+        "Test whether the judge agrees with human labels on a held-out test set."
+      ]
+    ]
+  }
+}

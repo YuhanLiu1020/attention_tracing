@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2018,
+    "completion_tokens": 36,
+    "total_tokens": 2054,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 226
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Robot Learning",
+        "Domestic Robot Deployment",
+        "家庭环境中机器人部署与可用性的实际落地条件，排除实时运动控制机制。"
+      ]
+    ]
+  }
+}

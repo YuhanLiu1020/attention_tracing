@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:05:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2009,
+    "completion_tokens": 172,
+    "total_tokens": 2181,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 729
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "gemini-api-cli",
+        "name": "gemini-api-cli",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We made a skill for the Gemini API CLI. It gives your agent a CLI to call Gemini models (images, TTS, video, files) without writing one-off scripts.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "gemini-skills",
+        "name": "gemini-skills",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We made a skill for the Gemini API CLI.",
+        "ref": -1
+      }
+    ]
+  }
+}

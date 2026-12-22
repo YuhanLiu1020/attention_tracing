@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:22:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 582,
+    "completion_tokens": 101,
+    "total_tokens": 683,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 198
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "pre-training",
+        "The book covers the full pipeline behind training modern LLMs: pre-training, post-training and infra."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "post-training",
+        "The book covers the full pipeline behind training modern LLMs: pre-training, post-training and infra."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "GPU clusters",
+        "450+ pages of what worked, what didn’t, and how to make it run reliably on GPU clusters."
+      ]
+    ]
+  }
+}

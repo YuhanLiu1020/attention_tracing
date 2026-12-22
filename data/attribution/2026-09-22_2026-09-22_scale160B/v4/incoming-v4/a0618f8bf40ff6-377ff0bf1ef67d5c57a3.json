@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:06:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1948,
+    "completion_tokens": 90,
+    "total_tokens": 2038,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 668
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "raindrop",
+        "name": "raindrop",
+        "sector": "agents",
+        "leaf": "agent_harnesses",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I really do like raindrop though.  I especially like this, its the right idea of letting you customize with your coding agent",
+        "ref": -1
+      }
+    ]
+  }
+}

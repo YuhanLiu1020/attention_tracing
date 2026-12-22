@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2001,
+    "completion_tokens": 84,
+    "total_tokens": 2085,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 721
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "uncovered",
+        "name": "Uncovered Agent Changes",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We do some analysis of what \"uncovered\" changes agents do in the appendix of the paper.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T10:41:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1631,
+    "completion_tokens": 558,
+    "total_tokens": 2189,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 479
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "GAM",
+        "name": "GAM",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "GAM — 3D perception matters for robot learning and robustness. Instead of building on a VLA or WAM backbone, we train policies on WildDet3D, a pretrained 3D detector, achieving stronger robustness to visual changes than most VLA/WAM baselines we evaluated",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "3D perception",
+        "name": "3D perception for robot learning",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "3D perception matters for robot learning and robustness.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "WildDet3D",
+        "name": "WildDet3D",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "we train policies on WildDet3D, a pretrained 3D detector, achieving stronger robustness to visual changes than most VLA/WAM baselines we evaluated",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "MolmoAct2",
+        "name": "MolmoAct2",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "MolmoAct2 — Connecting embodied reasoning to continuous robot actions for real-world deployment, with open models, data, and training code",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Reflex",
+        "name": "Reflex",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Reflex — Visually grounded whole-body control that lets a humanoid catch human-thrown boxes with about one second to react, using onboard RGB-D sensing",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "whole-body control",
+        "name": "visually grounded whole-body control",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Visually grounded whole-body control that lets a humanoid catch human-thrown boxes with about one second to react, using onboard RGB-D sensing",
+        "ref": -1
+      }
+    ]
+  }
+}

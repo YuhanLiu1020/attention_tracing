@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:03:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1966,
+    "completion_tokens": 177,
+    "total_tokens": 2143,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 686
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "general QA/VQA pairs",
+        "name": "General QA VQA Data",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Making sure general QA/VQA pairs are included in every VLM/VLA training stage is key to preserving language capabilities.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "preserving language capabilities",
+        "name": "Language Capability Preservation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "could preserving language capabilities also give a VLA some hidden capabilities, like stopping the model from stabbing a baby?",
+        "ref": -1
+      }
+    ]
+  }
+}

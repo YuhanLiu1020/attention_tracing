@@ -1,0 +1,47 @@
+{
+  "unit_id": "2120540201994846253",
+  "at": "2026-12-21T06:49:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1487,
+    "completion_tokens": 191,
+    "total_tokens": 1678,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 463
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GR00T 2",
+        "name": "GR00T 2",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "This is GR00T 2 controlling real dexterous hands to perform a chemistry lab experiment (and clean up after itself) end to end.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "real dexterous hands",
+        "name": "dexterous manipulation",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "This is GR00T 2 controlling real dexterous hands to perform a chemistry lab experiment (and clean up after itself) end to end.",
+        "ref": -1
+      }
+    ]
+  }
+}

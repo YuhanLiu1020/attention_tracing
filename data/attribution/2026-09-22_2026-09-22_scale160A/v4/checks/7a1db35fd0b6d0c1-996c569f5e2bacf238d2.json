@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:22:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 571,
+    "completion_tokens": 100,
+    "total_tokens": 671,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 187
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GDN",
+        "With an oracle GDN only moves from 75 to 75.07"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "mamba-2",
+        "mamba-2 improves from 40 ro 61"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "voting",
+        "So there it really is the voting."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Re-query",
+        "Re-query after the first replay is not tested though."
+      ]
+    ]
+  }
+}

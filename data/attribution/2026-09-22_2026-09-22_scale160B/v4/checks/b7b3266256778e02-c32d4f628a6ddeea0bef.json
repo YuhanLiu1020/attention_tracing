@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:24:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 550,
+    "completion_tokens": 90,
+    "total_tokens": 640,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 166
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Neon",
+        "Where to run Gemini 4 Neon with Google AI Ultra:"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "@Antigravity",
+        "- @Antigravity: best for everyday use. largest limits."
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Gemini API key",
+        "- Gemini API key: high-volume in 3P harnesses."
+      ]
+    ]
+  }
+}

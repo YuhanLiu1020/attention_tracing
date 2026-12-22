@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T16:05:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1985,
+    "completion_tokens": 573,
+    "total_tokens": 2558,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 705
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Carbon",
+        "name": "Gemini 4 Carbon",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "🧠 Gemini 4 Carbon",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "⚡ Gemini 4 Hydrogen",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini Decisions API",
+        "name": "Gemini Decisions API",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "⚖️ Gemini Decisions API + Gemini Decision 1",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini Decision 1",
+        "name": "Gemini Decision 1",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "⚖️ Gemini Decisions API + Gemini Decision 1",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Self-hosted sandboxes for Managed Agents",
+        "name": "Self-hosted sandboxes for Managed Agents",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "📦 Self-hosted sandboxes for Managed Agents",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "Multimodal Knowledge Agent benchmark",
+        "name": "Multimodal Knowledge Agent benchmark",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "📊 Multimodal Knowledge Agent benchmark",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini Robotics 2.5",
+        "name": "Gemini Robotics 2.5",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "🤖 Gemini Robotics 2.5",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "AlphaGenome 2",
+        "name": "AlphaGenome 2",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "🧬 AlphaGenome 2",
+        "ref": -1
+      }
+    ]
+  }
+}

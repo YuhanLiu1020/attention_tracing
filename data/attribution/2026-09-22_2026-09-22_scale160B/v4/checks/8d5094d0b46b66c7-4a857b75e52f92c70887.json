@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:07:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 594,
+    "completion_tokens": 147,
+    "total_tokens": 741,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 210
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "mini-swe-agent",
+        "mini-swe-agent is still extremely relevant as baseline and still often beats Claude Code on new benchmarks out of the box. Only a few hundred lines of code and largely unchanged since its creation 1.5 years ago"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Claude Code",
+        "mini-swe-agent is still extremely relevant as baseline and still often beats Claude Code on new benchmarks out of the box."
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        2,
+        "SWE-agent",
+        "SWE-agent was started by @closji and @jyangballin at Princeton, almost 3 years ago now! Way ahead of its time"
+      ]
+    ]
+  }
+}

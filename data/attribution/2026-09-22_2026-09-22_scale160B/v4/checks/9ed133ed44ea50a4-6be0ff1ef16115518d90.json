@@ -1,0 +1,68 @@
+{
+  "at": "2026-12-21T15:05:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1044,
+    "completion_tokens": 219,
+    "total_tokens": 1263,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 276
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AlphaProof Code",
+        "This proof was done using AlphaProof Code, our new AI framework for formal specification and verification."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "machine-code level",
+        "formally verifying a real-world implementation of the #Signal cryptographic protocol at the machine-code level."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Signal cryptographic protocol",
+        "formally verifying a real-world implementation of the #Signal cryptographic protocol at the machine-code level."
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "AI for mathematical reasoning",
+        "Thanks to progress in AI for mathematical reasoning, we don’t have to make that choice any more."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "preventable code bugs",
+        "Most cyberattacks, including the AI-powered ones recently in the news, happen because of preventable code bugs."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "human-AI collaboration",
+        "AlphaProof Code offers an early glimpse of what such human-AI collaboration could look like, but many other proposals of this nature will emerge."
+      ],
+      [
+        7,
+        "context"
+      ]
+    ]
+  }
+}

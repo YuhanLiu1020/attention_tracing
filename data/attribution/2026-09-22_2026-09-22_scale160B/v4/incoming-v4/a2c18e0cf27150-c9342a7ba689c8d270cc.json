@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:23:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1992,
+    "completion_tokens": 199,
+    "total_tokens": 2191,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 712
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "AlphaGo",
+        "name": "AlphaGo",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Lee Sedol taking one game off AlphaGo",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "model",
+        "surface": "AlphaGo",
+        "name": "AlphaGo",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "presumably AlphaGo played without any human steering",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "model",
+        "surface": "Claude",
+        "name": "Claude",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Levent + Claude are a chimera",
+        "ref": -1
+      }
+    ]
+  }
+}

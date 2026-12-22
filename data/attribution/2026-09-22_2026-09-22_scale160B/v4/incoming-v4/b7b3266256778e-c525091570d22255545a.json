@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:24:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1976,
+    "completion_tokens": 302,
+    "total_tokens": 2278,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 696
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini 4 Neon",
+        "name": "Gemini 4 Neon",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Where to run Gemini 4 Neon with Google AI Ultra:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Antigravity",
+        "name": "Antigravity",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "@Antigravity: best for everyday use. largest limits.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "3P agents",
+        "name": "Third-Party Agent Harnesses",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "3P agents (pilot-phase): separate pool to try in other harness.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini API key",
+        "name": "Gemini API key",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Gemini API key: high-volume in 3P harnesses.",
+        "ref": -1
+      }
+    ]
+  }
+}

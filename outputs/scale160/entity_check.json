@@ -1,0 +1,418 @@
+{
+  "counts": {
+    "FN": 5,
+    "TP": 21,
+    "TN": 14
+  },
+  "precision": 1.0,
+  "recall": 0.8076923076923077,
+  "stages": {
+    "extraction": 5,
+    "ok": 34,
+    "action": 1
+  },
+  "records": [
+    {
+      "tweet_id": "2102817220267250035",
+      "name": "WildDet3D",
+      "kind": "model",
+      "action": "discuss",
+      "predicted": [],
+      "result": "FN",
+      "stage": "extraction"
+    },
+    {
+      "tweet_id": "2105336278699180278",
+      "name": "ProgramBench",
+      "kind": "benchmark",
+      "action": "discuss",
+      "predicted": [
+        "discuss"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2105348156183486860",
+      "name": "ProgramBench",
+      "kind": "benchmark",
+      "action": "discuss",
+      "predicted": [
+        "discuss"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2105670833574465933",
+      "name": "SWE-sweep",
+      "kind": "benchmark",
+      "action": "discuss",
+      "predicted": [
+        "discuss"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2105670852922802271",
+      "name": "SWE-sweep",
+      "kind": "benchmark",
+      "action": "-",
+      "predicted": [],
+      "result": "TN",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2105733876358238534",
+      "name": "Claude Code",
+      "kind": "product",
+      "action": "-",
+      "predicted": [],
+      "result": "TN",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2105767501716176904",
+      "name": "Claude Code",
+      "kind": "product",
+      "action": "experiment",
+      "predicted": [],
+      "result": "FN",
+      "stage": "extraction"
+    },
+    {
+      "tweet_id": "2105767501716176904",
+      "name": "Codex",
+      "kind": "product",
+      "action": "experiment",
+      "predicted": [],
+      "result": "FN",
+      "stage": "extraction"
+    },
+    {
+      "tweet_id": "2106116057622856137",
+      "name": "SGLang",
+      "kind": "project",
+      "action": "-",
+      "predicted": [],
+      "result": "TN",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2109096597011534242",
+      "name": "JAX",
+      "kind": "project",
+      "action": "-",
+      "predicted": [],
+      "result": "TN",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2109096597011534242",
+      "name": "KerasHub",
+      "kind": "project",
+      "action": "-",
+      "predicted": [],
+      "result": "TN",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2110050795890827756",
+      "name": "Claude Code",
+      "kind": "product",
+      "action": "-",
+      "predicted": [],
+      "result": "TN",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2110756584611516512",
+      "name": "Gakku",
+      "kind": "product",
+      "action": "discuss",
+      "predicted": [
+        "discuss"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2110889410615234942",
+      "name": "SGLang",
+      "kind": "project",
+      "action": "discuss",
+      "predicted": [
+        "discuss"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2111128797181567466",
+      "name": "ASPIRE",
+      "kind": "project",
+      "action": "discuss",
+      "predicted": [],
+      "result": "FN",
+      "stage": "extraction"
+    },
+    {
+      "tweet_id": "2112578975268814924",
+      "name": "ProgramBench",
+      "kind": "benchmark",
+      "action": "-",
+      "predicted": [],
+      "result": "TN",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2112597587987689912",
+      "name": "Flora",
+      "kind": "model",
+      "action": "build",
+      "predicted": [
+        "build"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2115096322894147910",
+      "name": "ProgramBench",
+      "kind": "benchmark",
+      "action": "discuss",
+      "predicted": [
+        "discuss"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2115096326643830988",
+      "name": "ProgramBench",
+      "kind": "benchmark",
+      "action": "-",
+      "predicted": [],
+      "result": "TN",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2120364413735895510",
+      "name": "SGLang",
+      "kind": "project",
+      "action": "adopt",
+      "predicted": [
+        "adopt"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2121273075362906406",
+      "name": "DeepSeek 4.1 flash max",
+      "kind": "model",
+      "action": "experiment",
+      "predicted": [
+        "experiment"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2123898321647571442",
+      "name": "NVIDIA",
+      "kind": "company",
+      "action": "discuss",
+      "predicted": [
+        "discuss"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2123898321647571442",
+      "name": "Claude Code",
+      "kind": "product",
+      "action": "-",
+      "predicted": [],
+      "result": "TN",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2125266557786034410",
+      "name": "Siren",
+      "kind": "project",
+      "action": "discuss",
+      "predicted": [],
+      "result": "FN",
+      "stage": "extraction"
+    },
+    {
+      "tweet_id": "2127826606022685128",
+      "name": "GPT Image 2.5",
+      "kind": "model",
+      "action": "build",
+      "predicted": [
+        "build"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2128589344755896759",
+      "name": "WildDet3D",
+      "kind": "model",
+      "action": "-",
+      "predicted": [],
+      "result": "TN",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2128915000324714919",
+      "name": "JAX",
+      "kind": "project",
+      "action": "discuss",
+      "predicted": [
+        "discuss"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2129830610885878130",
+      "name": "SGLang v1.0",
+      "kind": "project",
+      "action": "-",
+      "predicted": [],
+      "result": "TN",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2130364010222797031",
+      "name": "Atlas",
+      "kind": "model",
+      "action": "build",
+      "predicted": [
+        "build"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2130701155009450433",
+      "name": "Keras",
+      "kind": "project",
+      "action": "discuss",
+      "predicted": [
+        "discuss"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2130729152181645548",
+      "name": "Nscale",
+      "kind": "company",
+      "action": "discuss",
+      "predicted": [
+        "discuss"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2131505248628027721",
+      "name": "GPT-6.3",
+      "kind": "model",
+      "action": "build",
+      "predicted": [
+        "build"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2132228212935774233",
+      "name": "Keras",
+      "kind": "project",
+      "action": "adopt",
+      "predicted": [
+        "adopt"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2132228212935774233",
+      "name": "MLX",
+      "kind": "project",
+      "action": "adopt",
+      "predicted": [
+        "adopt"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2132484177106747633",
+      "name": "Claude Code",
+      "kind": "product",
+      "action": "-",
+      "predicted": [],
+      "result": "TN",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2132521173002940853",
+      "name": "SWE-sweep",
+      "kind": "benchmark",
+      "action": "-",
+      "predicted": [],
+      "result": "TN",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2133202146048753985",
+      "name": "WildTrack3D",
+      "kind": "model",
+      "action": "build",
+      "predicted": [
+        "build"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2133202159550288015",
+      "name": "WildTrack3D",
+      "kind": "model",
+      "action": "-",
+      "predicted": [],
+      "result": "TN",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2133621725829202237",
+      "name": "Gemini 4 Neon",
+      "kind": "model",
+      "action": "discuss",
+      "predicted": [
+        "discuss"
+      ],
+      "result": "TP",
+      "stage": "ok"
+    },
+    {
+      "tweet_id": "2133987964224934259",
+      "name": "WildTrack3D-2M",
+      "kind": "dataset",
+      "action": "build",
+      "predicted": [
+        "discuss"
+      ],
+      "result": "TP",
+      "stage": "action"
+    }
+  ]
+}

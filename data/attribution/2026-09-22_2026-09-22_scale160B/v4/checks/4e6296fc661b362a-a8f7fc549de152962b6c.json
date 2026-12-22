@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-21T16:06:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 744,
+    "completion_tokens": 185,
+    "total_tokens": 929,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 360
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Harness²",
+        "The @GoogleResearch team released Harness², a framework that allows improve an harness around a frozen model."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "WorkBuddy-Bench",
+        "Gemini 3.5 Flash +8.4 on WorkBuddy-Bench and +7.5 on JobBench."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "JobBench",
+        "Gemini 3.5 Flash +8.4 on WorkBuddy-Bench and +7.5 on JobBench."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Gemini 3.5 Flash",
+        "Gemini 3.5 Flash improves on all 3 benchmarks when editing its own harness."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "Skills",
+        "Skills and scripts drive ~50% of edits; dropping skills costs 5.3 pts."
+      ]
+    ]
+  }
+}

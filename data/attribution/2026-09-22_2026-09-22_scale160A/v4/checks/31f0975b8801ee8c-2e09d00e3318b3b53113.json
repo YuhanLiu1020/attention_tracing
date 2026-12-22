@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:55:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 492,
+    "completion_tokens": 39,
+    "total_tokens": 531,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 236
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "keeping information releases vague is not helpful",
+        "I wish labs were more upfront about it, because keeping information releases vague is not helpful."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:05:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 491,
+    "completion_tokens": 62,
+    "total_tokens": 553,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 235
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "linux exploitation techniques",
+        "We did discuss here https://openai.com/index/a-thousand-fewer-paths-to-root/ that the model came up with ~10 linux exploitation techniques that none of us or anyone we talked to had seen before"
+      ]
+    ]
+  }
+}

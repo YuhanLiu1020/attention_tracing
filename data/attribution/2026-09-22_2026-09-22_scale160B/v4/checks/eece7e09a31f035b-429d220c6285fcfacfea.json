@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-21T15:05:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 909,
+    "completion_tokens": 228,
+    "total_tokens": 1137,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 269
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GAM",
+        "GAM — 3D perception matters for robot learning and robustness. Instead of building on a VLA or WAM backbone, we train policies on WildDet3D, a pretrained 3D detector, achieving stronger robustness to visual changes than most VLA/WAM baselines we evaluated"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "WildDet3D",
+        "Instead of building on a VLA or WAM backbone, we train policies on WildDet3D, a pretrained 3D detector, achieving stronger robustness to visual changes than most VLA/WAM baselines we evaluated"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "MolmoAct2",
+        "MolmoAct2 — Connecting embodied reasoning to continuous robot actions for real-world deployment, with open models, data, and training code"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Reflex",
+        "Reflex — Visually grounded whole-body control that lets a humanoid catch human-thrown boxes with about one second to react, using onboard RGB-D sensing"
+      ],
+      [
+        5,
+        "context"
+      ]
+    ]
+  }
+}

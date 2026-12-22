@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T14:55:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 630,
+    "completion_tokens": 102,
+    "total_tokens": 732,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 246
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "compute demand",
+        "The \"compute demand is about to collapse\" thesis from Wall Street misses the most basic reality of this market:"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "AGI/SI",
+        "1. AGI/SI is right around the corner."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "free cash flow",
+        "But this isn't just VC money or bonds, it's backed by the free cash flow of the largest tech monopolies on Earth."
+      ]
+    ]
+  }
+}

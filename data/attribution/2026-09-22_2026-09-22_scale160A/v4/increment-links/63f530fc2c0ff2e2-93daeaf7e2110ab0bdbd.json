@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1977,
+    "completion_tokens": 37,
+    "total_tokens": 2014,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 185
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Pretraining Objective",
+        "预训练阶段所优化的具体目标函数与学习信号，区别于后训练配方。"
+      ]
+    ]
+  }
+}

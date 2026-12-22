@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T10:41:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1432,
+    "completion_tokens": 339,
+    "total_tokens": 1771,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 280
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Switch from transductive paradigm to inductive paradigm",
+        "name": "transductive-to-inductive paradigm shift",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Switch from transductive paradigm to inductive paradigm (by far the biggest jump)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Symbolic tool use, code execution, harnesses",
+        "name": "symbolic tool use and code execution",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Symbolic tool use, code execution, harnesses",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Training models on code execution & harnesses",
+        "name": "training on code execution and harnesses",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Training models on code execution & harnesses, so that they start to encode symbolic behavior",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "symbolic affinity",
+        "name": "symbolic affinity",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Current AI systems have the highest degree of symbolic affinity of any AI approach from the past 20 years (aside from symbolic learning itself)",
+        "ref": -1
+      }
+    ]
+  }
+}

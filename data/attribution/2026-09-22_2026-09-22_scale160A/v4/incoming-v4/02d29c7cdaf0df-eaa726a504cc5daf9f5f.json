@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1978,
+    "completion_tokens": 239,
+    "total_tokens": 2217,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 698
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "V-JEPA",
+        "name": "V-JEPA",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "V-JEPA, I-JEPA, and you just wait.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "I-JEPA",
+        "name": "I-JEPA",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "V-JEPA, I-JEPA, and you just wait.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "JEPA",
+        "name": "JEPA",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "There is more time between the transformer paper (2017) and ChatGPT (Late 2022) than between the original JEPA paper (2022) and now.",
+        "ref": -1
+      }
+    ]
+  }
+}

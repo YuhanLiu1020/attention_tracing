@@ -1,0 +1,47 @@
+{
+  "unit_id": "2115853247013683308",
+  "at": "2026-12-21T06:49:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1311,
+    "completion_tokens": 176,
+    "total_tokens": 1487,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 287
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "NyoomFloat12",
+        "name": "NyoomFloat12",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Introducing NyoomFloat12, a hardware-friendly lossless 12-bit quant from BF16 (accepted to #neurips2026)!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "lossless 12-bit quant from BF16",
+        "name": "lossless 12-bit BF16 weight compression",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "So you can compress BF16 -> 12-bit with minimal overhead.",
+        "ref": -1
+      }
+    ]
+  }
+}

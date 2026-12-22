@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:22:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 580,
+    "completion_tokens": 119,
+    "total_tokens": 699,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 196
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Weight averaging",
+        "Weight averaging and schedule-free optimizers already show very good performance."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "schedule-free optimizers",
+        "Weight averaging and schedule-free optimizers already show very good performance."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "cooldown",
+        "For the lr part, you may not need a cooldown at all."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "SFT data",
+        "For data, holding SFT data for the end made sense when it was tiny next to the web corpus."
+      ]
+    ]
+  }
+}

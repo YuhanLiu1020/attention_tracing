@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:07:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 619,
+    "completion_tokens": 155,
+    "total_tokens": 774,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 235
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "approximate policy iteration",
+        "The batch-online cycle corresponds naturally to the classical approximate policy iteration algorithm!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "turn-level Q-function",
+        "In each round, IterPO fits a turn-level Q-function to Monte Carlo returns via supervised reward modeling"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "single-turn GRPO",
+        "then runs single-turn GRPO with it as the reward model."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "supervised reward modeling",
+        "IterPO fits a turn-level Q-function to Monte Carlo returns via supervised reward modeling"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "IterPO",
+        "In each round, IterPO fits a turn-level Q-function to Monte Carlo returns via supervised reward modeling"
+      ]
+    ]
+  }
+}

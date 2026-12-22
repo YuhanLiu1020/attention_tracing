@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:22:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 783,
+    "completion_tokens": 132,
+    "total_tokens": 915,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 399
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "pretraining mix",
+        "RL works depends heavily on the pretraining mix, and targeted data helps more than scale."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "RL",
+        "When RL is applied straight to base checkpoints it improves both pass @ 1 and pass @ k up to 32."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "SFT",
+        "But the collapse you mention seems to be from SFT."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "pass @ k",
+        "If RL just keep increasing the probability onto the solution the model already preferred, you lose the other valid ones and pass @ k drops."
+      ]
+    ]
+  }
+}

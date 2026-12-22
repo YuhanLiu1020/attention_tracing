@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:07:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 494,
+    "completion_tokens": 77,
+    "total_tokens": 571,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 238
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Evals",
+        "The most important technical skill for FDEs are Evals.  Crafting good evals also require product taste and domain expertise"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "verification",
+        "As AI does more for you, your job increasingly becomes verification and maintaining awareness of what’s broken/good."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1988,
+    "completion_tokens": 37,
+    "total_tokens": 2025,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 196
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Compute Infrastructure",
+        "HBM DRAM Supply",
+        "高带宽内存与动态随机存取存储器的产能、供给与供需紧张状况。"
+      ]
+    ]
+  }
+}

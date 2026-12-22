@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:02:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2011,
+    "completion_tokens": 176,
+    "total_tokens": 2187,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 731
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "refusals",
+        "name": "Refusal-Induced Evaluation Bias",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "This gives you test-time compute curves where max effort  does way worse than low because the refusals tank the performance.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "test-time compute curves",
+        "name": "Test-Time Compute",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "This gives you test-time compute curves where max effort  does way worse than low because the refusals tank the performance.",
+        "ref": -1
+      }
+    ]
+  }
+}

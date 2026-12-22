@@ -1,0 +1,172 @@
+{
+  "at": "2026-12-21T15:23:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2298,
+    "completion_tokens": 947,
+    "total_tokens": 3245,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1018
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Together Compiler",
+        "name": "Together Compiler",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "In the span of the seven months since I’ve been working on this project, Together Compiler has transformed from a rule-based, ptx-rewriting system to a fully driven agentic optimizer.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ML Compiler",
+        "name": "ML Compiler",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I transitioned my goal to write a generalized, low-level, ML Compiler.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Torch Compile",
+        "name": "Torch Compile",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I researched the shortcomings of Torch Compile, and what it would mean to build a “PyTorch 3.0”.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agentic optimization",
+        "name": "Agentic Optimization",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I’ve found myself continually questioning the minimal set of primitives needed for agentic optimization.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "manually tune each of these regimes",
+        "name": "Manual Workload Tuning",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "it’s simply not feasible to manually tune each of these regimes, and existing agentic systems were not made to efficiently or thoroughly search this space.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "existing agentic systems",
+        "name": "Agentic Search Space Exploration",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "existing agentic systems were not made to efficiently or thoroughly search this space.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "Inference",
+        "name": "Polymorphic Inference",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Inference is a “polymorphic”, ever-evolving problem, and well-researched frameworks must be in place to scale alongside it.",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "topic",
+        "surface": "inference primitives of the agentic era",
+        "name": "Agentic Inference Primitives",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We believe to have identified fundamental  “inference primitives of the agentic era”, enabling state of the art inference optimization in under 24 hours, on no more than two nodes.",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "topic",
+        "surface": "Megakernel baselines",
+        "name": "Megakernel Baselines",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "From existing Megakernel baselines to open source models and arbitrary models, we’ve found our system holds up.",
+        "ref": -1
+      },
+      {
+        "part": 3,
+        "kind": "topic",
+        "surface": "formal verification",
+        "name": "Formal Verification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "From formal verification to open model optimizers, I’m excited about many things!",
+        "ref": -1
+      },
+      {
+        "part": 3,
+        "kind": "topic",
+        "surface": "open model optimizers",
+        "name": "Open Model Optimizers",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "From formal verification to open model optimizers, I’m excited about many things!",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:02:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1934,
+    "completion_tokens": 96,
+    "total_tokens": 2030,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 654
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini Neon",
+        "name": "Gemini Neon",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini Neon is the only model I’ve used in the last year that doesn’t have insufferable communication. It feels like talking with an intelligent person.",
+        "ref": -1
+      }
+    ]
+  }
+}

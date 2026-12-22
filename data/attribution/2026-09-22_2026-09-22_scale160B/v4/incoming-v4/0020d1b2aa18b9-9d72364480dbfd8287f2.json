@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T15:23:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2389,
+    "completion_tokens": 75,
+    "total_tokens": 2464,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 597
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "surface": "differentiability",
+        "name": "Differentiable Training",
+        "evidence_quote": "\"no training\" why do you need differentiability then?",
+        "ref": -1
+      }
+    ]
+  },
+  "format_retry": "6dd34435e37eb746dfdc09a8c8f20b62e95fb43b5cb5a4cfbc535b540e61ece0.json"
+}

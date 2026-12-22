@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:23:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 84,
+    "total_tokens": 593,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "weights dominate",
+        "Yes, measured: GRPO Qwen3-4B LoRA 13.7 → 10.5 GiB, Qwen3-8B LoRA 22.2 → 19.4. Smaller than the headline because those are bigger models with a 151k vocab, so weights dominate rather than logits."
+      ]
+    ]
+  }
+}

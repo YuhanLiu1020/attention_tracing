@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:05:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2014,
+    "completion_tokens": 208,
+    "total_tokens": 2222,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 734
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Passing API keys or secrets as normal env lets any dependency in your agent's sandbox read and potentially leak them.",
+        "name": "Sandbox Secret Exposure",
+        "sector": "safety",
+        "leaf": "privacy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Passing API keys or secrets as normal env lets any dependency in your agent's sandbox read and potentially leak them.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Credentials API for Gemini Managed Agents",
+        "name": "Credentials API for Gemini Managed Agents",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The Credentials API for Gemini Managed Agents keeps secrets secure and injects them on the wire only for trusted domains, so sandboxed code can't access raw tokens.",
+        "ref": -1
+      }
+    ]
+  }
+}

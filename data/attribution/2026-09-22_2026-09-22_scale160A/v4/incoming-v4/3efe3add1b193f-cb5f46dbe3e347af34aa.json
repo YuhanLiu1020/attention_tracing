@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:54:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2062,
+    "completion_tokens": 340,
+    "total_tokens": 2402,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 142
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open models",
+        "name": "Open Models",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "But all governments should embrace and support open models.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Anthropic",
+        "name": "Anthropic",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "Anthropic, Coefficient Giving (formerly Open Philanthropy), and a number of doomer think-tanks and academics they bankroll, are lobbying governments in the US and around to world to outlaw open models",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Coefficient Giving",
+        "name": "Coefficient Giving",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "Anthropic, Coefficient Giving (formerly Open Philanthropy), and a number of doomer think-tanks and academics they bankroll, are lobbying governments in the US and around to world to outlaw open models",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI sovereignty",
+        "name": "AI Sovereignty",
+        "sector": "industry",
+        "leaf": "policy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "For most of them, it's the only way to AI sovereignty.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-21T10:42:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 563,
+    "completion_tokens": 125,
+    "total_tokens": 688,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 179
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "harness ablations",
+        "We have some harness ablations in the paper https://swesweep.com/paper (testing with Claude Code, Codex)."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "TTC scaling",
+        "Paper also has some simce TTC scaling experiemnts."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "multiagent scaling",
+        "@jma__06  also tested some multiagent scaling since then (and obviously that helps, but it's diminishing returns)"
+      ]
+    ]
+  }
+}

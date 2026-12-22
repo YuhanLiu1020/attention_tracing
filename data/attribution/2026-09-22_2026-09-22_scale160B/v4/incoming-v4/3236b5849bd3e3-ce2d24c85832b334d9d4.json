@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:03:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1985,
+    "completion_tokens": 355,
+    "total_tokens": 2340,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 705
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude Code",
+        "name": "Claude Code",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "testing with Claude Code, Codex",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Codex",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "testing with Claude Code, Codex",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "harness ablations",
+        "name": "Agent Harness Ablations",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We have some harness ablations in the paper",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "TTC scaling",
+        "name": "Test-Time Compute Scaling",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Paper also has some simce TTC scaling experiemnts.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "multiagent scaling",
+        "name": "Multi-Agent Scaling",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "external",
+        "evidence_quote": "also tested some multiagent scaling since then (and obviously that helps, but it's diminishing returns)",
+        "ref": -1
+      }
+    ]
+  }
+}

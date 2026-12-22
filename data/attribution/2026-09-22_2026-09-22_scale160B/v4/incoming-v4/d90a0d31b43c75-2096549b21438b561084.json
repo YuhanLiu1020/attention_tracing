@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1967,
+    "completion_tokens": 104,
+    "total_tokens": 2071,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 687
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "\"Fine-tuning with Sampling,\" paper",
+        "name": "Fine-tuning with Sampling",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "I gave it a read and either I (and chat) are missing something, or something is a bit off. First, the code doesn't match the paper.",
+        "ref": -1
+      }
+    ]
+  }
+}

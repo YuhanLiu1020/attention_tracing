@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2356,
+    "completion_tokens": 250,
+    "total_tokens": 2606,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 436
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "MERGE",
+        "Context Engineering",
+        "Context Compaction",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Context Engineering",
+        "Semantic Layers",
+        "面向 LLM 查询的语义层，组织领域数据与记忆供上下文使用。"
+      ],
+      [
+        2,
+        "NEST",
+        "Context Engineering",
+        "Context Semantic Layers",
+        "为 LLM 上下文组织领域语义与记忆的层。"
+      ],
+      [
+        3,
+        "NEST",
+        "Context Engineering",
+        "Lossy Context Retrieval",
+        "上下文层按设计有损，仅向模型提供被选入上下文的信息。"
+      ],
+      [
+        4,
+        "NEST",
+        "Context Engineering",
+        "Retrieval Correctness Modeling",
+        "对检索或摘要决策的正确性进行建模与评估。"
+      ],
+      [
+        5,
+        "NEST",
+        "Context Engineering",
+        "File System Context Layers",
+        "以文件系统作为 LLM 上下文层的组织方式。"
+      ],
+      [
+        6,
+        "MERGE",
+        "Context Engineering",
+        "Context Engineering",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Context Engineering",
+        "LLM Context Layer",
+        "供 LLM 查询的上下文层，可包含数据与领域记忆。"
+      ],
+      [
+        8,
+        "NEST",
+        "Context Engineering",
+        "Context Layer Quality",
+        "衡量上下文层质量与可靠性的评估。"
+      ],
+      [
+        9,
+        "NEST",
+        "Context Engineering",
+        "Context Layers",
+        "为模型组织、存储和传递上下文的层。"
+      ]
+    ]
+  }
+}

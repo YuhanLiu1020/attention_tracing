@@ -1,0 +1,62 @@
+{
+  "at": "2026-12-21T10:42:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 833,
+    "completion_tokens": 210,
+    "total_tokens": 1043,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 449
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "VFlash",
+        "VFlash enables up to 12x faster action decoding and a 5.1x overall robot inference speedup on edge GPUs like the Jetson Thor and DGX Spark."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "output the entire geometric shape in one go",
+        "Instead of decoding one token at a time, we can output the entire geometric shape in one go."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "cascading errors of autoregressive decoding",
+        "The intuition is that VFlash avoids the cascading errors of autoregressive decoding, where every coordinate is written in ink and every later point loses the chance to backspace."
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "edge GPUs",
+        "VFlash enables up to 12x faster action decoding and a 5.1x overall robot inference speedup on edge GPUs like the Jetson Thor and DGX Spark."
+      ],
+      [
+        5,
+        "context"
+      ],
+      [
+        6,
+        "context"
+      ],
+      [
+        7,
+        "mention"
+      ]
+    ]
+  }
+}

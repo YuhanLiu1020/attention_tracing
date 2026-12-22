@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:24:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 518,
+    "completion_tokens": 81,
+    "total_tokens": 599,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "agent swarms",
+        "What are agent swarms, and how do they differ from sub-agents? Agents running in parallel on 1 goal, collaborating via message boards, mostly 4 core parts"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "sub-agents",
+        "What are agent swarms, and how do they differ from sub-agents?"
+      ]
+    ]
+  }
+}

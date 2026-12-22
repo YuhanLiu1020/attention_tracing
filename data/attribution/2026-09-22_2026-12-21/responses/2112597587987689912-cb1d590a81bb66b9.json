@@ -1,0 +1,103 @@
+{
+  "unit_id": "2112597587987689912",
+  "at": "2026-12-21T06:50:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1452,
+    "completion_tokens": 478,
+    "total_tokens": 1930,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 428
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Flora",
+        "name": "Flora",
+        "sector": "robotics",
+        "leaf": "robot_data",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We built a robotics data engine with Astra-level performance at 125x lower cost. And we are open-sourcing the weights today! Introducing Flora, a suite of open models to parse the physical world and turn raw footage into rich training signals.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "robotics data engine",
+        "name": "robotics data engine",
+        "sector": "robotics",
+        "leaf": "robot_data",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We built a robotics data engine with Astra-level performance at 125x lower cost.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "timestamped captions",
+        "name": "timestamped video captioning",
+        "sector": "robotics",
+        "leaf": "robot_data",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "High-quality, timestamped captions to curate and filter human egocentric and robot data;",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Dense progress rewards",
+        "name": "dense progress rewards",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Dense progress rewards for quality control and RL post-training;",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Rubrics scoring",
+        "name": "rubric scoring",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Rubrics scoring for real-world benchmarking",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Astra",
+        "name": "Astra",
+        "sector": "robotics",
+        "leaf": "robot_data",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "We built a robotics data engine with Astra-level performance at 125x lower cost.",
+        "ref": -1
+      }
+    ]
+  }
+}

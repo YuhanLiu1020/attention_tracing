@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:08:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1986,
+    "completion_tokens": 249,
+    "total_tokens": 2235,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 706
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Carbon",
+        "name": "Gemini 4 Carbon",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Gemini 4 Carbon is now available for Ultra users in Antigravity (and yes, we will quickly expand access to more users).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "/swarm",
+        "name": "/swarm",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We are also launching /swarm as a native experience to leverage multi agents to complete complex tasks.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "multi agents",
+        "name": "Multi-Agent Orchestration",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Swarms have been a step function improvement for capability internally, especially with Carbon.",
+        "ref": -1
+      }
+    ]
+  }
+}

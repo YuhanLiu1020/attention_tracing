@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:21:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 502,
+    "completion_tokens": 79,
+    "total_tokens": 581,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 246
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Genie 4",
+        "Genie 4 is out! If Genie 3 felt like a simulation of a video game, Genie 4 feels like an interactive movie. The visuals are much more realistic, audio makes it feel immersive, and you can prompt for whatever you want during the experience."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

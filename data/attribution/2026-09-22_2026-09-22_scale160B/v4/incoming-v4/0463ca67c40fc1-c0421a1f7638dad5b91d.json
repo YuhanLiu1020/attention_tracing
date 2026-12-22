@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T15:24:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2020,
+    "completion_tokens": 654,
+    "total_tokens": 2674,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 740
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini Helium",
+        "name": "Gemini Helium",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Today we are rolling out Gemini Helium. It succeeds Gemini Hydrogen at the same $1.50 / $7.50 per 1M tokens, with 5 thinking levels (minimal is back).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini Hydrogen",
+        "name": "Gemini Hydrogen",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "It succeeds Gemini Hydrogen at the same $1.50 / $7.50 per 1M tokens, with 5 thinking levels (minimal is back).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "thinking levels",
+        "name": "Thinking Levels",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "with 5 thinking levels (minimal is back).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "output tokens",
+        "name": "Output Token Efficiency",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "it matches Gemini Hydrogen intelligence using ~40% fewer output tokens, and completes coding tasks up to 2x faster.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "coding tasks",
+        "name": "Coding Task Speed",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "completes coding tasks up to 2x faster.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini API",
+        "name": "Gemini API",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Available in the Gemini API (free and paid tiers), Google AI Studio, and Google Antigravity.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Google AI Studio",
+        "name": "Google AI Studio",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Available in the Gemini API (free and paid tiers), Google AI Studio, and Google Antigravity.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Google Antigravity",
+        "name": "Google Antigravity",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Available in the Gemini API (free and paid tiers), Google AI Studio, and Google Antigravity.",
+        "ref": -1
+      }
+    ]
+  }
+}

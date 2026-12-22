@@ -1,0 +1,47 @@
+{
+  "unit_id": "2116200072664973431",
+  "at": "2026-12-21T06:50:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1237,
+    "completion_tokens": 163,
+    "total_tokens": 1400,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 213
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Our latest work",
+        "name": "I3L",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our latest work in closing the last-mile gap on long horizon robotics tasks.",
+        "ref": 0
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "closing the last-mile gap on long horizon robotics tasks",
+        "name": "long-horizon whole-body robot policy deployment gap",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "closing the last-mile gap on long horizon robotics tasks",
+        "ref": -1
+      }
+    ]
+  }
+}

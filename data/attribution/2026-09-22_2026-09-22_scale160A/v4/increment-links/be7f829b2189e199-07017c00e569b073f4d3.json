@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:03:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2239,
+    "completion_tokens": 248,
+    "total_tokens": 2487,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 447
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Context Engineering",
+        "Prompt Auditing",
+        "对提示词、技能与代理配置文件进行审查并移除妨碍模型表现的模式的上下文工程实践。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Applications",
+        "Agentic Commerce",
+        "智能体在商业交易与多方交互场景中的任务应用。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Swarms",
+        "多个智能体以群体方式并行分工与协调的编排机制。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Orchestration",
+        "Latent Thought Sharing",
+        "多个模型之间递归共享潜在思维表示的协作机制。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Persistent Agent Computers",
+        "为智能体提供持久化计算环境与状态的运行框架。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Harnesses",
+        "Microvm Sandbox Isolation",
+        "以微虚拟机为智能体开发与执行环境提供隔离的运行框架。"
+      ],
+      [
+        6,
+        "NEST",
+        "Context Engineering",
+        "KV Cache Streaming",
+        "以滑动窗口方式流式传递 KV 缓存的上下文管理方法。"
+      ],
+      [
+        7,
+        "MERGE",
+        "Context Engineering",
+        "Context Compaction",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Orchestration",
+        "Sub-Agent Parallelization",
+        "将子任务分配给多个子智能体并行执行的编排方式。"
+      ]
+    ]
+  }
+}

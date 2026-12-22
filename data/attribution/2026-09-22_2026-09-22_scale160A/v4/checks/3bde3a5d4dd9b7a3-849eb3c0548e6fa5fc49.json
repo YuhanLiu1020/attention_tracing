@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-21T14:54:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 599,
+    "completion_tokens": 126,
+    "total_tokens": 725,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 215
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "Llama-2",
+        "I was merely involved in arguing for opening Llama-2."
+      ],
+      [
+        2,
+        "discuss",
+        3,
+        "Llama-3",
+        "Llama-3 was good."
+      ],
+      [
+        3,
+        "discuss",
+        4,
+        "Llama-4",
+        "Llama-4 was a disappointment because the team was under huge time pressure and had to be conservative."
+      ],
+      [
+        4,
+        "discuss",
+        5,
+        "open model policy",
+        "Then Mark rebooted the whole AI organization and the open model policy was temporarily put on hold."
+      ],
+      [
+        5,
+        "context"
+      ]
+    ]
+  }
+}

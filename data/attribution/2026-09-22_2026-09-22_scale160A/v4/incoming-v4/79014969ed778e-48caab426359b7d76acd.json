@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T16:03:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1996,
+    "completion_tokens": 404,
+    "total_tokens": 2400,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 716
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scaling laws",
+        "name": "Scaling Laws",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "covering:\n\n> scaling laws",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "reasoning models",
+        "name": "Reasoning Models",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "> reasoning models",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "coding agents & harnesses",
+        "name": "Coding Agents",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "> coding agents & harnesses",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "harnesses",
+        "name": "Agent Harnesses",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "> coding agents & harnesses",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "autoresearch and idea basins",
+        "name": "Autoresearch Idea Basins",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "> autoresearch and idea basins",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "adding communication to steer / train swarms",
+        "name": "Agent Swarm Communication",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "> adding communication to steer / train swarms",
+        "ref": -1
+      }
+    ]
+  }
+}

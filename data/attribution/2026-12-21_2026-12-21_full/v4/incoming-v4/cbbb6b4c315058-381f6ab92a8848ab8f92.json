@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-22T03:25:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2550,
+    "completion_tokens": 675,
+    "total_tokens": 3225,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1270
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open source/open weight foundation models",
+        "name": "Open Weight Foundation Models",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "A diverse choice of AI assistants can only be achieved if there exist high-performance free and open AI foundation models.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "market dominance in AI",
+        "name": "AI Market Dominance",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The biggest dangers of market dominance in AI are not the ones you think.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "control our citizen's information diet through their proprietary AI assistants",
+        "name": "Proprietary Assistant Information Control",
+        "sector": "industry",
+        "leaf": "policy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The main danger of AI today is to let a handful of secretive companies control our citizen's information diet through their proprietary AI assistants.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Nvidia",
+        "name": "Nvidia",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "There is no question that Nvidia dominates the AI hardware landscape. Perhaps there are regulatory ways to promote more competition in that space.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "HuggingFace",
+        "name": "HuggingFace",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Nvidia and HuggingFace have been some of the strongest supporters of open source/open weight foundation models.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Anthropic",
+        "name": "Anthropic",
+        "sector": "industry",
+        "leaf": "policy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Their main opponent has been Anthropic, which lobbies government officials, including members of your own party, to ban open models.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "safety",
+        "name": "AI Safety",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "They claim it's about safety. But it's really about the control of what information and knowledge people are granted access to.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Project Tapestry",
+        "name": "Project Tapestry",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Earlier this year, I helped launch an international coalition to build and distribute high-performance open source/open weight AI foundation models.\nIt's called Project Tapestry:",
+        "ref": -1
+      }
+    ]
+  }
+}

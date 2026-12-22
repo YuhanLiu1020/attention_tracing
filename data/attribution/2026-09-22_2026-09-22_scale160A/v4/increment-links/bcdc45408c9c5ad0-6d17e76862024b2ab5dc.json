@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1984,
+    "completion_tokens": 36,
+    "total_tokens": 2020,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 192
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Robot Learning",
+        "Timescale Hyperparameter Robustness",
+        "机器人学习中跨时间尺度超参数无需调优的鲁棒性"
+      ]
+    ]
+  }
+}

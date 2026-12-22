@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:04:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1919,
+    "completion_tokens": 75,
+    "total_tokens": 1994,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 255
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "astra",
+        "name": "astra",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "does astra pause the game between actions or is this real-time?",
+        "ref": -1
+      }
+    ]
+  }
+}

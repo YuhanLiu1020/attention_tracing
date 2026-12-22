@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1962,
+    "completion_tokens": 35,
+    "total_tokens": 1997,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 170
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Fused LM Head",
+        "将语言模型输出投影与词表采样合并计算的输出层实现。"
+      ]
+    ]
+  }
+}

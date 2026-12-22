@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:40:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1334,
+    "completion_tokens": 73,
+    "total_tokens": 1407,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 182
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "runtime",
+        "name": "Lean runtime",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "We don't trust the runtime, only the kernel.",
+        "ref": -1
+      }
+    ]
+  }
+}

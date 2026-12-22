@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:02:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1942,
+    "completion_tokens": 165,
+    "total_tokens": 2107,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 662
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "Artificial Analysis Intelligence Index",
+        "name": "Artificial Analysis Intelligence Index",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The Artificial Analysis Intelligence Index is currently made up of 9 benchmarks with arbitrary weights.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "arbitrary weights",
+        "name": "Benchmark Aggregation Weights",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The Artificial Analysis Intelligence Index is currently made up of 9 benchmarks with arbitrary weights.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1933,
+    "completion_tokens": 80,
+    "total_tokens": 2013,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 653
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "error message",
+        "name": "Error Message Quality",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Not a great error message even if it's related to network, we should fix.",
+        "ref": -1
+      }
+    ]
+  }
+}

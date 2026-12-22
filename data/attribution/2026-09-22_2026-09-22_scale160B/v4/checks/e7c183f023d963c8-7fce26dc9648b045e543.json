@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:05:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 749,
+    "completion_tokens": 290,
+    "total_tokens": 1039,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 237
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "implicitly coordinating search",
+        "I think this goes to show that the models are getting better at implicitly coordinating search (balancing exploration and exploitation) of ideas in multi-agent systems."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "idea basins",
+        "A term I've heard of is  \"idea basins\" and it captures the issue of over-exploiting."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "policy diversity",
+        "Classical MAS literature talks about policy diversity being a problem when training such systems."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "combinatorial complexity",
+        "It is hard (at least tabula rasa) to balance the combinatorial complexity of MAS without human knowledge to start from"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "AlphaZero search+training on chess",
+        "The argument against this is AlphaZero search+training on chess,"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "human baseline",
+        "but the argument for this is that starcraft (much more combinatorial complex with time horizons) required starting from a human baseline before doing RL to explore the policy space"
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "test-time search",
+        "One advancement I would like to see is that agents rate of test-time search (on novel domains) gets better rather than test-time search within the domain is lower."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "data used",
+        "It is hard to judge the advances without knowing the data used"
+      ]
+    ]
+  }
+}

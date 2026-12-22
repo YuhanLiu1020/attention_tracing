@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T14:54:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 493,
+    "completion_tokens": 58,
+    "total_tokens": 551,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 237
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Anthropic",
+        "But the safetyist/doomers argument is convincing governments to help Anthropic keep AI under lock and key, making it less open and ultimately less safe."
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

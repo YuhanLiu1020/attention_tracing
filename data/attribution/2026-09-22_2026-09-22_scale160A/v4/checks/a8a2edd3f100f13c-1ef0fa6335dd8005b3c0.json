@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 488,
+    "completion_tokens": 57,
+    "total_tokens": 545,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 232
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "emergent capabilities",
+        "You unlock new emergent capabilities by reaching new perplexities."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "post-training",
+        "But to fully maximize those capabilities, you need frontier post-training (not just RL)."
+      ]
+    ]
+  }
+}

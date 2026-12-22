@@ -1,0 +1,75 @@
+{
+  "unit_id": "2130701155009450433",
+  "at": "2026-12-21T06:50:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1175,
+    "completion_tokens": 290,
+    "total_tokens": 1465,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 151
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Keras",
+        "name": "Keras",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Keras has a pluggable MLX backend now.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "MLX",
+        "name": "MLX",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Keras has a pluggable MLX backend now.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pluggable MLX backend",
+        "name": "pluggable backend",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Keras has a pluggable MLX backend now.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Native Apple Silicon & Metal 4 acceleration",
+        "name": "Apple Silicon Metal acceleration",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Native Apple Silicon & Metal 4 acceleration on your MacBook.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-21T16:06:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2146,
+    "completion_tokens": 195,
+    "total_tokens": 2341,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 226
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Decoding-Aware Sequence Losses",
+        "在序列解码过程中将解码策略纳入损失计算的训练目标设计。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmark Creation",
+        "面向智能体任务构建评测基准与测试集的方法。"
+      ],
+      [
+        2,
+        "NEST",
+        "Software Testing",
+        "Software Quality Metrics",
+        "用缺陷、回滚和性能等指标度量软件质量与修复效果。"
+      ],
+      [
+        3,
+        "NEST",
+        "AI Economics",
+        "Cost Per Task",
+        "按单个任务完成成本衡量 AI 使用经济性的指标。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Public Private Score Drift",
+        "公开与私有评测分数之间差异的稳定性度量。"
+      ],
+      [
+        5,
+        "NEST",
+        "AI Economics",
+        "Token Value Comparability",
+        "跨服务商比较 token 价值与计费单位的可比性。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "Commercial Benchmark Providers",
+        "商业评测基准提供方的可信度与评测质量。"
+      ]
+    ]
+  }
+}

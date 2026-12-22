@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2325,
+    "completion_tokens": 247,
+    "total_tokens": 2572,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 405
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Test-Time Compute",
+        "Abstract Representation Search",
+        "在抽象表示空间而非离散词元空间中进行推理时搜索。"
+      ],
+      [
+        1,
+        "MERGE",
+        "Open Research",
+        "Open Source",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Test-Time Compute",
+        "Token Sequence Search",
+        "在离散词元序列上进行搜索以生成或选择答案。"
+      ],
+      [
+        3,
+        "NEST",
+        "Test-Time Compute",
+        "Discrete Token Space Reasoning",
+        "通过离散符号序列操作进行推理，区别于抽象表示空间推理。"
+      ],
+      [
+        4,
+        "NEST",
+        "Test-Time Compute",
+        "Tree Search",
+        "以树结构展开候选并搜索最优路径的推理时策略。"
+      ],
+      [
+        5,
+        "MERGE",
+        "Open Research",
+        "Open Source",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Test-Time Compute",
+        "Amortized Inference",
+        "训练目标条件策略以预测规划结果来加速推理时搜索。"
+      ],
+      [
+        7,
+        "MERGE",
+        "Learning Generalization",
+        "Learning Generalization",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Test-Time Compute",
+        "Inference-Time Search",
+        "在自回归生成之外生成多个候选序列并择优的推理时搜索。"
+      ],
+      [
+        9,
+        "NEST",
+        "Spatial Perception",
+        "Single-View Metrology",
+        "从单张图像估计场景几何尺寸与空间关系。"
+      ]
+    ]
+  }
+}

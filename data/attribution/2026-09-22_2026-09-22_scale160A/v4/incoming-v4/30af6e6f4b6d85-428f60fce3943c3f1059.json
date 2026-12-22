@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T14:54:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1981,
+    "completion_tokens": 464,
+    "total_tokens": 2445,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 701
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LLMs",
+        "name": "LLM Coding and Mathematics",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "They are very useful and very powerful, particularly for coding and mathematics.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "human-level AI",
+        "name": "Human-Level AI",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But they are *not* a path towards human-level AI.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "non-generative architectures",
+        "name": "Non-Generative Architectures",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "For that, you would need (in my opinion) new non-generative architectures like JEPA, world models, and the ability to plan.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "JEPA",
+        "name": "JEPA",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "new non-generative architectures like JEPA, world models, and the ability to plan.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "world models",
+        "name": "World Models",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "new non-generative architectures like JEPA, world models, and the ability to plan.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ability to plan",
+        "name": "Planning",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "new non-generative architectures like JEPA, world models, and the ability to plan.",
+        "ref": -1
+      }
+    ]
+  }
+}

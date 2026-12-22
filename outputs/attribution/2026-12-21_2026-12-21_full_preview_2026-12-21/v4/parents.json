@@ -1,0 +1,111 @@
+[
+  {
+    "node_id": "parent:e603ebae9c68a33f56af",
+    "name": "Agent Applications",
+    "parent_id": "parent:e603ebae9c68a33f56af",
+    "parent": "Agent Applications",
+    "cn": "智能体应用",
+    "terms": 2,
+    "sources": 2,
+    "authors": 2,
+    "conversations": 2,
+    "records": 2,
+    "evidence": 2,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": "2026-12-21T15:31:51Z",
+    "handles": [
+      "Teknium",
+      "polynoamial"
+    ],
+    "canonical_key": "agentapplications",
+    "direct_mentions": 0,
+    "direct_evidence": 0,
+    "definition": "智能体在具体业务、教育、决策和研究场景中的任务应用。",
+    "excludes": "保留 Agent Applications，排除智能体评测方法，归到 Agent Evaluation。",
+    "boundary_clear": true,
+    "blocked_by": []
+  },
+  {
+    "node_id": "parent:c75faa1b1d51fbb45b4f",
+    "name": "Open Research",
+    "parent_id": "parent:c75faa1b1d51fbb45b4f",
+    "parent": "Open Research",
+    "cn": "开放研究",
+    "terms": 1,
+    "sources": 2,
+    "authors": 2,
+    "conversations": 2,
+    "records": 2,
+    "evidence": 2,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": "2026-12-21T14:19:26Z",
+    "handles": [
+      "polynoamial",
+      "ylecun"
+    ],
+    "canonical_key": "openresearch",
+    "direct_mentions": 0,
+    "direct_evidence": 0,
+    "definition": "研究成果、数据、权重的开放共享和研究透明度。",
+    "excludes": "保留 Open Research，排除研发成本与投入，归到 Research Economics。",
+    "boundary_clear": true,
+    "blocked_by": []
+  },
+  {
+    "node_id": "parent:3b70c0f3bdd6d764c6ca",
+    "name": "AI Governance",
+    "parent_id": "parent:3b70c0f3bdd6d764c6ca",
+    "parent": "AI Governance",
+    "cn": "人工智能治理",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "frequency,children",
+    "threshold_at": null,
+    "handles": [
+      "ylecun"
+    ],
+    "canonical_key": "aigovernance",
+    "direct_mentions": 0,
+    "direct_evidence": 0,
+    "definition": "公共监督、制度建设、责任划分及模型访问政策。",
+    "excludes": "保留 AI Governance，排除模型行为风险防护，归到 AI Safety。",
+    "boundary_clear": true,
+    "blocked_by": [
+      "frequency",
+      "children"
+    ]
+  },
+  {
+    "node_id": "parent:f85d2769bba3ba882414",
+    "name": "Reinforcement Learning",
+    "parent_id": "parent:f85d2769bba3ba882414",
+    "parent": "Reinforcement Learning",
+    "cn": "强化学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": null,
+    "handles": [
+      "polynoamial"
+    ],
+    "canonical_key": "reinforcementlearning",
+    "direct_mentions": 0,
+    "direct_evidence": 0,
+    "definition": "通过奖励信号和交互优化策略的学习方法。",
+    "excludes": "保留 Reinforcement Learning，排除预训练后训练配方，归到 Post-Training Methods。",
+    "boundary_clear": true,
+    "blocked_by": []
+  }
+]

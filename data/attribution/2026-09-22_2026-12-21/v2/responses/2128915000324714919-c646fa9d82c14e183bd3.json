@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:41:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1301,
+    "completion_tokens": 215,
+    "total_tokens": 1516,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 149
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "JAX",
+        "name": "JAX",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "now JAX has 64 bit support and complex support, so Keras will support it as well",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Keras",
+        "name": "Keras",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "so Keras will support it as well",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "project",
+        "surface": "KerasHub",
+        "name": "KerasHub",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Lots of new models landed in KerasHub.",
+        "ref": -1
+      }
+    ]
+  }
+}

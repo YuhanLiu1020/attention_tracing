@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T10:42:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 539,
+    "completion_tokens": 135,
+    "total_tokens": 674,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 155
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Neon",
+        "Gemini 4 Neon is claiming up to 39% on SWE-sweep, blowing all previous results out of the water."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "SWE-sweep",
+        "Gemini 4 Neon is claiming up to 39% on SWE-sweep, blowing all previous results out of the water."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "harness",
+        "Very interesting that it strongly depends on the harness (the 12.8% with mini-swe-agent are not that big of a leap)."
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

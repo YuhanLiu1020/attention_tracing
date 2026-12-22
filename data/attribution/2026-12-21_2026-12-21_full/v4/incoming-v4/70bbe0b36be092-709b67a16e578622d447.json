@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-22T03:25:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1976,
+    "completion_tokens": 111,
+    "total_tokens": 2087,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 696
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "advanced delegation plugin",
+        "name": "Agent Delegation Plugins",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I have the advanced delegation plugin with a model set for reviews, and the factory goal has it shipping prs to Hermes and i then independently review those prs as well. So far, 92% have been merged",
+        "ref": -1
+      }
+    ]
+  }
+}

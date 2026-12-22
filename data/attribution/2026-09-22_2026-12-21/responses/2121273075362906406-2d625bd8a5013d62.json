@@ -1,0 +1,47 @@
+{
+  "unit_id": "2121273075362906406",
+  "at": "2026-12-21T06:49:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1208,
+    "completion_tokens": 182,
+    "total_tokens": 1390,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 184
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "DeepSeek 4.1 flash max",
+        "name": "DeepSeek 4.1 flash max",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "DeepSeek 4.1 flash max is the first open-weight model we tested that gets over 1% in our extremely challenging bug-finding benchmark!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "bug-finding benchmark",
+        "name": "bug-finding benchmark",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "gets over 1% in our extremely challenging bug-finding benchmark!",
+        "ref": -1
+      }
+    ]
+  }
+}

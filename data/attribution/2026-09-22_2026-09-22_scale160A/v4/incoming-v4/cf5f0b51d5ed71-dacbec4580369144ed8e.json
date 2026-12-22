@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:21:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1988,
+    "completion_tokens": 179,
+    "total_tokens": 2167,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 708
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "KDA leakage issue",
+        "name": "KDA Future Token Leakage",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Was just thinking about the [KDA leakage issue](https://drisspg.github.io/nuggets/KDA-Future-Token-Leakage) issue",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "gate-shift trick",
+        "name": "Gate Shift Trick",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "remembered @nathancgy4’s simple & clever gate-shift trick",
+        "ref": -1
+      }
+    ]
+  }
+}

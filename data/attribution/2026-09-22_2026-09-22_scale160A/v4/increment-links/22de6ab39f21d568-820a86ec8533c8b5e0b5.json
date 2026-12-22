@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1971,
+    "completion_tokens": 40,
+    "total_tokens": 2011,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 179
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Reinforcement Learning",
+        "RL Sample Inefficiency",
+        "强化学习训练中样本利用效率低、达到目标性能所需交互样本过多的现象。"
+      ]
+    ]
+  }
+}

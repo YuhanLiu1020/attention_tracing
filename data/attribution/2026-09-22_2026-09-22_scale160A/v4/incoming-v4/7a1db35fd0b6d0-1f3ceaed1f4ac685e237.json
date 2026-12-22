@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:21:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1994,
+    "completion_tokens": 294,
+    "total_tokens": 2288,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 714
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GDN",
+        "name": "GDN",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "With an oracle GDN only moves from 75 to 75.07",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "mamba-2",
+        "name": "mamba-2",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "mamba-2 improves from 40 ro 61",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "voting",
+        "name": "Voting Aggregation",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "So there it really is the voting.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Re-query after the first replay",
+        "name": "Replay Re-query Masking",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Re-query after the first replay is not tested though.",
+        "ref": -1
+      }
+    ]
+  }
+}

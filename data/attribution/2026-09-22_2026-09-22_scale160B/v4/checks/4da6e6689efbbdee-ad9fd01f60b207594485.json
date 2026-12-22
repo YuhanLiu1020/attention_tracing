@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:25:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 984,
+    "completion_tokens": 473,
+    "total_tokens": 1457,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 600
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "training superhuman AI might not be very compute-intensive",
+        "1. that training superhuman AI might not be very compute-intensive: this assumption relies on @Sam_McCandlish's post outlining that \"most\" of anthropic's \"released\" models were trained with less than 1e26 flops of compute."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Opus 5.5",
+        "It is both plausible and likely that Opus 5.5 is a 1e26flop model trained using data generated from Mythos or other which is a 1e27+ model."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Mythos",
+        "It is both plausible and likely that Opus 5.5 is a 1e26flop model trained using data generated from Mythos or other which is a 1e27+ model."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "RL",
+        "2. If one wants to put a pause because RL is a misaligned method, one should propose RL to be paused."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "pause",
+        "2. If one wants to put a pause because RL is a misaligned method, one should propose RL to be paused. But whats being proposed is way broader than the reservation being made"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "setting the initial limit for future releases no higher than the current open-weight frontier",
+        "4. The proposed \"setting the initial limit for future releases no higher than the current open-weight frontier\" is not grounded in any basis of argument, its arbitrary and it doesn't make any sense whatsoever"
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "open-weights models that can prove a safety bar",
+        "5. I think the \"decentralization of power\" section should just be simplified to: \"figure out how to give people open-weights models that can prove a safety bar, where even their abliterated versions are tested to be safe\"."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "decentralization of power",
+        "5. I think the \"decentralization of power\" section should just be simplified to: \"figure out how to give people open-weights models that can prove a safety bar, where even their abliterated versions are tested to be safe\"."
+      ]
+    ]
+  }
+}

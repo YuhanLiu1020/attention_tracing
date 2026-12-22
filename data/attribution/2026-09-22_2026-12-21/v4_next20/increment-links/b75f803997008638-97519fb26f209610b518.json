@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:24:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1967,
+    "completion_tokens": 38,
+    "total_tokens": 2005,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 175
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Finite State Machines",
+        "以有限状态机显式建模智能体工作流状态与转移的运行控制机制。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:06:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2213,
+    "completion_tokens": 205,
+    "total_tokens": 2418,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 293
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Post-Training Methods",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Post-Training Methods",
+        "RLM Training",
+        "针对递归语言模型结构进行训练的方法，区别于通用后训练配方。"
+      ],
+      [
+        2,
+        "NEST",
+        "Training Data",
+        "Data-Constrained Training",
+        "在训练数据受限条件下调整模型规模与训练策略的方法。"
+      ],
+      [
+        3,
+        "NEST",
+        "Compute Infrastructure",
+        "Asynchronous Multi-Cluster Training",
+        "跨多个算力集群异步执行训练任务的方法。"
+      ],
+      [
+        4,
+        "NEST",
+        "Model Compression",
+        "NVFP4 Training",
+        "使用 NVFP4 低精度格式进行模型训练的方法。"
+      ],
+      [
+        5,
+        "NEST",
+        "Model Compression",
+        "FP4 Training",
+        "使用 FP4 低精度格式进行模型训练与采样的方法。"
+      ],
+      [
+        6,
+        "NEST",
+        "Training Data",
+        "General QA VQA Data",
+        "在视觉语言模型训练各阶段保留通用问答与视觉问答数据。"
+      ],
+      [
+        7,
+        "MERGE",
+        "Training Data",
+        "Training Data",
+        ""
+      ]
+    ]
+  }
+}

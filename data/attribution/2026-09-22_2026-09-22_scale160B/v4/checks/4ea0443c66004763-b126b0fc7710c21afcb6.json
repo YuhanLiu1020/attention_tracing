@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:58:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 540,
+    "completion_tokens": 54,
+    "total_tokens": 594,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 156
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "bug",
+        "We do extensive filtering to make sure every bug violates some expected behavior that's inferable from reading the repo. So a human with enough time would certainly identify the bug. But models don't."
+      ]
+    ]
+  }
+}

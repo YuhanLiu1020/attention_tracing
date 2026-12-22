@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:24:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1979,
+    "completion_tokens": 275,
+    "total_tokens": 2254,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 699
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "LFM3",
+        "name": "LFM3",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "LFM3 tech report\n\nSix 2B-class models based on a new tri-hybrid architecture, new vision and audio encoders, LiquidCodec, pre-training, post-training, VLM, audio, omni, decision models, and even some case studies.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "tri-hybrid architecture",
+        "name": "Tri-Hybrid Architecture",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Six 2B-class models based on a new tri-hybrid architecture",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LiquidCodec",
+        "name": "LiquidCodec",
+        "sector": "creative",
+        "leaf": "audio_generation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "new vision and audio encoders, LiquidCodec, pre-training, post-training",
+        "ref": -1
+      }
+    ]
+  }
+}

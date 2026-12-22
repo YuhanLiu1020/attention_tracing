@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:24:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 795,
+    "completion_tokens": 213,
+    "total_tokens": 1008,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 411
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Nano Banana 3",
+        "Introducing Nano Banana 3, our biggest update since v1 with new editing controls incl. transparent and SVG layering for professional workflows 🍌"
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "Promptable 2D instance segmentation",
+        "- Promptable 2D instance segmentation, metric depth, and 3D surface normals"
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "metric depth",
+        "- Promptable 2D instance segmentation, metric depth, and 3D surface normals"
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "3D surface normals",
+        "- Promptable 2D instance segmentation, metric depth, and 3D surface normals"
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "thinking_level",
+        "- thinking_level supports minimal, medium (default), and high (no \"low\" option)"
+      ],
+      [
+        5,
+        "discuss",
+        1,
+        "alpha PNGs",
+        "- For alpha PNGs, leave \"checkerboard\" and background colors out of your prompt"
+      ]
+    ]
+  }
+}

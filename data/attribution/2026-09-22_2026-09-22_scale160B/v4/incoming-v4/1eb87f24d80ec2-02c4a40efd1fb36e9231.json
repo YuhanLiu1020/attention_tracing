@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1905,
+    "completion_tokens": 87,
+    "total_tokens": 1992,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 625
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "MFU",
+        "name": "Model FLOPs Utilization",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The PyTorch chads over at Thinky are hitting MFU numbers you couldn't even fathom",
+        "ref": -1
+      }
+    ]
+  }
+}

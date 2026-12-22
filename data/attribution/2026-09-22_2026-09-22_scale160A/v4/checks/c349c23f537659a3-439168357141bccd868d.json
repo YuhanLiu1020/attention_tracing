@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 511,
+    "completion_tokens": 134,
+    "total_tokens": 645,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 255
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Argon",
+        "Gemini 4 Argon is rolling out on Antigravity for Ultra subs! It has been exciting to see 100k+ Googlers rely on the model daily within Antigravity for their work and longer horizon tasks over the last month."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Antigravity",
+        "Gemini 4 Argon is rolling out on Antigravity for Ultra subs! It has been exciting to see 100k+ Googlers rely on the model daily within Antigravity for their work and longer horizon tasks over the last month."
+      ]
+    ]
+  }
+}

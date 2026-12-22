@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:09:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 520,
+    "completion_tokens": 47,
+    "total_tokens": 567,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 136
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "PARDIG",
+        "Last week we released PARDIG which a precipitation estimate trained to map geostationary imagery to GPM radar observations."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:09:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1944,
+    "completion_tokens": 160,
+    "total_tokens": 2104,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 664
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "cache hit rate",
+        "name": "Cache Hit Rate",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Numbers here are too low, average cache hit rate on AGY was closer to 86% on launch.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "AGY",
+        "name": "AGY",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "average cache hit rate on AGY was closer to 86% on launch.",
+        "ref": -1
+      }
+    ]
+  }
+}

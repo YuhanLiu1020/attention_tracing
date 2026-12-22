@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:21:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 470,
+    "completion_tokens": 82,
+    "total_tokens": 552,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 214
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "harness and model co-training",
+        "The biggest harness and model co-training gains can be made by creating environments to manage the human-agent team experience"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "environments to manage the human-agent team experience",
+        "The biggest harness and model co-training gains can be made by creating environments to manage the human-agent team experience"
+      ]
+    ]
+  }
+}

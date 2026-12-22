@@ -1,0 +1,33 @@
+{
+  "unit_id": "2115096322894147910",
+  "at": "2026-12-21T06:50:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1172,
+    "completion_tokens": 69,
+    "total_tokens": 1241,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 148
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ProgramBench",
+        "name": "ProgramBench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Progress on ProgramBench is crazy!",
+        "ref": -1
+      }
+    ]
+  }
+}

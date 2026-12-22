@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:53:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 472,
+    "completion_tokens": 50,
+    "total_tokens": 522,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 216
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "inductive reasoning",
+        "It should not matter how the inductive reasoning is encoded. What matters is that you train the model to be inductive and that you let it perform induction at test time."
+      ]
+    ]
+  }
+}

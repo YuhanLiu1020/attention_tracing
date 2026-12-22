@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1969,
+    "completion_tokens": 34,
+    "total_tokens": 2003,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 177
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Memory",
+        "智能体在运行中存储、检索和利用跨步骤信息的记忆机制。"
+      ]
+    ]
+  }
+}

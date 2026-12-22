@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:05:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2004,
+    "completion_tokens": 240,
+    "total_tokens": 2244,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 724
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "d1-3B",
+        "name": "d1-3B",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "d1-3B has impeccable performance in text and vision",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "d1-omni-600M",
+        "name": "d1-omni-600M",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "d1-omni-600M supports text, vision, and audio!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "huggingface space",
+        "name": "Hugging Face Space",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Try our @huggingface space with interactive games today",
+        "ref": -1
+      }
+    ]
+  }
+}

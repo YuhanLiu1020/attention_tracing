@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:01:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1958,
+    "completion_tokens": 76,
+    "total_tokens": 2034,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 166
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "vulnerabilities",
+        "name": "Vulnerability Patching",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We just patched over 40 vulnerabilities in Firefox",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "tag": "按发帖日回看，非当时可见",
+  "start": "2026-09-22",
+  "end": "2026-12-20",
+  "days": 90,
+  "emitted": 0,
+  "suppressed": 0,
+  "peak_breadth": 2,
+  "unique_winning_events": 236,
+  "begin": "2026-09-22",
+  "mode": "published",
+  "rule": {
+    "cooldown": 5,
+    "min_breadth": 3,
+    "min_momentum": 2.0,
+    "min_strong": 0.3,
+    "repeat_multiple": 2.0
+  },
+  "version": 1
+}

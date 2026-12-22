@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2203,
+    "completion_tokens": 255,
+    "total_tokens": 2458,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 283
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Training Data",
+        "Training Data Transparency",
+        "训练数据来源与使用情况的公开可核查程度。"
+      ],
+      [
+        1,
+        "NEST",
+        "Training Data",
+        "Training Data Efficiency",
+        "以更少训练数据达到目标性能的数据利用效率。"
+      ],
+      [
+        2,
+        "NEST",
+        "Information Security",
+        "Memory-Safe C",
+        "以内存安全语言构建系统栈的安全保障。"
+      ],
+      [
+        3,
+        "NEST",
+        "Training Data",
+        "Data Efficient Methods",
+        "通过方法或架构设计减少训练数据需求。"
+      ],
+      [
+        4,
+        "NEST",
+        "Spatial Perception",
+        "Point Tracking",
+        "对视频或场景中点的跨帧对应与运动轨迹估计。"
+      ],
+      [
+        5,
+        "NEST",
+        "Robot Learning",
+        "Single-Demo Robot Guidance",
+        "仅凭单次演示引导机器人完成操作任务。"
+      ],
+      [
+        6,
+        "MERGE",
+        "Post-Training Methods",
+        "Post-Training Methods",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Post-Training Methods",
+        "LoRA Fine-Tuning",
+        "用低秩适配器对模型进行参数高效微调。"
+      ],
+      [
+        8,
+        "NEST",
+        "Training Data",
+        "Arena Style Preference Data",
+        "以竞技场式成对比较收集的偏好训练数据。"
+      ],
+      [
+        9,
+        "NEST",
+        "Training Data",
+        "Data Inspection Practices",
+        "对训练数据质量与分布进行人工检查的实践。"
+      ]
+    ]
+  }
+}

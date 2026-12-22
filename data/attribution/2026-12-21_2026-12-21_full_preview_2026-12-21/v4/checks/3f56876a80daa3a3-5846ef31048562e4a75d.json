@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T17:02:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 455,
+    "completion_tokens": 40,
+    "total_tokens": 495,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 199
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Hermes",
+        "Hermes makes it super easy to switch to any model you want, local, api, subscription, you name it"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1976,
+    "completion_tokens": 95,
+    "total_tokens": 2071,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 696
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "non-contrastive methods",
+        "name": "Non-Contrastive EBM Training",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "There are many non-contrastive methods to train EBMs.... \nThey tend to be more effective.",
+        "ref": -1
+      }
+    ]
+  }
+}

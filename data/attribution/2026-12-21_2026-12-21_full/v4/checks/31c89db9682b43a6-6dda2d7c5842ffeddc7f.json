@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-22T03:25:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1013,
+    "completion_tokens": 258,
+    "total_tokens": 1271,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 629
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Ada",
+        "Happy to see OpenAI making progress on core AI R&D capabilities with their new model Ada!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "core AI R&D capabilities",
+        "Happy to see OpenAI making progress on core AI R&D capabilities with their new model Ada!"
+      ],
+      [
+        2,
+        "adopt",
+        0,
+        "Codex",
+        "Codex became my go-to model two months ago for anything research/development related."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Claude",
+        "The reason was that Claude couldn’t solve a fairly simple research problem."
+      ],
+      [
+        4,
+        "experiment",
+        0,
+        "Astra",
+        "Recalling that they’d mentioned nerfing the model, I gave Astra a go, and it solved it in five minutes."
+      ],
+      [
+        5,
+        "adopt",
+        0,
+        "Claude",
+        "I still use Claude to fetch messages from Slack, build visualizations/dashboards, and handle other such quotidian tasks"
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "plurality",
+        "This is why we need plurality."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "democratize AI",
+        "We need to completely democratize AI."
+      ],
+      [
+        8,
+        "build",
+        0,
+        "Nemotron",
+        "(that's why we're pushing so hard at Nemotron to build this)"
+      ]
+    ]
+  }
+}

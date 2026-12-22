@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:23:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 553,
+    "completion_tokens": 132,
+    "total_tokens": 685,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 169
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "TRL v1.15",
+        "TRL v1.15 is out. Our biggest optimization ever."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Fused LM head",
+        "Fused LM head, on by default:\n\n→ up to 82% less peak VRAM\n→ 7x longer sequences\n→ DPO 10k → 59k tokens, GRPO 29k → 115k"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "peak VRAM",
+        "Fused LM head, on by default:\n\n→ up to 82% less peak VRAM"
+      ]
+    ]
+  }
+}

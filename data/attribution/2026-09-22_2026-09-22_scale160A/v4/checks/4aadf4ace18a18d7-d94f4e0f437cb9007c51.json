@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-21T14:55:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 541,
+    "completion_tokens": 191,
+    "total_tokens": 732,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 157
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "ultra-low-bit quantization",
+        "Keras now supports ultra-low-bit quantization."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "TernaryDense",
+        "You can use TernaryDense, 2-bit packing, and GPTQ/AWQ quantization to reduce memory overhead and accelerate inference for any KerasHub model."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "2-bit packing",
+        "You can use TernaryDense, 2-bit packing, and GPTQ/AWQ quantization to reduce memory overhead and accelerate inference for any KerasHub model."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "GPTQ/AWQ quantization",
+        "You can use TernaryDense, 2-bit packing, and GPTQ/AWQ quantization to reduce memory overhead and accelerate inference for any KerasHub model."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Keras",
+        "Keras now supports ultra-low-bit quantization."
+      ],
+      [
+        5,
+        "context"
+      ]
+    ]
+  }
+}

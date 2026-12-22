@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:42:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 560,
+    "completion_tokens": 123,
+    "total_tokens": 683,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 176
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "dots",
+        "I had barely set up dots and hadn't interacted at all with it, when it notified me of someone name-squatting my github account (called kIieret instead of klieret -- yes those are different)."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "name-squatting",
+        "I had barely set up dots and hadn't interacted at all with it, when it notified me of someone name-squatting my github account (called kIieret instead of klieret -- yes those are different)."
+      ]
+    ]
+  }
+}

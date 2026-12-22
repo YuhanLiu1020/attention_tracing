@@ -1,0 +1,187 @@
+{
+  "version": "r3",
+  "entities": [
+    [
+      "benchmark",
+      "ProgramBench"
+    ],
+    [
+      "benchmark",
+      "SWE-sweep"
+    ],
+    [
+      "benchmark",
+      "SWE-bench"
+    ],
+    [
+      "benchmark",
+      "ARC-AGI-1",
+      "ARC 1"
+    ],
+    [
+      "benchmark",
+      "ARC-AGI-2",
+      "ARC 2"
+    ],
+    [
+      "benchmark",
+      "ARC-AGI-3",
+      "ARC 3"
+    ],
+    [
+      "product",
+      "Claude Code"
+    ],
+    [
+      "product",
+      "Codex"
+    ],
+    [
+      "product",
+      "Together Compiler"
+    ],
+    [
+      "project",
+      "SGLang",
+      "@sgl_project"
+    ],
+    [
+      "project",
+      "KerasHub"
+    ],
+    [
+      "model",
+      "BLIP-3D"
+    ],
+    [
+      "model",
+      "WildTrack3D"
+    ],
+    [
+      "model",
+      "Claude Haiku 5.5",
+      "Haiku 5.5"
+    ],
+    [
+      "model",
+      "GPT-6.3 Astra",
+      "6.3 Astra",
+      "Astra 6.3"
+    ],
+    [
+      "model",
+      "Flora"
+    ],
+    [
+      "company",
+      "Applied Compute"
+    ],
+    [
+      "project",
+      "LiteLLM 1.107.0"
+    ],
+    [
+      "project",
+      "JAX"
+    ]
+  ],
+  "ambiguous": [
+    "training data",
+    "synthetic datasets",
+    "leak-free benchmark",
+    "1.92M training-ready assets",
+    "leaderboard",
+    "bug-finding benchmark",
+    "harder version",
+    "agentic framework",
+    "simulation engine",
+    "annotation engine",
+    "ARC-AGI-(n+1)",
+    "GPT Image 2+",
+    "Neon",
+    "the paper",
+    "benchmark",
+    "dataset",
+    "the model",
+    "code",
+    "model",
+    "the next version",
+    "Molmo3 Somehow",
+    "GOT"
+  ],
+  "concepts": [
+    [
+      "reasoning/reasoning",
+      "Large Reasoning Models",
+      "Large Reasoning Model",
+      "LRM",
+      "LRMs"
+    ],
+    [
+      "infra/inference_engine",
+      "Speculative Decoding",
+      "speculative decode"
+    ],
+    [
+      "coding/software_evaluation",
+      "Proactive Bug Detection",
+      "proactive bug discovery",
+      "proactive bug finding",
+      "proactive bug detection before user reports",
+      "proactive bug discovery without failure information"
+    ],
+    [
+      "agents/context_engineering",
+      "Context Compaction",
+      "context compression via compaction"
+    ],
+    [
+      "reasoning/reasoning",
+      "Test-time Compute Scaling",
+      "scaling test-time compute"
+    ],
+    [
+      "reasoning/reasoning",
+      "Recursive Self-Improvement",
+      "AI recursive self-improvement",
+      "RSI",
+      "recursively self-improving systems"
+    ],
+    [
+      "foundation/architectures",
+      "Transformer Architecture",
+      "Transformers"
+    ],
+    [
+      "safety/ai_safety",
+      "Artificial Consciousness",
+      "machine consciousness"
+    ],
+    [
+      "infra/inference_engine",
+      "Polymorphic Inference",
+      "polymorphic inference workloads"
+    ],
+    [
+      "math/formal_verification",
+      "AI-assisted formal methods",
+      "AI-accelerated formal methods",
+      "AI-aided formal methods"
+    ],
+    [
+      "agents/orchestration",
+      "Agent Harness",
+      "agent harness research"
+    ],
+    [
+      "robotics/spatial_intelligence",
+      "3D Grounding"
+    ],
+    [
+      "reasoning/reasoning",
+      "Inductive reasoning paradigm",
+      "inductive paradigm"
+    ]
+  ],
+  "effective_at": "2026-12-21T11:03:34Z"
+}

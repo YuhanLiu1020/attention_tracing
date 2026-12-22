@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:05:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1994,
+    "completion_tokens": 358,
+    "total_tokens": 2352,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 714
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Dynamic Tool Retrieval",
+        "name": "Dynamic Tool Retrieval",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We just shipped Dynamic Tool Retrieval in the Gemini API.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini API",
+        "name": "Gemini API",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We just shipped Dynamic Tool Retrieval in the Gemini API.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "remote MCP servers",
+        "name": "Remote MCP Servers",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "- Defer functions and remote MCP servers",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Server-side tool search",
+        "name": "Server-Side Tool Search",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "- Server-side tool search.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "loading 200 tool on turn 1",
+        "name": "Tool Definition Context Overload",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Stop loading 200 tool on turn 1.",
+        "ref": -1
+      }
+    ]
+  }
+}

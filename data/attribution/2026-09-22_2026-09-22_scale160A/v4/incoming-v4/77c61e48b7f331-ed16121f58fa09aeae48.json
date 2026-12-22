@@ -1,0 +1,172 @@
+{
+  "at": "2026-12-21T14:54:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2179,
+    "completion_tokens": 907,
+    "total_tokens": 3086,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 899
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Model-based planning",
+        "name": "Model-Based Planning",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Model-based planning (Adjoint state method) goes back to the late 1950/early 1960s, MPC (which includes updating the model online) to the 1970s.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "MPC",
+        "name": "Model Predictive Control",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "MPC (which includes updating the model online) to the 1970s.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL",
+        "name": "Reinforcement Learning",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "There is no learned \"reward model\" or \"critic\" in these formulations. The energy function can be engineered. So no RL whatsoever.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "value function",
+        "name": "Value Function Learning",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Now, learning a value function or critic is RL-like.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "world model",
+        "name": "World Models",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "But if you already have a good world model making predictions in representation space, the value function is merely a tiny task-specific projection head on top of your world model encoder.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "hierarchical WM",
+        "name": "Hierarchical World Models",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Ultimately, planning must be hierarchical (with a hierarchical WM) to be efficient and use gradient-based optimization (see our paper on H-JEPA).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "H-JEPA",
+        "name": "H-JEPA",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "(see our paper on H-JEPA)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Planning",
+        "name": "Planning Sample Efficiency",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Planning is *not* sample inefficient, on the contrary it is very sample efficient, allowing to solve unknown problems zero shot.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Planning (particularly non-hierarchical)",
+        "name": "Planning Compute Inefficiency",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Planning (particularly non-hierarchical) is *compute inefficient*.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "amortized inference",
+        "name": "Amortized Inference",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "But there are easy ways to accelerate it using \"amortized inference\" (which amounts to training task-dependent, goal-conditioned policies to predict the results of planning).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "generalizes",
+        "name": "Learning Generalization",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It also generalizes much more widely than task-specific policies.",
+        "ref": -1
+      }
+    ]
+  }
+}

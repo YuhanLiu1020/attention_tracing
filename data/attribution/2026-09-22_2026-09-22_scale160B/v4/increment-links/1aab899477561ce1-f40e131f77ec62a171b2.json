@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:07:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2338,
+    "completion_tokens": 288,
+    "total_tokens": 2626,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 418
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Compute Infrastructure",
+        "Domestic Chip Serving",
+        "在特定国产芯片生态上部署和运行模型推理服务的算力供给方式。"
+      ],
+      [
+        1,
+        "NEST",
+        "Compute Infrastructure",
+        "AWS GPU Pretraining",
+        "使用云厂商 GPU 集群进行模型预训练的大规模算力供给。"
+      ],
+      [
+        2,
+        "NEST",
+        "Compute Infrastructure",
+        "Low-Precision Hardware Absence",
+        "在缺少低精度硬件支持时绕过该限制的算力部署方式。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Applications",
+        "AI Functions in SQL",
+        "在数据库查询中调用 AI 函数完成分析任务的应用方式。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Applications",
+        "AI Output Verification",
+        "对 AI 生成结果进行核验并维护任务正确性的应用实践。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Applications",
+        "Full-Stack AI Platform",
+        "覆盖模型到应用全链路的 AI 平台构建。"
+      ],
+      [
+        6,
+        "NEST",
+        "Scaling Laws",
+        "Superhuman AI Training Compute",
+        "超人类 AI 训练所需计算量与规模关系的判断。"
+      ],
+      [
+        7,
+        "NEST",
+        "AI Governance",
+        "AI Training Pause Policy",
+        "围绕 AI 训练暂停与能力追赶的国际政策安排。"
+      ],
+      [
+        8,
+        "NEST",
+        "AI Governance",
+        "AI Power Decentralization",
+        "通过开放权重与安全证明分散 AI 权力的治理主张。"
+      ],
+      [
+        9,
+        "NEST",
+        "AI Governance",
+        "AI Regulation",
+        "对 AI 监管措施及其负面影响的政策讨论。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>研究者关注 · 母概念与证据</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f0;color:#1c3534;font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1420px;margin:auto;padding:32px 4vw}header,.row,nav,.metric,.card,.tags{display:flex;align-items:center;gap:10px}header,.row,.card{justify-content:space-between}
+header{font:12px Menlo,monospace;color:#387269;letter-spacing:1px}a{color:#136758;text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:30px;letter-spacing:-1px;margin:18px 0 2px}h2{font-size:23px;margin:2px 0}p{margin:6px 0}small,.muted{color:#607472}small{font-size:12px}b{font-weight:620}
+.metric{gap:0;margin:22px 0 12px;background:#173e3c;border-radius:12px;color:white;overflow:hidden}.metric div{flex:1;padding:15px 23px}.metric span{display:block;font-size:13px;color:#c3dad2}.metric b{display:block;font:500 27px/1.35 Menlo,monospace;color:#f8fff7}
+nav{margin:16px 0;flex-wrap:wrap}input,select,button{color:inherit;background:white;font:inherit;border:1px solid #d5ddd8;padding:9px 13px;border-radius:7px;cursor:pointer}input{flex:1;min-width:185px;cursor:text}input:focus,button:focus-visible{outline:2px solid #2f8e81}
+.grid{display:grid;grid-template-columns:minmax(325px,35%) minmax(0,1fr);gap:16px}
+article,aside{background:white;border:1px solid #d8e0da;border-radius:11px;height:66vh;overflow:auto}
+aside>.row{background:#edf1ea;position:sticky;top:0;z-index:1;padding:12px 16px}aside button{display:block;text-align:left;width:100%;padding:13px 16px;border-radius:0;border:0;border-bottom:1px solid #edf0ee}aside button:hover{background:#f5f8f7}aside button.on{background:#e0f2ec;box-shadow:inset 4px 0 #157569}
+aside strong{font-size:15px}.bar{background:#e4ece8;height:3px;margin-top:9px}.bar i{display:block;height:3px;background:#418b7b}
+article{padding:20px 22px}summary{cursor:pointer}details.entry{border:1px solid #dce3de;border-radius:9px;margin:12px 0}details.entry>summary{padding:13px 15px}
+.entry[open]>summary{background:#f3f7f4;border-radius:9px 9px 0 0}.tag{display:inline-block;font-size:12px;background:#e2f1eb;padding:2px 7px;border-radius:5px;color:#216453}.pending{background:#f5eee2;color:#81562c}
+.evidence{padding:13px 16px;border-top:1px solid #e8eeeb}.evidence p{overflow-wrap:anywhere}blockquote{margin:8px 0 5px;background:#f7f7f4;padding:11px 14px;white-space:pre-wrap;overflow-wrap:anywhere;border-left:3px solid #94b3a9}mark{background:#ffe7a3;color:inherit}
+.meta{display:inline-block;float:right;color:#5b726b;font-size:12px}.why{font-size:13px;color:#72521a}.detailnote{padding:8px 0;font-size:13px;color:#586f67;overflow-wrap:anywhere}.tags{flex-wrap:wrap;margin:9px 0}footer{font-size:12px;color:#667877;margin:15px 0}
+@media(max-width:780px){main{padding:16px}.grid{grid-template-columns:1fr}aside{height:34vh}article{height:auto;padding:16px}.metric{flex-wrap:wrap}.metric div{min-width:32%;padding:10px}.metric b{font-size:21px}.meta{float:none;display:block;margin-top:4px}header{flex-wrap:wrap}}
+</style>
+<main>
+<header><b>ATTENTION TRACING　/　ATTRIBUTION V3</b><a href="../v2/index.html">打开 V2 原文复核页 ↗</a></header>
+<h1>研究者在关注什么</h1>
+<p class="muted" id="sub"></p>
+<div class="metric" id="metrics"></div>
+<nav><input type="search" id="query" aria-label="搜索" placeholder="搜索母概念、术语、作者、原文"><select id="filter" aria-label="筛选"><option value="all">全部母概念</option><option value="multi">多人关注</option><option value="new">含新晋锚点</option><option value="merge">含同义合并</option><option value="change">含复核调整</option></select><select id="sort" aria-label="排序"><option value="authors">按研究者人数</option><option value="conversations">按独立对话数</option><option value="terms">按术语数</option></select><button id="clear">重置</button></nav>
+<div class="grid"><aside><div class="row"><b id="n"></b><small>人数 / 对话</small></div><div id="list"></div></aside><article id="detail"></article></div>
+<footer>人数按研究者 ID 去重，对话按对话 ID 去重。术语达到 2 人或 3 个独立对话后晋升。原有锚点保留。母概念只聚合技术术语，产品、公司及模型可在 V2 复核。筛选定位匹配记录，计数始终为整个窗口。点击术语查看原帖和归并理由。</footer>
+</main>
+<script type="application/json" id="data">DATA_HERE</script>
+<script>
+const $=s=>document.getElementById(s), d=JSON.parse($("data").textContent), s=d.stats;
+function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}
+const add=(where,tag,txt,cls)=>{const n=el(tag,txt,cls);where.append(n);return n};
+$("sub").textContent=d.window.replace("_"," — ")+"　UTC，结束日不含。仅展示作者有原文证据的技术主题与问题。";
+for(let [label,value] of [["母概念",s.parents],["标准术语",s.terms],["新晋术语锚点",s.promoted_terms],["母概念去重记录",s.parent_records],["作者证据",s.evidence]]){
+ const box=add($("metrics"),"div");add(box,"span",label);add(box,"b",value)
+}
+const terms=new Map(d.terms.map(t=>[t.node_id,t])),parents=new Map(d.parents.map(r=>[r.node_id,r]));
+const maximum=Math.max(1,...d.parents.map(p=>p.authors));let current,filtered;
+const op={SEED:"原有锚点",NEST:"NEST · 下挂",MERGE:"MERGE · 同义合并"};
+const status={seed:"原有锚点",threshold:"新晋锚点",pending:"候选"};
+function show(id){
+ current=id;const a=$("detail");a.replaceChildren();a.scrollTop=0;
+ for(const b of $("list").children)b.classList.toggle("on",b.dataset.id===id);
+ const p=parents.get(id);if(!p){add(a,"p","没有匹配的记录，请尝试其他关键词。");return}
+ add(a,"small",p.cn+"  /  "+(p.status==="active"?"活跃母概念":"候选母概念"));add(a,"h2",p.name);
+ add(a,"p",p.authors+" 位作者 · "+p.conversations+" 个对话 · "+p.terms+" 个术语 · "+p.evidence+" 条证据","muted");
+ const tags=add(a,"div",undefined,"tags");for(const h of p.handles)add(tags,"span","@"+h,"tag");
+ const hits=filtered.filter(r=>r.parent_id===id);let first=true;
+ for(const t of d.terms.filter(t=>t.parent_id===id)){
+  const refs=hits.filter(r=>r.term_id===t.node_id);if(!refs.length)continue;
+  const c=add(a,"details",undefined,"entry");c.open=first;first=false;
+  const title=add(c,"summary");add(title,"b",t.name);add(title,"span",status[t.reason]+"　"+t.authors+" 人 · "+t.conversations+" 对话","meta");
+  for(const r of refs){
+   const e=add(c,"div",undefined,"evidence");
+   add(e,"span",op[r.operation],"tag");add(e,"span","　"+r.name+" → "+r.standard);
+   if(r.why)add(e,"p","复核调整　"+r.why,"why");
+   for(const v of r.events){
+    const b=add(e,"blockquote");const i=v.evidence_quote.indexOf(v.surface);
+    if(i<0)b.textContent=v.evidence_quote;else{b.append(v.evidence_quote.slice(0,i),el("mark",v.surface),v.evidence_quote.slice(i+v.surface.length))}
+    const link=add(e,"a","@"+v.handle+"　"+v.created_at.slice(0,10)+" · "+v.action+" ↗");
+    if(/^https:\/\/(?:www\.)?(?:x|twitter)\.com\//.test(v.url))link.href=v.url;link.target="_blank";link.rel="noopener noreferrer"
+   }
+   const trace=add(e,"details",undefined,"detailnote");add(trace,"summary","查看召回与归并过程");
+   add(trace,"p","召回候选　"+r.retrieved.map(x=>x.name).join(" · "));
+   add(trace,"p","初始术语　"+r.term+"　/　"+(r.cluster===null?"种子":("向量簇 "+(r.cluster+1))));
+   if(r.cluster!==null)add(trace,"p","模型建议　"+r.proposal.join("  /  "));
+   add(trace,"p","原始概念 ID　"+r.concept_id)
+  }
+ }
+}
+function render(){
+ const q=$("query").value.toLowerCase().trim().replace(/^@/,""),f=$("filter").value,k=$("sort").value;
+ filtered=d.rows.filter(r=>{
+  const p=parents.get(r.parent_id),t=terms.get(r.term_id);
+  if(f==="multi"&&p.authors<2||f==="new"&&t.reason!=="threshold"||f==="merge"&&r.operation!=="MERGE"||f==="change"&&!r.why)return false;
+  return [p.cn,p.name,t.name,r.name,r.term,...r.events.flatMap(e=>[e.handle,e.evidence_quote])].join(" ").toLowerCase().includes(q)
+ });
+ const ids=new Set(filtered.map(r=>r.parent_id)),visible=d.parents.filter(p=>ids.has(p.node_id)).sort((a,b)=>b[k]-a[k]);
+ $("n").textContent="母概念　"+visible.length+" / "+s.parents;
+ $("list").replaceChildren();$("list").parentElement.scrollTop=0;
+ for(const p of visible){
+  const b=add($("list"),"button");b.dataset.id=p.node_id;b.onclick=()=>show(p.node_id);
+  const line=add(b,"div",undefined,"row");add(line,"strong",p.cn);add(line,"b",p.authors+" / "+p.conversations);
+  add(b,"small",p.name+"　·　"+p.terms+" 个术语");add(add(b,"div",undefined,"bar"),"i").style.width=(p.authors/maximum*100)+"%"
+ }
+ show(visible[0]?.node_id)
+}
+$("query").oninput=render;$("filter").onchange=render;$("sort").onchange=render;
+$("clear").onclick=()=>{$("query").value="";$("filter").value="all";$("sort").value="authors";render()};render()
+</script></html>

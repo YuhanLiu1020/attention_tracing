@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:06:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2061,
+    "completion_tokens": 247,
+    "total_tokens": 2308,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 781
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "using AI Benchmarks incorrectly",
+        "name": "Benchmark Misuse",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I think many people are using AI Benchmarks incorrectly, including as a replacement for product-specific evals.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "product-specific evals",
+        "name": "Product-Specific Evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "including as a replacement for product-specific evals.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "audit a benchmark",
+        "name": "Benchmark Auditing",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "In this post, we describe how you can quickly audit a benchmark and come to your own conclusions on how to best use them.",
+        "ref": -1
+      }
+    ]
+  }
+}

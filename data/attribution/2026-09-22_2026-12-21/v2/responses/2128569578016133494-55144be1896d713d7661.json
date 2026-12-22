@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1309,
+    "completion_tokens": 94,
+    "total_tokens": 1403,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 157
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "secp256k1",
+        "name": "secp256k1",
+        "sector": "safety",
+        "leaf": "cryptography",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "The problem is secp256k1, not the blockchain. For now! Still seems pretty cataclysmic though.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T14:54:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 619,
+    "completion_tokens": 62,
+    "total_tokens": 681,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 235
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        2,
+        "Anthropic",
+        "Anthropic is an information black hole."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "context"
+      ],
+      [
+        6,
+        "context"
+      ],
+      [
+        7,
+        "unclear"
+      ]
+    ]
+  }
+}

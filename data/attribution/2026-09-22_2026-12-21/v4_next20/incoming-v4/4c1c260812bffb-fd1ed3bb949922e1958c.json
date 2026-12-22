@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1925,
+    "completion_tokens": 81,
+    "total_tokens": 2006,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 645
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "decisions model",
+        "name": "Decision Models",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "there is a whole decisions model craze right now that has been rejuvenating fast control",
+        "ref": -1
+      }
+    ]
+  }
+}

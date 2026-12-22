@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1991,
+    "completion_tokens": 80,
+    "total_tokens": 2071,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 711
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "throughput",
+        "name": "Inference Throughput",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Week 2: it flies at 5x throughput 🚀",
+        "ref": -1
+      }
+    ]
+  }
+}

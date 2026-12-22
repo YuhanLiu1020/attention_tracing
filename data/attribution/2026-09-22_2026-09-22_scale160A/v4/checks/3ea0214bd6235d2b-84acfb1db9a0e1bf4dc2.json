@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 474,
+    "completion_tokens": 58,
+    "total_tokens": 532,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 218
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "pretraining webtext",
+        "We may have reached peak data for pretraining webtext, but there's still plenty of gold to be mined if you know where to look and are stubborn enough to go digging ⛏️"
+      ]
+    ]
+  }
+}

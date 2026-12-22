@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:03:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2005,
+    "completion_tokens": 361,
+    "total_tokens": 2366,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 725
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "context layer",
+        "name": "LLM Context Layer",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I have heard people use context layer and semantic layer interchangeably in LLM circles, so I’m assuming “context layer” is a semantic layer but designed for an LLM to query (so it might also include “memory” about the data or domain).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "relational data model",
+        "name": "Relational Data Model",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I agree with you re representing the context layer in the relational data model & automating its creation.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "unstructured data analysis + reasoning",
+        "name": "Unstructured Data Analysis",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "However I think some parts of the creation have to be done by LLMs, particularly unstructured data analysis + reasoning.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "quality of the context layer",
+        "name": "Context Layer Quality",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "LLMs can be incorrect, hence the importance of now trying to measure the quality of the context layer.",
+        "ref": -1
+      }
+    ]
+  }
+}

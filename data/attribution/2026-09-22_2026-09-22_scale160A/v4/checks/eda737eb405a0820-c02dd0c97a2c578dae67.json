@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:21:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 471,
+    "completion_tokens": 56,
+    "total_tokens": 527,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 215
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Antigravity harness",
+        "Glad to see the improvement purely through switching to the Antigravity harness. Always more work to do but working hard to make sure it’s the best harness across all frontier models!"
+      ]
+    ]
+  }
+}

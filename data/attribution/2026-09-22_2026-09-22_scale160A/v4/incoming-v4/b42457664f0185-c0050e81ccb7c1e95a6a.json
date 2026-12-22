@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1927,
+    "completion_tokens": 245,
+    "total_tokens": 2172,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 647
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "safetyist/doomers argument",
+        "name": "AI Safety",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But the safetyist/doomers argument is convincing governments to help Anthropic keep AI under lock and key, making it less open and ultimately less safe.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Anthropic",
+        "name": "Anthropic",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "convincing governments to help Anthropic keep AI under lock and key, making it less open and ultimately less safe.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "less open",
+        "name": "Open Source",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "making it less open and ultimately less safe.",
+        "ref": -1
+      }
+    ]
+  }
+}

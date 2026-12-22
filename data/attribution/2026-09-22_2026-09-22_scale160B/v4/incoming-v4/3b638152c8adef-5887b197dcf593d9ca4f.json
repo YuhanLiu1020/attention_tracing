@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:24:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2022,
+    "completion_tokens": 82,
+    "total_tokens": 2104,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 742
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini Decisions API",
+        "name": "Gemini Decisions API",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "In case you missed it: we launched the Gemini Decisions API 2 days ago.",
+        "ref": -1
+      }
+    ]
+  }
+}

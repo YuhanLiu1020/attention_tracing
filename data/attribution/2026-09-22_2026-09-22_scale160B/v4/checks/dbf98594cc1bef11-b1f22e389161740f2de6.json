@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:24:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 532,
+    "completion_tokens": 138,
+    "total_tokens": 670,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 148
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LFM3",
+        "LFM3 tech report\n\nSix 2B-class models based on a new tri-hybrid architecture, new vision and audio encoders, LiquidCodec, pre-training, post-training, VLM, audio, omni, decision models, and even some case studies."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "tri-hybrid architecture",
+        "Six 2B-class models based on a new tri-hybrid architecture, new vision and audio encoders, LiquidCodec, pre-training, post-training, VLM, audio, omni, decision models, and even some case studies."
+      ]
+    ]
+  }
+}

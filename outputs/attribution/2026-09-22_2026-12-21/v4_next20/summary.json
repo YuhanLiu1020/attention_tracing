@@ -1,0 +1,31 @@
+{
+  "people": 20,
+  "posts": 604,
+  "units": 580,
+  "failed_units": 2,
+  "accepted_authors": 13,
+  "technical_posts": 148,
+  "terms": 213,
+  "direct": 21,
+  "parents": 36,
+  "multi": 19,
+  "records": 199,
+  "evidence": 246,
+  "leader": "sethkarten",
+  "lead_evidence": 172,
+  "other": {
+    "parents": 22,
+    "multi": 10,
+    "records": 53,
+    "evidence": 74
+  },
+  "held": 2,
+  "initial_anchors": 50,
+  "combined_anchors": 53,
+  "new_anchors": [
+    "Chain-of-Thought Monitoring",
+    "Multi-Agent Systems",
+    "Test-Time Search"
+  ],
+  "costs_upper_usd": 0.54345
+}

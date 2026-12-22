@@ -1,0 +1,10 @@
+{
+  "id": "2105670844869398609",
+  "uid": "1388792248100442112",
+  "handle": "KLieret",
+  "text": "Lots of quality filters to ensure (a) bugs are legitimate, and (b) can be discovered without hints by the model.\nWe verify with programmatic + LM + human checks that each bug reproduces, its gold fix works, its tests are fair, and its expected behavior is inferable.",
+  "url": "https://x.com/KLieret/status/2105670844869398609",
+  "parent": "2105670842105672101",
+  "created_at": "2026-10-01T14:47:05Z",
+  "collected_at": "2026-12-21T06:44:27Z"
+}

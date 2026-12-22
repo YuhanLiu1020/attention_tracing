@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:31:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 260,
+    "completion_tokens": 8,
+    "total_tokens": 268,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 260
+  },
+  "decision": {
+    "term": "Latent Token Demand"
+  }
+}

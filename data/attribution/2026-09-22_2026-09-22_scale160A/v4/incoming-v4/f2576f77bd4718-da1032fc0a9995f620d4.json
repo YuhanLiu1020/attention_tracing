@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1968,
+    "completion_tokens": 88,
+    "total_tokens": 2056,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 688
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI industry",
+        "name": "AI Industry Purpose",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The purpose of the AI industry should be to produce tools that, in the human hand, will improve human prosperity and welfare.",
+        "ref": -1
+      }
+    ]
+  }
+}

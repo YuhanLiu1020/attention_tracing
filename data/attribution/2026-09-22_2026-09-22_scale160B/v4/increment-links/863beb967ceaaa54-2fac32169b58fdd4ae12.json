@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1980,
+    "completion_tokens": 37,
+    "total_tokens": 2017,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 188
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Recursive Self-Improvement",
+        "Alignment During RSI",
+        "模型在递归自我改进过程中保持对齐的机制与风险边界。"
+      ]
+    ]
+  }
+}

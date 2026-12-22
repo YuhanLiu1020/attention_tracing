@@ -1,0 +1,53 @@
+[
+  {
+    "dimension": "entity",
+    "focus_id": "model:8bb9c3ebc5deeeb6767e",
+    "label": "Gemini 4 Neon",
+    "active_authors": 4,
+    "share": 0.275,
+    "breadth": 2,
+    "baseline": 0.0,
+    "baseline_breadth": 0.0,
+    "observed_weeks": 4,
+    "day": "2026-11-18",
+    "mode": "published",
+    "momentum": 0.275,
+    "breadth_delta": 2.0,
+    "conversations": 2,
+    "non_own": 2,
+    "ready": true,
+    "evidence": [
+      {
+        "focus_id": "model:8bb9c3ebc5deeeb6767e",
+        "first_at": "2026-11-18T21:53:22Z",
+        "handle": "klieret",
+        "conversation_id": "2123172740043505968",
+        "url": "https://x.com/klieret/status/2123172740043505968",
+        "action": "discuss",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Neon is claiming up to 39% on SWE-sweep, blowing all previous results out of the water.",
+        "event_id": "v2-2123172740043505968-0",
+        "created_at": "2026-11-18T21:53:22Z"
+      },
+      {
+        "focus_id": "model:8bb9c3ebc5deeeb6767e",
+        "first_at": "2026-11-18T23:15:59Z",
+        "handle": "fchollet",
+        "conversation_id": "2123193532186005962",
+        "url": "https://x.com/fchollet/status/2123193532186005962",
+        "action": "discuss",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Neon. Really impressive numbers at that price point.",
+        "event_id": "v2-2123193532186005962-0",
+        "created_at": "2026-11-18T23:15:59Z"
+      }
+    ],
+    "level": "signal",
+    "explanation": {
+      "summary": "@fchollet、@klieret 的发言都涉及 Gemini 4 Neon。各自的判断见下方原文。",
+      "why": "可核实 Gemini 4 Neon 在 SWE-sweep 上的成绩是否可复现，以及其价格与成绩的对应关系是否成立。",
+      "risk": "可能把两位作者对宣传数字的讨论误读为对模型实际表现的验证或采用。"
+    },
+    "explained_at": "2026-12-21T10:53:55Z"
+  }
+]

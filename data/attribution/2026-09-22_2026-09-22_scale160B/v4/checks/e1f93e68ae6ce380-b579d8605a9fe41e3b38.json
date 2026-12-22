@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:10:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 503,
+    "completion_tokens": 96,
+    "total_tokens": 599,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 247
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "agent cant access it's own .env and configs",
+        "It is actually designed so the .env lives outside the container, with the reason being so the agent cant access it's own .env and configs - the assumption is if you want it containerized, you probably want it more secure, and all your profiles should then be in containers, so none can interfere with any .env of themselves or others"
+      ]
+    ]
+  }
+}

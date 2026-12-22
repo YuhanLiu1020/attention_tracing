@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:22:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2032,
+    "completion_tokens": 330,
+    "total_tokens": 2362,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 752
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "measure how correctness changes with # MCMC steps / block size",
+        "name": "MCMC Step Block Size",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "It would be nice to measure how correctness changes with # MCMC steps / block size.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "post-filtering",
+        "name": "Post-Filtering",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I didn't see mention of post-filtering in the paper. It'd be useful to mention it in this paragraph:",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "reweighted sampling",
+        "name": "Reweighted Sampling",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I'm also curious about alternatives that replace MCMC with simple reweighted sampling.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "base+prompt logits",
+        "name": "Prompt Logit Guidance",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "E.g. slightly guide the base model with base+prompt logits.",
+        "ref": -1
+      }
+    ]
+  }
+}

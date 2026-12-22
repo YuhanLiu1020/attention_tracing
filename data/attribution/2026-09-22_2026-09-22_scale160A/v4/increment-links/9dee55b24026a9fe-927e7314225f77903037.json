@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:03:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2178,
+    "completion_tokens": 236,
+    "total_tokens": 2414,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 386
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Compute Infrastructure",
+        "TPU Unified Vmem",
+        "TPU 统一大容量片上内存的硬件资源利用与性能优化。"
+      ],
+      [
+        1,
+        "NEST",
+        "Compute Infrastructure",
+        "TPU V7",
+        "TPU v7 芯片的硬件规格与代际性能比较。"
+      ],
+      [
+        2,
+        "NEST",
+        "ML Systems",
+        "Pallas Kernel",
+        "用 Pallas 编写并运行于 TPU 的融合算子内核实现。"
+      ],
+      [
+        3,
+        "NEST",
+        "Compute Infrastructure",
+        "TPU Hardware Specs",
+        "TPU 芯片硬件规格及其与 GPU 的对比。"
+      ],
+      [
+        4,
+        "NEST",
+        "Information Security",
+        "Host Kernel Isolation",
+        "隔离宿主机 CPU 与内核以限制执行环境访问。"
+      ],
+      [
+        5,
+        "NEST",
+        "Software Engineering",
+        "Full Linux Environment Fidelity",
+        "提供从内核到用户态的完整 Linux 执行环境。"
+      ],
+      [
+        6,
+        "NEST",
+        "ML Systems",
+        "Pluggable Backend Architecture",
+        "以可插拔附加库方式接入多种机器学习后端的架构。"
+      ],
+      [
+        7,
+        "NEST",
+        "ML Systems",
+        "Backend-Agnostic Operator Implementation",
+        "为多后端提供统一算子实现以减少新后端适配工作。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2038,
+    "completion_tokens": 230,
+    "total_tokens": 2268,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 758
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Llama-4",
+        "name": "Llama-4",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "Llama-4 was a disappointment, largely because time pressure made the team overly conservative.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "world models",
+        "name": "World Models",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "My new company is focusing on world models and doing fine, thank you very much.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "SSL",
+        "name": "Self-Supervised Learning",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "I was an IC, preferring to concentrate on research in SSL and world models.",
+        "ref": -1
+      }
+    ]
+  }
+}

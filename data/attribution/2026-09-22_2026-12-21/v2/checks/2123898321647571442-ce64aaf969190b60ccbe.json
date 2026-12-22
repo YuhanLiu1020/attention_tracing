@@ -1,0 +1,72 @@
+{
+  "at": "2026-12-21T10:42:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 897,
+    "completion_tokens": 232,
+    "total_tokens": 1129,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 513
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "ARC 1",
+        "They score around 5% on ARC 1."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "ARC 2",
+        "Not only would ARC 1 be saturated, but unreleased benchmarks 10x harder (ARC 2) and 100x harder (ARC 3) would be saturated too."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "ARC 3",
+        "Not only would ARC 1 be saturated, but unreleased benchmarks 10x harder (ARC 2) and 100x harder (ARC 3) would be saturated too."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "test-time induction",
+        "AI models would have human-like fluid intelligence, thanks to a new paradigm: test-time induction (modern reasoning models)."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "next-token prediction",
+        "Scaling up next-token prediction based on web text data is hitting a wall."
+      ],
+      [
+        5,
+        "context"
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "Nvidia",
+        "Nvidia would still hold ~80% of the AI compute market."
+      ],
+      [
+        7,
+        "context"
+      ],
+      [
+        8,
+        "context"
+      ]
+    ]
+  }
+}

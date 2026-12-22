@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-21T14:55:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 620,
+    "completion_tokens": 143,
+    "total_tokens": 763,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 236
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "JEPAs",
+        "The best video understanding systems today are JEPAs, not LLMs."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "LLM base system",
+        "You can shoehorn video understanding into an LLM base system with a few tricks: boltong dedicated encoders that turn images and video into token sequences, supervised training, etc."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "RL in simulation",
+        "For robotics, you can do brute-force learning through RL in simulation."
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "LLMs are missing something big about human intelligence",
+        "So obviously, LLMs are missing something big about human intelligence."
+      ]
+    ]
+  }
+}

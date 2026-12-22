@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:00:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1975,
+    "completion_tokens": 311,
+    "total_tokens": 2286,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 183
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "multi agent",
+        "name": "Multi-Agent Systems",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Not everything needs multi agent, but if multi agent isnt effective that is a model capabilities problem",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "model capabilities problem",
+        "name": "Multi-Agent Capability Gap",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "if multi agent isnt effective that is a model capabilities problem",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "data and environments problem",
+        "name": "Training Data and Environments",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "this is a data and environments problem. Models eat the data we feed them.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "parallel computation",
+        "name": "Parallel Computation Scaling",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Tell models to do multi agent well and they open up a new scaling axis of parallel computation.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T14:53:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1935,
+    "completion_tokens": 6,
+    "total_tokens": 1941,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 143
+  },
+  "decision": {
+    "targets": []
+  }
+}

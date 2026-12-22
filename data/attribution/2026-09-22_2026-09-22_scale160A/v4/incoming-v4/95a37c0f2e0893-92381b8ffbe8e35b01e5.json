@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1954,
+    "completion_tokens": 174,
+    "total_tokens": 2128,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 674
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "RL fine-tuning of LLMs is also very sample-inefficient.",
+        "name": "RL Fine-Tuning Sample Inefficiency",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "RL fine-tuning of LLMs is also very sample-inefficient.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "post-training",
+        "name": "Post-Training Methods",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Which is why AI companies now spend more time and money of post-training than on pre-training.",
+        "ref": -1
+      }
+    ]
+  }
+}

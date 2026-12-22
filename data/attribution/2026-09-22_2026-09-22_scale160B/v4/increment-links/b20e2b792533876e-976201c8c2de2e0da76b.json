@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1976,
+    "completion_tokens": 37,
+    "total_tokens": 2013,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 184
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Reinforcement Learning",
+        "Domain RL Experts",
+        "面向特定领域任务、由领域专家参与构建或训练的强化学习专家模型。"
+      ]
+    ]
+  }
+}

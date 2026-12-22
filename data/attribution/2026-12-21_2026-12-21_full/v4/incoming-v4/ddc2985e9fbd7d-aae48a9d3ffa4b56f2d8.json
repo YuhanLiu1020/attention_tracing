@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-22T03:25:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1917,
+    "completion_tokens": 171,
+    "total_tokens": 2088,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 637
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Inkling 2 mini",
+        "name": "Inkling 2 mini",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Inkling 2 mini on your macbook doing what OpenAI Skydive does, and relatively well!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "OpenAI Skydive",
+        "name": "OpenAI Skydive",
+        "sector": "other",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Inkling 2 mini on your macbook doing what OpenAI Skydive does, and relatively well!",
+        "ref": -1
+      }
+    ]
+  }
+}

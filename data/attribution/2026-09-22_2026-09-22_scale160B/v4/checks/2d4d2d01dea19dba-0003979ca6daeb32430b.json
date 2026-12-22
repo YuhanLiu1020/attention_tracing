@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:01:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 445,
+    "completion_tokens": 27,
+    "total_tokens": 472,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 189
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "video gen backbone",
+        "Look impressive! Wander which video gen backbone it use?"
+      ]
+    ]
+  }
+}

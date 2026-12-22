@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2263,
+    "completion_tokens": 173,
+    "total_tokens": 2436,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048
+    },
+    "prompt_cache_hit_tokens": 2048,
+    "prompt_cache_miss_tokens": 215
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Inference Efficiency",
+        "Inference Benchmark Realism",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "AI Economics",
+        "Cost Per Completed Task",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Inference Efficiency",
+        "KV Cache Memory Scaling",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Inference Efficiency",
+        "Prefill Throughput Comparison",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Inference Efficiency",
+        "Inference Benchmark Realism",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Inference Efficiency",
+        "Synthetic Benchmarks",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Inference Efficiency",
+        "Eplb Vs Uniform Routing",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Inference Efficiency",
+        "Argon Capacity Constraint",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Inference Efficiency",
+        "Inference Cache Efficiency",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Model Compression",
+        "Lossless 12-Bit Quantization",
+        ""
+      ]
+    ]
+  }
+}

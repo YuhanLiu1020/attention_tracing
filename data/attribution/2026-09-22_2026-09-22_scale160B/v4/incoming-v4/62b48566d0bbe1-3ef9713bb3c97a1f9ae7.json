@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:24:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1932,
+    "completion_tokens": 83,
+    "total_tokens": 2015,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 652
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "closed harnesses",
+        "name": "Closed Agent Harnesses",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "aint it a shame they make it quite difficult to access other models in closed harnesses?",
+        "ref": -1
+      }
+    ]
+  }
+}

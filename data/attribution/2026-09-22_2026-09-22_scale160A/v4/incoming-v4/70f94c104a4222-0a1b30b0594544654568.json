@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-21T15:22:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2057,
+    "completion_tokens": 592,
+    "total_tokens": 2649,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 777
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "self-distillation",
+        "name": "Self-Distillation",
+        "sector": "reasoning",
+        "leaf": "distillation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Despite training exclusively in teams of 4, the benefits of self-distillation persist when scaling to 8 and 16 agents.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "SmolSwarm",
+        "name": "SmolSwarm",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "On the hardest AoPS problems, the gap between SmolSwarm and the base model grows from 4 to 14 percentage points as we add more agents.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scaling to 8 and 16 agents",
+        "name": "Multi-Agent Scaling",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "the benefits of self-distillation persist when scaling to 8 and 16 agents.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "open-sourcing",
+        "name": "Open Source",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We're open-sourcing everything you need to train a swarm of your own:",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "dataset",
+        "surface": "datasets",
+        "name": "SmolSwarm Datasets",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "🤗 Model weights and datasets: https://huggingface.co/collections/HuggingFaceSwarms/smolswarm",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "project",
+        "surface": "smol-swarm",
+        "name": "smol-swarm",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "🛠️ Training and evaluation code: https://github.com/huggingface/smol-swarm",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "project",
+        "surface": "pi-swarm",
+        "name": "pi-swarm",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "🐝 A @pidotdev extension for running swarms locally: https://github.com/huggingface/pi-swarm",
+        "ref": -1
+      }
+    ]
+  }
+}

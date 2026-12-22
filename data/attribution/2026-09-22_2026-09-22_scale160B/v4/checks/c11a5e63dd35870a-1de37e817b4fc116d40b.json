@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:06:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 769,
+    "completion_tokens": 245,
+    "total_tokens": 1014,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 385
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "dynamically growing model depth",
+        "dynamically growing model depth / extremely deep neural networks / looping"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "data constrained regime",
+        "lots of ideas in the data constrained regime (\"quadrillion param\" transformers, scaling weight decay, deep/shallow ensembling ; h/t to @industriaalist and the q labs team for cool recent work!)"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "hyperball optimizers",
+        "hyperball optimizers"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "training directly on bytes",
+        "training directly on bytes / removing the tokenizer (h/t to the @cartesia team for their recent work on H-Net)"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "scaling laws",
+        "and figuring out scaling laws for all of the above (and much more)"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "asynchronous multi-cluster training",
+        "asynchronous multi-cluster training methods (@_arohan_ had a nice post on compute islands)"
+      ],
+      [
+        6,
+        "discuss",
+        1,
+        "overregulation",
+        "- overregulation"
+      ],
+      [
+        7,
+        "discuss",
+        1,
+        "societal backlash",
+        "- societal backlash"
+      ]
+    ]
+  }
+}

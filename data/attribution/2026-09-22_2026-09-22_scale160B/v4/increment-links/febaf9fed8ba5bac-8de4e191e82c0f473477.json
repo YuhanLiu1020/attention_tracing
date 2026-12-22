@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1965,
+    "completion_tokens": 42,
+    "total_tokens": 2007,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 173
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Context Engineering",
+        "Prompt Engineering",
+        "面向模型输入提示的构造、措辞与示例设计，以引导输出；区别于上下文组织、压缩与传递。"
+      ]
+    ]
+  }
+}

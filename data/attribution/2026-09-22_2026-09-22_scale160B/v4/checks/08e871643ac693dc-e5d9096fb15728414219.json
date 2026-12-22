@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-21T15:07:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 565,
+    "completion_tokens": 155,
+    "total_tokens": 720,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 181
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "action-native training",
+        "We're again seeing diverse, high quality data and action-native training produce some pretty neat emergent behaviors (similar to the human to robot transfer we saw last year), excited to see what's next 😀https://x.com/physical_int/status/2001096200456692114"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "high quality data",
+        "We're again seeing diverse, high quality data and action-native training produce some pretty neat emergent behaviors (similar to the human to robot transfer we saw last year), excited to see what's next 😀https://x.com/physical_int/status/2001096200456692114"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "mention"
+      ]
+    ]
+  }
+}

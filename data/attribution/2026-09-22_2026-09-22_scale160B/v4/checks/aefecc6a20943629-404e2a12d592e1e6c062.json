@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:10:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 471,
+    "completion_tokens": 30,
+    "total_tokens": 501,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 215
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "prompt",
+        "Done engineering the prompt. Time to hand it off to the agent."
+      ]
+    ]
+  }
+}

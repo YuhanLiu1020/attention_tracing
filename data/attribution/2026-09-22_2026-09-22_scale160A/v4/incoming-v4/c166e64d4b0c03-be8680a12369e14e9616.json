@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1923,
+    "completion_tokens": 81,
+    "total_tokens": 2004,
+    "prompt_tokens_details": {
+      "cached_tokens": 1789
+    },
+    "prompt_cache_hit_tokens": 1789,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "KV cache usage",
+        "name": "KV cache memory bottleneck",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "KV cache usage might be the largest bottleneck of agentic serving scenario.",
+        "ref": -1
+      }
+    ]
+  }
+}

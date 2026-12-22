@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1376,
+    "completion_tokens": 70,
+    "total_tokens": 1446,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 224
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "scores",
+        "name": "low benchmark scores",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "then why are the scores so low?",
+        "ref": -1
+      }
+    ]
+  }
+}

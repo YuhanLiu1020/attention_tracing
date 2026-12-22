@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-22T03:25:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1976,
+    "completion_tokens": 37,
+    "total_tokens": 2013,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 184
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Generative Media",
+        "Automatic Speech Recognition",
+        "语音到文本的识别与转写任务，区别于语音合成与音频生成。"
+      ]
+    ]
+  }
+}

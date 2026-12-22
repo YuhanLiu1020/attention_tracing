@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:04:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2338,
+    "completion_tokens": 146,
+    "total_tokens": 2484,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 418
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Inference Efficiency",
+        "GPT Model Inference Speed",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Model Compression",
+        "Model Quantization",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Model Compression",
+        "Mxfp8 Quantization",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Model Compression",
+        "Lossless Mxfp8 Quantization",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Inference Efficiency",
+        "Request Compression",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "ML Systems",
+        "Token Identity Preservation",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "ML Systems",
+        "Inference System Design",
+        ""
+      ],
+      [
+        7,
+        "MERGE",
+        "Inference Efficiency",
+        "Speculative Decoding",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Inference Efficiency",
+        "KV Cache Memory Growth",
+        ""
+      ]
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:55:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 903,
+    "completion_tokens": 374,
+    "total_tokens": 1277,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 519
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "test-time compute",
+        "What they call \"test-time compute\" which I've called \"inference by search and optimization\" (a feature of \"energy-based models\" which I've been advocating for over 20 years) is one of the things I've been advocating for."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Auto-regressive prediction",
+        "1. Auto-regressive prediction. This can be fixed by search at inference time, which most modern LLM-based AI assistants do, thankfully. No good math and coding without it."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Search/reasoning in discrete token space",
+        "2. Search/reasoning in discrete token space. This works well for math and coding, because the mere manipulation of symbol sequences constitutes a form a reasoning. But for most other domains, reasoning/planning most take place in abstract representation space (preferably continuous)."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Generative prediction",
+        "3. Generative prediction: GPT-style generative production works well with sequences of discrete tokens. It simply does not work well for high-dimensional, continuous, noisy signals from the real world."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "world models",
+        "4. No world models, no planning: to be reliable, and to handle new situations, an agentic system must be able to predict the consequences of its actions. That's a world model. With it, an agentic system can plan (by search/optimization) a sequence of actions that accomplish a task. LLM-based systems don't have world models."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "tree search",
+        "Naturally, tree search is the basis of most board game players, AlphaZero, AlphaGo, DeepBlue, Belle, all the way back to Samuel's 1964 checkers player."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:23:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2023,
+    "completion_tokens": 168,
+    "total_tokens": 2191,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 743
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini 4 Live",
+        "name": "Gemini 4 Live",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Today we are rolling out Gemini 4 Live and Gemini 4 Live Translate🚀",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini 4 Live Translate",
+        "name": "Gemini 4 Live Translate",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Today we are rolling out Gemini 4 Live and Gemini 4 Live Translate🚀",
+        "ref": -1
+      }
+    ]
+  }
+}

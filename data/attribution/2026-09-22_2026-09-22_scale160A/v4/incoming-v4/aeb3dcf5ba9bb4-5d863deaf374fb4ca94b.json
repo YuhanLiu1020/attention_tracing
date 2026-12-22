@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1974,
+    "completion_tokens": 162,
+    "total_tokens": 2136,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 694
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "safe router",
+        "name": "Safe Routing",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "So, just keep the unsafe model's knowledge and use a safe router to steer it toward safe responses.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Unsafe models often know more, but they're unsafe.",
+        "name": "Unsafe Model Knowledge Retention",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Unsafe models often know more, but they're unsafe.",
+        "ref": -1
+      }
+    ]
+  }
+}

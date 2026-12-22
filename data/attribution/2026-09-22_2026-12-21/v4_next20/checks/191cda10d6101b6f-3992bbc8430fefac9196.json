@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:21:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 73,
+    "total_tokens": 582,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LLM generated review",
+        "1) your 2k character LLM generated review that nitpicks random details is not very helpful and rather untrustworthy"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "paper-vibes",
+        "2) 5 sentence paper-vibes are really useful and informative"
+      ]
+    ]
+  }
+}

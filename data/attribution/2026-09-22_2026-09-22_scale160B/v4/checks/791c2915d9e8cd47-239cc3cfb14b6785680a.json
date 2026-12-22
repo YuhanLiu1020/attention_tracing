@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:02:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 945,
+    "completion_tokens": 231,
+    "total_tokens": 1176,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 561
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "benchmarks",
+        "These benchmarks are used to move millions of dollars of token spend, and many people blindly trust how well these benchmarks generalize to their own products, and don't look any further than the headline numbers."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "failing tasks",
+        "For the failing tasks within the benchmark, are they: realistic, have a proper harness, graded properly, sufficiently disambiguated user intent?"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "API calls",
+        "Are models and API calls configured properly (ex: inconsistent context windows, reasoning levels)."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "modern harness",
+        "Are the models equipped with a modern harness and minimal retrieval that is sufficiently realistic?"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "LLM judge committee",
+        "Does the score even make sense ex: is it just a LLM judge committee that produces a score on a 0-100 scale that isn't aligned with ground truth?"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "private evals",
+        "I think this eval of benchmarks is a red pill that motivates investing in your own private evals."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "unit_id": "2120898979940446627",
+  "at": "2026-12-21T06:49:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1448,
+    "completion_tokens": 275,
+    "total_tokens": 1723,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 424
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Reflex",
+        "name": "Reflex",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Presenting Reflex: Visually Grounded Reactive Humanoid Control at CoRL today! Our work explores  reactive tasks like catching a flying boxes with egocentric-vision from a real Unitee G1",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "reactive tasks like catching a flying boxes with egocentric-vision",
+        "name": "reactive humanoid catching from egocentric vision",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our work explores  reactive tasks like catching a flying boxes with egocentric-vision from a real Unitee G1",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Unitee G1",
+        "name": "Unitee G1",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "from a real Unitee G1",
+        "ref": -1
+      }
+    ]
+  }
+}

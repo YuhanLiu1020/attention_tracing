@@ -1,0 +1,172 @@
+{
+  "at": "2026-12-21T14:54:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2276,
+    "completion_tokens": 852,
+    "total_tokens": 3128,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 996
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "test-time induction",
+        "name": "Test-Time Induction",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "AI models would have human-like fluid intelligence, thanks to a new paradigm: test-time induction (modern reasoning models).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "fluid intelligence",
+        "name": "Fluid Intelligence",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "AI models would have human-like fluid intelligence, thanks to a new paradigm: test-time induction (modern reasoning models).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "ARC 1",
+        "name": "ARC 1",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "They score around 5% on ARC 1.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "ARC 2",
+        "name": "ARC 2",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "unreleased benchmarks 10x harder (ARC 2) and 100x harder (ARC 3) would be saturated too.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "ARC 3",
+        "name": "ARC 3",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "unreleased benchmarks 10x harder (ARC 2) and 100x harder (ARC 3) would be saturated too.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "next-token prediction",
+        "name": "Next-Token Prediction Scaling",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Scaling up next-token prediction based on web text data is hitting a wall.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Coding agents",
+        "name": "Coding Agents",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Coding agents don't exist.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude Code",
+        "name": "Claude Code",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Claude Code doesn't exist.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Nvidia",
+        "name": "Nvidia",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Nvidia would still hold ~80% of the AI compute market.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "OpenAI",
+        "name": "OpenAI",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "OpenAI's valuation would be 15x higher, and Anthropic's would be 85x higher.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Anthropic",
+        "name": "Anthropic",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "OpenAI's valuation would be 15x higher, and Anthropic's would be 85x higher.",
+        "ref": -1
+      }
+    ]
+  }
+}

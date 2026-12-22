@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T15:22:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2750,
+    "completion_tokens": 722,
+    "total_tokens": 3472,
+    "prompt_tokens_details": {
+      "cached_tokens": 2560
+    },
+    "prompt_cache_hit_tokens": 2560,
+    "prompt_cache_miss_tokens": 190
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Testo-3B",
+        "name": "Testo-3B",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Today I noticed a new model release, Testo-3B from Pleias which is an early checkpoint with 3B parameters and 70B training tokens.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Gated DeltaNet (GDN)",
+        "name": "Gated DeltaNet",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "36 of the 48 layers are Gated DeltaNet (GDN), the other 12 are normal attention, every 4th layer.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "KV cache",
+        "name": "KV Cache Memory Growth",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "With full attention, memory per request grows with the whole trajectory and your batch size collapses.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "agentic work",
+        "name": "Long-Horizon Agent Sessions",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "well, we all know that agentic work is long-horizon by nature. Tool call, result, more reasoning, another call, and the context only grows.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "positional embedding",
+        "name": "Positional Embedding",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "unlike Qwen, the attention layers have no positional embedding at all, no RoPE.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Sliding Window Attention (SWA)",
+        "name": "Sliding Window Attention",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Simply put, SWA would still give you some sort of memory savings (remember Gemma 3 ?).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RoPE",
+        "name": "RoPE",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Also, SWA layers are still attention and still need RoPE, so you don't get to drop positional embeddings.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "hybrid",
+        "name": "Hybrid Attention Architecture",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "in their 24 scaling runs from 350M to 3B, the hybrid had lower loss than full attention in every run, and at 3B full attention needed about a third more training tokens to reach the same loss.",
+        "ref": -1
+      }
+    ]
+  }
+}

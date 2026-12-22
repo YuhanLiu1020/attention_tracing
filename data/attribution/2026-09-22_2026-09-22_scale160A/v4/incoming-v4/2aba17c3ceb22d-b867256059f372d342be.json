@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:21:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2086,
+    "completion_tokens": 426,
+    "total_tokens": 2512,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 806
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scaled a team of 1,000 Fable 5.2 agents",
+        "name": "Agent Orchestration",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "how we scaled a team of 1,000 Fable 5.2 agents to formalize of Fermat's Last Theorem",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "formalize of Fermat's Last Theorem",
+        "name": "Theorem Proving",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "how we scaled a team of 1,000 Fable 5.2 agents to formalize of Fermat's Last Theorem",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "memory + dreaming",
+        "name": "Agent Memory",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "a few ways to think about memory + dreaming",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "dreaming to correct memory, update it, or create new memory representations",
+        "name": "Agent Memory",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "i'll talk about ways to use dreaming to correct memory, update it, or create new memory representations",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "1,000 agent team",
+        "name": "Agent Orchestration",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "will also cover how Fable 5.2 using a 1,000 agent team to formalize FLT",
+        "ref": -1
+      }
+    ]
+  }
+}

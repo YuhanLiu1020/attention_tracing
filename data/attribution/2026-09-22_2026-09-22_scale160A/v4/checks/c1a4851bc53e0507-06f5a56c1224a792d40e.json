@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 525,
+    "completion_tokens": 90,
+    "total_tokens": 615,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 141
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "adaptive inference compute per token",
+        "\"A key caveat being, the benefit of loops is adaptive inference compute per token\"\n\nYou can actually get this adaptive behavior by toggling the thinking tokens in a non-looped model."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "depth vs width",
+        "It becomes a question of depth vs width. But who wins is not clear yet."
+      ]
+    ]
+  }
+}

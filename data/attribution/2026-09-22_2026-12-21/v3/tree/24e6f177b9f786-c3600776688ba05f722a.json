@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T11:34:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 802,
+    "completion_tokens": 47,
+    "total_tokens": 849,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 418
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Bug Detection",
+        "Bug Fixing"
+      ],
+      [
+        1,
+        "NEST",
+        "Bug Detection",
+        "Real-World Bug Resolution"
+      ],
+      [
+        2,
+        "NEST",
+        "Bug Detection",
+        "Repository-Only Bug Discovery"
+      ]
+    ]
+  }
+}

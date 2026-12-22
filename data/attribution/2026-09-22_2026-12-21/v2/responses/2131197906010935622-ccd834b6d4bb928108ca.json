@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T10:41:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1450,
+    "completion_tokens": 445,
+    "total_tokens": 1895,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 298
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "BLIP-3D",
+        "name": "BLIP-3D",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "BLIP-3D​ pairs Qwen3-VL + DINOv3 with native 3D flow matching for strong compositional binding (​90% single / 88% pair​, ​66.8%​ human preference).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "native 3D flow matching",
+        "name": "native 3D flow matching",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "native 3D flow matching for strong compositional binding",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "compositional binding",
+        "name": "compositional binding",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "strong compositional binding (​90% single / 88% pair​, ​66.8%​ human preference)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Qwen3-VL",
+        "name": "Qwen3-VL",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "BLIP-3D​ pairs Qwen3-VL + DINOv3 with native 3D flow matching",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "DINOv3",
+        "name": "DINOv3",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "BLIP-3D​ pairs Qwen3-VL + DINOv3 with native 3D flow matching",
+        "ref": -1
+      }
+    ]
+  }
+}

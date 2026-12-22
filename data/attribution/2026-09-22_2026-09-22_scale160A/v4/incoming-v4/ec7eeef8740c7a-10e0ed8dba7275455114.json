@@ -1,0 +1,158 @@
+{
+  "at": "2026-12-21T15:21:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2146,
+    "completion_tokens": 888,
+    "total_tokens": 3034,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 866
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Molmo 3",
+        "name": "Molmo 3",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Molmo 3 is out! @allen_ai.\n\nGive it a few camera views and one open model estimates depth, predicts surface normals, matches the same point across views, and knows when a point is not visible.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Open weights",
+        "name": "Open Weights",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Open weights out now; data and code coming soon 🧵",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Molmo 3",
+        "name": "Molmo 3",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "On point-level 3D, our 8B beats frontier APIs and the specialist models built for each task:",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Gemini 4 Argon",
+        "name": "Gemini 4 Argon",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Depth: 83.0 vs 62.0 (Gemini 4 Argon), 63.9 (MoGe-2)",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "MoGe-2",
+        "name": "MoGe-2",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Depth: 83.0 vs 62.0 (Gemini 4 Argon), 63.9 (MoGe-2)",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "GPT-6 Astra",
+        "name": "GPT-6 Astra",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Normals: 74.7 vs 56.7 (GPT-6 Astra), 72.4 (Metric3D v2)",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Metric3D v2",
+        "name": "Metric3D v2",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Normals: 74.7 vs 56.7 (GPT-6 Astra), 72.4 (Metric3D v2)",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "GPT-6 Astra",
+        "name": "GPT-6 Astra",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Multi-view pointing: 83.0 vs 68.2 (GPT-6 Astra)",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "model",
+        "surface": "Molmo3-4B",
+        "name": "Molmo3-4B",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "4B: https://huggingface.co/allenai/Molmo3-4B",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "model",
+        "surface": "Molmo3-8B",
+        "name": "Molmo3-8B",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "8B: https://huggingface.co/allenai/Molmo3-8B",
+        "ref": -1
+      }
+    ]
+  }
+}

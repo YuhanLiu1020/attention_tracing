@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2227,
+    "completion_tokens": 268,
+    "total_tokens": 2495,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 307
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Open Research",
+        "Open Weight AI",
+        "开放权重模型发布与共享，区别于开放源代码或开放研究政策。"
+      ],
+      [
+        1,
+        "NEST",
+        "Open Research",
+        "Open Model Policy",
+        "组织对开放模型发布与共享的制度性政策安排。"
+      ],
+      [
+        2,
+        "NEST",
+        "Open Research",
+        "Open Foundation Models",
+        "开放基础模型的可获取与复用，区别于开放源代码或开放研究政策。"
+      ],
+      [
+        3,
+        "NEST",
+        "Robot Learning",
+        "Robot Generalization Gap",
+        "机器人技能在新任务与环境中的泛化差距，区别于实时运动控制。"
+      ],
+      [
+        4,
+        "NEST",
+        "Embodied Intelligence",
+        "Robot World Models",
+        "面向机器人感知与行动的世界模型，区别于通用世界模型。"
+      ],
+      [
+        5,
+        "NEST",
+        "Embodied Intelligence",
+        "World Models",
+        "智能体用于预测环境动态的内部世界模型，区别于机器人专用世界模型。"
+      ],
+      [
+        6,
+        "NEST",
+        "Embodied Intelligence",
+        "World Models",
+        "智能体用于预测环境动态的内部世界模型，区别于机器人专用世界模型。"
+      ],
+      [
+        7,
+        "MERGE",
+        "Open Research",
+        "Open Source",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Open Research",
+        "Open Models",
+        "开放模型的可获取与复用，区别于开放源代码或开放研究政策。"
+      ],
+      [
+        9,
+        "NEST",
+        "Machine Intelligence",
+        "Intuitive World Understanding",
+        "对世界运行方式的直觉理解能力，区别于空间几何感知。"
+      ]
+    ]
+  }
+}

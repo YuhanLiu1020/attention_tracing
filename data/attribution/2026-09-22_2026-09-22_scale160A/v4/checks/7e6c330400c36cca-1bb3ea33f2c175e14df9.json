@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:03:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 506,
+    "completion_tokens": 64,
+    "total_tokens": 570,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 250
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "evals",
+        "Such businesses are still stuck on evals / trying to prove or pray the agents will work on their domain."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "store and query traces",
+        "they need to store and query traces for the reasons you mention"
+      ]
+    ]
+  }
+}

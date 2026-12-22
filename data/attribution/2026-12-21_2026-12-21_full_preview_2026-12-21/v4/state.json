@@ -1,0 +1,456 @@
+{
+  "seen": [
+    "2134815778209939818",
+    "2134827479261163614",
+    "2134834673574371378",
+    "2134840635882344685",
+    "2134862546419274111",
+    "2134884858786947504",
+    "2134892670694666689",
+    "2134894841477914633",
+    "2134894871538254283",
+    "2134898301380198613",
+    "2134908839346712754",
+    "2134910735079887329",
+    "2134911651556327458",
+    "2134912379884544209",
+    "2134916489593712980",
+    "2134916619558429094",
+    "2134917979536228553",
+    "2134918784079298649",
+    "2134929701135433744",
+    "2134929903770640716",
+    "2134929965355581459",
+    "2134964895905149010",
+    "2134967657699082505",
+    "2134969925391286662",
+    "2134974954227851451",
+    "2134978034969247948",
+    "2135004662331826439",
+    "2135013752055439590",
+    "2135017304492564807",
+    "2135023746087895190",
+    "2135035084017487877",
+    "2135035525962871034",
+    "2135037376934428913",
+    "2135040053911138473",
+    "2135048392019681707",
+    "2135056131060105416"
+  ],
+  "additions": [
+    {
+      "name": "Open Source",
+      "canonical_key": "opensource",
+      "concept_id": "source-inc-c80d01b9bc9fa0128c5001df",
+      "term": "Open Source",
+      "standard": "Open Source",
+      "parent": "Open Research",
+      "term_id": "prior-opensource",
+      "events": [
+        {
+          "event_id": "inc-c80d01b9bc9fa0128c5001df",
+          "researcher_id": "xid_48008938",
+          "handle": "ylecun",
+          "conversation_id": "2134926606841860117",
+          "tweet_id": "2135013752055439590",
+          "created_at": "2026-12-21T14:05:19Z",
+          "available_at": "2026-12-21T14:05:19Z",
+          "url": "https://x.com/ylecun/status/2135013752055439590",
+          "surface": "modèles ouverts",
+          "evidence_quote": "Elles interdiraient la distribution de modèles ouverts.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "MERGE",
+      "proposal": [
+        "MERGE",
+        "Open Research",
+        "Open Source"
+      ],
+      "retrieved": [
+        {
+          "name": "Information Security"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Speculative Decoding"
+        },
+        {
+          "name": "Polymorphic Inference"
+        },
+        {
+          "name": "Training Data"
+        },
+        {
+          "name": "Learning Generalization"
+        },
+        {
+          "name": "Open Source"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "179507e8ebaff3ef-d92d72e6d21f317dab9b",
+      "why": "",
+      "extracted_at": "2026-12-21T17:02:08Z",
+      "linked_at": "2026-12-21T17:02:10Z"
+    },
+    {
+      "name": "AI Regulation",
+      "canonical_key": "airegulation",
+      "concept_id": "source-inc-157c8766544447f7c9fc47d3",
+      "term": "AI Regulation",
+      "standard": "AI Regulation",
+      "parent": "AI Governance",
+      "term_id": "prior-airegulation",
+      "events": [
+        {
+          "event_id": "inc-157c8766544447f7c9fc47d3",
+          "researcher_id": "xid_48008938",
+          "handle": "ylecun",
+          "conversation_id": "2134926606841860117",
+          "tweet_id": "2135013752055439590",
+          "created_at": "2026-12-21T14:05:19Z",
+          "available_at": "2026-12-21T14:05:19Z",
+          "url": "https://x.com/ylecun/status/2135013752055439590",
+          "surface": "regulations",
+          "evidence_quote": "Le type de regulations que propose Amthropic ne serviront qu'à asseoir leur position dominante et leur contrôle de l'accès à l'information et à la connaissance.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "AI Governance",
+        "AI Regulation"
+      ],
+      "retrieved": [
+        {
+          "name": "Information Security"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Speculative Decoding"
+        },
+        {
+          "name": "Polymorphic Inference"
+        },
+        {
+          "name": "Training Data"
+        },
+        {
+          "name": "Learning Generalization"
+        },
+        {
+          "name": "Open Source"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "179507e8ebaff3ef-d92d72e6d21f317dab9b",
+      "why": "",
+      "extracted_at": "2026-12-21T17:02:08Z",
+      "linked_at": "2026-12-21T17:02:10Z"
+    },
+    {
+      "name": "Value Network Gradient",
+      "canonical_key": "valuenetworkgradient",
+      "concept_id": "source-inc-40b7e98eb6be775a51dd0c4a",
+      "term": "Value Network Gradient",
+      "standard": "Value Network Gradient",
+      "parent": "Reinforcement Learning",
+      "term_id": "prior-valuenetworkgradient",
+      "events": [
+        {
+          "event_id": "inc-40b7e98eb6be775a51dd0c4a",
+          "researcher_id": "xid_825088493764407298",
+          "handle": "polynoamial",
+          "conversation_id": "2135017304492564807",
+          "tweet_id": "2135017304492564807",
+          "created_at": "2026-12-21T14:19:26Z",
+          "available_at": "2026-12-21T14:19:26Z",
+          "url": "https://x.com/polynoamial/status/2135017304492564807",
+          "surface": "value network",
+          "evidence_quote": "It realized the value network, which estimates how much the bot expects to win from a given situation, can also tell it how that estimate changes as you change the bet size.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Reinforcement Learning",
+        "Value Network Gradient"
+      ],
+      "retrieved": [
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Open Research"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "Test-Time Compute"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "179507e8ebaff3ef-d92d72e6d21f317dab9b",
+      "why": "",
+      "extracted_at": "2026-12-21T17:02:09Z",
+      "linked_at": "2026-12-21T17:02:10Z"
+    },
+    {
+      "name": "AI Research Automation",
+      "canonical_key": "airesearchautomation",
+      "concept_id": "source-inc-b7bb3b2d4507905d3df6b4df",
+      "term": "AI Research Automation",
+      "standard": "AI Research Automation",
+      "parent": "Agent Applications",
+      "term_id": "prior-airesearchautomation",
+      "events": [
+        {
+          "event_id": "inc-b7bb3b2d4507905d3df6b4df",
+          "researcher_id": "xid_825088493764407298",
+          "handle": "polynoamial",
+          "conversation_id": "2135017304492564807",
+          "tweet_id": "2135017304492564807",
+          "created_at": "2026-12-21T14:19:26Z",
+          "available_at": "2026-12-21T14:19:26Z",
+          "url": "https://x.com/polynoamial/status/2135017304492564807",
+          "surface": "AI research",
+          "evidence_quote": "What surprised me most was the new model’s ability to do interesting, original AI research.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Agent Applications",
+        "AI Research Automation"
+      ],
+      "retrieved": [
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Open Research"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "Test-Time Compute"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "179507e8ebaff3ef-d92d72e6d21f317dab9b",
+      "why": "",
+      "extracted_at": "2026-12-21T17:02:09Z",
+      "linked_at": "2026-12-21T17:02:10Z"
+    },
+    {
+      "name": "Open Source",
+      "canonical_key": "opensource",
+      "concept_id": "source-inc-606fb85d09ca604458bb7804",
+      "term": "Open Source",
+      "standard": "Open Source",
+      "parent": "Open Research",
+      "term_id": "prior-opensource",
+      "events": [
+        {
+          "event_id": "inc-606fb85d09ca604458bb7804",
+          "researcher_id": "xid_825088493764407298",
+          "handle": "polynoamial",
+          "conversation_id": "2135017304492564807",
+          "tweet_id": "2135017304492564807",
+          "created_at": "2026-12-21T14:19:26Z",
+          "available_at": "2026-12-21T14:19:26Z",
+          "url": "https://x.com/polynoamial/status/2135017304492564807",
+          "surface": "open source",
+          "evidence_quote": "I want to open source a world-class poker bot with the most generous license possible, so over the next couple weeks I plan to make an equally strong poker bot on my personal account and open-source the code and weights for anyone to learn from and use.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "MERGE",
+      "proposal": [
+        "MERGE",
+        "Open Research",
+        "Open Source"
+      ],
+      "retrieved": [
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Open Research"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "Test-Time Compute"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "179507e8ebaff3ef-d92d72e6d21f317dab9b",
+      "why": "",
+      "extracted_at": "2026-12-21T17:02:09Z",
+      "linked_at": "2026-12-21T17:02:10Z"
+    },
+    {
+      "name": "Computer Use",
+      "canonical_key": "computeruse",
+      "concept_id": "source-inc-3cdbcea3a2b822326d0d7298",
+      "term": "Computer Use",
+      "standard": "Computer Use",
+      "parent": "Agent Applications",
+      "term_id": "prior-computeruse",
+      "events": [
+        {
+          "event_id": "inc-3cdbcea3a2b822326d0d7298",
+          "researcher_id": "xid_1365020011123773442",
+          "handle": "Teknium",
+          "conversation_id": "2135031562483994852",
+          "tweet_id": "2135035525962871034",
+          "created_at": "2026-12-21T15:31:51Z",
+          "available_at": "2026-12-21T15:31:51Z",
+          "url": "https://x.com/Teknium/status/2135035525962871034",
+          "surface": "Computer Use",
+          "evidence_quote": "First we independently sped up Hermes' Computer Use abilities in some cases as much as 3x and reduced cost on average by ~25%.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Agent Applications",
+        "Computer Use"
+      ],
+      "retrieved": [
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Test-Time Compute"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Post-Training Methods"
+        },
+        {
+          "name": "Speculative Decoding"
+        },
+        {
+          "name": "Robot Control"
+        },
+        {
+          "name": "Robot Learning"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "179507e8ebaff3ef-d92d72e6d21f317dab9b",
+      "why": "",
+      "extracted_at": "2026-12-21T17:02:09Z",
+      "linked_at": "2026-12-21T17:02:10Z"
+    }
+  ],
+  "new_roots": [],
+  "until": "2026-12-22",
+  "last_batch": {
+    "batch": "8a3731842b464aa30bf8",
+    "posts": 36,
+    "units": 36,
+    "evidence": 6,
+    "issues": 1,
+    "context_gaps": 35
+  },
+  "evidence_sources": {
+    "inc-c80d01b9bc9fa0128c5001df": {
+      "researcher_id": "xid_48008938",
+      "author_text": "Le type de regulations que propose Amthropic ne serviront qu'à asseoir leur position dominante et leur contrôle de l'accès à l'information et à la connaissance. \nElles interdiraient la distribution de modèles ouverts.\nC'est la mort de la souveraineté. \n\nSi vous voulez absolument des régulations, faites-en qui favorisent et soutiennent les modèles ouverts.",
+      "created_at": "2026-12-21T14:05:19Z",
+      "collected_at": "2026-12-21T17:00:40Z",
+      "url": "https://x.com/ylecun/status/2135013752055439590",
+      "known_at": "2026-12-21T17:02:10Z"
+    },
+    "inc-157c8766544447f7c9fc47d3": {
+      "researcher_id": "xid_48008938",
+      "author_text": "Le type de regulations que propose Amthropic ne serviront qu'à asseoir leur position dominante et leur contrôle de l'accès à l'information et à la connaissance. \nElles interdiraient la distribution de modèles ouverts.\nC'est la mort de la souveraineté. \n\nSi vous voulez absolument des régulations, faites-en qui favorisent et soutiennent les modèles ouverts.",
+      "created_at": "2026-12-21T14:05:19Z",
+      "collected_at": "2026-12-21T17:00:40Z",
+      "url": "https://x.com/ylecun/status/2135013752055439590",
+      "known_at": "2026-12-21T17:02:10Z"
+    },
+    "inc-40b7e98eb6be775a51dd0c4a": {
+      "researcher_id": "xid_825088493764407298",
+      "author_text": "I spent 6 years of my PhD researching how to make superhuman poker bots. GPT-Ada, the model in the @OpenAI Voyager program, made a better one in a weekend. Along the way, it figured out how to make a research idea work that I’d pretty much written off.\n\nFor the past year, making a poker bot has been my go-to eval for new models. In January, GPT-5.2 and Opus 4.5 couldn’t even make river solvers on their own. In September, GPT-6 Astra could make river solvers but still couldn’t make a half-decent full poker bot. The Voyager model is the first to succeed. As far as I’m aware, it’s the strongest heads-up no-limit Texas hold’em bot ever made.\n\nWhat surprised me most was the new model’s ability to do interesting, original AI research.\n\nA major challenge in no-limit poker is that you can bet any amount from one big blind up to your entire stack. Considering every possible bet size makes solving the game computationally intractable.\n\nFortunately, betting $500 isn’t that different from betting $501. So poker bots typically simplify the game by only considering a handful of bet sizes. Something like ¼ pot, ½ pot, and 1x pot.\n\nBut which bet sizes should it consider? Researchers, including me, investigated ways to automatically optimize those choices years ago. I’d come away thinking the problem was too difficult and the potential gains were small anyway.\n\nThe model figured out an elegant way to do it. It realized the value network, which estimates how much the bot expects to win from a given situation, can also tell it how that estimate changes as you change the bet size. The model used that gradient to optimize the bet sizes the bot considers while also converging to the optimal probability of betting, calling, or folding.\n\nThis change led to the model acting differently from other leading poker bots in some situations. For example, after calling a flop c-bet, it’s more than twice as likely to lead on the turn than the conventional poker wisdom suggests, because it considers bet sizes much smaller than other solvers had considered.\n\nI never suggested that the model work on bet sizing. In fact, I never suggested any research direction to the model. I just asked it to make me the world’s best poker bot in 48 hours.\n\nIn the tweet below from January, I wrote that developing novel poker algorithms was a months-long research project for a human expert and that \"LLMs aren’t at that level yet.\" Less than a year later, they are at that level.\n\nI think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems. I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math.\n\nI want to open source a world-class poker bot with the most generous license possible, so over the next couple weeks I plan to make an equally strong poker bot on my personal account and open-source the code and weights for anyone to learn from and use.\n\nFine print: The model made two poker bots, both of which played 200BB heads-up no-limit Texas hold’em with no rake and no ante. The first one (which it named Tidal7c) was a continuation from previous models’ attempts. Tidal7c beat GTO Wizard v2 by 2.1 bb/100 (95% CI of [+0.2, +3.9]). Afterward, GTO Wizard updated their bot to v3, which beats v2 by ~0.4 bb/100. The model’s second poker bot (H6) was made independently from scratch in a 48-hour window. It beat Tidal7c by 0.2 bb/100 (95% CI of [-0.4, +0.8]. Both Tidal7c and H6 make each decision within about 2 seconds on a GB200. I then had the model make a policy network (H6-Policy) that imitates H6 as closely as possible and is cheap enough that it can run on CPU. H6 beats H6-Policy by 0.7 bb/100 (95% CI of [+0.62, +0.9]). H6-Policy beat GTO Wizard v3 by 1.3 bb/100 (95% CI of [+0.1, +2.5]). The model did not have access to GTO Wizard’s bot during its development of the poker bots.\n\nhttps://x.com/polynoamial/status/2008277764093157623?a=3IBteDCz8uTIUJ0VolQ&s=20",
+      "created_at": "2026-12-21T14:19:26Z",
+      "collected_at": "2026-12-21T17:00:45Z",
+      "url": "https://x.com/polynoamial/status/2135017304492564807",
+      "known_at": "2026-12-21T17:02:10Z"
+    },
+    "inc-b7bb3b2d4507905d3df6b4df": {
+      "researcher_id": "xid_825088493764407298",
+      "author_text": "I spent 6 years of my PhD researching how to make superhuman poker bots. GPT-Ada, the model in the @OpenAI Voyager program, made a better one in a weekend. Along the way, it figured out how to make a research idea work that I’d pretty much written off.\n\nFor the past year, making a poker bot has been my go-to eval for new models. In January, GPT-5.2 and Opus 4.5 couldn’t even make river solvers on their own. In September, GPT-6 Astra could make river solvers but still couldn’t make a half-decent full poker bot. The Voyager model is the first to succeed. As far as I’m aware, it’s the strongest heads-up no-limit Texas hold’em bot ever made.\n\nWhat surprised me most was the new model’s ability to do interesting, original AI research.\n\nA major challenge in no-limit poker is that you can bet any amount from one big blind up to your entire stack. Considering every possible bet size makes solving the game computationally intractable.\n\nFortunately, betting $500 isn’t that different from betting $501. So poker bots typically simplify the game by only considering a handful of bet sizes. Something like ¼ pot, ½ pot, and 1x pot.\n\nBut which bet sizes should it consider? Researchers, including me, investigated ways to automatically optimize those choices years ago. I’d come away thinking the problem was too difficult and the potential gains were small anyway.\n\nThe model figured out an elegant way to do it. It realized the value network, which estimates how much the bot expects to win from a given situation, can also tell it how that estimate changes as you change the bet size. The model used that gradient to optimize the bet sizes the bot considers while also converging to the optimal probability of betting, calling, or folding.\n\nThis change led to the model acting differently from other leading poker bots in some situations. For example, after calling a flop c-bet, it’s more than twice as likely to lead on the turn than the conventional poker wisdom suggests, because it considers bet sizes much smaller than other solvers had considered.\n\nI never suggested that the model work on bet sizing. In fact, I never suggested any research direction to the model. I just asked it to make me the world’s best poker bot in 48 hours.\n\nIn the tweet below from January, I wrote that developing novel poker algorithms was a months-long research project for a human expert and that \"LLMs aren’t at that level yet.\" Less than a year later, they are at that level.\n\nI think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems. I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math.\n\nI want to open source a world-class poker bot with the most generous license possible, so over the next couple weeks I plan to make an equally strong poker bot on my personal account and open-source the code and weights for anyone to learn from and use.\n\nFine print: The model made two poker bots, both of which played 200BB heads-up no-limit Texas hold’em with no rake and no ante. The first one (which it named Tidal7c) was a continuation from previous models’ attempts. Tidal7c beat GTO Wizard v2 by 2.1 bb/100 (95% CI of [+0.2, +3.9]). Afterward, GTO Wizard updated their bot to v3, which beats v2 by ~0.4 bb/100. The model’s second poker bot (H6) was made independently from scratch in a 48-hour window. It beat Tidal7c by 0.2 bb/100 (95% CI of [-0.4, +0.8]. Both Tidal7c and H6 make each decision within about 2 seconds on a GB200. I then had the model make a policy network (H6-Policy) that imitates H6 as closely as possible and is cheap enough that it can run on CPU. H6 beats H6-Policy by 0.7 bb/100 (95% CI of [+0.62, +0.9]). H6-Policy beat GTO Wizard v3 by 1.3 bb/100 (95% CI of [+0.1, +2.5]). The model did not have access to GTO Wizard’s bot during its development of the poker bots.\n\nhttps://x.com/polynoamial/status/2008277764093157623?a=3IBteDCz8uTIUJ0VolQ&s=20",
+      "created_at": "2026-12-21T14:19:26Z",
+      "collected_at": "2026-12-21T17:00:45Z",
+      "url": "https://x.com/polynoamial/status/2135017304492564807",
+      "known_at": "2026-12-21T17:02:10Z"
+    },
+    "inc-606fb85d09ca604458bb7804": {
+      "researcher_id": "xid_825088493764407298",
+      "author_text": "I spent 6 years of my PhD researching how to make superhuman poker bots. GPT-Ada, the model in the @OpenAI Voyager program, made a better one in a weekend. Along the way, it figured out how to make a research idea work that I’d pretty much written off.\n\nFor the past year, making a poker bot has been my go-to eval for new models. In January, GPT-5.2 and Opus 4.5 couldn’t even make river solvers on their own. In September, GPT-6 Astra could make river solvers but still couldn’t make a half-decent full poker bot. The Voyager model is the first to succeed. As far as I’m aware, it’s the strongest heads-up no-limit Texas hold’em bot ever made.\n\nWhat surprised me most was the new model’s ability to do interesting, original AI research.\n\nA major challenge in no-limit poker is that you can bet any amount from one big blind up to your entire stack. Considering every possible bet size makes solving the game computationally intractable.\n\nFortunately, betting $500 isn’t that different from betting $501. So poker bots typically simplify the game by only considering a handful of bet sizes. Something like ¼ pot, ½ pot, and 1x pot.\n\nBut which bet sizes should it consider? Researchers, including me, investigated ways to automatically optimize those choices years ago. I’d come away thinking the problem was too difficult and the potential gains were small anyway.\n\nThe model figured out an elegant way to do it. It realized the value network, which estimates how much the bot expects to win from a given situation, can also tell it how that estimate changes as you change the bet size. The model used that gradient to optimize the bet sizes the bot considers while also converging to the optimal probability of betting, calling, or folding.\n\nThis change led to the model acting differently from other leading poker bots in some situations. For example, after calling a flop c-bet, it’s more than twice as likely to lead on the turn than the conventional poker wisdom suggests, because it considers bet sizes much smaller than other solvers had considered.\n\nI never suggested that the model work on bet sizing. In fact, I never suggested any research direction to the model. I just asked it to make me the world’s best poker bot in 48 hours.\n\nIn the tweet below from January, I wrote that developing novel poker algorithms was a months-long research project for a human expert and that \"LLMs aren’t at that level yet.\" Less than a year later, they are at that level.\n\nI think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems. I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math.\n\nI want to open source a world-class poker bot with the most generous license possible, so over the next couple weeks I plan to make an equally strong poker bot on my personal account and open-source the code and weights for anyone to learn from and use.\n\nFine print: The model made two poker bots, both of which played 200BB heads-up no-limit Texas hold’em with no rake and no ante. The first one (which it named Tidal7c) was a continuation from previous models’ attempts. Tidal7c beat GTO Wizard v2 by 2.1 bb/100 (95% CI of [+0.2, +3.9]). Afterward, GTO Wizard updated their bot to v3, which beats v2 by ~0.4 bb/100. The model’s second poker bot (H6) was made independently from scratch in a 48-hour window. It beat Tidal7c by 0.2 bb/100 (95% CI of [-0.4, +0.8]. Both Tidal7c and H6 make each decision within about 2 seconds on a GB200. I then had the model make a policy network (H6-Policy) that imitates H6 as closely as possible and is cheap enough that it can run on CPU. H6 beats H6-Policy by 0.7 bb/100 (95% CI of [+0.62, +0.9]). H6-Policy beat GTO Wizard v3 by 1.3 bb/100 (95% CI of [+0.1, +2.5]). The model did not have access to GTO Wizard’s bot during its development of the poker bots.\n\nhttps://x.com/polynoamial/status/2008277764093157623?a=3IBteDCz8uTIUJ0VolQ&s=20",
+      "created_at": "2026-12-21T14:19:26Z",
+      "collected_at": "2026-12-21T17:00:45Z",
+      "url": "https://x.com/polynoamial/status/2135017304492564807",
+      "known_at": "2026-12-21T17:02:10Z"
+    },
+    "inc-3cdbcea3a2b822326d0d7298": {
+      "researcher_id": "xid_1365020011123773442",
+      "author_text": "First we independently sped up Hermes' Computer Use abilities in some cases as much as 3x and reduced cost on average by ~25%. \n\nThen, TryCUA's latest update was complementary and compounded on our work, to speed up things by another ~25% and some additional cost saving!\n\nNeither are a skill (though hermes does use a computer use skill when doing it, which also had some updates)",
+      "created_at": "2026-12-21T15:31:51Z",
+      "collected_at": "2026-12-21T17:00:44Z",
+      "url": "https://x.com/Teknium/status/2135035525962871034",
+      "known_at": "2026-12-21T17:02:10Z"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1967,
+    "completion_tokens": 119,
+    "total_tokens": 2086,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 687
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "metric scale",
+        "name": "Metric Scale Estimation",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "For the metric scale it picks something in the image whose real size it knows, for example an 82 mm mug rim, the 71 mm pitch of a European wall switch, 0.6 m ceiling tiles, or 70 mm brick courses on a facade.",
+        "ref": -1
+      }
+    ]
+  }
+}

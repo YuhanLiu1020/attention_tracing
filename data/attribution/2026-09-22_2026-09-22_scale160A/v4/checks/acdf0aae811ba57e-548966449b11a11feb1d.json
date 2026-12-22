@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 497,
+    "completion_tokens": 97,
+    "total_tokens": 594,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 241
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "inference by ***search***",
+        "The point of this slide was to argue for inference by ***search***, and not merely auto-regressive prediction.\nSystems that do math (and play games) do perform a search at inference time."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "auto-regressive prediction",
+        "The point of this slide was to argue for inference by ***search***, and not merely auto-regressive prediction."
+      ]
+    ]
+  }
+}

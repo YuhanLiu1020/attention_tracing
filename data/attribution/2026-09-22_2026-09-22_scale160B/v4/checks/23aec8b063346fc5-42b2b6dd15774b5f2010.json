@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 520,
+    "completion_tokens": 72,
+    "total_tokens": 592,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 136
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "NVMe offload",
+        "UMBP MoRI enables NVMe offload on @vllm_project seamlessly without performance compromises."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "@vllm_project",
+        "UMBP MoRI enables NVMe offload on @vllm_project seamlessly without performance compromises."
+      ]
+    ]
+  }
+}

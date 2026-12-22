@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:00:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1936,
+    "completion_tokens": 103,
+    "total_tokens": 2039,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 656
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scale training to 1M-token context",
+        "name": "Long-Context Training",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "If you’re interested in the low-level algorithmic and systems details of how to scale training to 1M-token context, read this post from our team.",
+        "ref": -1
+      }
+    ]
+  }
+}

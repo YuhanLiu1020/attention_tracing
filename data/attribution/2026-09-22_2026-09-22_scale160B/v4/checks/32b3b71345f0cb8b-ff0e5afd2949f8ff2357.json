@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T16:06:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 473,
+    "completion_tokens": 37,
+    "total_tokens": 510,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 217
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "play all these games in parallel",
+        "You can play all these games in parallel with one model"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

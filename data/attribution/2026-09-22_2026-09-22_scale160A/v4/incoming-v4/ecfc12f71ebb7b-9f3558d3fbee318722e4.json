@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:21:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2015,
+    "completion_tokens": 412,
+    "total_tokens": 2427,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 735
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Qwen4 35B MTP",
+        "name": "Qwen4 35B MTP",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Official Qwen4 35B MTP update!\nWe found it 15% - 20% faster for all draft tokens >= 2!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "MTP module",
+        "name": "Multi-Token Prediction",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We made a grafting script with a SHA verfication part to confirm only the last MTP module in shard 0 gets updated for Unsloth quants - so no need to re-download GGUFs!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "grafting script",
+        "name": "grafting script",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We made a grafting script with a SHA verfication part to confirm only the last MTP module in shard 0 gets updated for Unsloth quants - so no need to re-download GGUFs!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Unsloth quants",
+        "name": "Unsloth quants",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "only the last MTP module in shard 0 gets updated for Unsloth quants - so no need to re-download GGUFs!",
+        "ref": -1
+      }
+    ]
+  }
+}

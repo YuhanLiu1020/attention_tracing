@@ -1,0 +1,47 @@
+{
+  "unit_id": "2120364413735895510",
+  "at": "2026-12-21T06:50:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1205,
+    "completion_tokens": 197,
+    "total_tokens": 1402,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 181
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "SGLang",
+        "name": "SGLang",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I'll share how we use SGLang for production serving at Meta, tackling tough correctness and performance challenges at massive scale to serve billions of users across Muse and the Meta family of apps.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "correctness and performance challenges at massive scale",
+        "name": "large-scale serving correctness and performance",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "tackling tough correctness and performance challenges at massive scale to serve billions of users across Muse and the Meta family of apps.",
+        "ref": -1
+      }
+    ]
+  }
+}

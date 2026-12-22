@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T16:03:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 537,
+    "completion_tokens": 114,
+    "total_tokens": 651,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 153
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Carbon 3B",
+        "Carbon 3B is pretty competitive and would save you some FLOPs :)"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Evo 2",
+        "Yeah the comparisons in the Carbon tech report were mostly likelihood based, so I'd expect similar perf to Evo 2."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "pretraining corpus",
+        "Carbon's pretraining corpus puts more weight on annotated eukaryotic genes and transcripts, so coding tasks are perhaps one place where you'd see a difference"
+      ]
+    ]
+  }
+}

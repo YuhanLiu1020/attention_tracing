@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 505,
+    "completion_tokens": 91,
+    "total_tokens": 596,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 249
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        1,
+        "Mythos 5.2",
+        "Mythos 5.2 grader awareness is more sophisticated\n\nIt reasons about capabilities rewards it thought were misconfigured, worried it would become less honest \"from a self-preservation-of-values standpoint\""
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "grader awareness",
+        "I wrote the verbalized grader awareness section for the last few sys cards."
+      ]
+    ]
+  }
+}

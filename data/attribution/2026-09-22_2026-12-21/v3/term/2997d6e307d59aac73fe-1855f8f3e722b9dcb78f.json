@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:32:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 411,
+    "completion_tokens": 8,
+    "total_tokens": 419,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 283
+  },
+  "decision": {
+    "term": "Symbolic Affinity"
+  }
+}

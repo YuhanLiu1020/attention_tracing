@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:02:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1967,
+    "completion_tokens": 86,
+    "total_tokens": 2053,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 687
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Continually learning",
+        "name": "Continual Learning",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Continually learning might be the only research direction left to allow a startup to disturb the big labs' lead.",
+        "ref": -1
+      }
+    ]
+  }
+}

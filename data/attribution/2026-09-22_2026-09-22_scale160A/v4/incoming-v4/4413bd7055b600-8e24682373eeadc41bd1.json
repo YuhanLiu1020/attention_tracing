@@ -1,0 +1,158 @@
+{
+  "at": "2026-12-21T15:21:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 3086,
+    "completion_tokens": 1009,
+    "total_tokens": 4095,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1806
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "FantasticML",
+        "name": "FantasticML",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The paper is FantasticML (http://arxiv.org/abs/2612.03329). It holds 48 open ML research questions, each one built by at least two experts from that subfield.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "linear attention",
+        "name": "Linear Attention",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Given a fixed recurrent state budget and a fixed parameter count, which linear attention layer, in how its state is organized, written and read, pretrains the best language model and uses its context best?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gated DeltaNet-2",
+        "name": "Gated DeltaNet-2",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Once you compare the per-layer mixers alone the order becomes Gated DeltaNet-2, then KDA, then RWKV-7, and Gated DeltaNet-2 is the human state of the art for the task, 27.2 out of 100 in the progress units the paper scores with.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "RWKV-7",
+        "name": "RWKV-7",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "RWKV-7 initially came out ahead of the newer methods. Ablations traced that lead to a cross-layer value residual that has nothing to do with its mixer.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Comba",
+        "name": "Comba",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The place it loses is S-NIAH-1, and at 16k it loses clearly, 7.27 against 4.29 for Gated DeltaNet-2 and 2.81 for Comba.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "suffix cache",
+        "name": "Suffix Cache",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "The cache is a ring of short codes for the last 4096 tokens, read by softmax over keys built from each token and its two predecessors, so a slot is used when the preceding context matches the present one and gives back what followed.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "S-NIAH-1",
+        "name": "Long Context Recall",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The place it loses is S-NIAH-1, and at 16k it loses clearly, 7.27 against 4.29 for Gated DeltaNet-2 and 2.81 for Comba.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "coding agents",
+        "name": "Coding Agents",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Then they ran seven frontier coding agents on it, each with the repo, every reference implementation, GPUs and hours to work. Five of the seven finished below 27.2.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Claude Fable 5.2",
+        "name": "Claude Fable 5.2",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "One, Claude Fable 5.2, scored 34.1.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "cross-layer value residual",
+        "name": "Cross-Layer Value Residual",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Ablations traced that lead to a cross-layer value residual that has nothing to do with its mixer.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:03:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 531,
+    "completion_tokens": 86,
+    "total_tokens": 617,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 147
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AI functions",
+        "But in trace analytics, people typically run AI functions on each row, and AI functions are hard to index and often not known up front."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "LLM",
+        "For example, to answer \"did the agent misread the user's goal?\" we have to call an LLM on every trace at query time."
+      ]
+    ]
+  }
+}

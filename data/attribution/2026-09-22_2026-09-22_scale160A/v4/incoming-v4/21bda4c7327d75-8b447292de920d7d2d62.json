@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:09:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2020,
+    "completion_tokens": 353,
+    "total_tokens": 2373,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 740
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "transformer arch",
+        "name": "Transformer Architecture",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "everyone uses some modified version of the same transformer arch",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "BPE algo",
+        "name": "BPE Tokenization",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "even the tokenizer you \"trained\" the BPE algo is written by someone, where do you draw the sovereign line?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "OSS implementation",
+        "name": "Open Source Implementation",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I can also call you out and say you used someone else's algo and likely an OSS implementation too, so your tokenizer is also technically not from \"scratch\"",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "changed the data and/or the hparams of the same algo",
+        "name": "Data and Hyperparameter Tuning",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "just because you changed the data and/or the hparams of the same algo, somehow you are better? (although didnt see the quantification of better anywhere)",
+        "ref": -1
+      }
+    ]
+  }
+}

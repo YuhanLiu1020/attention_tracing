@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T10:42:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 528,
+    "completion_tokens": 93,
+    "total_tokens": 621,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 144
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "mini",
+        "mini was created to be the most minimal and unopinionated agent."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Multiagent, compaction",
+        "Multiagent, compaction etc., all make harnesses much more brittle & specific."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "train on mini",
+        "If you train on mini, you only train to use the shell well, so this should transfer very well"
+      ]
+    ]
+  }
+}

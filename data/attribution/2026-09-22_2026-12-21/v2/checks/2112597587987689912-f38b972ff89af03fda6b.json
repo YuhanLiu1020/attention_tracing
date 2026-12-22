@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T10:43:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 685,
+    "completion_tokens": 100,
+    "total_tokens": 785,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 173
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "Flora",
+        "Introducing Flora, a suite of open models to parse the physical world and turn raw footage into rich training signals."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "robotics data engine",
+        "We built a robotics data engine with Astra-level performance at 125x lower cost."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "timestamped captions",
+        "High-quality, timestamped captions to curate and filter human egocentric and robot data;"
+      ]
+    ]
+  }
+}

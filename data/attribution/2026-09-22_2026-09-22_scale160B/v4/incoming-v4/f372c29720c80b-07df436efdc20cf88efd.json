@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:10:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1890,
+    "completion_tokens": 70,
+    "total_tokens": 1960,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 610
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "custom computer use driver",
+        "name": "Computer Use Driver",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "A custom computer use driver",
+        "ref": -1
+      }
+    ]
+  }
+}

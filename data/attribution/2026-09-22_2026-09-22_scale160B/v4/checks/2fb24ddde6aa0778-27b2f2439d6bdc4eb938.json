@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:02:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 687,
+    "completion_tokens": 117,
+    "total_tokens": 804,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 303
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        2,
+        "brittle",
+        "Benchmarks don't come with disclaimers, and people don't realize how brittle they can be."
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "consumed for decision making at face value",
+        "Unlike OSS software, benchmark results are consumed for decision making at face value."
+      ],
+      [
+        2,
+        "discuss",
+        4,
+        "dissonance between the marketing of benchmarks and what they really measure",
+        "The biggest problem is the large dissonance between the marketing of benchmarks and what they really measure."
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

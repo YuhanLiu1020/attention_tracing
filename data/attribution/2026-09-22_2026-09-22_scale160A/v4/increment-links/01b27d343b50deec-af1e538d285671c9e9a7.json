@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2280,
+    "completion_tokens": 151,
+    "total_tokens": 2431,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 360
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Context Engineering",
+        "Context Compaction",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "Layer-Wise Pretraining",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Model Architectures",
+        "Pixel Reconstruction",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Model Alignment",
+        "Alignment Research",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Trace Storage",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Model Alignment",
+        "Safety Alignment Collaboration",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "ML Systems",
+        "Layer Prefetching",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Reasoning Models",
+        "Novel Problem Understanding",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Model Alignment",
+        "Design Philosophy Alignment",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Harnesses",
+        "Skill Md",
+        ""
+      ]
+    ]
+  }
+}

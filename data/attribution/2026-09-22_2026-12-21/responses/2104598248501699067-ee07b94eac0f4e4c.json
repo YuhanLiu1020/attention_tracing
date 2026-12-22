@@ -1,0 +1,61 @@
+{
+  "unit_id": "2104598248501699067",
+  "at": "2026-12-21T06:50:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1343,
+    "completion_tokens": 263,
+    "total_tokens": 1606,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 319
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LRM code quality",
+        "name": "LRM code quality",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "But it's not because I think LRM code quality is perfect, or even good.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "new ways to control what you're doing and maintain understanding of your system",
+        "name": "LRM-driven codebase workflows",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "LRMs don't just write your code, they unlock new ways to control what you're doing and maintain understanding of your system, which are about as effective as reading code.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "red team",
+        "name": "LRM red teaming",
+        "sector": "safety",
+        "leaf": "red_teaming",
+        "role": "context",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "you can ask the LRM to red team, etc.",
+        "ref": -1
+      }
+    ]
+  }
+}

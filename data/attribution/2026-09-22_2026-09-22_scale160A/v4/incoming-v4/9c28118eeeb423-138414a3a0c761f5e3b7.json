@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T16:03:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2109,
+    "completion_tokens": 488,
+    "total_tokens": 2597,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 829
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "query planning & processing",
+        "name": "Query Planning Processing",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "we need to innovate at all layers — interface, query planning & processing, and even the storage engine.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "new types of queries",
+        "name": "LLM Query Planning",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "There are entirely new types of queries that cannot be expressed in trad SQL or your favorite Observability QL (eg LLM as judge, AI functions). We don’t know how to plan all these new types of queries.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "trace data",
+        "name": "Trace Data Storage",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "We don’t know how to store, write, and scan trace data.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "sandbox state",
+        "name": "Sandbox State Storage",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "In the limit, trace data includes sandbox state as well.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "agent trace analytics",
+        "name": "Agent Trace Analytics",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "agent self-improvement is not the biggest market for agent trace analytics. Soon traces will hold *all* relevant business data.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "agent self-improvement",
+        "name": "Agent Self-Improvement",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "agent self-improvement is not the biggest market for agent trace analytics.",
+        "ref": -1
+      }
+    ]
+  }
+}

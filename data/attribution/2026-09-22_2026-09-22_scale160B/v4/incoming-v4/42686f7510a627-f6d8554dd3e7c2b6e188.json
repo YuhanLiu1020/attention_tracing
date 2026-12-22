@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:23:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1968,
+    "completion_tokens": 250,
+    "total_tokens": 2218,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 688
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "TRL's AsyncGRPO",
+        "name": "AsyncGRPO",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "the training script (TRL's AsyncGRPO) appends events to a JSONL log (rollouts, tool calls, rewards, metrics etc)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "JSONL log",
+        "name": "Training Event Logging",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "appends events to a JSONL log (rollouts, tool calls, rewards, metrics etc)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RTMP",
+        "name": "RTMP Streaming",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "ffmpeg pushes the frames over RTMP to X Media Studio",
+        "ref": -1
+      }
+    ]
+  }
+}

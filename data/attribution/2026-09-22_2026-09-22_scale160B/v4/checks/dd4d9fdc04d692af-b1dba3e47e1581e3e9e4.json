@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-21T14:58:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 610,
+    "completion_tokens": 169,
+    "total_tokens": 779,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 226
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "experiment",
+        0,
+        "mini-swe-agent",
+        "So far we only tried mini-swe-agent, Claude Code, Codex, and some sequential agents."
+      ],
+      [
+        1,
+        "experiment",
+        0,
+        "Claude Code",
+        "So far we only tried mini-swe-agent, Claude Code, Codex, and some sequential agents."
+      ],
+      [
+        2,
+        "experiment",
+        0,
+        "Codex",
+        "So far we only tried mini-swe-agent, Claude Code, Codex, and some sequential agents."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "harness research",
+        "definitely hyped for any new harness research that comes out of it!"
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "Agents could totally run experiments",
+        "Agents could totally run experiments (but ofc it's different from large customer data)"
+      ]
+    ]
+  }
+}

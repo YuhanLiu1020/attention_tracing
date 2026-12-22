@@ -1,0 +1,96 @@
+{
+  "at": "2026-12-21T16:03:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1051,
+    "completion_tokens": 446,
+    "total_tokens": 1497,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 667
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "team of agents",
+        "When does a team of agents actually improve over a solo agent? Here's two comparisons we've found useful at HF:"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Equal-budget compute",
+        "Equal-budget compute (left plot)"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "maj@n",
+        "For tasks with a verifier (e.g. math), run parallel solo agents to compute maj@n and pass@n. These set lower/upper baselines to compare against."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "pass@n",
+        "For tasks with a verifier (e.g. math), run parallel solo agents to compute maj@n and pass@n. These set lower/upper baselines to compare against."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "team@m",
+        "Run your team@m for m < n and then match the team's output tokens against the equivalent parallel tokens."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "Derived per-task latency",
+        "Derived per-task latency (right plot)"
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "Many tasks don't come equipped with a verifier",
+        "Many tasks don't come equipped with a verifier, so maj@n and pass@n don't make sense."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "Wall-clock time is noisy / imprecise",
+        "Wall-clock time is noisy / imprecise, so instead we define a \"clock\" per agent based on input/output tokens, tool calls etc in a trajectory."
+      ],
+      [
+        8,
+        "discuss",
+        0,
+        "serial solo",
+        "Match the team tokens with two baselines: serial solo where you force a single agent to keep running until it has matched B, and select@m where you run parallel agents of total budget B and have a final agent select the most promising result."
+      ],
+      [
+        9,
+        "discuss",
+        0,
+        "select@m",
+        "Match the team tokens with two baselines: serial solo where you force a single agent to keep running until it has matched B, and select@m where you run parallel agents of total budget B and have a final agent select the most promising result."
+      ],
+      [
+        10,
+        "context"
+      ],
+      [
+        11,
+        "context"
+      ]
+    ]
+  }
+}

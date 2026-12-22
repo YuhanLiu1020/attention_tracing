@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:41:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1325,
+    "completion_tokens": 142,
+    "total_tokens": 1467,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 173
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Atlas",
+        "name": "Atlas",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I’m very excited by Atlas’ strong results!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Camera control",
+        "name": "camera control",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Camera control is so critical for many creative and design work.",
+        "ref": -1
+      }
+    ]
+  }
+}

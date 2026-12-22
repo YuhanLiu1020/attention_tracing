@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T15:21:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 571,
+    "completion_tokens": 79,
+    "total_tokens": 650,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 187
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Opus 5.5",
+        "Opus 5.5 is out! \n \nexcellent at coding, great at writing, reduced pricing."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Claude Code",
+        "run '/claude-api migrate' in the latest Claude Code to update your application code."
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

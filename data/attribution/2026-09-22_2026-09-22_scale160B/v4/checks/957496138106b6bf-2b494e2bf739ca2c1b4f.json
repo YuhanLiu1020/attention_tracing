@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:05:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 550,
+    "completion_tokens": 61,
+    "total_tokens": 611,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 166
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "public benchmarks",
+        "This should give you healthy skepticism of all public benchmarks."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "private evals",
+        "You need to do your own private evals on your specific tasks to know what’s “better”"
+      ]
+    ]
+  }
+}

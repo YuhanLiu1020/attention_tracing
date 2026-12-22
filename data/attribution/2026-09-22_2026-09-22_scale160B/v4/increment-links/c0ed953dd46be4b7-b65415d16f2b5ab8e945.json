@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1970,
+    "completion_tokens": 43,
+    "total_tokens": 2013,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 178
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Inference Efficiency",
+        "Logit Tensor Avoidance",
+        "在推理实现中避免构造完整 logit 张量以降低显存与计算开销的优化。"
+      ]
+    ]
+  }
+}

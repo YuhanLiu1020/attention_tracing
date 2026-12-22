@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:01:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2035,
+    "completion_tokens": 451,
+    "total_tokens": 2486,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 243
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "chain-of-thought-monitors",
+        "name": "Chain-of-Thought Monitoring",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "It uses layers of chain-of-thought-monitors and investigator agents to dig through a model’s work, run code to examine evidence, and cross-check network logs to reconstruct what happened.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "investigator agents",
+        "name": "Investigator Agents",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "It uses layers of chain-of-thought-monitors and investigator agents to dig through a model’s work, run code to examine evidence, and cross-check network logs to reconstruct what happened.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "model misalignment",
+        "name": "Model Misalignment Detection",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "It's been incredibly useful for identifying model misalignment and possible holes in our containment.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "containment",
+        "name": "Containment Holes",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "It's been incredibly useful for identifying model misalignment and possible holes in our containment.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL training",
+        "name": "Reinforcement Learning",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We’ve built an “eyes on everything” system that monitors nearly *every single rollout* from our frontier models across RL training, evals, and internal codex usage.",
+        "ref": -1
+      }
+    ]
+  }
+}

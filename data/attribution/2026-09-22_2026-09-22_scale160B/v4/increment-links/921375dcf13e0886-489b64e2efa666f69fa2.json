@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:06:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2229,
+    "completion_tokens": 148,
+    "total_tokens": 2377,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 309
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Compression",
+        "NVFP4 Quantization",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Model Compression",
+        "MXFP8 Quantization",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Inference Efficiency",
+        "Inference Benchmark Pitfalls",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Inference Efficiency",
+        "Inference Engine",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Inference Efficiency",
+        "Inference Workload Optimization",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Inference Efficiency",
+        "Inference Optimization",
+        ""
+      ],
+      [
+        6,
+        "MERGE",
+        "Inference Efficiency",
+        "Polymorphic Inference",
+        ""
+      ],
+      [
+        7,
+        "MERGE",
+        "Inference Efficiency",
+        "Inference Efficiency",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "AI Economics",
+        "Inference Provider Business Model",
+        ""
+      ]
+    ]
+  }
+}

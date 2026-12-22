@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 480,
+    "completion_tokens": 46,
+    "total_tokens": 526,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 224
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "agent-manager",
+        "We built this tool for ourselves at HF and it's pretty good for coordinating agents across subs etc and keeps all code sandboxed on the Hub"
+      ]
+    ]
+  }
+}

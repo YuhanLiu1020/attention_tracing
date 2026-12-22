@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T13:21:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 575,
+    "completion_tokens": 155,
+    "total_tokens": 730,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 191
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "monitors",
+        "We don't use monitors to directly reward / filter / etc. examples during training time."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "reward hack",
+        "If we do notice some consistent misalignment issue, e.g., a type of reward hack, we try to fix things via more general interventions like making a RL reward model more robust to certain outputs."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "RL reward model",
+        "we try to fix things via more general interventions like making a RL reward model more robust to certain outputs."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "CoT",
+        "We try to have monitors as much as possible be action-only and not see CoT if we do not need them to be."
+      ]
+    ]
+  }
+}

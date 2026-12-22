@@ -1,0 +1,144 @@
+{
+  "at": "2026-12-21T14:54:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2441,
+    "completion_tokens": 914,
+    "total_tokens": 3355,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1161
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "lab",
+        "surface": "FAIR",
+        "name": "FAIR",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "j'ai bien créé FAIR en 2013, y compris la branche parisienne en 2015, et montréalaise en 2017.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Galactica",
+        "name": "Galactica",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Mes seules contributions aux LLMs ont été de défendre Galactica (en octobre 2022) contre les attaques aux vitriol de la twittersphere",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Llama",
+        "name": "Llama",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "de promouvoir le projet Llama en interne (développé par une douzaine de chercheurs à FAIR-Paris, dont @GuillaumeLample et Timothée Lacroix)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Llama-2",
+        "name": "Llama-2",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "de convaincre la direction de distribuer Llama-2 en open source/open weight.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Llama-4",
+        "name": "Llama-4",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Si vous cherchez un responsable pour le déception qu'a été Llama-4, c'est plutôt la pression de sortir un produit (trop) rapidement, qui a conduit à un excès de conservatisme et un manque d'innovation de la part de l'équipe de GenAI.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "pression de sortir un produit (trop) rapidement",
+        "name": "Rushed Product Release Pressure",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "c'est plutôt la pression de sortir un produit (trop) rapidement, qui a conduit à un excès de conservatisme et un manque d'innovation de la part de l'équipe de GenAI.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "conserver plus de pouvoir de décision quant aux choix techniques dans les mains des créateurs originaux de Llama à Paris",
+        "name": "Technical Decision Centralization",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "conserver plus de pouvoir de décision quant aux choix techniques dans les mains des créateurs originaux de Llama à Paris, au lieu de déplacer les décisions à Menlo Park, aurait peut-être permis de conserver les meilleurs talents un peu plus longtemps et de produire de meilleurs résultats.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Self-Supervised Learning",
+        "name": "Self-Supervised Learning",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "je me suis refocalisé sur la recherche (Self-Supervised Learning, JEPA, World Models, etc).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "World Models",
+        "name": "World Models",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "je me suis refocalisé sur la recherche (Self-Supervised Learning, JEPA, World Models, etc).",
+        "ref": -1
+      }
+    ]
+  }
+}

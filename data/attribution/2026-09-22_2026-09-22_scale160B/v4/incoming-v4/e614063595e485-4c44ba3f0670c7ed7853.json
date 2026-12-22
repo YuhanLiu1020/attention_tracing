@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1942,
+    "completion_tokens": 97,
+    "total_tokens": 2039,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 662
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "LFM3-1.7B",
+        "name": "LFM3-1.7B",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I'm super happy with LFM3-1.7B, it's an absolute (agentic) monster",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:07:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2254,
+    "completion_tokens": 167,
+    "total_tokens": 2421,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 334
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Context Engineering",
+        "Mid-Conversation System Instructions",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Context Engineering",
+        "System Input Step",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Context Engineering",
+        "Prompt Engineering",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Spatial Perception",
+        "Promptable 2D Instance Segmentation",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Generative Media",
+        "Alpha Png Background Artifacts",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Harnesses",
+        "Sessions Mode",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Spatial Perception",
+        "Promptable Visual Perception",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Spatial Perception",
+        "2D Segmentation",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Evaluation",
+        "Trace Observability",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Spatial Perception",
+        "Compositional Binding",
+        ""
+      ]
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2313,
+    "completion_tokens": 247,
+    "total_tokens": 2560,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 393
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Machine Intelligence",
+        "Moravec Paradox",
+        "智能能力与物理行动难度不匹配的认知边界问题。"
+      ],
+      [
+        1,
+        "NEST",
+        "Edge Computing",
+        "Edge Deployment",
+        "端侧设备上的模型部署与端云协同运行。"
+      ],
+      [
+        2,
+        "MERGE",
+        "Bug Detection",
+        "Proactive Bug Detection",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Information Security",
+        "Phishing Email Detection",
+        "识别并拦截钓鱼邮件等社会工程攻击。"
+      ],
+      [
+        4,
+        "MERGE",
+        "Coding Agents",
+        "Coding Agents",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Theorem Proving",
+        "Formal Proof Assistants",
+        "用于数学证明构造与检查的交互式证明助手。"
+      ],
+      [
+        6,
+        "NEST",
+        "Theorem Proving",
+        "Lean Proof Assistant",
+        "基于 Lean 的交互式定理证明与形式化数学工具。"
+      ],
+      [
+        7,
+        "NEST",
+        "Generative Media",
+        "Text-to-Image Batch Size",
+        "文生图生成中目标批量大小对性能的影响。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Evaluation",
+        "Synthetic Concise Turn Workloads",
+        "由合成简短轮次构成的智能体评测负载。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Evaluation",
+        "Normal Coding Workloads",
+        "常规编码任务构成的智能体评测负载。"
+      ]
+    ]
+  }
+}

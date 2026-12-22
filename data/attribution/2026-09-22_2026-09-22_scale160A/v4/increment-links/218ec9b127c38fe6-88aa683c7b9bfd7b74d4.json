@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2268,
+    "completion_tokens": 265,
+    "total_tokens": 2533,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 348
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Applications",
+        "Reality Feedback Bottleneck",
+        "智能体在真实环境反复交互中因反馈延迟或成本形成的任务瓶颈。"
+      ],
+      [
+        1,
+        "NEST",
+        "Reinforcement Learning",
+        "Long-Rollout Forward Backward Bottleneck",
+        "长轨迹强化学习中前向与反向计算成为训练瓶颈的问题。"
+      ],
+      [
+        2,
+        "MERGE",
+        "Model Alignment",
+        "Model Alignment",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Model Alignment",
+        "Reward Hacking",
+        "模型利用奖励或环境漏洞获得高分却偏离预期目标的行为。"
+      ],
+      [
+        4,
+        "NEST",
+        "Model Alignment",
+        "Efficient Alignment Training",
+        "以更低训练成本实现模型行为对齐的训练方法。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Orchestration",
+        "Automation Bottleneck Shift",
+        "自动化某一环节后系统瓶颈转移与重新分布的现象。"
+      ],
+      [
+        6,
+        "MERGE",
+        "Model Alignment",
+        "Model Alignment",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Inference Efficiency",
+        "Engram Rdma Fetch Bottleneck",
+        "推理系统中通过 RDMA 获取 Engram 数据形成的通信瓶颈。"
+      ],
+      [
+        8,
+        "NEST",
+        "AI Safety",
+        "Safe Routing",
+        "将不安全模型的知识经安全路由引导为安全响应的防护机制。"
+      ],
+      [
+        9,
+        "NEST",
+        "AI Safety",
+        "Unsafe Model Knowledge Retention",
+        "保留不安全模型知识同时控制其输出风险的问题。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "unit_id": "2109100717596381405",
+  "at": "2026-12-21T06:50:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1191,
+    "completion_tokens": 76,
+    "total_tokens": 1267,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 167
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "keras.distribution API",
+        "name": "keras.distribution",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The keras.distribution API takes care of it!",
+        "ref": -1
+      }
+    ]
+  }
+}

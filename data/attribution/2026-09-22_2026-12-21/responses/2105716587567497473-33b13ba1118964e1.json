@@ -1,0 +1,33 @@
+{
+  "unit_id": "2105716587567497473",
+  "at": "2026-12-21T06:49:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1374,
+    "completion_tokens": 65,
+    "total_tokens": 1439,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 350
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "total research transparency",
+        "name": "research transparency",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "total research transparency",
+        "ref": -1
+      }
+    ]
+  }
+}

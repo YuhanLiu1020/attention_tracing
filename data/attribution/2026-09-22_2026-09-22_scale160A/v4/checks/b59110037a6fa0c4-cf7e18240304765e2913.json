@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:09:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 756,
+    "completion_tokens": 129,
+    "total_tokens": 885,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 372
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        2,
+        "vLLM",
+        "Working on the Rust frontend for vLLM has given me a rather different perspective."
+      ],
+      [
+        1,
+        "discuss",
+        3,
+        "token identity",
+        "A recent example is preserving token identity throughout the output processing pipeline, from incremental detokenization through reasoning and tool-call parsing, all the way to attributing logprobs to the right output text."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "inference system",
+        "I feel like a lot of the “inference engines are dead” discourse oversimplifies what an inference system actually is."
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

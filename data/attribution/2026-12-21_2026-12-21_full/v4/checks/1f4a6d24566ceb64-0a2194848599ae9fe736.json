@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-22T03:25:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 564,
+    "completion_tokens": 112,
+    "total_tokens": 676,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 180
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GPT-6.2 Cyber",
+        "Today we are launching GPT-6.2 Cyber."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "GPT-6 Astra",
+        "We are also substantially expanding access to GPT-6 Astra and GPT-6.1 Sol for Daybreak Blue users."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "GPT-6.1 Sol",
+        "We are also substantially expanding access to GPT-6 Astra and GPT-6.1 Sol for Daybreak Blue users."
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

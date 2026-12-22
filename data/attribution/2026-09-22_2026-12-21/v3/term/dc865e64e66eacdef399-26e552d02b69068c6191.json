@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:31:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 254,
+    "completion_tokens": 7,
+    "total_tokens": 261,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 254
+  },
+  "decision": {
+    "term": "Large Reasoning Models"
+  }
+}

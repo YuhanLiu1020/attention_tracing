@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-22T03:25:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 542,
+    "completion_tokens": 130,
+    "total_tokens": 672,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 158
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Computer Use",
+        "First we independently sped up Hermes' Computer Use abilities in some cases as much as 3x and reduced cost on average by ~25%."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Hermes",
+        "First we independently sped up Hermes' Computer Use abilities in some cases as much as 3x and reduced cost on average by ~25%."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "TryCUA",
+        "Then, TryCUA's latest update was complementary and compounded on our work, to speed up things by another ~25% and some additional cost saving!"
+      ]
+    ]
+  }
+}

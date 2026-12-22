@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-21T15:08:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 560,
+    "completion_tokens": 83,
+    "total_tokens": 643,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 176
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Neon",
+        "Excited to launch Gemini 4 Neon. It's cheaper, faster, and better behaved than Carbon. It beats Opus 5.5 and Sol 6.2 on most benchmarks and #3 on AA."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "mention"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2301,
+    "completion_tokens": 176,
+    "total_tokens": 2477,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 2173
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Applications",
+        "AI Agents",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "AI Safety",
+        "AI Catastrophe Scenarios",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Applications",
+        "Answer-Optimized Educational AI",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "AI Safety",
+        "AI Catastrophe Probability Estimates",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "AI Safety",
+        "AI Catastrophe Scenarios",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Machine Intelligence",
+        "Intelligence Power Relationship",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "AI Safety",
+        "Inference-Time Safety Guardrails",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "AI Governance",
+        "AI Sovereignty",
+        "国家或地区对人工智能模型、数据与算力自主控制的主张。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Applications",
+        "AI-Driven Scientific Discovery",
+        ""
+      ],
+      [
+        9,
+        "MERGE",
+        "Machine Intelligence",
+        "Fluid Intelligence",
+        ""
+      ]
+    ]
+  }
+}

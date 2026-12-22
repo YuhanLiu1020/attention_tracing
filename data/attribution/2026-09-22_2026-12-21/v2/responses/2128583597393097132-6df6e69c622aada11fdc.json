@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:41:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1269,
+    "completion_tokens": 238,
+    "total_tokens": 1507,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 245
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "SWE-sweep",
+        "name": "SWE-sweep",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Congrats to MiniMax on excellent results on SWE-sweep (3.9%)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "ProgramBench",
+        "name": "ProgramBench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "ProgramBench (40.0% almost resolved)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open-source models",
+        "name": "open-source models",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Having open-source models excel on SWE-sweep would be a milestone to make all code and software bug-free and secure!",
+        "ref": -1
+      }
+    ]
+  }
+}

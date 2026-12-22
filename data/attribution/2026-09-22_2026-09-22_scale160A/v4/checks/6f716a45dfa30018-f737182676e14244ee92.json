@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 483,
+    "completion_tokens": 63,
+    "total_tokens": 546,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 227
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "adopt",
+        0,
+        "We use it a lot for custom evals",
+        "We use it a lot for custom evals and I quite like the API https://github.com/huggingface/carbon/blob/main/carbon-x/evaluation/tasks/vepqa.py"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1942,
+    "completion_tokens": 86,
+    "total_tokens": 2028,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 662
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "search over token sequences",
+        "name": "Token Sequence Search",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Except for coding and mathematics where some search over token sequences can take place because evaluation can be done automatically.",
+        "ref": -1
+      }
+    ]
+  }
+}

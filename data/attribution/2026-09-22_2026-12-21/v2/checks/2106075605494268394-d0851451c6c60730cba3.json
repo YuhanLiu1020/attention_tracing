@@ -1,0 +1,72 @@
+{
+  "at": "2026-12-21T10:42:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 646,
+    "completion_tokens": 191,
+    "total_tokens": 837,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 262
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Keras",
+        "Summary of the Keras community call --"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "pluggable backend",
+        "New pluggable backend plan, upcoming MLX and PaddlePaddle backends; new backends are installed as add-on libraries"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "backend-agnostic implementations",
+        "adding backend-agnostic implementations of all secondary ops"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "unit testing",
+        "Streamlining unit testing for new ops; a single harness can now test all ops functionality like casting consistency, etc."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "KerasHub",
+        "Lots of new models available in KerasHub"
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "PyGrain",
+        "Moving KerasHub away from tf-text preprocessing and adopting PyGrain instead"
+      ],
+      [
+        8,
+        "context"
+      ]
+    ]
+  }
+}

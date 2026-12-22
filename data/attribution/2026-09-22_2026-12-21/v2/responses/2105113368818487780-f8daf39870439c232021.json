@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T10:41:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1471,
+    "completion_tokens": 500,
+    "total_tokens": 1971,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 319
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "MolmoAct2",
+        "name": "MolmoAct2",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "In MolmoAct2, we try to answer these 3 questions:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "VLM training",
+        "name": "VLM training for VLA",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "1. Which kinds of VLM training benefit VLAs?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "VLA architecture choices",
+        "name": "VLA architecture choices",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "2. Which VLA architecture choices make a difference?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "train a policy that works out of the box on real robots",
+        "name": "real-world robot policy deployment",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "3. Most importantly, how do we train a policy that works out of the box on real robots?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Scaling",
+        "name": "scaling for robotics",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Scaling is important for robotics, but \"what we scale\" matters just as much as \"how much we scale\"",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "fully open VLA",
+        "name": "open VLA release",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We bring these pieces together in a fully open VLA with SOTA performance—releasing all the model weights, training code, and data so others can build on it.",
+        "ref": -1
+      }
+    ]
+  }
+}

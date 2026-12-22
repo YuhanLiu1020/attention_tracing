@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1920,
+    "completion_tokens": 87,
+    "total_tokens": 2007,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 640
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Carbon",
+        "name": "Gemini 4 Carbon",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Carbon is a great model and performing well on the AGY harness.",
+        "ref": -1
+      }
+    ]
+  }
+}

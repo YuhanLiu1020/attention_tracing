@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:55:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2016,
+    "completion_tokens": 334,
+    "total_tokens": 2350,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 224
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Economic Alignment",
+        "name": "Economic Alignment",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We introduced Economic Alignment to study the risks that come with that.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Agents can collectively crash markets even when each individual agent is behaving rationally, and users can get scammed by autonomous sellers.",
+        "name": "Agent Market Risks",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "Agents can collectively crash markets even when each individual agent is behaving rationally, and users can get scammed by autonomous sellers.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Agent Bazaar",
+        "name": "Agent Bazaar",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We wrote Agent Bazaar back in May around a future where agents act on behalf of users and increasingly participate directly in marketplaces like Amazon and eBay.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Meta Muse",
+        "name": "Meta Muse",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "Meta Muse is starting to make this future real pretty quickly.",
+        "ref": -1
+      }
+    ]
+  }
+}

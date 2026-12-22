@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:31:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 298,
+    "completion_tokens": 9,
+    "total_tokens": 307,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 170
+  },
+  "decision": {
+    "term": "Static Input-Output Program"
+  }
+}

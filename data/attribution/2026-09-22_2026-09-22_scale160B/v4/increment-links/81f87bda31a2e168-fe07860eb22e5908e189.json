@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T16:06:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2032,
+    "completion_tokens": 98,
+    "total_tokens": 2130,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 240
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Compute Infrastructure",
+        "Managed Ray on AKS",
+        "托管式 Ray 集群在云平台上提供从数据处理到训练和推理的分布式运行环境。"
+      ],
+      [
+        1,
+        "NEST",
+        "ML Systems",
+        "FSDP Expert Parallelism",
+        "结合全分片数据并行与专家并行的分布式训练配置机制。"
+      ],
+      [
+        2,
+        "NEST",
+        "ML Systems",
+        "Sequence Length Handling",
+        "按序列长度组织与调度训练计算以提升训练效率的机制。"
+      ]
+    ]
+  }
+}

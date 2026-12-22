@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-21T11:33:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1372,
+    "completion_tokens": 155,
+    "total_tokens": 1527,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 988
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Economics",
+        "Inference Economics"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Compression",
+        "Ternary Dense Layers"
+      ],
+      [
+        2,
+        "NEST",
+        "Model Compression",
+        "2-bit Packing"
+      ],
+      [
+        3,
+        "NEST",
+        "Model Compression",
+        "Ultra-Low-Bit Quantization"
+      ],
+      [
+        4,
+        "NEST",
+        "Model Compression",
+        "BF16 Weight Redundancy"
+      ],
+      [
+        5,
+        "NEST",
+        "Model Compression",
+        "Lossless 12-bit Quantization"
+      ],
+      [
+        6,
+        "NEST",
+        "Inference Efficiency",
+        "Inference Speedup"
+      ],
+      [
+        7,
+        "NEST",
+        "Inference Efficiency",
+        "Mega Kernel"
+      ],
+      [
+        8,
+        "NEST",
+        "Model Compression",
+        "GPTQ AWQ Quantization"
+      ],
+      [
+        9,
+        "NEST",
+        "Inference Efficiency",
+        "Training Inference"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1966,
+    "completion_tokens": 165,
+    "total_tokens": 2131,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 174
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Crashtral",
+        "name": "Crashtral",
+        "sector": "physics",
+        "leaf": "physics_simulation",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Meet Crashtral, our first physics foundation model. Hours of crash simulation, down to seconds.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scaling works for physics too",
+        "name": "Physics Scaling Laws",
+        "sector": "physics",
+        "leaf": "physics_simulation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "And scaling works for physics too : the larger the model, the better it generalizes.",
+        "ref": -1
+      }
+    ]
+  }
+}

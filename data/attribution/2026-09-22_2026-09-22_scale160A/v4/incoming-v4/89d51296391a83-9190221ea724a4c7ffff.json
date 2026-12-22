@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:53:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1970,
+    "completion_tokens": 162,
+    "total_tokens": 2132,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 690
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "compute",
+        "name": "Compute Bottleneck",
+        "sector": "infra",
+        "leaf": "compute_infrastructure",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "If headcount were the bottleneck and it shifts to compute, then the coefficient of the linear progress curve increases.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "scientific progress",
+        "name": "Scientific Progress Bottlenecks",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "To be clear I don't think scientific progress is bottlenecked by headcount right now.",
+        "ref": -1
+      }
+    ]
+  }
+}

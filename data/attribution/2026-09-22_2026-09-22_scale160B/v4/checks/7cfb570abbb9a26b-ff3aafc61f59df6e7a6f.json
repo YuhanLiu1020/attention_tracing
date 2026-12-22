@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:07:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 469,
+    "completion_tokens": 32,
+    "total_tokens": 501,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 213
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "compacts automatically",
+        "Yup it compacts automatically at 90% of the context window"
+      ]
+    ]
+  }
+}

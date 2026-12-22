@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2217,
+    "completion_tokens": 163,
+    "total_tokens": 2380,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 297
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Daemon Session Sharing",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Swarms",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Finite State Machines",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Harnesses",
+        "Self-Healing Agent Systems",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Context Engineering",
+        "Goal-Based Prompting",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Context Engineering",
+        "Adversarial Activation Prompting",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Tool Call Overhead",
+        ""
+      ],
+      [
+        7,
+        "MERGE",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "Tool Call Feedback",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Tool Provisioning",
+        ""
+      ]
+    ]
+  }
+}

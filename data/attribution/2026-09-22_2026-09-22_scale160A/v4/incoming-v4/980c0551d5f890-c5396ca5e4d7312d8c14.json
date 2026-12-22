@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1942,
+    "completion_tokens": 73,
+    "total_tokens": 2015,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 662
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Inference",
+        "name": "Inference-Time Search",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Inference still does not involve any search.",
+        "ref": -1
+      }
+    ]
+  }
+}

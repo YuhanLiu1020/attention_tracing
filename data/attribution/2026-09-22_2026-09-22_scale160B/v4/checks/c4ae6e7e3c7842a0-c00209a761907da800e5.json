@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:10:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 627,
+    "completion_tokens": 206,
+    "total_tokens": 833,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 243
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "pacing regime",
+        "Extremely excited about this proposal! I think it would be by far the best way to start implementing a pacing regime, which we urgently need:"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "waiting period",
+        "A promising proposal for doing so is to impose a “waiting period” — set at perhaps 60 to 90 days initially, with discretion for a qualified agency (see below) to increase it substantially — during which a frontier AI model with significantly greater capabilities cannot be used to enhance the capabilities of future frontier AI models."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "AI automation loop",
+        "This waiting period would function as a control rod that limits the speed of the AI automation loop and prevents it from accelerating out of control."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "safety testing",
+        "This period would also be a mechanism to allow humans to remain in the loop of AI development, to conduct more extensive safety testing, and to improve security."
+      ]
+    ]
+  }
+}

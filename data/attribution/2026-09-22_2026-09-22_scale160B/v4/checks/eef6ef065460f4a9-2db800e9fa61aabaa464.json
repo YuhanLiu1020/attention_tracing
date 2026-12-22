@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:24:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 442,
+    "completion_tokens": 22,
+    "total_tokens": 464,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 186
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "adopt",
+        0,
+        "codex",
+        "I'm using codex"
+      ]
+    ]
+  }
+}

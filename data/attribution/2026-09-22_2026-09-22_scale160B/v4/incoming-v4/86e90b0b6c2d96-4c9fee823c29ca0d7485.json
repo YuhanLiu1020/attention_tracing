@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1980,
+    "completion_tokens": 102,
+    "total_tokens": 2082,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 700
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "No single classifier is best for every eval.",
+        "name": "Classifier Eval Trade-offs",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "No single classifier is best for every eval. Validation with human labels help you make trade-offs between accuracy, cost, and speed for your application.",
+        "ref": -1
+      }
+    ]
+  }
+}

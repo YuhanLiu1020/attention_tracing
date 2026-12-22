@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T13:16:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1978,
+    "completion_tokens": 271,
+    "total_tokens": 2249,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 698
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "interactive systems",
+        "name": "Interactive Systems",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "agreed on vision and especially video and extensions to interactive systems (eg jev). There is a lot of interesting direction here.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "No incentive for frontier models to provide or eval on these types of things",
+        "name": "Frontier Model Evaluation Incentives",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "No incentive for frontier models to provide or eval on these types of things (nor are they particularly good at it) as they have incentive for all behavior to be driven directly from the model.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "harnesses",
+        "name": "Agent Harnesses",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "which makes plenty of space for all of us to push harnesses forward",
+        "ref": -1
+      }
+    ]
+  }
+}

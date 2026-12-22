@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T13:22:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2281,
+    "completion_tokens": 250,
+    "total_tokens": 2531,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 489
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Training Data",
+        "Native Multimodal Training",
+        "训练阶段原生融合多模态数据与能力的训练方式。"
+      ],
+      [
+        1,
+        "NEST",
+        "Scaling Laws",
+        "Bitter Lesson",
+        "以随计算量扩展的方法长期更有效的原则性判断。"
+      ],
+      [
+        2,
+        "NEST",
+        "Post-Training Methods",
+        "Thought Pattern Training",
+        "通过训练特定思维模式以摊薄推理成本的后训练方式。"
+      ],
+      [
+        3,
+        "NEST",
+        "Post-Training Methods",
+        "Post-Training Mode Collapse",
+        "后训练使模型行为模式相互冲突并发生模式坍缩的现象。"
+      ],
+      [
+        4,
+        "NEST",
+        "Training Data",
+        "Offline Training Sandbox",
+        "训练期间提供缓存、索引或合成环境的离线沙箱。"
+      ],
+      [
+        5,
+        "NEST",
+        "AI Safety",
+        "Training-Time Monitor Filtering",
+        "训练时用监测器直接奖励或过滤样本的机制。"
+      ],
+      [
+        6,
+        "NEST",
+        "Post-Training Methods",
+        "Rlm Training",
+        "在带收件箱的递归语言模型设置上进行训练的方法。"
+      ],
+      [
+        7,
+        "MERGE",
+        "Post-Training Methods",
+        "Post-Training Methods",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Robot Learning",
+        "Action-Native Training",
+        "以动作原生数据训练智能体并产生涌现行为的方式。"
+      ]
+    ]
+  }
+}

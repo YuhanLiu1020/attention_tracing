@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2354,
+    "completion_tokens": 229,
+    "total_tokens": 2583,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 434
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Test-Time Compute",
+        "Test-Time Compute",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Scaling Laws",
+        "Scaling Laws",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Robot Control",
+        "Goal Distance Asymmetry",
+        "状态空间中目标距离的非对称性及其对规划与控制的影响。"
+      ],
+      [
+        3,
+        "NEST",
+        "Robot Control",
+        "Model-Based Planning",
+        "基于模型预测与在线更新的规划控制机制。"
+      ],
+      [
+        4,
+        "NEST",
+        "Robot Control",
+        "Planning Sample Efficiency",
+        "规划在未知问题上的零样本样本效率。"
+      ],
+      [
+        5,
+        "NEST",
+        "Robot Control",
+        "Planning Compute Inefficiency",
+        "非分层规划的计算低效性。"
+      ],
+      [
+        6,
+        "NEST",
+        "Open Research",
+        "Lab Transparency",
+        "研究实验室的信息公开与透明度要求。"
+      ],
+      [
+        7,
+        "NEST",
+        "Research Economics",
+        "Academic Grant Subscription Costs",
+        "学术资助对订阅费用的覆盖限制及个人承担成本。"
+      ],
+      [
+        8,
+        "NEST",
+        "AI Economics",
+        "Hyperscaler Capital Funding",
+        "超大规模科技企业以自由现金流支持 AI 资本投入。"
+      ],
+      [
+        9,
+        "NEST",
+        "Information Security",
+        "Public-Key Cryptography",
+        "公钥密码体制及其安全性。"
+      ]
+    ]
+  }
+}

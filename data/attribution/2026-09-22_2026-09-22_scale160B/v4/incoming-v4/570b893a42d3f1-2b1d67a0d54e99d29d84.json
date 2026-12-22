@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T16:05:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2555,
+    "completion_tokens": 727,
+    "total_tokens": 3282,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1275
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "security disclosures",
+        "name": "Security Disclosures",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "If you are using Railway, LiteLLM, PHP, GitLab, Node (brotli) please check your setup.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "product",
+        "surface": "LiteLLM 1.107.0",
+        "name": "LiteLLM 1.107.0",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "LiteLLM 1.107.0 advisory: https://docs.litellm.ai/blog/security-incident-oct-21-2026",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "product",
+        "surface": "GitLab 19.5.1",
+        "name": "GitLab 19.5.1",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "GitLab 19.5.1 patch: https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-1-released/",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "problem",
+        "surface": "Supply-chain & secrets",
+        "name": "Supply Chain Secrets Exposure",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "1. Supply-chain & secrets (scanners miss these):",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "problem",
+        "surface": "Brotli decoding",
+        "name": "Brotli Decoding Vulnerability",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Node/Bun Brotli decoding",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "problem",
+        "surface": "CVE-2026-110264",
+        "name": "CVE-2026-110264",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "self-hosted GitLab (<19.5.1, CVE-2026-110264)",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "problem",
+        "surface": "eMudhra CA stores",
+        "name": "CA Store Trust Vulnerability",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "eMudhra CA stores (`uv <0.11.7`, `certifi <2026.10.20`)",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "topic",
+        "surface": "Direct & transitive deps",
+        "name": "Dependency Vulnerability Scanning",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "3. Direct & transitive deps: run available scanners (`osv-scanner`, `uvx pip-audit`, `npm/pnpm/bun audit`, `govulncheck ./...`) and check lockfiles against https://github.com/advisories",
+        "ref": -1
+      }
+    ]
+  }
+}

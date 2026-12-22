@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T13:17:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2095,
+    "completion_tokens": 324,
+    "total_tokens": 2419,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 815
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "SGLang",
+        "name": "SGLang",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We reran DeepInfer on both B300 and GB300. On our B300 hardware, it achieved higher prefill throughput than its published results at several configurations. We used its fastest tested configuration at each point as our baseline, with both engines on the same hardware and matching DP/EP configurations.\n\nAgainst this stronger baseline, SGLang matches or exceeds DeepInfer’s prefill performance.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "DeepInfer",
+        "name": "DeepInfer",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "mixed",
+        "relation": "external",
+        "evidence_quote": "We reran DeepInfer on both B300 and GB300. On our B300 hardware, it achieved higher prefill throughput than its published results at several configurations.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "prefill comparisons",
+        "name": "Prefill Throughput Comparison",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Comparing across different hardware and parallelism configurations makes it difficult to isolate improvements from the inference engine itself.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-22T03:25:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1936,
+    "completion_tokens": 90,
+    "total_tokens": 2026,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 656
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "building accurate simulations",
+        "name": "Simulation Generation",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "My go-to way of learning about something is now to ask the model to build a sim that I can interact with and explore.",
+        "ref": -1
+      }
+    ]
+  }
+}

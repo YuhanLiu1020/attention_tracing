@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:06:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 487,
+    "completion_tokens": 47,
+    "total_tokens": 534,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 231
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LFM2.5-24B-A2B",
+        "LFM2.5-24B-A2B is competitive with much bigger MoEs and incredibly fast"
+      ]
+    ]
+  }
+}

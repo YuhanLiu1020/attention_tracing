@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:22:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 736,
+    "completion_tokens": 260,
+    "total_tokens": 996,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 352
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "Agent Manager",
+        "We had a similar issue at Hugging Face and built two tools for \"always-on\" agents which can also interact with anyone in the team:\n\n- Agent Manager (https://github.com/huggingface/agent-manager): harness-agnostic way to spawn and manage 100s of agents."
+      ],
+      [
+        1,
+        "build",
+        0,
+        "Msgboard",
+        "- Msgboard (https://github.com/huggingface/msgboard): a bit like Slack/Zulip but with several features we built specifically for human x agent collaboration."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "agent <> agent coordination",
+        "It means you don't really spend any time \"optimising a harness\" (just use the defaults from each company), but instead focus on agent <> agent coordination."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "human x agent collaboration",
+        "a bit like Slack/Zulip but with several features we built specifically for human x agent collaboration."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "handoff",
+        "A nice side effect of these tools is that when one sub (e.g. Claude) starts maxing out usage, the agent can handoff it's work to another (Neon) and everything keeps running smoothly :)"
+      ]
+    ]
+  }
+}

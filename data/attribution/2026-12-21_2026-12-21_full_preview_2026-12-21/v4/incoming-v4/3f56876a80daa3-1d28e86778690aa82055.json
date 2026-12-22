@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T17:02:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1910,
+    "completion_tokens": 85,
+    "total_tokens": 1995,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 630
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Hermes",
+        "name": "Hermes",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Hermes makes it super easy to switch to any model you want, local, api, subscription, you name it",
+        "ref": -1
+      }
+    ]
+  }
+}

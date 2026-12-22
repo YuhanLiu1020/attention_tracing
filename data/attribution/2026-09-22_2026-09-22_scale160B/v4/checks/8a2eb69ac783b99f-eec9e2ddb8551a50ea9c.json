@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:10:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 470,
+    "completion_tokens": 41,
+    "total_tokens": 511,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 214
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "experiment",
+        0,
+        "tested Skydive",
+        "I may or may not have tested Skydive to see if it could play a video game for me."
+      ]
+    ]
+  }
+}

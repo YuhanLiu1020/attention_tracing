@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1983,
+    "completion_tokens": 35,
+    "total_tokens": 2018,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 191
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Theorem Proving",
+        "Human-AI Verification Collaboration",
+        "人类与AI协作进行数学证明搜索与验证的交互机制。"
+      ]
+    ]
+  }
+}

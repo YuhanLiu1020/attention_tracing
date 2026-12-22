@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:08:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 521,
+    "completion_tokens": 106,
+    "total_tokens": 627,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 137
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Crosvm",
+        "Crosvm - parent for both firecracker and clh (cloud-hypervisor) was intentionally slim and focused on hardware virtualization."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "cloud-hypervisor",
+        "Clh now is extensible."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "MicroVMs",
+        "But the \"micro\" in MicroVMs comes from less footprint of both the guest and emulated devices and less legacy code -> faster boot"
+      ]
+    ]
+  }
+}

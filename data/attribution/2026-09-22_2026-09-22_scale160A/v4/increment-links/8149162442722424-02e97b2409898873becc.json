@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:04:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2236,
+    "completion_tokens": 127,
+    "total_tokens": 2363,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 316
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Formal Verification",
+        "Machine-Code Verification",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Formal Verification",
+        "Machine-Code Verification",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Information Security",
+        "Signal Cryptographic Protocol",
+        ""
+      ],
+      [
+        3,
+        "MERGE",
+        "Formal Verification",
+        "AI-Assisted Formal Methods",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Custom Skills",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Applications",
+        "Agentic Browser Use",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Tool Use",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Model Output Verification",
+        ""
+      ]
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "unit_id": "2124942035841151448",
+  "at": "2026-12-21T06:50:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1280,
+    "completion_tokens": 299,
+    "total_tokens": 1579,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 256
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "on-the-fly situation modeling",
+        "name": "on-the-fly situation modeling",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The first one is on-the-fly situation modeling. In humans, this is known as fluid intelligence. In modern AI, this is implemented via reasoning chain generation or program generation.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "offline mining of a long buffer of past experiences",
+        "name": "offline experience mining",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The second one is offline mining of a long buffer of past experiences to extract the reusable abstractions that enable on-the-fly situation modeling.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "no fluid intelligence, only storage and retrieval of patterns seen at training time",
+        "name": "fluid intelligence gap",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Up until late 2024, AI only had the second phase -- no fluid intelligence, only storage and retrieval of patterns seen at training time.",
+        "ref": -1
+      }
+    ]
+  }
+}

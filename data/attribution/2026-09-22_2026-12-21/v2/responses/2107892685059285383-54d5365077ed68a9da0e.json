@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:41:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1468,
+    "completion_tokens": 249,
+    "total_tokens": 1717,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 316
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Anyscale on Azure",
+        "name": "Anyscale on Azure",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "we're excited to announce the general availability of Anyscale on Azure! Anyscale on Azure is managed Ray on AKS, for the whole loop from data processing to training to inference.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Ray",
+        "name": "Ray",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Anyscale on Azure is managed Ray on AKS, for the whole loop from data processing to training to inference.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AKS",
+        "name": "AKS",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Deploys on AKS in your own Azure subscription",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:31:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 283,
+    "completion_tokens": 8,
+    "total_tokens": 291,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 155
+  },
+  "decision": {
+    "term": "Graph Neural Network Library"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:54:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2074,
+    "completion_tokens": 349,
+    "total_tokens": 2423,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 794
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GPU spot prices",
+        "name": "GPU Spot Pricing",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "GPU spot prices keep rising and it's hard to secure capacity.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "HBM and DRAM production",
+        "name": "HBM DRAM Supply",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "HBM and DRAM production is effectively sold out through 2029, with chip and memory supply projected to stay tight until well into the 2030s.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "frontier training compute",
+        "name": "Frontier Training Compute Scaling",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "frontier training compute is doubling every ~5 months, and model capabilities are scaling over twice as fast as they did pre-reasoning.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Inference is profitable with 70-85% margins",
+        "name": "AI Inference Economics",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Inference is profitable with 70-85% margins, and demand is growing geometrically.",
+        "ref": -1
+      }
+    ]
+  }
+}

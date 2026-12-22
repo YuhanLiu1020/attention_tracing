@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1940,
+    "completion_tokens": 77,
+    "total_tokens": 2017,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 660
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "formal proof",
+        "name": "Formal Proof Automation",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "AI merely automates the final step: the formal proof.",
+        "ref": -1
+      }
+    ]
+  }
+}

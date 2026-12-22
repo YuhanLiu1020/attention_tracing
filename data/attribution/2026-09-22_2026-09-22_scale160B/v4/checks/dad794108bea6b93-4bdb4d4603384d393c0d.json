@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:59:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 648,
+    "completion_tokens": 190,
+    "total_tokens": 838,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 264
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Reflex",
+        "Reflex catches human-thrown boxes on a Unitree G1 using only onboard RGB-D, in ~1s."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "RL for whole-body catching",
+        "We train in 3 stages: RL for whole-body catching → infer box dynamics from delayed, partial observations → learn that representation from RGB-D history, controller frozen."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "infer box dynamics from delayed, partial observations",
+        "We train in 3 stages: RL for whole-body catching → infer box dynamics from delayed, partial observations → learn that representation from RGB-D history, controller frozen."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "learn that representation from RGB-D history, controller frozen",
+        "We train in 3 stages: RL for whole-body catching → infer box dynamics from delayed, partial observations → learn that representation from RGB-D history, controller frozen."
+      ]
+    ]
+  }
+}

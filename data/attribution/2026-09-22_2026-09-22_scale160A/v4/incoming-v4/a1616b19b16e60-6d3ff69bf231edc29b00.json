@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T15:21:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2645,
+    "completion_tokens": 727,
+    "total_tokens": 3372,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1365
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "AI operator placement in a query plan",
+        "name": "AI Operator Placement",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "The core issue is that our current (naive) rule of putting all AI operators before joins is sometimes bad, because joins can be very selective / eliminate rows.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "selectivity estimates",
+        "name": "Selectivity Estimation",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Yet cost-based placement requires some form of selectivity estimates (which we do not have at the moment).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "predicate transfer",
+        "name": "Predicate Transfer",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Instead, we keep the AI operators before the joins but transfer predicates based on join keys to the scans of the relations, so we eliminate rows before the AI operators run.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "DataFusion",
+        "name": "DataFusion",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The solution gets us what we want in most cases and builds on work like DataFusion's dynamic filters, predicate transfer, etc.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "AI is writing the tickets and PRs",
+        "name": "AI-Generated Tickets and PRs",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But if AI is writing the tickets and PRs, we find it incredibly difficult to understand what it's proposing + make sure it's right.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "common ground",
+        "name": "Human-AI Common Ground",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Without explicitly setting up common ground, the AI proposes totally unreasonable ideas / doesn't have the context for how we're imagining the feature being used.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "problem statement itself isn't in the literature or the LLM's weights",
+        "name": "Novel Problem Statement Understanding",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I think it's because the problem statement itself isn't in the literature or the LLM's weights, so LLMs have trouble understanding our POVs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "design philosophy",
+        "name": "Design Philosophy Alignment",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We will probably write very few solutions ourselves; AI will write them within the design philosophy we establish.",
+        "ref": -1
+      }
+    ]
+  }
+}

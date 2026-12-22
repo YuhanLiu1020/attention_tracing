@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2259,
+    "completion_tokens": 269,
+    "total_tokens": 2528,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 339
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Software Engineering",
+        "AI-Generated Dashboard Quality",
+        "AI 生成仪表盘在专家与新手使用下的质量差异与可用性。"
+      ],
+      [
+        1,
+        "NEST",
+        "Capability Evaluation",
+        "AI Capability Floor",
+        "AI 对不同用户能力下限的非均匀提升与使用质量差异。"
+      ],
+      [
+        2,
+        "NEST",
+        "Theorem Proving",
+        "Formal Proof Automation",
+        "AI 自动完成形式证明最后步骤的证明自动化。"
+      ],
+      [
+        3,
+        "NEST",
+        "Recursive Self-Improvement",
+        "Self Verification",
+        "系统对自身输出进行验证以支撑递归改进的能力。"
+      ],
+      [
+        4,
+        "MERGE",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "AI Governance",
+        "AI Model Governance",
+        "AI 模型开发与公共监督之间的治理策略平衡。"
+      ],
+      [
+        6,
+        "NEST",
+        "AI Governance",
+        "AI Safety Governance",
+        "针对 AI 安全与安保风险的治理与应对。"
+      ],
+      [
+        7,
+        "NEST",
+        "Information Security",
+        "Elliptic Curve Cryptography",
+        "椭圆曲线密码的安全性评估与破解风险。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Self-Distillation",
+        "通过自蒸馏让智能体学习协作的机制。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Orchestration",
+        "Self Distillation",
+        "智能体团队中自蒸馏收益随规模扩展的机制。"
+      ]
+    ]
+  }
+}

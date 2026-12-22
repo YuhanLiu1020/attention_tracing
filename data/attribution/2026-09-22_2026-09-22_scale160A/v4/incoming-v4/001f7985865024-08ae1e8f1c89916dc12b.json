@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:08:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1945,
+    "completion_tokens": 280,
+    "total_tokens": 2225,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 665
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "蜂窝基带基本上没法休眠",
+        "name": "Cellular Baseband Power Drain",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "后来发现这样蜂窝基带基本上没法休眠，还是太费电了",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "一旦某个 CDN 被DNS 解析成 SG 的地址，一来一回加载个图片/视频/小程序简直灾难",
+        "name": "Cross-Region CDN Latency",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "一旦某个 CDN 被DNS 解析成 SG 的地址，一来一回加载个图片/视频/小程序简直灾难",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "sing-box",
+        "name": "sing-box",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "果然还是 SG 家里 Mac mini 常驻一个 sing-box 当🪜的最后一跳出口最省心",
+        "ref": -1
+      }
+    ]
+  }
+}

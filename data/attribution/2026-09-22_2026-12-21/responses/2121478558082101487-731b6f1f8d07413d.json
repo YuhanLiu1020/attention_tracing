@@ -1,0 +1,47 @@
+{
+  "unit_id": "2121478558082101487",
+  "at": "2026-12-21T06:49:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1210,
+    "completion_tokens": 174,
+    "total_tokens": 1384,
+    "prompt_tokens_details": {
+      "cached_tokens": 896
+    },
+    "prompt_cache_hit_tokens": 896,
+    "prompt_cache_miss_tokens": 314
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "the computer multiplier is scale dependent",
+        "name": "scale-dependent compute multiplier",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Another sketchy thing is that the computer multiplier is scale dependent.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "some changes show gain at small scale but become irrelevant when you scale up",
+        "name": "small-scale gains not transferring to large scale",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "some changes show gain at small scale but become irrelevant when you scale up.",
+        "ref": -1
+      }
+    ]
+  }
+}

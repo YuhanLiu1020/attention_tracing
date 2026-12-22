@@ -1,0 +1,96 @@
+{
+  "at": "2026-12-21T17:02:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1588,
+    "completion_tokens": 461,
+    "total_tokens": 2049,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 1204
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GPT-Ada",
+        "GPT-Ada, the model in the @OpenAI Voyager program, made a better one in a weekend."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "GPT-6 Astra",
+        "In September, GPT-6 Astra could make river solvers but still couldn’t make a half-decent full poker bot."
+      ],
+      [
+        4,
+        "discuss",
+        4,
+        "bet sizes",
+        "But which bet sizes should it consider? Researchers, including me, investigated ways to automatically optimize those choices years ago."
+      ],
+      [
+        5,
+        "discuss",
+        6,
+        "value network",
+        "It realized the value network, which estimates how much the bot expects to win from a given situation, can also tell it how that estimate changes as you change the bet size."
+      ],
+      [
+        6,
+        "discuss",
+        2,
+        "AI research",
+        "What surprised me most was the new model’s ability to do interesting, original AI research."
+      ],
+      [
+        7,
+        "discuss",
+        11,
+        "GTO Wizard v2",
+        "Tidal7c beat GTO Wizard v2 by 2.1 bb/100 (95% CI of [+0.2, +3.9])."
+      ],
+      [
+        8,
+        "discuss",
+        11,
+        "GTO Wizard v3",
+        "Afterward, GTO Wizard updated their bot to v3, which beats v2 by ~0.4 bb/100."
+      ],
+      [
+        9,
+        "discuss",
+        11,
+        "H6",
+        "The model’s second poker bot (H6) was made independently from scratch in a 48-hour window. It beat Tidal7c by 0.2 bb/100 (95% CI of [-0.4, +0.8]."
+      ],
+      [
+        10,
+        "discuss",
+        11,
+        "H6-Policy",
+        "I then had the model make a policy network (H6-Policy) that imitates H6 as closely as possible and is cheap enough that it can run on CPU."
+      ],
+      [
+        11,
+        "discuss",
+        10,
+        "open source",
+        "I want to open source a world-class poker bot with the most generous license possible, so over the next couple weeks I plan to make an equally strong poker bot on my personal account and open-source the code and weights for anyone to learn from and use."
+      ]
+    ]
+  }
+}

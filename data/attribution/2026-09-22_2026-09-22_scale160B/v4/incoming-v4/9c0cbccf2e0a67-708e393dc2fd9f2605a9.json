@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:07:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2191,
+    "completion_tokens": 585,
+    "total_tokens": 2776,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 911
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Real-to-Sim-to-Real",
+        "name": "Real-to-Sim-to-Real",
+        "sector": "foundation",
+        "leaf": "synthetic_data",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Real-to-Sim-to-Real with GPT can be the next major source for 3D model training.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GPT coding agents",
+        "name": "Coding Agents",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "GPT coding agents are now realistic enough to synthesize diverse 3D worlds in Blender with exact 3D labels",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "synthesize diverse 3D worlds in Blender with exact 3D labels",
+        "name": "Synthetic 3D Training Data",
+        "sector": "foundation",
+        "leaf": "synthetic_data",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "GPT coding agents are now realistic enough to synthesize diverse 3D worlds in Blender with exact 3D labels — feeding directly back into training real-world 3D perception models.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "WildTrack3D",
+        "name": "WildTrack3D",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We already generated 469 worlds, 8.6K videos, and 91K metric 3D tracks, and mixing them into WildTrack3D directly improves zero-shot 3D tracking on unseen real videos.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "dataset",
+        "surface": "WildTrack3D-2M",
+        "name": "WildTrack3D-2M",
+        "sector": "foundation",
+        "leaf": "synthetic_data",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Try our Real-to-Sim data: http://huggingface.co/datasets/weikaih/WildTrack3D-2M",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "zero-shot 3D tracking on unseen real videos",
+        "name": "Zero-Shot 3D Tracking",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "mixing them into WildTrack3D directly improves zero-shot 3D tracking on unseen real videos.",
+        "ref": -1
+      }
+    ]
+  }
+}

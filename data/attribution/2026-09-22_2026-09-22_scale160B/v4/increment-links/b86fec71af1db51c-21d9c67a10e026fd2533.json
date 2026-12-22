@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1969,
+    "completion_tokens": 39,
+    "total_tokens": 2008,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 177
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Machine Intelligence",
+        "Neuro-Symbolic AI",
+        "融合神经网络学习与符号推理的智能方法，区别于纯连接主义或纯符号系统。"
+      ]
+    ]
+  }
+}

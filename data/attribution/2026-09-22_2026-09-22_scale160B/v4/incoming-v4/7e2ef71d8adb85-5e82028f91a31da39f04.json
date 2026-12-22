@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:02:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1974,
+    "completion_tokens": 268,
+    "total_tokens": 2242,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 694
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Minimax-H3-Image",
+        "name": "Minimax-H3-Image",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "These generated images from @MiniMax_AI Minimax-H3-Image are stupid good!!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vLLM-Omni",
+        "name": "vLLM-Omni",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "the joint effort bringing this model to @vllm_project vLLM-Omni, with RL support with @verl_project VeRL-Omni!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "VeRL-Omni",
+        "name": "VeRL-Omni",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "with RL support with @verl_project VeRL-Omni!",
+        "ref": -1
+      }
+    ]
+  }
+}

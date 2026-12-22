@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 502,
+    "completion_tokens": 42,
+    "total_tokens": 544,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 246
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Coding agents",
+        "Coding agents have accelerated that process so much that it's now possible to build a poker bot in an *hour*."
+      ]
+    ]
+  }
+}

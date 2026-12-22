@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-22T03:25:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1993,
+    "completion_tokens": 265,
+    "total_tokens": 2258,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 201
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Computer Use",
+        "name": "Computer Use",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "First we independently sped up Hermes' Computer Use abilities in some cases as much as 3x and reduced cost on average by ~25%.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Hermes",
+        "name": "Hermes",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "First we independently sped up Hermes' Computer Use abilities in some cases as much as 3x and reduced cost on average by ~25%.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "TryCUA",
+        "name": "TryCUA",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Then, TryCUA's latest update was complementary and compounded on our work, to speed up things by another ~25% and some additional cost saving!",
+        "ref": -1
+      }
+    ]
+  }
+}

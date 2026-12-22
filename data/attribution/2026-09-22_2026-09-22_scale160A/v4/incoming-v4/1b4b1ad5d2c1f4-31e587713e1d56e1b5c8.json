@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:22:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2041,
+    "completion_tokens": 365,
+    "total_tokens": 2406,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 761
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GDN layers",
+        "name": "GDN State Rewind",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The GDN layers are the difference, since the state is one fixed-size matrix that gets overwritten every token, so a fork has to copy it before writing to it.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "rewind",
+        "name": "State Rewind Limitation",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "What you actually lose though is rewind. You can pop tokens off a KV cache but you can't un-apply them from a GDN state.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vLLM",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Both vLLM and SGLang handle this already with checkpoints in the radix tree or on a block grid.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "SGLang",
+        "name": "SGLang",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Both vLLM and SGLang handle this already with checkpoints in the radix tree or on a block grid.",
+        "ref": -1
+      }
+    ]
+  }
+}

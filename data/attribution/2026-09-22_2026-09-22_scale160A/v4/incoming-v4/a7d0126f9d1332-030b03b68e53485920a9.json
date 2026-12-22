@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2052,
+    "completion_tokens": 273,
+    "total_tokens": 2325,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 772
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT Image 2.5",
+        "name": "GPT Image 2.5",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "GPT Image 2.5 was the last model I trained, and its successors are now with another talented team focused on making the experience even better.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT Image 2+",
+        "name": "GPT Image 2+",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I loved working on a model with so much warmth, but once the 0-to-1 phase was done, I shifted my focus to RSI.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RSI",
+        "name": "Recursive Self-Improvement",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "For the past several months, I've been on OpenAI's RSI team, working to accelerate scientific discovery.",
+        "ref": -1
+      }
+    ]
+  }
+}

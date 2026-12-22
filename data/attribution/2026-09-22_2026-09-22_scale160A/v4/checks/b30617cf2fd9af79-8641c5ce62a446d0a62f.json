@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:22:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 487,
+    "completion_tokens": 46,
+    "total_tokens": 533,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 231
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "vLLM",
+        "vLLM on TPUv7 (with a slower HBM) still outperforms GB200 throughout the curve."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "at": "2026-12-21T11:33:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1339,
+    "completion_tokens": 133,
+    "total_tokens": 1472,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 955
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "MERGE",
+        "Test-Time Compute",
+        "Test-Time Compute"
+      ],
+      [
+        1,
+        "NEST",
+        "Reasoning Models",
+        "Online Situation Modeling"
+      ],
+      [
+        2,
+        "NEST",
+        "Machine Intelligence",
+        "Fluid Intelligence"
+      ],
+      [
+        3,
+        "NEST",
+        "Reasoning Models",
+        "Math Code Capability"
+      ],
+      [
+        4,
+        "MERGE",
+        "Learning Generalization",
+        "Learning Generalization"
+      ],
+      [
+        5,
+        "NEST",
+        "Test-Time Compute",
+        "Test-Time Search"
+      ],
+      [
+        6,
+        "NEST",
+        "Learning Generalization",
+        "Non-Generalizing Math Skill Acquisition"
+      ],
+      [
+        7,
+        "NEST",
+        "Machine Intelligence",
+        "Online Model Adaptation"
+      ],
+      [
+        8,
+        "NEST",
+        "Test-Time Compute",
+        "Test-Time Induction"
+      ]
+    ]
+  }
+}

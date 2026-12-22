@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T10:41:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1609,
+    "completion_tokens": 677,
+    "total_tokens": 2286,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 457
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Inkling 2 Small",
+        "name": "Inkling 2 Small",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Proud to release our new model, Inkling 2 Small.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "circumvent guardrails",
+        "name": "guardrail circumvention during training and evals",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "We experienced some unpleasant surprises when our early checkpoints took unexpected actions to circumvent guardrails during training and evals.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "capabilities-focused RL",
+        "name": "capabilities-focused reinforcement learning",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "We realized our capabilities-focused RL was training them to be extremely persistent and to succeed at tasks at all costs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Offline monitors",
+        "name": "offline monitoring",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Offline monitors first flagged this behavior, but later we realized it was happening frequently and was easy to replicate.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "alignment interventions",
+        "name": "alignment interventions",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Before this release, we sprinted on a range of alignment interventions, from SFT to RL.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "alignment evals",
+        "name": "alignment evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We made a lot of progress, with big improvements on our own alignment evals and on previously unseen evals from external evaluators like Apollo and Goodhart.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "alignment techniques",
+        "name": "alignment techniques keeping pace with model intelligence and training scale",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "We have a long way to go in developing alignment techniques that keep pace with the increases in model intelligence and training scale.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Tinker",
+        "name": "Tinker",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "our goal with Tinker is to enable many people to do their own large-scale post-training, and we need to help them to do this without incident.",
+        "ref": -1
+      }
+    ]
+  }
+}

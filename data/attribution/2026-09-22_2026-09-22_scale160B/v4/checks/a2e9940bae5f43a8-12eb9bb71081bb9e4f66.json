@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-21T15:10:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 613,
+    "completion_tokens": 151,
+    "total_tokens": 764,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 229
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "specialization",
+        "the obvious reason to use them is context management and specialization"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "grokbot",
+        "In grokbot, all agents share the same tools, skills, everything but the system prompt and routines."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "hermes",
+        "In hermes you can give it very tailored focused sets of tools and skills to work with to suit its species purpose, increasing accuracy and reducing cost"
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "pollute the context",
+        "Why pollute the context of another agent (reducing accuracy) with all that if its never going to use it (increasing cost)?"
+      ]
+    ]
+  }
+}

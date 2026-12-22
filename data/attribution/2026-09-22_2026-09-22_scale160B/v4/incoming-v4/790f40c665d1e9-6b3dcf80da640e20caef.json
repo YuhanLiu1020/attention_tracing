@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:24:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2105,
+    "completion_tokens": 396,
+    "total_tokens": 2501,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 825
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RLHF",
+        "name": "Preference Feedback Loop",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It's a bit personal \"RLHF\". The same preference voting from post-training, applied to your own skills and prompts.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "compare outputs side by side",
+        "name": "Side-by-Side Output Comparison",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It's much easier to compare outputs side by side than telling your agent \"make it better.\"",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini 4 Neon",
+        "name": "Gemini 4 Neon",
+        "sector": "agents",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I now ask Gemini 4 Neon to build a tiny app to vote and leave comments.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "deep research skill",
+        "name": "Deep Research Skill",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Right now i am extending the deep research skill.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "tiny local app",
+        "name": "Local Comparison App",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "build a tiny local app where i can compare them side by side without labels.",
+        "ref": -1
+      }
+    ]
+  }
+}

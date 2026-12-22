@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:10:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1928,
+    "completion_tokens": 105,
+    "total_tokens": 2033,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 648
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "research factory agent",
+        "name": "Autonomous Research Agents",
+        "sector": "agents",
+        "leaf": "agent_applications",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "You'll have to ask my research factory agent, he runs that thing autonomously 24/7 - He tells me he's writing a paper, we'll release it when it's done!",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T16:03:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2040,
+    "completion_tokens": 622,
+    "total_tokens": 2662,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 760
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GRPO",
+        "name": "GRPO",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The talk covers the fundamentals of GRPO, async RL pipelines, and how both are extended to the multi-agent setting.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "async RL pipelines",
+        "name": "Async RL Pipelines",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The talk covers the fundamentals of GRPO, async RL pipelines, and how both are extended to the multi-agent setting.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "multi-agent setting",
+        "name": "Multi-Agent RL",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The talk covers the fundamentals of GRPO, async RL pipelines, and how both are extended to the multi-agent setting.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "weight sync",
+        "name": "Weight Synchronization",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "> how weight sync works",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "dynamic KV-cache balancing",
+        "name": "Dynamic KV-Cache Balancing",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "> dynamic KV-cache balancing",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "footguns with tokenization (TITO)",
+        "name": "Tokenization Footguns",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "> footguns with tokenization (TITO)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "prefix-trees",
+        "name": "Prefix Trees",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "> how we use prefix-trees and tree-attn to train on long rollouts efficiently.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "tree-attn",
+        "name": "Tree Attention",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "> how we use prefix-trees and tree-attn to train on long rollouts efficiently.",
+        "ref": -1
+      }
+    ]
+  }
+}

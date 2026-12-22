@@ -1,0 +1,6 @@
+{
+  "min_breadth": [2, 3, 4],
+  "min_momentum": [1.5, 2.0, 3.0],
+  "min_strong": [0.0, 0.3, 0.5],
+  "cooldown": [3, 5]
+}

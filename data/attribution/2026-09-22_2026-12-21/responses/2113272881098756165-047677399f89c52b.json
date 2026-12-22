@@ -1,0 +1,131 @@
+{
+  "unit_id": "2113272881098756165",
+  "at": "2026-12-21T06:50:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1254,
+    "completion_tokens": 650,
+    "total_tokens": 1904,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 230
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "OpenAI and Anthropic models",
+        "name": "OpenAI and Anthropic models",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Updated SWE-sweep leaderboard sees OpenAI and Anthropic models double the number of bugs found, while halving costs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Astra",
+        "name": "Astra",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Astra is the best model, but still finds less than 10% of all real-world bugs tested.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "real-world bugs",
+        "name": "real-world bug resolution",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "still finds less than 10% of all real-world bugs tested",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Luna 5.6",
+        "name": "Luna 5.6",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "On the Pareto frontier: Luna 5.6, Opus 5.5, Astra 6",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Opus 5.5",
+        "name": "Opus 5.5",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "On the Pareto frontier: Luna 5.6, Opus 5.5, Astra 6",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Astra 6",
+        "name": "Astra 6",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "On the Pareto frontier: Luna 5.6, Opus 5.5, Astra 6",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "model",
+        "surface": "Astra 6",
+        "name": "Astra 6",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Astra 6 significantly outperforms all other models and gets closer than any other model to fully solving all bugs for one repository.",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "problem",
+        "surface": "% bugs resolved",
+        "name": "repository bug resolution rate",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "This plot shows the distribution of % bugs resolved for every repository.",
+        "ref": -1
+      }
+    ]
+  }
+}

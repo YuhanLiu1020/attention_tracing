@@ -1,0 +1,61 @@
+{
+  "unit_id": "2120623203618058404",
+  "at": "2026-12-21T06:50:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1313,
+    "completion_tokens": 215,
+    "total_tokens": 1528,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 289
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "mega kernel",
+        "name": "megakernel",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Another mega kernel drop!\nOne kernel per layer.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "muse spark open",
+        "name": "Muse Spark Open",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Up to 1000 token/s on muse spark open.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "instruction cache",
+        "name": "instruction cache bottleneck",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The finding of instruction cache is very interesting.",
+        "ref": -1
+      }
+    ]
+  }
+}

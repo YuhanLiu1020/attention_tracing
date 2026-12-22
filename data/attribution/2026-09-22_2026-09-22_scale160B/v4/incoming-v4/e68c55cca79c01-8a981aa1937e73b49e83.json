@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:06:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2054,
+    "completion_tokens": 402,
+    "total_tokens": 2456,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 774
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "product evals",
+        "name": "Product Evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "You shouldn't overindex on \"tools\" for product evals.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "tools",
+        "name": "Tool-Centric Evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Overly focusing on tools is crutch that will hurt you, especially since you have coding agents that customize things for your product.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "coding agents",
+        "name": "Coding Agents",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "especially since you have coding agents that customize things for your product.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "database to store and analyze your traces",
+        "name": "Trace Storage Database",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "One piece of infrastructure that is helpful is a database to store and analyze your traces, other than that be skeptical of tools, and only incrementally add them when absolutely necessary.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "tools",
+        "name": "Evaluation Tooling",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "That being said I still use tools, I'm just not obsessed with them as the golden bullet.",
+        "ref": -1
+      }
+    ]
+  }
+}

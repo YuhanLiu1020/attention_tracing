@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:09:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 564,
+    "completion_tokens": 166,
+    "total_tokens": 730,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 180
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Reranking",
+        "Reranking selects the most relevant documents."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Compression",
+        "Compression removes irrelevant context from each document."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "UniCoRn",
+        "In our work on UniCoRn, we evaluate how both play together for RAG, from targeted unit tests to full agentic search."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "RAG",
+        "In our work on UniCoRn, we evaluate how both play together for RAG, from targeted unit tests to full agentic search."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "agentic search",
+        "In our work on UniCoRn, we evaluate how both play together for RAG, from targeted unit tests to full agentic search."
+      ]
+    ]
+  }
+}

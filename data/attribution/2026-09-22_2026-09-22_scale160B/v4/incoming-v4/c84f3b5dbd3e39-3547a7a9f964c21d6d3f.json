@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:09:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1951,
+    "completion_tokens": 251,
+    "total_tokens": 2202,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 671
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Sovereign AI lab",
+        "name": "Sovereign AI Labs",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "If I had a dollar for every time a Sovereign AI lab raises funding from the government with past emphasis on developing new models, and then turns around to become an inference provider serving Chinese open source models, I'd have $4",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inference provider",
+        "name": "Inference Provider Business Model",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "then turns around to become an inference provider serving Chinese open source models",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Chinese open source models",
+        "name": "Chinese Open Source Models",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "serving Chinese open source models",
+        "ref": -1
+      }
+    ]
+  }
+}

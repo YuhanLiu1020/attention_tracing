@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:06:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1954,
+    "completion_tokens": 194,
+    "total_tokens": 2148,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 162
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "π₁",
+        "name": "π₁",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "π₁ is out 🤖! It's a huge step up in capabilities - autonomy over much longer task horizons, some of the most dexterous tasks I've seen a robot do (check out the wire harnessing), and much stronger 0-shot generalization to new embodiments!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "0-shot generalization to new embodiments",
+        "name": "Zero-Shot Embodiment Generalization",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "much stronger 0-shot generalization to new embodiments!",
+        "ref": -1
+      }
+    ]
+  }
+}

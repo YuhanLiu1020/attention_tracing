@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1921,
+    "completion_tokens": 81,
+    "total_tokens": 2002,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 641
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Genie 4",
+        "name": "Genie 4",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "That was a great privilege and lots of fun to work on such a project",
+        "ref": -1
+      }
+    ]
+  }
+}

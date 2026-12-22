@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2298,
+    "completion_tokens": 284,
+    "total_tokens": 2582,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048
+    },
+    "prompt_cache_hit_tokens": 2048,
+    "prompt_cache_miss_tokens": 250
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Training Data",
+        "Ground Truth Data Scarcity",
+        "训练数据中缺少可靠标注真值而限制模型改进的数据稀缺问题。"
+      ],
+      [
+        1,
+        "NEST",
+        "Training Data",
+        "Data Repetition Regularization",
+        "通过重复训练数据并配合更强正则化以支持参数规模扩展的训练数据策略。"
+      ],
+      [
+        2,
+        "NEST",
+        "Training Data",
+        "Ensemble Distillation",
+        "用集成模型生成合成数据并蒸馏训练更小学生的模型压缩方法。"
+      ],
+      [
+        3,
+        "NEST",
+        "Training Data",
+        "Synthetic Training Data",
+        "由模型或规则生成用于训练的数据及其质量控制。"
+      ],
+      [
+        4,
+        "NEST",
+        "Training Data",
+        "Data Bottleneck",
+        "训练数据量或质量成为模型扩展主要限制的瓶颈问题。"
+      ],
+      [
+        5,
+        "NEST",
+        "Training Data",
+        "Synthetic Data Generation",
+        "为训练或测试生成合成请求与数据的方法。"
+      ],
+      [
+        6,
+        "MERGE",
+        "Training Data",
+        "Training Data",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Evaluation",
+        "Data-First Eval Scoping",
+        "在编写评测前先检查数据以确定评测范围与优先级的方法。"
+      ],
+      [
+        8,
+        "NEST",
+        "Training Data",
+        "Iterative Data Review",
+        "通过采样和反复检查数据来发现质量问题并指导改进的流程。"
+      ],
+      [
+        9,
+        "NEST",
+        "Training Data",
+        "Trace Redaction Synthetic Data",
+        "对轨迹数据脱敏并结合合成数据以保护敏感信息的训练数据构造方法。"
+      ]
+    ]
+  }
+}

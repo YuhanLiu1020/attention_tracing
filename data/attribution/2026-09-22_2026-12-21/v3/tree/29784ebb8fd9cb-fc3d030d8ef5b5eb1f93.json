@@ -1,0 +1,66 @@
+{
+  "at": "2026-12-21T11:33:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1129,
+    "completion_tokens": 113,
+    "total_tokens": 1242,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1129
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Applications",
+        "Agentic Research"
+      ],
+      [
+        1,
+        "NEST",
+        "Research Economics",
+        "Research Costs"
+      ],
+      [
+        2,
+        "NEST",
+        "Context Engineering",
+        "Per-Role Agent Context"
+      ],
+      [
+        3,
+        "NEST",
+        "Context Engineering",
+        "Isolated Agent Chats"
+      ],
+      [
+        4,
+        "MERGE",
+        "Research Economics",
+        "Research Economics"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Orchestration",
+        "Subagent Context Compaction"
+      ],
+      [
+        6,
+        "MERGE",
+        "Context Engineering",
+        "Context Compaction"
+      ],
+      [
+        7,
+        "NEST",
+        "Open Research",
+        "Research Transparency"
+      ]
+    ]
+  }
+}

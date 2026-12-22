@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:01:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1937,
+    "completion_tokens": 66,
+    "total_tokens": 2003,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 145
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI",
+        "name": "AI Economics",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "AI provides real value.",
+        "ref": -1
+      }
+    ]
+  }
+}

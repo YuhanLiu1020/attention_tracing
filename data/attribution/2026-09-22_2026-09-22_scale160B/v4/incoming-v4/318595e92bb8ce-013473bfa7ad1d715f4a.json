@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:55:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1963,
+    "completion_tokens": 214,
+    "total_tokens": 2177,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 683
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI evals",
+        "name": "AI Evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Tests that tell you whether an AI system is doing what you want.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Model benchmarks",
+        "name": "Model Benchmarks",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Model benchmarks and product evals answer different questions.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "product evals",
+        "name": "Product Evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Model benchmarks and product evals answer different questions.",
+        "ref": -1
+      }
+    ]
+  }
+}

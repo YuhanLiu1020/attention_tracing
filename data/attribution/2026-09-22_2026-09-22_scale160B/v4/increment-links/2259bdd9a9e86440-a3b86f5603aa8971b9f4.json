@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1974,
+    "completion_tokens": 43,
+    "total_tokens": 2017,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 182
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Test-Time Compute",
+        "MCMC Step Block Size",
+        "推理时通过调整 MCMC 步数与块大小来改变采样计算量并衡量正确性的策略。"
+      ]
+    ]
+  }
+}

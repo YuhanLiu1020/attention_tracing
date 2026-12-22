@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:53:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1967,
+    "completion_tokens": 243,
+    "total_tokens": 2210,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 687
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "memory scales with the # of recurrences from the KV cache",
+        "name": "KV Cache Memory Scaling",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "memory scales with the # of recurrences from the KV cache",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Looped models",
+        "name": "Looped Models",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Looped models are cool - you can scale training FLOPs independently from model size",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "BeNice!",
+        "name": "BeNice!",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our method BeNice! fixes this by making it possible to share KV caches across the recurrences",
+        "ref": -1
+      }
+    ]
+  }
+}

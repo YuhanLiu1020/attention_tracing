@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1953,
+    "completion_tokens": 80,
+    "total_tokens": 2033,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 673
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "information releases",
+        "name": "Information Release Transparency",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I wish labs were more upfront about it, because keeping information releases vague is not helpful.",
+        "ref": -1
+      }
+    ]
+  }
+}

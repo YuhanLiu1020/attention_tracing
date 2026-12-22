@@ -1,0 +1,75 @@
+{
+  "unit_id": "2134320626232123636",
+  "at": "2026-12-21T06:49:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1177,
+    "completion_tokens": 300,
+    "total_tokens": 1477,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 153
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Anthropic",
+        "name": "Anthropic",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "Anthropic was built on JAX (for a long time they were the #1 JAX user by compute spend), on the Transformer architecture, on a decade of open publishing.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "JAX",
+        "name": "JAX",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "Anthropic was built on JAX (for a long time they were the #1 JAX user by compute spend)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Transformer architecture",
+        "name": "Transformer architecture",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "on the Transformer architecture",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open publishing",
+        "name": "open publishing",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "context",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "on a decade of open publishing",
+        "ref": -1
+      }
+    ]
+  }
+}

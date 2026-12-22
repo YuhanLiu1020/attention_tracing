@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:04:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2236,
+    "completion_tokens": 265,
+    "total_tokens": 2501,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 316
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Context Engineering",
+        "Logical Physical Data Independence",
+        "上下文层中逻辑数据表示与物理存储实现相互独立的组织原则。"
+      ],
+      [
+        1,
+        "NEST",
+        "Context Engineering",
+        "Relational Data Model",
+        "以关系表结构组织上下文数据并支持自动化构建的数据模型。"
+      ],
+      [
+        2,
+        "NEST",
+        "Context Engineering",
+        "Unstructured Data Analysis",
+        "由 LLM 对非结构化上下文数据进行解析与推理的分析过程。"
+      ],
+      [
+        3,
+        "NEST",
+        "Capability Evaluation",
+        "Intellectual Difficulty Multidimensionality",
+        "将智力难度视为多维且能力间不必然迁移的评估视角。"
+      ],
+      [
+        4,
+        "NEST",
+        "Learning Generalization",
+        "Cross-Ability Transfer Limits",
+        "专门化训练后不同能力之间迁移受限的泛化边界。"
+      ],
+      [
+        5,
+        "NEST",
+        "Context Engineering",
+        "Embedding Similarity Retrieval",
+        "基于现成嵌入余弦相似度检索上下文但难以捕捉细粒度标准的方法。"
+      ],
+      [
+        6,
+        "NEST",
+        "Training Data",
+        "Driving Training Data",
+        "用于自动驾驶模型训练的驾驶场景数据规模与来源。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Evaluation",
+        "Perplexity Evaluation",
+        "以困惑度衡量智能体轨迹智能水平时存在的评测问题。"
+      ],
+      [
+        8,
+        "NEST",
+        "Capability Evaluation",
+        "Bits Per Byte",
+        "以每字节比特数度量模型预测质量的评估指标。"
+      ]
+    ]
+  }
+}

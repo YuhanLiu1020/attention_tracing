@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:41:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1318,
+    "completion_tokens": 184,
+    "total_tokens": 1502,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 166
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "AI agents still feels very single-player",
+        "name": "AI agent work trapped in isolated chat histories",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Right now, using AI agents still feels very single-player. They do your work, but the results are trapped in isolated chat histories and nothing compounds.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Busabase",
+        "name": "Busabase",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "The Busabase team (@Busabase4agent) is launching an open-source (MIT) database and workspace for agents to fix this.",
+        "ref": -1
+      }
+    ]
+  }
+}

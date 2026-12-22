@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-21T15:21:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2039,
+    "completion_tokens": 496,
+    "total_tokens": 2535,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 759
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Paperclip",
+        "name": "Paperclip",
+        "sector": "agents",
+        "leaf": "agent_applications",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Major expansion of #Paperclip! 🖇️",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "virtual filesystem optimized for agents",
+        "name": "Agent Virtual Filesystem",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "All in one virtual filesystem optimized for agents",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "drug discovery datasets",
+        "name": "Drug Discovery Datasets",
+        "sector": "bio",
+        "leaf": "drug_discovery",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Records for 300K+ bio datasets",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "SEC docs",
+        "name": "SEC Filings",
+        "sector": "bio",
+        "leaf": "drug_discovery",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Paperclip can search through all the SEC docs to identify drug targets companies are investigating",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "genomic datasets",
+        "name": "Genomic Datasets",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "then find relevant genomic datasets for those targets",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Toxicology + genetics databases",
+        "name": "Toxicology Genetics Databases",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "🧪 Toxicology + genetics databases",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "instructs agents how to access each dataset",
+        "name": "Agent Dataset Access Instructions",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "It also instructs agents how to access each dataset.",
+        "ref": -1
+      }
+    ]
+  }
+}

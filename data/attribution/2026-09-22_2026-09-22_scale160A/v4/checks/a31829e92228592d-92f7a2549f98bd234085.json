@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 495,
+    "completion_tokens": 72,
+    "total_tokens": 567,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 239
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "seamless audio commentary",
+        "I am not even talking about the seamless audio commentary and the fact that it edited the video itself"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "edited the video itself",
+        "I am not even talking about the seamless audio commentary and the fact that it edited the video itself"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:04:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1992,
+    "completion_tokens": 62,
+    "total_tokens": 2054,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 200
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Generative Media",
+        "Automatic Speech Recognition",
+        "语音到文本的识别与转写，区别于语音合成。"
+      ],
+      [
+        1,
+        "NEST",
+        "Generative Media",
+        "Text-to-Speech Synthesis",
+        "文本到语音的合成与表达控制，区别于语音识别。"
+      ]
+    ]
+  }
+}

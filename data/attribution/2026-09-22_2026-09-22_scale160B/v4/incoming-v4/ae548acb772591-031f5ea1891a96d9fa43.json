@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:01:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2348,
+    "completion_tokens": 243,
+    "total_tokens": 2591,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1068
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "benchmarks",
+        "name": "Benchmark Consumption",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "People are consuming the benchmark blindly, putting too much weight on it.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "benchmark",
+        "name": "Benchmark Marketing Dissonance",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Other people, with something to gain from the benchmark repackage or promote them etc., giving those benchmarks more authority then is warranted.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "OSS",
+        "name": "Open Source",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "This is why it’s very different than OSS and “everyone benefits from the commons” and is more nuanced",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:58:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 532,
+    "completion_tokens": 36,
+    "total_tokens": 568,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 148
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "uncovered",
+        "We do some analysis of what \"uncovered\" changes agents do in the appendix of the paper."
+      ]
+    ]
+  }
+}

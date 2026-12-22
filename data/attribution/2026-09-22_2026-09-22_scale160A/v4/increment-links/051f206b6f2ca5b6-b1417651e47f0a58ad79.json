@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-21T16:04:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2133,
+    "completion_tokens": 179,
+    "total_tokens": 2312,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 213
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Inference Efficiency",
+        "KV Cache Memory Bottleneck",
+        "智能体服务中 KV 缓存占用成为推理瓶颈的问题。"
+      ],
+      [
+        1,
+        "NEST",
+        "Inference Efficiency",
+        "Instruction Cache",
+        "推理服务中指令缓存对执行性能影响的问题。"
+      ],
+      [
+        2,
+        "NEST",
+        "Inference Efficiency",
+        "Prompt Caching",
+        "通过缓存提示前缀降低重复推理开销的机制。"
+      ],
+      [
+        3,
+        "NEST",
+        "Inference Efficiency",
+        "Cache Hit Rate",
+        "推理缓存命中率及其提升策略。"
+      ],
+      [
+        4,
+        "NEST",
+        "Inference Efficiency",
+        "Cache Hit Rate",
+        "推理缓存命中率及其提升策略。"
+      ],
+      [
+        5,
+        "NEST",
+        "Inference Efficiency",
+        "Cache Eviction",
+        "推理缓存因空闲间隔被驱逐而降低命中率的问题。"
+      ],
+      [
+        6,
+        "NEST",
+        "Inference Efficiency",
+        "Prompt Caching",
+        "通过缓存提示前缀降低重复推理开销的机制。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:24:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 488,
+    "completion_tokens": 66,
+    "total_tokens": 554,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 232
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "agentic coding",
+        "I didn't say lean is the *only* place to apply agentic coding."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Lean",
+        "Just that, if you were already trying to write some Lean, using LLMs is basically a free lunch."
+      ]
+    ]
+  }
+}

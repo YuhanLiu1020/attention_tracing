@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:23:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 485,
+    "completion_tokens": 56,
+    "total_tokens": 541,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 229
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "compiler",
+        "The compiler can run for as long or as little as you wish! We’ve found that a single night is enough to observe significant speed ups, ready to be deployed in production the following morning."
+      ]
+    ]
+  }
+}

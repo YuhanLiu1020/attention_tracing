@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:02:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 466,
+    "completion_tokens": 44,
+    "total_tokens": 510,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 210
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SWE-sweep",
+        "SWE-sweep is the least saturated benchmark on the model card. New SoTA is 9.6%!"
+      ]
+    ]
+  }
+}

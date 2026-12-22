@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:23:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1945,
+    "completion_tokens": 207,
+    "total_tokens": 2152,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 665
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Codex",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "unknown",
+        "relation": "unknown",
+        "evidence_quote": "Idk what Codex might have done wrong",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "anthropic",
+        "name": "Anthropic",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I burn through anthropic credits WAY faster than OpenAI credits.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "OpenAI",
+        "name": "OpenAI",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I burn through anthropic credits WAY faster than OpenAI credits.",
+        "ref": -1
+      }
+    ]
+  }
+}

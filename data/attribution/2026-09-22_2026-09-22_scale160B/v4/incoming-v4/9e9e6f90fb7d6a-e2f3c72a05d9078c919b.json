@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:55:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2031,
+    "completion_tokens": 315,
+    "total_tokens": 2346,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 751
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inference engine optimizations",
+        "name": "Inference Engine Optimization",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "How inference engine optimizations work (KV cache, paged attention, prefix caching, continuous batching)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vllm_project",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "@raydistributed along with @vllm_project and @sgl_project",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "sgl_project",
+        "name": "SGLang",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "@raydistributed along with @vllm_project and @sgl_project",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Deployment best practices",
+        "name": "Distributed Inference Deployment",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Deployment best practices (scaling, routing, composition)",
+        "ref": -1
+      }
+    ]
+  }
+}

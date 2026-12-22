@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T16:05:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2177,
+    "completion_tokens": 643,
+    "total_tokens": 2820,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 897
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 3.8 Flash TTS",
+        "name": "Gemini 3.8 Flash TTS",
+        "sector": "creative",
+        "leaf": "audio_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 3.8 Flash TTS and Flash-Lite TTS are here.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Flash-Lite TTS",
+        "name": "Flash-Lite TTS",
+        "sector": "creative",
+        "leaf": "audio_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 3.8 Flash TTS and Flash-Lite TTS are here.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "Hume's Voice Design Benchmark",
+        "name": "Hume's Voice Design Benchmark",
+        "sector": "creative",
+        "leaf": "audio_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini ranks #1 on Hume's Voice Design Benchmark and tops Voice Arena in 6 languages.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "Voice Arena",
+        "name": "Voice Arena",
+        "sector": "creative",
+        "leaf": "audio_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini ranks #1 on Hume's Voice Design Benchmark and tops Voice Arena in 6 languages.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "voice replication",
+        "name": "Voice Replication",
+        "sector": "creative",
+        "leaf": "audio_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Replicate a voice from 30s of audio, or describe one in a sentence",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "voice design",
+        "name": "Voice Design",
+        "sector": "creative",
+        "leaf": "audio_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You can now replicate your voice, design new ones from a prompt and direct every line.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "line-by-line direction",
+        "name": "Line-by-Line Speech Direction",
+        "sector": "creative",
+        "leaf": "audio_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Direct line by line: style, <laugh>, <sigh>, |backchannels|, 2-speaker scenes",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "SynthID",
+        "name": "SynthID",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Consent check on replication, SynthID on every clip",
+        "ref": -1
+      }
+    ]
+  }
+}

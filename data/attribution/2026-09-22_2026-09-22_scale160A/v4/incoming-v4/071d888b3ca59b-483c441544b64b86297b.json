@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:03:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2001,
+    "completion_tokens": 412,
+    "total_tokens": 2413,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 721
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Quail",
+        "name": "Quail",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "For example, Quail can run 2 LLM judges on each of 100k movie reviews for $0.37, 4.7x cheaper than GPT-5 nano. Depending on the query, Quail is up to 14x faster than vLLM.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "LLM judges get expensive fast",
+        "name": "LLM Judge Cost",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "LLM judges get expensive fast.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open models are getting accurate at classification",
+        "name": "Open Model Classification",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Thankfully, open models are getting accurate at classification.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vLLM",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Depending on the query, Quail is up to 14x faster than vLLM.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT-5 nano",
+        "name": "GPT-5 nano",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "4.7x cheaper than GPT-5 nano",
+        "ref": -1
+      }
+    ]
+  }
+}

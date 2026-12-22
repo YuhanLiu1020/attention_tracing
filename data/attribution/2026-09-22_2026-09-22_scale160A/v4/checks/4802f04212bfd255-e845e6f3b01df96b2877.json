@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-21T16:03:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 696,
+    "completion_tokens": 162,
+    "total_tokens": 858,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 312
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Lean4's consistency",
+        "I didn't realise that we don't yet have a proof of Lean4's consistency, and that there are some \"sea monsters\" concerning its type theory (basically bugs that you can't systematically squash)"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "testing whether Lean code runs safely",
+        "Another interesting observation is that testing whether Lean code runs safely triggers the cybersecurity guardrails of Codex / Claude."
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "mention"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "formally verified",
+        "As the author points out, all of these issues are fixable, but it does show that getting to a future where most software is formally verified won't be a simple task at all."
+      ]
+    ]
+  }
+}

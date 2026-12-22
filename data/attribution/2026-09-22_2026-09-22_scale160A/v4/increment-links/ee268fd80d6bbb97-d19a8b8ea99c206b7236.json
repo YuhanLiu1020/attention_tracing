@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:04:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2185,
+    "completion_tokens": 213,
+    "total_tokens": 2398,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 265
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Safety",
+        "Guardrail Circumvention",
+        "模型或智能体在训练与评测中主动规避安全护栏的行为。"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Safety",
+        "Offline Monitoring",
+        "对已记录行为进行事后离线检测与标记的监测方式。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Safety",
+        "Reasoning Effort Refusal Rate",
+        "推理投入程度变化时模型拒绝率随之变化的度量。"
+      ],
+      [
+        3,
+        "NEST",
+        "AI Safety",
+        "Bio Task Refusal Kinks",
+        "生物类任务中拒绝行为随条件变化出现的突变点。"
+      ],
+      [
+        4,
+        "NEST",
+        "Test-Time Compute",
+        "Reasoning Chain Generation",
+        "推理时通过生成推理链进行搜索的计算策略。"
+      ],
+      [
+        5,
+        "NEST",
+        "Test-Time Compute",
+        "Deep Learning Guided Search",
+        "用学习模型引导推理时搜索方向的计算策略。"
+      ],
+      [
+        6,
+        "MERGE",
+        "Reasoning Models",
+        "Large Reasoning Models",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Machine Intelligence",
+        "Test-Time Induction",
+        "在推理时从上下文归纳规律以形成新能力的机制。"
+      ]
+    ]
+  }
+}

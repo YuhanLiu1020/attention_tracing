@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1980,
+    "completion_tokens": 34,
+    "total_tokens": 2014,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 188
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Economics",
+        "AI Capex",
+        "AI 基础设施与算力资本开支的规模、增速及投资回报。"
+      ]
+    ]
+  }
+}

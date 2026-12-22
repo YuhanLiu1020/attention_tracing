@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:07:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2296,
+    "completion_tokens": 284,
+    "total_tokens": 2580,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 504
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmark Task Quality",
+        "评测任务本身是否真实、可执行、评分正确且用户意图明确的质量检查。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "LLM Judge Score Validity",
+        "LLM 评审分数是否与真实结果一致、是否具有效度的检查。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Private Evaluation",
+        "使用组织自有、非公开的评测集评估模型或智能体表现。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Nuanced Model Evaluation",
+        "针对具体产品或领域进行更细致、差异化的模型评测。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Edit Distance Scoring Bias",
+        "编辑距离等评分指标因格式差异产生偏差的评测问题。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Model Evaluation",
+        "对模型或智能体表现进行评测与衡量的方法。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "Task-Specific Evaluation",
+        "围绕特定任务构建并执行针对性评测。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Evaluation",
+        "Private Evaluation",
+        "使用组织自有、非公开的评测集评估模型或智能体表现。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Evaluation",
+        "Model Evaluation",
+        "对模型或智能体表现进行评测与衡量的方法。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Evaluation",
+        "Task-Specific Private Evals",
+        "在真实系统中持续维护、针对具体任务的高质量私有评测。"
+      ]
+    ]
+  }
+}

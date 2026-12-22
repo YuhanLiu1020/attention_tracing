@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2280,
+    "completion_tokens": 163,
+    "total_tokens": 2443,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 360
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Harness",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Systems",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Communication",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Self-Improving Agent Harness",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Scaling",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Applications",
+        "Parallel Game Playing",
+        ""
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 518,
+    "completion_tokens": 137,
+    "total_tokens": 655,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "MoE offloading",
+        "We do auto MoE offloading, so if I recall, UD-Q3_K_XL most works great, and I think 64K Q8_0 (we auto will re-size) - you can also use Q4_0 as well"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Q8_0",
+        "We do auto MoE offloading, so if I recall, UD-Q3_K_XL most works great, and I think 64K Q8_0 (we auto will re-size) - you can also use Q4_0 as well"
+      ]
+    ]
+  }
+}

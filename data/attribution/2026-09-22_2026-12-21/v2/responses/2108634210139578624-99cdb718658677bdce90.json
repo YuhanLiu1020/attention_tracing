@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T10:41:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1365,
+    "completion_tokens": 386,
+    "total_tokens": 1751,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 213
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Reflex",
+        "name": "Reflex",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Introducing Reflex: whole-body humanoid catching in ~1s from egocentric RGB-D only. No mocap, no teleop.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "whole-body humanoid catching",
+        "name": "whole-body humanoid catching",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "whole-body humanoid catching in ~1s from egocentric RGB-D only. No mocap, no teleop.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "egocentric RGB-D",
+        "name": "egocentric RGB-D perception",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "whole-body humanoid catching in ~1s from egocentric RGB-D only.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "mocap",
+        "name": "motion capture",
+        "sector": "robotics",
+        "leaf": "robot_data",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "No mocap, no teleop.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "teleop",
+        "name": "teleoperation",
+        "sector": "robotics",
+        "leaf": "robot_data",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "No mocap, no teleop.",
+        "ref": -1
+      }
+    ]
+  }
+}

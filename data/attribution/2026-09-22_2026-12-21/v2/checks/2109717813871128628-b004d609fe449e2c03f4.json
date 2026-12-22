@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T10:42:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 522,
+    "completion_tokens": 70,
+    "total_tokens": 592,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 138
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Grounded Action Models",
+        "Grounded Action Models code have been released!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "tiny detection / grounding models",
+        "We study how to turn your tiny detection / grounding models into SOTA robotic policy that better than pi0.5:"
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:21:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1934,
+    "completion_tokens": 161,
+    "total_tokens": 2095,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 654
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "DiscoveryAgent",
+        "name": "DiscoveryAgent",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We built #DiscoveryAgent to keep scientists in control of AI-driven discovery. Each step is transparent and easy to audit and steer.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI-driven discovery",
+        "name": "AI-Driven Scientific Discovery",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Experts working with DiscoveryAgent generated exciting findings across astronomy, economics and genetics!",
+        "ref": -1
+      }
+    ]
+  }
+}

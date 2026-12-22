@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:09:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2210,
+    "completion_tokens": 374,
+    "total_tokens": 2584,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 930
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vLLM",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Working on the Rust frontend for vLLM has given me a rather different perspective.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "preserving token identity throughout the output processing pipeline",
+        "name": "Token Identity Preservation",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "A recent example is preserving token identity throughout the output processing pipeline, from incremental detokenization through reasoning and tool-call parsing, all the way to attributing logprobs to the right output text.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inference system",
+        "name": "Inference System Design",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I feel like a lot of the “inference engines are dead” discourse oversimplifies what an inference system actually is.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "coding agent",
+        "name": "Coding Agent Optimization",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Now that the design is published, I fully expect a competent coding agent to reproduce it at near-zero cost. I’m much less convinced that discovering the right abstraction from first principles is equally cheap.",
+        "ref": -1
+      }
+    ]
+  }
+}

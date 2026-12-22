@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:06:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2204,
+    "completion_tokens": 231,
+    "total_tokens": 2435,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 284
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "ML Systems",
+        "Fp64 Kernel Success Criteria",
+        "内核成功判据中数值精度选择的边界条件。"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "Looped Transformer Interpretability",
+        "循环 Transformer 可解释性分析的边界条件。"
+      ],
+      [
+        2,
+        "NEST",
+        "Learning Generalization",
+        "Weight Programming",
+        "通过权重编程泛化到未见游戏任务的边界条件。"
+      ],
+      [
+        3,
+        "MERGE",
+        "Context Engineering",
+        "Context Compaction",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Versioned Agent Skills",
+        "智能体技能版本化管理与复用的边界条件。"
+      ],
+      [
+        5,
+        "NEST",
+        "ML Systems",
+        "Ptxas 13.0 Bug",
+        "编译器版本缺陷对内核构建影响的边界条件。"
+      ],
+      [
+        6,
+        "NEST",
+        "Model Architectures",
+        "Looped Models",
+        "循环模型信息泄漏与结构复用的边界条件。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Persistent Kernel State",
+        "智能体跨压缩保持内核状态与工具存活的边界条件。"
+      ],
+      [
+        8,
+        "NEST",
+        "Model Architectures",
+        "Expert Choice Routing",
+        "视觉与文本采用不同专家路由策略的边界条件。"
+      ]
+    ]
+  }
+}

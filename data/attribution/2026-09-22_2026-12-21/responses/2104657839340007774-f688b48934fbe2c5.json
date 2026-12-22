@@ -1,0 +1,89 @@
+{
+  "unit_id": "2104657839340007774",
+  "at": "2026-12-21T06:50:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1215,
+    "completion_tokens": 481,
+    "total_tokens": 1696,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 191
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "K3-Node",
+        "name": "K3-Node",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "A GNN library built natively on Keras 3 -- with models running on JAX, torch, TF with full hardware acceleration (Apple Silicon, TPU, etc.).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GNN library built natively on Keras 3",
+        "name": "Keras 3 native GNN library",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "A GNN library built natively on Keras 3 -- with models running on JAX, torch, TF with full hardware acceleration (Apple Silicon, TPU, etc.).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "PyG",
+        "name": "PyG",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "\"K3-Node achieves 100% public API parity with PyG and incorporates state-of-the-art foundation models and architectures from Spektral and StellarGraph\"",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Spektral",
+        "name": "Spektral",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "\"K3-Node achieves 100% public API parity with PyG and incorporates state-of-the-art foundation models and architectures from Spektral and StellarGraph\"",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "StellarGraph",
+        "name": "StellarGraph",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "\"K3-Node achieves 100% public API parity with PyG and incorporates state-of-the-art foundation models and architectures from Spektral and StellarGraph\"",
+        "ref": -1
+      }
+    ]
+  }
+}

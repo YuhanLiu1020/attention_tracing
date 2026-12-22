@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:06:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 527,
+    "completion_tokens": 80,
+    "total_tokens": 607,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 143
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "Inkling 2 Small",
+        "we spent a ton of time understanding what makes models customizable, and built Inkling 2 Small to have the right properties."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "customizable",
+        "we spent a ton of time understanding what makes models customizable, and built Inkling 2 Small to have the right properties."
+      ]
+    ]
+  }
+}

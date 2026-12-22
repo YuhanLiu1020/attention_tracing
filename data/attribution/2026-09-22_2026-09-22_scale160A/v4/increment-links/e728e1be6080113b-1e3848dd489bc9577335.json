@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1981,
+    "completion_tokens": 37,
+    "total_tokens": 2018,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 189
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Machine Intelligence",
+        "Cognitive Autonomy",
+        "系统在问题设定与决策上不依赖人类、具备自主认知与行动能力的性质。"
+      ]
+    ]
+  }
+}

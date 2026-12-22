@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 467,
+    "completion_tokens": 40,
+    "total_tokens": 507,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 211
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Argon/Opus",
+        "Yeah Argon/Opus were pretty bad on max reasoning due to the refusals kicking in"
+      ]
+    ]
+  }
+}

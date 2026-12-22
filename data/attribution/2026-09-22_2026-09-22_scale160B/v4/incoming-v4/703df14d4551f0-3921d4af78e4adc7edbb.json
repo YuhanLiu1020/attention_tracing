@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:10:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1944,
+    "completion_tokens": 247,
+    "total_tokens": 2191,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 664
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "CDC (content defined chunking)",
+        "name": "Content Defined Chunking",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Xet uses CDC (content defined chunking) which minimizes cross image deduplication to an insane amount.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Xet",
+        "name": "Xet",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Xet uses CDC (content defined chunking) which minimizes cross image deduplication to an insane amount.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vLLM",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I don't need to worry about 20GB vLLM docker image anymore",
+        "ref": -1
+      }
+    ]
+  }
+}

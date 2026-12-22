@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-21T16:06:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 618,
+    "completion_tokens": 194,
+    "total_tokens": 812,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 234
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Carbon",
+        "We wrote a practical Developer Guide for Gemini 4 Carbon covering API changes, long decode up to 1M tokens, and multi-agent patterns: https://aistudio.google.com/learn/gemini-4-carbon-developer-guide"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "/swarm",
+        "For bigger multi-file tasks, the new /swarm preview in @Antigravity creates a multi-agent team that can communicate via a message board."
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "3.8 Flash",
+        "You can put Carbon on architecture and code review while 3.8 Flash works on parallel edits."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "multi-agent",
+        "For bigger multi-file tasks, the new /swarm preview in @Antigravity creates a multi-agent team that can communicate via a message board."
+      ]
+    ]
+  }
+}

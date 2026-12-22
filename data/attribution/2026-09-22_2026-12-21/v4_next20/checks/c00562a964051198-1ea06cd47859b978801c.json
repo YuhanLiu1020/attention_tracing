@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 465,
+    "completion_tokens": 48,
+    "total_tokens": 513,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 209
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "RLM",
+        "@kjha02 im curious if you tried training on an RLM or if there are differences between your method and an RLM (with inboxes) setup"
+      ]
+    ]
+  }
+}

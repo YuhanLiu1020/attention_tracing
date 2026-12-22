@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:05:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1975,
+    "completion_tokens": 192,
+    "total_tokens": 2167,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 695
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "NVFP4",
+        "name": "NVFP4 Quantization",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We will release NVFP4 and MXFP8 checkpoint.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "MXFP8",
+        "name": "MXFP8 Quantization",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "The MXFP8 checkpoint has a very marginal 1-2 percentage points gain over the NVFP4 checkpoint over evals (even though model native training is NVFP4), but we don't think its meaningful for any practical use-cases.",
+        "ref": -1
+      }
+    ]
+  }
+}

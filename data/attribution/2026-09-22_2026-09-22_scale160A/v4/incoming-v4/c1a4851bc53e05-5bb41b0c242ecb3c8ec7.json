@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:21:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1989,
+    "completion_tokens": 164,
+    "total_tokens": 2153,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 709
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "adaptive inference compute per token",
+        "name": "Adaptive Inference Compute",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "You can actually get this adaptive behavior by toggling the thinking tokens in a non-looped model.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "depth vs width",
+        "name": "Depth Width Tradeoff",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "It becomes a question of depth vs width. But who wins is not clear yet.",
+        "ref": -1
+      }
+    ]
+  }
+}

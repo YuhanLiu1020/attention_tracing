@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1983,
+    "completion_tokens": 36,
+    "total_tokens": 2019,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 191
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Scaling Laws",
+        "Frontier Training Compute Scaling",
+        "前沿模型训练算力随时间的扩展速度及其与能力提升的关系。"
+      ]
+    ]
+  }
+}

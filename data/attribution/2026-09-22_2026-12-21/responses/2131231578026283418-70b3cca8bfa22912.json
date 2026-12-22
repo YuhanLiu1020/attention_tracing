@@ -1,0 +1,47 @@
+{
+  "unit_id": "2131231578026283418",
+  "at": "2026-12-21T06:49:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1300,
+    "completion_tokens": 155,
+    "total_tokens": 1455,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 276
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "compute demand",
+        "name": "compute demand",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The \"compute demand is about to collapse\" thesis from Wall Street misses the most basic reality of this market:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AGI/SI",
+        "name": "AGI/SI",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "1. AGI/SI is right around the corner.",
+        "ref": -1
+      }
+    ]
+  }
+}

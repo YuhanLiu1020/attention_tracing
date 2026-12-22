@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T15:21:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 492,
+    "completion_tokens": 82,
+    "total_tokens": 574,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 236
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Argon",
+        "great to see Gemini 4 Argon doing well on AA Coding Agent Index using the Antigravity harness."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "AA Coding Agent Index",
+        "great to see Gemini 4 Argon doing well on AA Coding Agent Index using the Antigravity harness."
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T14:58:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 564,
+    "completion_tokens": 76,
+    "total_tokens": 640,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 180
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Aletheia",
+        "Technical note: this version of Aletheia differed substantially from the original formulation in https://arxiv.org/abs/2602.10177. One change was that we designed the agent to scale across a wide range of tasks and not be math-specific."
+      ],
+      [
+        1,
+        "unclear"
+      ]
+    ]
+  }
+}

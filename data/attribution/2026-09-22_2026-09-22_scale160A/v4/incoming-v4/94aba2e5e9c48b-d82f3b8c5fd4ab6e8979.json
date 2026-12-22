@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:22:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1990,
+    "completion_tokens": 263,
+    "total_tokens": 2253,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 710
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "it does not uniformly raise the capability “floor” across people",
+        "name": "AI Capability Floor",
+        "sector": "industry",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The issue with AI is that it does not uniformly raise the capability “floor” across people; some people manage to use AI so badly, but it takes a moment to realize that the quality is bad.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "practices within an organization",
+        "name": "Organizational Quality Assurance",
+        "sector": "industry",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "A lot of practices within an organization are about making sure the floor is ok.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "this isn’t a model intelligence problem",
+        "name": "Model Intelligence",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "And this isn’t a model intelligence problem imo",
+        "ref": -1
+      }
+    ]
+  }
+}

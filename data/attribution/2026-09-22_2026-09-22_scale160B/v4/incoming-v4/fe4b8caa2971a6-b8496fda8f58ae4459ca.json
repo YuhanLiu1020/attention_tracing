@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:06:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1940,
+    "completion_tokens": 145,
+    "total_tokens": 2085,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 148
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "CoT monitoring",
+        "name": "CoT Monitoring",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "CoT monitoring era is largely over now that models can think in the weights",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "think in the weights",
+        "name": "Latent Reasoning",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "models can think in the weights",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "unit_id": "2105767501716176904",
+  "at": "2026-12-21T06:50:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1393,
+    "completion_tokens": 402,
+    "total_tokens": 1795,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 241
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude Code",
+        "name": "Claude Code",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "So far we only tried mini-swe-agent, Claude Code, Codex, and some sequential agents.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Codex",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "So far we only tried mini-swe-agent, Claude Code, Codex, and some sequential agents.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "mini-swe-agent",
+        "name": "mini-swe-agent",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "So far we only tried mini-swe-agent, Claude Code, Codex, and some sequential agents.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "harness research",
+        "name": "agent harness",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "definitely hyped for any new harness research that comes out of it!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "logs/traces/metrics",
+        "name": "logs/traces/metrics signals",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Re logs/traces/metrics: Agents could totally run experiments (but ofc it's different from large customer data)",
+        "ref": -1
+      }
+    ]
+  }
+}

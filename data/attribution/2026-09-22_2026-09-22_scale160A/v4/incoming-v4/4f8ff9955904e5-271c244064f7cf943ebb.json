@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:21:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1938,
+    "completion_tokens": 245,
+    "total_tokens": 2183,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 658
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "TPU's large unified VMEM",
+        "name": "TPU Unified VMEM",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "SOTA TPU performance that beats GPU by exploiting TPU's large unified VMEM!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "TPU v7",
+        "name": "TPU v7",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Keep in mind that TPU v7 has slightly worse hardware spec (also cheaper) than GB200.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GB200",
+        "name": "GB200",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Keep in mind that TPU v7 has slightly worse hardware spec (also cheaper) than GB200.",
+        "ref": -1
+      }
+    ]
+  }
+}

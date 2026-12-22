@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 500,
+    "completion_tokens": 88,
+    "total_tokens": 588,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 244
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "Quantization-Aware Distillation (QAD) is a technique we developed",
+        "Quantization-Aware Distillation (QAD) is a technique we developed that outperforms Q4_K_M in quality while using Q4_0."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "on-device deployment",
+        "Better quality, lower memory usage, and better compatibility for on-device deployment."
+      ]
+    ]
+  }
+}

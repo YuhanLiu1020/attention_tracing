@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:23:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 548,
+    "completion_tokens": 51,
+    "total_tokens": 599,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 164
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "running on customer robots",
+        "Quan: yes, and we’ll be running on customer robots. digger trucks. outdoors. all kinds of new tasks."
+      ]
+    ]
+  }
+}

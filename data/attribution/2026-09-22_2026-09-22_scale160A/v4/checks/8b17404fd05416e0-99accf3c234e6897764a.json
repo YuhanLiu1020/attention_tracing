@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T15:08:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 553,
+    "completion_tokens": 38,
+    "total_tokens": 591,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 169
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "vLLM",
+        "vLLM makes high performance open to all."
+      ],
+      [
+        1,
+        "unclear"
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

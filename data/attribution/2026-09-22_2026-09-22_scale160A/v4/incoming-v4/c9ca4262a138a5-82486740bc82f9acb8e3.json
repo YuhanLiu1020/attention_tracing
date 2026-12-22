@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:53:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2096,
+    "completion_tokens": 312,
+    "total_tokens": 2408,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 816
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "imitation learning",
+        "name": "Imitation Learning",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "we have billions of hours of training data and still can't successfully train a self-driving system by imitation learning",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "physical world",
+        "name": "Physical World Complexity",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "AI still has a hard time with the complexity and messiness of the physical world.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Tesla FSD",
+        "name": "Tesla FSD",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Tesla FSD is rated Level 2, Waymo is Level 4",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Waymo",
+        "name": "Waymo",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Tesla FSD is rated Level 2, Waymo is Level 4",
+        "ref": -1
+      }
+    ]
+  }
+}

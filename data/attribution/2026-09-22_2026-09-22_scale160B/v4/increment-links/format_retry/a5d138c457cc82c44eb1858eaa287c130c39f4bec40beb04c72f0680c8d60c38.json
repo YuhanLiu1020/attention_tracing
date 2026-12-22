@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:07:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2252,
+    "completion_tokens": 166,
+    "total_tokens": 2418,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048
+    },
+    "prompt_cache_hit_tokens": 2048,
+    "prompt_cache_miss_tokens": 204
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Software Engineering",
+        "Code Generation Quality",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Reinforcement Learning",
+        "Reinforcement Learning Environments",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Formal Verification",
+        "Academic Verification at Scale",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Formal Verification",
+        "Lean Formalization",
+        ""
+      ],
+      [
+        4,
+        "MERGE",
+        "Formal Verification",
+        "Formal Verification",
+        ""
+      ],
+      [
+        5,
+        "MERGE",
+        "Formal Verification",
+        "Formal Verification",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Post-Training Methods",
+        "Supervised Fine-Tuning",
+        ""
+      ],
+      [
+        7,
+        "MERGE",
+        "Reinforcement Learning",
+        "Reinforcement Learning",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Training Data",
+        "Off-Policy Training Data",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Reinforcement Learning",
+        "On-Policy Methods",
+        ""
+      ]
+    ]
+  }
+}

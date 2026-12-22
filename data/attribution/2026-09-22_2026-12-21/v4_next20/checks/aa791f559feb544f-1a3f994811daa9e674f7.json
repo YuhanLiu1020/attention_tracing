@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 489,
+    "completion_tokens": 46,
+    "total_tokens": 535,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 233
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Pi1",
+        "Pi1 combines reasoning and dexterity in one model, and is a big step up in the complexity of tasks we can tackle 0-shot!"
+      ]
+    ]
+  }
+}

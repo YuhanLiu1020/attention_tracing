@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:05:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2085,
+    "completion_tokens": 263,
+    "total_tokens": 2348,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 805
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini API CLI",
+        "name": "Gemini API CLI",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We launched the Gemini API CLI. A CLI for calling the Gemini API.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Stateless. No memory, no chat mode.",
+        "name": "Stateless Agent Tooling",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Stateless. No memory, no chat mode. Your agent owns the context and the plan, gemini-api does the API call.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Build for Agents, it's self-describing.",
+        "name": "Self-Describing Agent Tools",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Build for Agents, it's self-describing. `--help`,  `--dry-run`...",
+        "ref": -1
+      }
+    ]
+  }
+}

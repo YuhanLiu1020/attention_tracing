@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1952,
+    "completion_tokens": 77,
+    "total_tokens": 2029,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 672
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "finite state machines",
+        "name": "Finite State Machines",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We formalize scaling this kind of work as finite state machines",
+        "ref": -1
+      }
+    ]
+  }
+}

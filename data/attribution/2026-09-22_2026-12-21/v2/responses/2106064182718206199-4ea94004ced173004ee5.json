@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:41:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1301,
+    "completion_tokens": 162,
+    "total_tokens": 1463,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 149
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "False positives",
+        "name": "false positives in bug-finding agents",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "False positives is harder to answer but there's some studies in the appendix",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "regression in the existing test set",
+        "name": "regression in existing test set",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "If they introduce a regression in the existing test set they get scored 0.",
+        "ref": -1
+      }
+    ]
+  }
+}

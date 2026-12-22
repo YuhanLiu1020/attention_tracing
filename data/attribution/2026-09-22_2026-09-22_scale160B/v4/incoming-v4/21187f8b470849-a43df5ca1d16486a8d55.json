@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1950,
+    "completion_tokens": 104,
+    "total_tokens": 2054,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 670
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "decomposing a long sequential computation into many independent, local supervised learning problems",
+        "name": "Local Supervised Decomposition",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "One key ingredient behind the success of modern AI is decomposing a long sequential computation into many independent, local supervised learning problems.",
+        "ref": -1
+      }
+    ]
+  }
+}

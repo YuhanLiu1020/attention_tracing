@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:03:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1918,
+    "completion_tokens": 87,
+    "total_tokens": 2005,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 638
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "swarm",
+        "name": "Agent Swarm Evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "It's a swarm, so there isn't a notion of \"pass\" vs \"fail\" per single agent.",
+        "ref": -1
+      }
+    ]
+  }
+}

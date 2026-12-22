@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:24:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1939,
+    "completion_tokens": 105,
+    "total_tokens": 2044,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 659
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "things that aren't easy to verify",
+        "name": "Hard-to-Verify Domains",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Still have some worry that things that aren't easy to verify are not going to get this benefit until we can make i.e. simulators for the human body for medicine, etc",
+        "ref": -1
+      }
+    ]
+  }
+}

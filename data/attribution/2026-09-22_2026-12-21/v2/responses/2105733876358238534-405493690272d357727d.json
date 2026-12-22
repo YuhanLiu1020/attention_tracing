@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:41:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1346,
+    "completion_tokens": 168,
+    "total_tokens": 1514,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 194
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "codex",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "most users will just point codex or Claude code at their codebase and then that will be similar to the current baseline",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude code",
+        "name": "Claude Code",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "most users will just point codex or Claude code at their codebase and then that will be similar to the current baseline",
+        "ref": -1
+      }
+    ]
+  }
+}

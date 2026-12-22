@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:08:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2024,
+    "completion_tokens": 494,
+    "total_tokens": 2518,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 744
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "DeepSeek-V4.1-Flash",
+        "name": "DeepSeek-V4.1-Flash",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "DeepSeek-V4.1-Flash on Vera Rubin NVL72 with @vllm_project hits 1.7M tokens/s/GPU at 387 tok/s/user (with cache hits).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Vera Rubin NVL72",
+        "name": "Vera Rubin NVL72",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "DeepSeek-V4.1-Flash on Vera Rubin NVL72 with @vllm_project hits 1.7M tokens/s/GPU at 387 tok/s/user (with cache hits).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "@vllm_project",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "DeepSeek-V4.1-Flash on Vera Rubin NVL72 with @vllm_project hits 1.7M tokens/s/GPU at 387 tok/s/user (with cache hits).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "NVIDIA",
+        "name": "NVIDIA",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Drama aside, I’m genuinely in awe of what NVIDIA and Jensen have shipped 🫡 We’ll keep backing NVIDIA GPUs for the best inference performance.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inference performance",
+        "name": "Inference Efficiency",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We’ll keep backing NVIDIA GPUs for the best inference performance.",
+        "ref": -1
+      }
+    ]
+  }
+}

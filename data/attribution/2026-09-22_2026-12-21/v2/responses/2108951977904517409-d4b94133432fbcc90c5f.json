@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:41:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1265,
+    "completion_tokens": 162,
+    "total_tokens": 1427,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 241
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inductive paradigm",
+        "name": "inductive reasoning paradigm",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "How AI shifted from a transductive paradigm (token-by-token answer completion) to an inductive paradigm (on-the-fly reasoning chain synthesis), in one chart.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "coding agents",
+        "name": "coding agents",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "This is what made coding agents work.",
+        "ref": -1
+      }
+    ]
+  }
+}

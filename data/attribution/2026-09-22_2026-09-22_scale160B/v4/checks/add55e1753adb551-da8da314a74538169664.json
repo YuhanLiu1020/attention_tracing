@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:07:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 35,
+    "total_tokens": 485,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 194
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "test time compute",
+        "So much test time compute and it doesn't even come close to the best human solution"
+      ]
+    ]
+  }
+}

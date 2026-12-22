@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1901,
+    "completion_tokens": 78,
+    "total_tokens": 1979,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 621
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "hardware virtualization",
+        "name": "Hardware Virtualization",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "From my brief look strands is not powered by hardware virtualization.",
+        "ref": -1
+      }
+    ]
+  }
+}

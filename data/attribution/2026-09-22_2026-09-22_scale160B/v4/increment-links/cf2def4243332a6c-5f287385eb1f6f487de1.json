@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:07:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2279,
+    "completion_tokens": 266,
+    "total_tokens": 2545,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 359
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Constrained Internet Access",
+        "限制智能体可访问互联网范围以防止检索答案的运行约束。"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Economics",
+        "Agent Compute Budget",
+        "智能体运行所分配算力与时间预算及其经济约束。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Trace Analysis",
+        "对智能体执行轨迹进行结构化分析以评估其行为。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Self-Governance",
+        "多智能体通过审计与投票实现相互监督和制裁。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Device Access",
+        "智能体连接并操作外部设备的接入机制。"
+      ],
+      [
+        5,
+        "NEST",
+        "Learning Generalization",
+        "Generalization Across Hidden Games",
+        "在未见隐藏任务集合上的泛化能力。"
+      ],
+      [
+        6,
+        "NEST",
+        "Continual Learning",
+        "Continual Memory",
+        "跨任务持续保留和更新记忆的学习机制。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Tool Connectors",
+        "智能体接入外部应用与数据服务的工具连接器。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Evaluation",
+        "Side-by-Side Output Comparison",
+        "并排比较智能体输出以辅助质量判断。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Evaluation",
+        "Local Comparison App",
+        "本地无标签并排比较输出的评测工具。"
+      ]
+    ]
+  }
+}

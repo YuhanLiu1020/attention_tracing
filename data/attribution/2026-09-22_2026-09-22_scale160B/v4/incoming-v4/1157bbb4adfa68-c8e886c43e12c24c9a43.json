@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:22:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1980,
+    "completion_tokens": 382,
+    "total_tokens": 2362,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 700
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Beam",
+        "name": "Beam",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Beam, the new open model from @reflection_ai (501B parameters, 23B active), fine-tunes with LoRA and TRL's SFTTrainer on a single node of 8 B300s 🤯.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "TRL's SFTTrainer",
+        "name": "TRL SFTTrainer",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "fine-tunes with LoRA and TRL's SFTTrainer on a single node of 8 B300s 🤯.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LoRA",
+        "name": "LoRA Fine-Tuning",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "fine-tunes with LoRA and TRL's SFTTrainer on a single node of 8 B300s 🤯.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "DistributedConfig(fsdp_size=8, ep_size=8)",
+        "name": "FSDP Expert Parallelism",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "DistributedConfig(fsdp_size=8, ep_size=8)",
+        "ref": -1
+      }
+    ]
+  }
+}

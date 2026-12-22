@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-22T03:25:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1975,
+    "completion_tokens": 563,
+    "total_tokens": 2538,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 695
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Inkling 2 Mini",
+        "name": "Inkling 2 Mini",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "@thinkymachines’ on-device, open-weight Inkling 2 Mini reach 82% success on the final phase of ApprenticeBench for a median cost of just $0.03/task.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "ApprenticeBench",
+        "name": "ApprenticeBench",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "reach 82% success on the final phase of ApprenticeBench for a median cost of just $0.03/task.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "symbolic-world-model approach to continual learning",
+        "name": "Symbolic World Models",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "@NeoCognition’s symbolic-world-model approach to continual learning help @thinkymachines’ on-device, open-weight Inkling 2 Mini reach 82% success",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "continual learning",
+        "name": "Continual Learning",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "symbolic-world-model approach to continual learning help @thinkymachines’ on-device, open-weight Inkling 2 Mini reach 82% success",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "on-device",
+        "name": "On-Device Inference",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "on-device, open-weight Inkling 2 Mini reach 82% success on the final phase of ApprenticeBench for a median cost of just $0.03/task.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open-weight",
+        "name": "Open-Weight Models",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "on-device, open-weight Inkling 2 Mini reach 82% success on the final phase of ApprenticeBench",
+        "ref": -1
+      }
+    ]
+  }
+}

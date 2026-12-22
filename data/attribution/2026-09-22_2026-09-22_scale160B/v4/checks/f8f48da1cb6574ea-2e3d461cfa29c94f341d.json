@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:23:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 488,
+    "completion_tokens": 52,
+    "total_tokens": 540,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 232
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AuditBench",
+        "My MATS scholar Elias did a great job root-causing oddities in the AuditBench models and we've now re-released the model organisms!"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

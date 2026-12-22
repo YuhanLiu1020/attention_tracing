@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:06:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1926,
+    "completion_tokens": 92,
+    "total_tokens": 2018,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 646
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "compaction",
+        "name": "Context Compaction",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "everyone can easily add compaction to mini, but we'll add an official variant to it very soon just so there's a a point of reference",
+        "ref": -1
+      }
+    ]
+  }
+}

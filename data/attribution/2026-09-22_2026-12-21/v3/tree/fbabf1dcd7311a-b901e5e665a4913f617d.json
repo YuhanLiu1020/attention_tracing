@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-21T11:33:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1301,
+    "completion_tokens": 140,
+    "total_tokens": 1441,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 917
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Research Economics",
+        "External Resource Injection"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Economics",
+        "Latent Token Demand"
+      ],
+      [
+        2,
+        "NEST",
+        "Compute Infrastructure",
+        "HBM DRAM Production"
+      ],
+      [
+        3,
+        "NEST",
+        "Research Economics",
+        "ROI Analysis"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Applications",
+        "Product Application Evaluation"
+      ],
+      [
+        5,
+        "NEST",
+        "Research Economics",
+        "Resource Loop Closure"
+      ],
+      [
+        6,
+        "NEST",
+        "Inference Efficiency",
+        "Token Efficiency"
+      ],
+      [
+        7,
+        "NEST",
+        "Model Architectures",
+        "Next-Token Prediction"
+      ],
+      [
+        8,
+        "MERGE",
+        "AI Economics",
+        "ROI Analysis"
+      ],
+      [
+        9,
+        "NEST",
+        "Compute Infrastructure",
+        "GPU Spot Prices"
+      ]
+    ]
+  }
+}

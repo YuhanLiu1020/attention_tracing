@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-21T14:53:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 568,
+    "completion_tokens": 75,
+    "total_tokens": 643,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 184
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "sample efficiency",
+        "It not just about running time it's about data requirements and sample efficiency."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "training data",
+        "We have billions of hours of training data for driving: video+sensor inputs together with steering wheel and pedal actions."
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

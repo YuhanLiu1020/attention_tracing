@@ -1,0 +1,27 @@
+{
+  "window_id": "2026-09-22_2026-12-21_scale160",
+  "start_utc": "2026-09-22T00:00:00Z",
+  "end_exclusive_utc": "2026-12-21T00:00:00Z",
+  "panel_version": "d6549c78fadc285b",
+  "members": 110,
+  "authors_with_posts": 84,
+  "pages": 613,
+  "outcomes": {
+    "crossed_start": 98,
+    "interrupted": 4,
+    "timeline_end": 8
+  },
+  "unique_posts": 4533,
+  "post_types": {
+    "original": 572,
+    "reply": 3217,
+    "quote": 744
+  },
+  "days_with_posts": 90,
+  "errors": 0,
+  "new": 1651,
+  "repost_rows": 4534,
+  "outside_window": 2553,
+  "other_author_rows": 4446,
+  "duplicates": 140
+}

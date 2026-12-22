@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:03:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2257,
+    "completion_tokens": 170,
+    "total_tokens": 2427,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 337
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Autoregressive Token Prediction",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "Autoregressive Discrete Token Prediction",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Software Testing",
+        "Execution-Based Output Verification",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Model Architectures",
+        "Autoregressive Generation",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Learning Generalization",
+        "Symbolic Regression",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Model Architectures",
+        "Kda Future Token Leakage",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Model Architectures",
+        "Gate Shift Trick",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Model Architectures",
+        "Distributed Representations",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Model Architectures",
+        "Sparse Distributed Representations",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Model Architectures",
+        "Nonlinearity Zero-Mean Output",
+        ""
+      ]
+    ]
+  }
+}

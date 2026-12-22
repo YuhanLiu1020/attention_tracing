@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:59:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1977,
+    "completion_tokens": 159,
+    "total_tokens": 2136,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 185
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "FrontierMath",
+        "name": "FrontierMath",
+        "sector": "math",
+        "leaf": "math_reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "GPT-5.5 found a bunch of errors in the FrontierMath benchmark",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT-5.5",
+        "name": "GPT-5.5",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "GPT-5.5 found a bunch of errors in the FrontierMath benchmark",
+        "ref": -1
+      }
+    ]
+  }
+}

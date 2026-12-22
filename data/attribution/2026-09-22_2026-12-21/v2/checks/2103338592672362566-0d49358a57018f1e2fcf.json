@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:42:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 519,
+    "completion_tokens": 78,
+    "total_tokens": 597,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 519
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "software engineering",
+        "I think the \"difficulty\" of software engineering is essentially constant no matter what abstraction level you move to, because human cognition adapts to new tools until it can fully utilize itself."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Tools",
+        "Tools are only affordances, not a magic wand that makes work disappear."
+      ]
+    ]
+  }
+}

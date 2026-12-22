@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 530,
+    "completion_tokens": 123,
+    "total_tokens": 653,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 146
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "cognitive load",
+        "LLMs suffer from cognitive load too. 🧠\n\nGive AI the same task in a different format and you can get a different answer, because some formats impose a heavier load.\n\nOur #NeurIPS2026 paper measures this cognitive load in LLMs and introduces a steering method to reduce it, improving performance."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "steering method",
+        "Our #NeurIPS2026 paper measures this cognitive load in LLMs and introduces a steering method to reduce it, improving performance."
+      ]
+    ]
+  }
+}

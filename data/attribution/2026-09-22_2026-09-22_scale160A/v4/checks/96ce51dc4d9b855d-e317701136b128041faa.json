@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 499,
+    "completion_tokens": 95,
+    "total_tokens": 594,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 243
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "llama.cpp",
+        "our prebuilts at https://github.com/unslothai/llama.cpp work to make Mac NVFP4 also faster"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "NVFP4",
+        "Mac's don't have NVFP4 kernels - our prebuilts at https://github.com/unslothai/llama.cpp work to make Mac NVFP4 also faster"
+      ]
+    ]
+  }
+}

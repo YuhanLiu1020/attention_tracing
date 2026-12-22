@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:06:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 462,
+    "completion_tokens": 31,
+    "total_tokens": 493,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 206
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "arena style preference data",
+        "Maybe arena style preference data can help normalize the value per token"
+      ]
+    ]
+  }
+}

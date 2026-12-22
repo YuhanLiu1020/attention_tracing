@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:21:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1960,
+    "completion_tokens": 302,
+    "total_tokens": 2262,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 680
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Harness cascade",
+        "name": "Harness Cascade",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Harness cascade opens a new Pareto frontier.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "switching harnesses mid-run",
+        "name": "Mid-Run Harness Switching",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Surprisingly, switching harnesses mid-run (e.g. Codex → Pi) can dramatically reduce cost/tokens while improving performance!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Codex",
+        "name": "Codex",
+        "sector": "agents",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "switching harnesses mid-run (e.g. Codex → Pi)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Pi",
+        "name": "Pi",
+        "sector": "agents",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "switching harnesses mid-run (e.g. Codex → Pi)",
+        "ref": -1
+      }
+    ]
+  }
+}

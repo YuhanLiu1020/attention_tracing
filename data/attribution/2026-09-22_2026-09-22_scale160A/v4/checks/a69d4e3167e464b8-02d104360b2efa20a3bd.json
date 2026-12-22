@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-21T14:53:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 663,
+    "completion_tokens": 57,
+    "total_tokens": 720,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 407
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Galactica",
+        "Galactica was a 120b-parameter LLM-based system from Meta-FAIR designed to help scientist write papers."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

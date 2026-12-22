@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 522,
+    "completion_tokens": 67,
+    "total_tokens": 589,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 138
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AI agents for biology",
+        "Happy to share our new primer on AI agents for biology @naturemethods!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "agentic AI",
+        "We discuss agentic AI, example applications and recommended resources @EggsAndSam7 #AIBytes"
+      ]
+    ]
+  }
+}

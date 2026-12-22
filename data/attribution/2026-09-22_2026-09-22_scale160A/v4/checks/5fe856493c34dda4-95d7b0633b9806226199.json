@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:08:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 486,
+    "completion_tokens": 35,
+    "total_tokens": 521,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 230
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "remote agents",
+        "Just rolled out remote agents in Antigravity so now you can just fire and forget anywhere."
+      ]
+    ]
+  }
+}

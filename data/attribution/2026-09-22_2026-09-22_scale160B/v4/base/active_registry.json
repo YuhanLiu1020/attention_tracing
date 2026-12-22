@@ -1,0 +1,452 @@
+{
+  "3dgrounding": {
+    "name": "3D Grounding",
+    "parent": "Spatial Perception",
+    "canonical_key": "3dgrounding",
+    "status": "active",
+    "kind": "term",
+    "definition": "机器对空间几何、物体位置、场景和运动的感知与理解。",
+    "excludes": "保留 Spatial Perception，排除具身认知与行动能力，归到 Embodied Intelligence。"
+  },
+  "agentapplications": {
+    "name": "Agent Applications",
+    "parent": "Agent Applications",
+    "canonical_key": "agentapplications",
+    "status": "active",
+    "kind": "parent",
+    "definition": "智能体在具体业务、教育、决策和研究场景中的任务应用。",
+    "excludes": "保留 Agent Applications，排除智能体评测方法，归到 Agent Evaluation。"
+  },
+  "agentevaluation": {
+    "name": "Agent Evaluation",
+    "parent": "Agent Evaluation",
+    "canonical_key": "agentevaluation",
+    "status": "active",
+    "kind": "parent",
+    "definition": "智能体在任务中的评测方法、表现和可比性。",
+    "excludes": "保留 Agent Evaluation，排除通用模型能力度量，归到 Capability Evaluation。"
+  },
+  "agentharnesses": {
+    "name": "Agent Harnesses",
+    "parent": "Agent Harnesses",
+    "canonical_key": "agentharnesses",
+    "status": "active",
+    "kind": "parent",
+    "definition": "单个智能体与工具和执行环境交互的运行框架。",
+    "excludes": "保留 Agent Harnesses，排除多智能体协调调度，归到 Agent Orchestration。"
+  },
+  "agentorchestration": {
+    "name": "Agent Orchestration",
+    "parent": "Agent Orchestration",
+    "canonical_key": "agentorchestration",
+    "status": "active",
+    "kind": "parent",
+    "definition": "多个智能体或子任务的分工、协调、调度与扩展。",
+    "excludes": "保留 Agent Orchestration，排除单智能体运行框架，归到 Agent Harnesses。"
+  },
+  "aiassistedformalmethods": {
+    "name": "AI-Assisted Formal Methods",
+    "parent": "Formal Verification",
+    "canonical_key": "aiassistedformalmethods",
+    "status": "active",
+    "kind": "term",
+    "definition": "用形式规范与逻辑方法验证系统或程序是否满足给定性质。",
+    "excludes": "保留 Formal Verification，排除数学命题证明搜索，归到 Theorem Proving。"
+  },
+  "aieconomics": {
+    "name": "AI Economics",
+    "parent": "AI Economics",
+    "canonical_key": "aieconomics",
+    "status": "active",
+    "kind": "parent",
+    "definition": "AI 产品和基础设施投入、市场需求、使用成本及经济回报。",
+    "excludes": "保留 AI Economics，排除仅讨论模型能力或治理制度的内容，归到 Capability Evaluation 或 AI Governance。"
+  },
+  "aisafety": {
+    "name": "AI Safety",
+    "parent": "AI Safety",
+    "canonical_key": "aisafety",
+    "status": "active",
+    "kind": "parent",
+    "definition": "模型或智能体行为带来的风险、监测、评估与防护。",
+    "excludes": "保留 AI Safety，排除通过训练干预对齐模型行为，归到 Model Alignment。"
+  },
+  "bugdetection": {
+    "name": "Bug Detection",
+    "parent": "Bug Detection",
+    "canonical_key": "bugdetection",
+    "status": "active",
+    "kind": "parent",
+    "definition": "在软件中发现、识别和定位缺陷的任务。",
+    "excludes": "保留 Bug Detection，排除软件测试基准与覆盖指标，归到 Software Testing。"
+  },
+  "capabilityevaluation": {
+    "name": "Capability Evaluation",
+    "parent": "Capability Evaluation",
+    "canonical_key": "capabilityevaluation",
+    "status": "active",
+    "kind": "parent",
+    "definition": "对通用模型能力、进步速度及能力边界进行度量。",
+    "excludes": "保留 Capability Evaluation，排除智能体任务评测，归到 Agent Evaluation。"
+  },
+  "codingagents": {
+    "name": "Coding Agents",
+    "parent": "Coding Agents",
+    "canonical_key": "codingagents",
+    "status": "active",
+    "kind": "parent",
+    "definition": "以智能体为主体自主完成代码理解、生成和修改。",
+    "excludes": "保留 Coding Agents，排除缺陷发现任务本身，归到 Bug Detection。"
+  },
+  "computeinfrastructure": {
+    "name": "Compute Infrastructure",
+    "parent": "Compute Infrastructure",
+    "canonical_key": "computeinfrastructure",
+    "status": "active",
+    "kind": "parent",
+    "definition": "底层芯片、算力集群、数据中心和资源供给。",
+    "excludes": "保留 Compute Infrastructure，排除推理延时与吞吐优化，归到 Inference Efficiency。"
+  },
+  "contextcompaction": {
+    "name": "Context Compaction",
+    "parent": "Context Engineering",
+    "canonical_key": "contextcompaction",
+    "status": "active",
+    "kind": "term",
+    "definition": "模型或智能体可见上下文的组织、压缩、存储与传递。",
+    "excludes": "保留 Context Engineering，排除模型内部架构，归到 Model Architectures。"
+  },
+  "contextengineering": {
+    "name": "Context Engineering",
+    "parent": "Context Engineering",
+    "canonical_key": "contextengineering",
+    "status": "active",
+    "kind": "parent",
+    "definition": "模型或智能体可见上下文的组织、压缩、存储与传递。",
+    "excludes": "保留 Context Engineering，排除模型内部架构，归到 Model Architectures。"
+  },
+  "edgecomputing": {
+    "name": "Edge Computing",
+    "parent": "Edge Computing",
+    "canonical_key": "edgecomputing",
+    "status": "active",
+    "kind": "parent",
+    "definition": "端侧设备的本地计算部署、机载算力与端云协同。",
+    "excludes": "保留 Edge Computing，排除数据中心算力供给，归到 Compute Infrastructure。"
+  },
+  "embodiedintelligence": {
+    "name": "Embodied Intelligence",
+    "parent": "Embodied Intelligence",
+    "canonical_key": "embodiedintelligence",
+    "status": "active",
+    "kind": "parent",
+    "definition": "具身系统在物理环境中融合感知、认知与行动的能力。",
+    "excludes": "保留 Embodied Intelligence，排除实时运动控制机制，归到 Robot Control。"
+  },
+  "fluidintelligence": {
+    "name": "Fluid Intelligence",
+    "parent": "Machine Intelligence",
+    "canonical_key": "fluidintelligence",
+    "status": "active",
+    "kind": "term",
+    "definition": "智能的通用性质、认知能力、适应性和自主性。",
+    "excludes": "保留 Machine Intelligence，排除主观体验问题，归到 Machine Consciousness。"
+  },
+  "formalverification": {
+    "name": "Formal Verification",
+    "parent": "Formal Verification",
+    "canonical_key": "formalverification",
+    "status": "active",
+    "kind": "parent",
+    "definition": "用形式规范与逻辑方法验证系统或程序是否满足给定性质。",
+    "excludes": "保留 Formal Verification，排除数学命题证明搜索，归到 Theorem Proving。"
+  },
+  "generativemedia": {
+    "name": "Generative Media",
+    "parent": "Generative Media",
+    "canonical_key": "generativemedia",
+    "status": "active",
+    "kind": "parent",
+    "definition": "图像、视频、音频、三维内容的合成与生成控制。",
+    "excludes": "保留 Generative Media，排除跨模态联合表示学习，归到 Multimodal Learning。"
+  },
+  "inductivereasoningparadigm": {
+    "name": "Inductive Reasoning Paradigm",
+    "parent": "Learning Generalization",
+    "canonical_key": "inductivereasoningparadigm",
+    "status": "active",
+    "kind": "term",
+    "definition": "已有学习结果对新任务、新领域的泛化与迁移能力。",
+    "excludes": "保留 Learning Generalization，排除跨时间持续学习，归到 Continual Learning。"
+  },
+  "inferenceefficiency": {
+    "name": "Inference Efficiency",
+    "parent": "Inference Efficiency",
+    "canonical_key": "inferenceefficiency",
+    "status": "active",
+    "kind": "parent",
+    "definition": "固定任务或目标质量下的推理延时、吞吐量和资源优化。",
+    "excludes": "保留 Inference Efficiency，排除推理时搜索采样策略，归到 Test-Time Compute。"
+  },
+  "informationsecurity": {
+    "name": "Information Security",
+    "parent": "Information Security",
+    "canonical_key": "informationsecurity",
+    "status": "active",
+    "kind": "parent",
+    "definition": "数字系统、账号、密码协议与信息资产的安全保障。",
+    "excludes": "保留 Information Security，排除模型行为安全防护，归到 AI Safety。"
+  },
+  "largereasoningmodels": {
+    "name": "Large Reasoning Models",
+    "parent": "Reasoning Models",
+    "canonical_key": "largereasoningmodels",
+    "status": "active",
+    "kind": "term",
+    "definition": "能够进行多步推理的模型及其推理机制和能力特点。",
+    "excludes": "保留 Reasoning Models，排除推理时额外计算策略，归到 Test-Time Compute。"
+  },
+  "learninggeneralization": {
+    "name": "Learning Generalization",
+    "parent": "Learning Generalization",
+    "canonical_key": "learninggeneralization",
+    "status": "active",
+    "kind": "parent",
+    "definition": "已有学习结果对新任务、新领域的泛化与迁移能力。",
+    "excludes": "保留 Learning Generalization，排除跨时间持续学习，归到 Continual Learning。"
+  },
+  "machineintelligence": {
+    "name": "Machine Intelligence",
+    "parent": "Machine Intelligence",
+    "canonical_key": "machineintelligence",
+    "status": "active",
+    "kind": "parent",
+    "definition": "智能的通用性质、认知能力、适应性和自主性。",
+    "excludes": "保留 Machine Intelligence，排除主观体验问题，归到 Machine Consciousness。"
+  },
+  "mlsystems": {
+    "name": "ML Systems",
+    "parent": "ML Systems",
+    "canonical_key": "mlsystems",
+    "status": "active",
+    "kind": "parent",
+    "definition": "机器学习工作负载所依赖的软件运行时、框架、编译和后端。",
+    "excludes": "保留 ML Systems，排除模型压缩与量化，归到 Model Compression。"
+  },
+  "modelalignment": {
+    "name": "Model Alignment",
+    "parent": "Model Alignment",
+    "canonical_key": "modelalignment",
+    "status": "active",
+    "kind": "parent",
+    "definition": "通过训练和干预让模型行为满足预期目标、规则和偏好。",
+    "excludes": "保留 Model Alignment，排除模型行为风险监测防护，归到 AI Safety。"
+  },
+  "modelarchitectures": {
+    "name": "Model Architectures",
+    "parent": "Model Architectures",
+    "canonical_key": "modelarchitectures",
+    "status": "active",
+    "kind": "parent",
+    "definition": "模型内部的网络结构、信息表示和生成计算路径。",
+    "excludes": "保留 Model Architectures，排除推理效率优化，归到 Inference Efficiency。"
+  },
+  "modelcompression": {
+    "name": "Model Compression",
+    "parent": "Model Compression",
+    "canonical_key": "modelcompression",
+    "status": "active",
+    "kind": "parent",
+    "definition": "通过压缩表示、量化或精简权重减少模型本身的存储或计算需求。",
+    "excludes": "保留 Model Compression，排除推理时计算优化，归到 Inference Efficiency。"
+  },
+  "openresearch": {
+    "name": "Open Research",
+    "parent": "Open Research",
+    "canonical_key": "openresearch",
+    "status": "active",
+    "kind": "parent",
+    "definition": "研究成果、数据、权重的开放共享和研究透明度。",
+    "excludes": "保留 Open Research，排除研发成本与投入，归到 Research Economics。"
+  },
+  "opensource": {
+    "name": "Open Source",
+    "parent": "Open Research",
+    "canonical_key": "opensource",
+    "status": "active",
+    "kind": "term",
+    "definition": "研究成果、数据、权重的开放共享和研究透明度。",
+    "excludes": "保留 Open Research，排除研发成本与投入，归到 Research Economics。"
+  },
+  "polymorphicinference": {
+    "name": "Polymorphic Inference",
+    "parent": "Inference Efficiency",
+    "canonical_key": "polymorphicinference",
+    "status": "active",
+    "kind": "term",
+    "definition": "固定任务或目标质量下的推理延时、吞吐量和资源优化。",
+    "excludes": "保留 Inference Efficiency，排除推理时搜索采样策略，归到 Test-Time Compute。"
+  },
+  "posttrainingmethods": {
+    "name": "Post-Training Methods",
+    "parent": "Post-Training Methods",
+    "canonical_key": "posttrainingmethods",
+    "status": "active",
+    "kind": "parent",
+    "definition": "预训练后优化模型的阶段设计、训练组合与配方。",
+    "excludes": "保留 Post-Training Methods，排除强化学习奖励优化方法，归到 Reinforcement Learning。"
+  },
+  "proactivebugdetection": {
+    "name": "Proactive Bug Detection",
+    "parent": "Bug Detection",
+    "canonical_key": "proactivebugdetection",
+    "status": "active",
+    "kind": "term",
+    "definition": "在软件中发现、识别和定位缺陷的任务。",
+    "excludes": "保留 Bug Detection，排除软件测试基准与覆盖指标，归到 Software Testing。"
+  },
+  "reasoningmodels": {
+    "name": "Reasoning Models",
+    "parent": "Reasoning Models",
+    "canonical_key": "reasoningmodels",
+    "status": "active",
+    "kind": "parent",
+    "definition": "能够进行多步推理的模型及其推理机制和能力特点。",
+    "excludes": "保留 Reasoning Models，排除推理时额外计算策略，归到 Test-Time Compute。"
+  },
+  "recursiveselfimprovement": {
+    "name": "Recursive Self-Improvement",
+    "parent": "Recursive Self-Improvement",
+    "canonical_key": "recursiveselfimprovement",
+    "status": "active",
+    "kind": "parent",
+    "definition": "系统通过自评、反馈和改进自身形成的迭代过程。",
+    "excludes": "保留 Recursive Self-Improvement，排除跨时间持续学习，归到 Continual Learning。"
+  },
+  "reinforcementlearning": {
+    "name": "Reinforcement Learning",
+    "parent": "Reinforcement Learning",
+    "canonical_key": "reinforcementlearning",
+    "status": "active",
+    "kind": "parent",
+    "definition": "通过奖励信号和交互优化策略的学习方法。",
+    "excludes": "保留 Reinforcement Learning，排除预训练后训练配方，归到 Post-Training Methods。"
+  },
+  "researcheconomics": {
+    "name": "Research Economics",
+    "parent": "Research Economics",
+    "canonical_key": "researcheconomics",
+    "status": "active",
+    "kind": "parent",
+    "definition": "研发活动的资源投入、成本、产出和持续性。",
+    "excludes": "保留 Research Economics，排除 AI 产品与基础设施经济回报，归到 AI Economics。"
+  },
+  "robotcontrol": {
+    "name": "Robot Control",
+    "parent": "Robot Control",
+    "canonical_key": "robotcontrol",
+    "status": "active",
+    "kind": "parent",
+    "definition": "将感知和规划变成实时运动、反馈和执行的控制机制。",
+    "excludes": "保留 Robot Control，排除机器人技能学习，归到 Robot Learning。"
+  },
+  "robotlearning": {
+    "name": "Robot Learning",
+    "parent": "Robot Learning",
+    "canonical_key": "robotlearning",
+    "status": "active",
+    "kind": "parent",
+    "definition": "从数据、仿真和交互中获得或迁移机器人技能。",
+    "excludes": "保留 Robot Learning，排除实时运动控制，归到 Robot Control。"
+  },
+  "scalinglaws": {
+    "name": "Scaling Laws",
+    "parent": "Scaling Laws",
+    "canonical_key": "scalinglaws",
+    "status": "active",
+    "kind": "parent",
+    "definition": "模型性能与计算量、参数量或数据量之间的规模关系。",
+    "excludes": "保留 Scaling Laws，排除推理时计算扩展策略，归到 Test-Time Compute。"
+  },
+  "softwareengineering": {
+    "name": "Software Engineering",
+    "parent": "Software Engineering",
+    "canonical_key": "softwareengineering",
+    "status": "active",
+    "kind": "parent",
+    "definition": "软件开发流程、工程实践及其自动化和维护。",
+    "excludes": "保留 Software Engineering，排除缺陷发现任务，归到 Bug Detection。"
+  },
+  "softwaretesting": {
+    "name": "Software Testing",
+    "parent": "Software Testing",
+    "canonical_key": "softwaretesting",
+    "status": "active",
+    "kind": "parent",
+    "definition": "用测试、评测基准与覆盖指标验证软件或修复质量。",
+    "excludes": "保留 Software Testing，排除缺陷发现与定位任务，归到 Bug Detection。"
+  },
+  "spatialperception": {
+    "name": "Spatial Perception",
+    "parent": "Spatial Perception",
+    "canonical_key": "spatialperception",
+    "status": "active",
+    "kind": "parent",
+    "definition": "机器对空间几何、物体位置、场景和运动的感知与理解。",
+    "excludes": "保留 Spatial Perception，排除具身认知与行动能力，归到 Embodied Intelligence。"
+  },
+  "speculativedecoding": {
+    "name": "Speculative Decoding",
+    "parent": "Inference Efficiency",
+    "canonical_key": "speculativedecoding",
+    "status": "active",
+    "kind": "term",
+    "definition": "固定任务或目标质量下的推理延时、吞吐量和资源优化。",
+    "excludes": "保留 Inference Efficiency，排除推理时搜索采样策略，归到 Test-Time Compute。"
+  },
+  "testtimecompute": {
+    "name": "Test-Time Compute",
+    "parent": "Test-Time Compute",
+    "canonical_key": "testtimecompute",
+    "status": "active",
+    "kind": "parent",
+    "definition": "在推理时投入额外搜索或采样计算以提升答案质量的策略。",
+    "excludes": "保留 Test-Time Compute，排除推理效率优化，归到 Inference Efficiency。"
+  },
+  "testtimecomputescaling": {
+    "name": "Test-Time Compute Scaling",
+    "parent": "Test-Time Compute",
+    "canonical_key": "testtimecomputescaling",
+    "status": "active",
+    "kind": "term",
+    "definition": "在推理时投入额外搜索或采样计算以提升答案质量的策略。",
+    "excludes": "保留 Test-Time Compute，排除推理效率优化，归到 Inference Efficiency。"
+  },
+  "theoremproving": {
+    "name": "Theorem Proving",
+    "parent": "Theorem Proving",
+    "canonical_key": "theoremproving",
+    "status": "active",
+    "kind": "parent",
+    "definition": "数学命题的证明搜索、构造及证明助手。",
+    "excludes": "保留 Theorem Proving，排除形式化验证系统性质，归到 Formal Verification。"
+  },
+  "trainingdata": {
+    "name": "Training Data",
+    "parent": "Training Data",
+    "canonical_key": "trainingdata",
+    "status": "active",
+    "kind": "parent",
+    "definition": "训练材料的采集、合成、质量、覆盖和污染。",
+    "excludes": "保留 Training Data，排除后训练阶段设计，归到 Post-Training Methods。"
+  },
+  "transformerarchitecture": {
+    "name": "Transformer Architecture",
+    "parent": "Model Architectures",
+    "canonical_key": "transformerarchitecture",
+    "status": "active",
+    "kind": "term",
+    "definition": "模型内部的网络结构、信息表示和生成计算路径。",
+    "excludes": "保留 Model Architectures，排除推理效率优化，归到 Inference Efficiency。"
+  }
+}

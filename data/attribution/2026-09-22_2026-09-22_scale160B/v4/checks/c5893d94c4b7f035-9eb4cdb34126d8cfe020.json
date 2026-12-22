@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T16:06:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 652,
+    "completion_tokens": 104,
+    "total_tokens": 756,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 268
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini API CLI",
+        "We launched the Gemini API CLI. A CLI for calling the Gemini API."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Stateless",
+        "Stateless. No memory, no chat mode. Your agent owns the context and the plan, gemini-api does the API call."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "self-describing",
+        "Build for Agents, it's self-describing. `--help`,  `--dry-run`..."
+      ]
+    ]
+  }
+}

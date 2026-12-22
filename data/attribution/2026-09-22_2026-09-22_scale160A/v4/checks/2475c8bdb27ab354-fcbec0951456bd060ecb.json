@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:22:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 514,
+    "completion_tokens": 92,
+    "total_tokens": 606,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 258
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "linear model",
+        "But I wouldn't entirely rely on a linear model to do the reasoning."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "slow vs thinking system design",
+        "Along the same line though, we can have a slow vs thinking system design that routes the reasoning tokens based on task difficulty."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "exact retrieval",
+        "Also, not all reasoning tasks require exact retrieval."
+      ]
+    ]
+  }
+}

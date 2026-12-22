@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:04:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2232,
+    "completion_tokens": 233,
+    "total_tokens": 2465,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 312
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Applications",
+        "Slow Agent Iteration Loops",
+        "智能体任务因迭代搜索与验证周期较长而难以快速推进的应用场景。"
+      ],
+      [
+        1,
+        "NEST",
+        "Robot Control",
+        "Real-Time Computer Operation",
+        "模型实时操作计算机界面并迁移到机器人实时控制的能力。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Applications",
+        "Agent Work Scaling",
+        "智能体可承担工作时长随模型能力提升而扩展的应用规模。"
+      ],
+      [
+        3,
+        "NEST",
+        "Learning Generalization",
+        "Unseen Domain Generalization",
+        "模型在训练未见领域上的泛化表现。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Token Efficiency",
+        "多智能体协作在保持准确率下减少输出 token 的效率。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Silent Agent Behavior",
+        "智能体在协作中不发言等异常行为的识别与惩罚。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Applications",
+        "Agentic Discovery Scaling",
+        "无人工输入时智能体发现线索随模型能力扩展的规模。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Evaluation",
+        "Trace Span Analysis",
+        "基于追踪跨度诊断智能体运行失败与卡顿的分析。"
+      ]
+    ]
+  }
+}

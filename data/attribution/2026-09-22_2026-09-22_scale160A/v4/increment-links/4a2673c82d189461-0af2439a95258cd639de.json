@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:04:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2240,
+    "completion_tokens": 286,
+    "total_tokens": 2526,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 320
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Stochastic Weight Averaging",
+        "通过训练过程中对权重进行等权平均以提升泛化性的后训练优化方法。"
+      ],
+      [
+        1,
+        "NEST",
+        "ML Systems",
+        "Stochastic Weight Averaging",
+        "通过训练过程中对权重进行等权平均以提升泛化性的后训练优化方法。"
+      ],
+      [
+        2,
+        "NEST",
+        "Training Data",
+        "Curriculum Learning",
+        "按难度或顺序组织训练样本以改善学习过程的数据选择与混合方法。"
+      ],
+      [
+        3,
+        "NEST",
+        "Post-Training Methods",
+        "Equal Average Aggregation",
+        "对模型参数进行等权平均而非指数移动平均的聚合方法。"
+      ],
+      [
+        4,
+        "NEST",
+        "Post-Training Methods",
+        "Stochastic Weight Averaging",
+        "通过训练过程中对权重进行等权平均以提升泛化性的后训练优化方法。"
+      ],
+      [
+        5,
+        "NEST",
+        "Post-Training Methods",
+        "Exponential Moving Average",
+        "对模型参数按指数衰减权重进行移动平均的聚合方法。"
+      ],
+      [
+        6,
+        "NEST",
+        "Post-Training Methods",
+        "Learning Rate Tuning",
+        "针对训练阶段调整学习率以控制优化过程的超参数方法。"
+      ],
+      [
+        7,
+        "NEST",
+        "Post-Training Methods",
+        "1d Parameter Optimization",
+        "针对范数和偏置等一维参数的优化处理。"
+      ],
+      [
+        8,
+        "NEST",
+        "Post-Training Methods",
+        "Weight Decay Sensitivity",
+        "优化器对权重衰减超参数变化的敏感性问题。"
+      ]
+    ]
+  }
+}

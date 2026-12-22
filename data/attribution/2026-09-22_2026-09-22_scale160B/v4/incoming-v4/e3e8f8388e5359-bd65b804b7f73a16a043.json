@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-21T14:58:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2114,
+    "completion_tokens": 511,
+    "total_tokens": 2625,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 834
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Simulations",
+        "name": "Agent Simulation Evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Simulations are incredibly useful for evals when you do them well.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "simulation awareness",
+        "name": "Simulation Awareness",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "my favorite being \"simulation awareness\" - when models know they are in a simulation.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Why input/output tests miss agent failures",
+        "name": "Input-Output Test Blind Spots",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Why input/output tests miss agent failures",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Replay production traces",
+        "name": "Production Trace Replay",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Replay production traces to see what a change breaks",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Recreate the data and tools around the agent",
+        "name": "Agent Environment Reconstruction",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Recreate the data and tools around the agent",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Common mistakes that make simulations misleading",
+        "name": "Misleading Simulation Pitfalls",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Common mistakes that make simulations misleading",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Check that the simulation reproduces production behavior",
+        "name": "Simulation Fidelity Validation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Check that the simulation reproduces production behavior",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:10:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 491,
+    "completion_tokens": 53,
+    "total_tokens": 544,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 235
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Skydive",
+        "Skydive is the fastest way for AI to operate your computer, but I’m also extremely excited about the accessibility use cases that unlocks such as the one in this video."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "at": "2026-12-21T16:04:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2288,
+    "completion_tokens": 163,
+    "total_tokens": 2451,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 496
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "GitHub Integration",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Native Browser Use",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Harnesses",
+        "DuckDB Integration",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Compute Infrastructure",
+        "Lightweight Radiator Technology",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Compute Infrastructure",
+        "High-Temperature GPU Operation",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "AI Economics",
+        "Space Data Centers",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "AI Economics",
+        "Space Data Center Economics",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Dataset Access Instructions",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "Index Usage Capability",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Database Co-Optimization",
+        ""
+      ]
+    ]
+  },
+  "format_retry": "b0817fbc6bbf64770c76cca58b08a934509698973a5776bd9ecbf080840e6a91.json"
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 492,
+    "completion_tokens": 66,
+    "total_tokens": 558,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 236
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Distributed representations",
+        "Distributed representations are superior to grandmother cells. \nThis has been known since the early 1980s."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "sparse distributed representations",
+        "That said, sparse distributed representations have some advantages over dense ones."
+      ]
+    ]
+  }
+}

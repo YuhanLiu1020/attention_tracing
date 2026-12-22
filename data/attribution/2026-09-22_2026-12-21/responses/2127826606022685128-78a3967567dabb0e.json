@@ -1,0 +1,89 @@
+{
+  "unit_id": "2127826606022685128",
+  "at": "2026-12-21T06:49:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 352,
+    "total_tokens": 1608,
+    "prompt_tokens_details": {
+      "cached_tokens": 896
+    },
+    "prompt_cache_hit_tokens": 896,
+    "prompt_cache_miss_tokens": 360
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT Image 2.5",
+        "name": "GPT Image 2.5",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "GPT Image 2.5 was the last model I trained",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT Image 2+",
+        "name": "GPT Image 2+",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "context",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Many of you have asked about GPT Image 2+. I loved working on a model with so much warmth",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RSI",
+        "name": "RSI",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I shifted my focus to RSI",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "accelerate scientific discovery",
+        "name": "AI for scientific discovery",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "working to accelerate scientific discovery",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "OpenAI",
+        "name": "OpenAI",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "I've been on OpenAI's RSI team",
+        "ref": -1
+      }
+    ]
+  }
+}

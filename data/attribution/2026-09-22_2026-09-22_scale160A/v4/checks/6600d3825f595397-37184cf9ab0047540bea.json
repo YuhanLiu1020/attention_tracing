@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:09:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 545,
+    "completion_tokens": 88,
+    "total_tokens": 633,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 161
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Dots",
+        "Dots now on a $20 subscription"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "6.3-Astra",
+        "6.3-Astra with 3x more limits and a new world of 3D fun"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Skydive",
+        "Skydive - a generational leap in CUA for hands free computing"
+      ]
+    ]
+  }
+}

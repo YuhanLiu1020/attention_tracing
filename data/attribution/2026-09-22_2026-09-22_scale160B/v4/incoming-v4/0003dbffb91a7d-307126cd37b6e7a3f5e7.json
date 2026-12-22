@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:02:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1986,
+    "completion_tokens": 94,
+    "total_tokens": 2080,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 706
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "GR00T 2",
+        "name": "GR00T 2",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "GR00T 2 is brought to you with so many sleepless nights and so much 💚 from NVIDIA, Team Green!",
+        "ref": -1
+      }
+    ]
+  }
+}

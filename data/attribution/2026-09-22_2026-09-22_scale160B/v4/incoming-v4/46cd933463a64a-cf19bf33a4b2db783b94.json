@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-21T15:23:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2361,
+    "completion_tokens": 535,
+    "total_tokens": 2896,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1081
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Neon",
+        "name": "Gemini 4 Neon",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Neon is really good at performance optimization.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "performance optimization",
+        "name": "Performance Optimization",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Neon is really good at performance optimization.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "autoresearch loop",
+        "name": "Autoresearch Loop",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Once it can measure its changes, you can let the autoresearch loop run on its own.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "optimization loop",
+        "name": "Optimization Loop",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Here is the prompt template I use to kick off an optimization loop with Gemini 4 Neon:",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "product",
+        "surface": "/goal",
+        "name": "/goal",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You can also combine this with /goal or /swarm in Google @antigravity.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "product",
+        "surface": "/swarm",
+        "name": "/swarm",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You can also combine this with /goal or /swarm in Google @antigravity.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "product",
+        "surface": "Google @antigravity",
+        "name": "Google @antigravity",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You can also combine this with /goal or /swarm in Google @antigravity.",
+        "ref": -1
+      }
+    ]
+  }
+}

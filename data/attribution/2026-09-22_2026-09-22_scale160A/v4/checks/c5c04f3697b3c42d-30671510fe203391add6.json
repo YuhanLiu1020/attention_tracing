@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T14:55:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 528,
+    "completion_tokens": 94,
+    "total_tokens": 622,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 144
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "build Atlas",
+        "🥁 We have worked our butts off to build Atlas – @theworldlabs’ world model for generating and reconstructing 3D worlds."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "3D worlds",
+        "🥁 We have worked our butts off to build Atlas – @theworldlabs’ world model for generating and reconstructing 3D worlds."
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

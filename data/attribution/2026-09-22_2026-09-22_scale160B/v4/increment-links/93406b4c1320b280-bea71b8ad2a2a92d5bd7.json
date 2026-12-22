@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1985,
+    "completion_tokens": 36,
+    "total_tokens": 2021,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 193
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Reinforcement Learning",
+        "Approximate Policy Iteration",
+        "多轮强化学习中以近似策略迭代组织批量在线训练的方法。"
+      ]
+    ]
+  }
+}

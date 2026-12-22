@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:23:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 545,
+    "completion_tokens": 119,
+    "total_tokens": 664,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 161
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Length just had no workaround before",
+        "Length just had no workaround before, while you could always shrink the scoring batch to cap the peak."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "attention takes over: quadratic in length, linear in batch",
+        "After that, attention takes over: quadratic in length, linear in batch. So length hits a wall faster."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "larger groups means more generation time",
+        "Although for RL, larger groups means more generation time, which is already most of the step"
+      ]
+    ]
+  }
+}

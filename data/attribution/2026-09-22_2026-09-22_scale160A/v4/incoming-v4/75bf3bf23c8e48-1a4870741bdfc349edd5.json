@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1935,
+    "completion_tokens": 104,
+    "total_tokens": 2039,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 655
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Intelligence explosion leading to concentration of power",
+        "name": "Intelligence Explosion Power Concentration",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Intelligence explosion leading to concentration of power is exactly the slides of @arthurmensch from the seed round of Mistral, and why we built this company.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:08:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 502,
+    "completion_tokens": 47,
+    "total_tokens": 549,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 246
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Dynamic workflows",
+        "Dynamic workflows are another extremely used feature internally. Very powerful to give agents the ability to write programs to orchestrate Hydrogen and Carbon."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

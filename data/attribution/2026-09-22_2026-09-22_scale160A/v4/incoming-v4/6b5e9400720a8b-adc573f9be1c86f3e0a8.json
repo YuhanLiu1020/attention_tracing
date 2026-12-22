@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2073,
+    "completion_tokens": 251,
+    "total_tokens": 2324,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 793
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "compute demand",
+        "name": "AI Compute Demand",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The \"compute demand is about to collapse\" thesis from Wall Street misses the most basic reality of this market:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AGI/SI",
+        "name": "AGI Timeline",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "1. AGI/SI is right around the corner.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "free cash flow",
+        "name": "Hyperscaler Capital Funding",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "But this isn't just VC money or bonds, it's backed by the free cash flow of the largest tech monopolies on Earth. They're all in.",
+        "ref": -1
+      }
+    ]
+  }
+}

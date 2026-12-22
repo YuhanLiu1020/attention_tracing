@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:21:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2063,
+    "completion_tokens": 226,
+    "total_tokens": 2289,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 783
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "offline compute",
+        "name": "Offline Memory Consolidation",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "i talk about \"dreaming\" (offline compute) as a way to organize Claude's memory. it can correct mistakes, create memories, or build new representations.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude",
+        "name": "Claude",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "as a way to organize Claude's memory",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "memory",
+        "name": "Agent Memory",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "they have done a lot of interesting + important work on memory!",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:02:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2067,
+    "completion_tokens": 204,
+    "total_tokens": 2271,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 787
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "private evals",
+        "name": "Private Agent Evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I think private evals are much different than “benchmarks” in that they are tied to an actual agent and test a production code base, and involve a completely different process that incorporates lots of data analysis of production traces to understand what tests to write, etc",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "private benchmark",
+        "name": "Private Benchmark Design",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "many times when I see a “private benchmark” it tends not to be useful because it’s packed with lots of semi-generic metrics or tasks.",
+        "ref": -1
+      }
+    ]
+  }
+}

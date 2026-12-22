@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2272,
+    "completion_tokens": 172,
+    "total_tokens": 2444,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 352
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Test-Time Compute",
+        "Search-Based Reasoning",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Agentic Search",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Test-Time Compute",
+        "Inference Through Search",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Test-Time Compute",
+        "Token Space Search",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Test-Time Compute",
+        "Token Space Search Limits",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Test-Time Compute",
+        "Automatically Verifiable Symbol Manipulation",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Test-Time Compute",
+        "Inference-Time Search Optimization",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Test-Time Compute",
+        "Discrete Token Space Search",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Model Architectures",
+        "Representation Space Reasoning",
+        ""
+      ],
+      [
+        9,
+        "MERGE",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement",
+        ""
+      ]
+    ]
+  }
+}

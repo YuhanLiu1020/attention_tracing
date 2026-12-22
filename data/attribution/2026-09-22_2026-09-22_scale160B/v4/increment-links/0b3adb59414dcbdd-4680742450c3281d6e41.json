@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:07:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2228,
+    "completion_tokens": 252,
+    "total_tokens": 2480,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 308
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Safety",
+        "CoT Monitoring",
+        "对模型思维链进行监测以发现风险行为的机制。"
+      ],
+      [
+        1,
+        "NEST",
+        "Training Data",
+        "Synthetic Data",
+        "为训练或测试生成合成数据以模拟和复现问题。"
+      ],
+      [
+        2,
+        "NEST",
+        "Spatial Perception",
+        "3D Object Tracking",
+        "在三维空间中持续估计和跟踪物体位置与运动。"
+      ],
+      [
+        3,
+        "NEST",
+        "Training Data",
+        "Action-Native Training Data",
+        "以动作原生形式采集或构造的训练数据。"
+      ],
+      [
+        4,
+        "NEST",
+        "Training Data",
+        "Synthetic Math Data",
+        "为数学能力训练生成的高质量合成数学数据。"
+      ],
+      [
+        5,
+        "NEST",
+        "Training Data",
+        "Expert Data Collection",
+        "由领域专家采集和标注训练数据的流程。"
+      ],
+      [
+        6,
+        "NEST",
+        "Robot Learning",
+        "Real-to-Sim-to-Real",
+        "将真实场景转为仿真训练再部署回真实环境的机器人学习流程。"
+      ],
+      [
+        7,
+        "NEST",
+        "Training Data",
+        "Synthetic 3D Training Data",
+        "用生成式工具合成带精确三维标注的训练数据。"
+      ],
+      [
+        8,
+        "NEST",
+        "Spatial Perception",
+        "Zero-Shot 3D Tracking",
+        "无需目标域标注即可泛化到未见视频的三维跟踪。"
+      ]
+    ]
+  }
+}

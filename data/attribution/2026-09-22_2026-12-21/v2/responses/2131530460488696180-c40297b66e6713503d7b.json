@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:40:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1311,
+    "completion_tokens": 87,
+    "total_tokens": 1398,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 159
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "inkling-2-small base",
+        "name": "inkling-2-small base",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Email inkling@thinkingmachines.ai if you want inkling-2-small base",
+        "ref": -1
+      }
+    ]
+  }
+}

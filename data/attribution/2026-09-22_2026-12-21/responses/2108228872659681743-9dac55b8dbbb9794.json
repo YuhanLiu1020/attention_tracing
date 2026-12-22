@@ -1,0 +1,89 @@
+{
+  "unit_id": "2108228872659681743",
+  "at": "2026-12-21T06:50:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1660,
+    "completion_tokens": 382,
+    "total_tokens": 2042,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 636
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "far transfer",
+        "name": "far transfer",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But far transfer doesn't: getting good at chess doesn't make you good at RTSes.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "near transfer",
+        "name": "near transfer",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "To be clear, near transfer does happen, getting good at one RTS makes you better at other RTSes.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "LRMs",
+        "name": "LRMs",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "This might or might not also be the case for LRMs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "data efficiency gap",
+        "name": "data efficiency gap",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "there's a 4-6 OOM data efficiency gap IMO.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ARC-AGI",
+        "name": "ARC-AGI",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Performance on ARC-AGI does show strong correlation with model abilities in other domains, like math and code.",
+        "ref": -1
+      }
+    ]
+  }
+}

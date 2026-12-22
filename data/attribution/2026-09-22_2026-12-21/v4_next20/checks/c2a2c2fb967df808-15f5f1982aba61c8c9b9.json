@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 494,
+    "completion_tokens": 64,
+    "total_tokens": 558,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 238
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "review for affiliated researchers",
+        "why do we need review for affiliated researchers? They already have to prove their idea to the dozens of other authors on their paper, their PI, and their institution. The review itself does not stop the authors from releasing their work."
+      ]
+    ]
+  }
+}

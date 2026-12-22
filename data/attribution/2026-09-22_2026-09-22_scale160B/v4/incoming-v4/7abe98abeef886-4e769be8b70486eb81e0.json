@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1932,
+    "completion_tokens": 78,
+    "total_tokens": 2010,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 652
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Opus 5.5",
+        "name": "Opus 5.5",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Welcome to the world Opus 5.5!",
+        "ref": -1
+      }
+    ]
+  }
+}

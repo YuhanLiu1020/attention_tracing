@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-22T03:25:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 541,
+    "completion_tokens": 103,
+    "total_tokens": 644,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 157
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Hermes Agent",
+        "In the next update to Hermes Agent, you'll be able to do everything you could have done on Higgsfield with Seedance 2.5 through Nous Portal subscription"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Seedance 2.5",
+        "you'll be able to do everything you could have done on Higgsfield with Seedance 2.5 through Nous Portal subscription"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:59:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 473,
+    "completion_tokens": 45,
+    "total_tokens": 518,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 217
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "eval tools",
+        "I’ve known Ajay for a while and he’s doubled down on making tools that help you look at your data for evals"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-22T03:25:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 581,
+    "completion_tokens": 417,
+    "total_tokens": 998,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 197
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Inkling 2 Mini",
+        "Excited to see @NeoCognition’s symbolic-world-model approach to continual learning help @thinkymachines’ on-device, open-weight Inkling 2 Mini reach 82% success on the final phase of ApprenticeBench for a median cost of just $0.03/task."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "ApprenticeBench",
+        "Inkling 2 Mini reach 82% success on the final phase of ApprenticeBench for a median cost of just $0.03/task."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "symbolic-world-model",
+        "Excited to see @NeoCognition’s symbolic-world-model approach to continual learning help @thinkymachines’ on-device, open-weight Inkling 2 Mini reach 82% success on the final phase of ApprenticeBench for a median cost of just $0.03/task."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "continual learning",
+        "Excited to see @NeoCognition’s symbolic-world-model approach to continual learning help @thinkymachines’ on-device, open-weight Inkling 2 Mini reach 82% success on the final phase of ApprenticeBench for a median cost of just $0.03/task."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "on-device",
+        "Excited to see @NeoCognition’s symbolic-world-model approach to continual learning help @thinkymachines’ on-device, open-weight Inkling 2 Mini reach 82% success on the final phase of ApprenticeBench for a median cost of just $0.03/task."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "open-weight",
+        "Excited to see @NeoCognition’s symbolic-world-model approach to continual learning help @thinkymachines’ on-device, open-weight Inkling 2 Mini reach 82% success on the final phase of ApprenticeBench for a median cost of just $0.03/task."
+      ]
+    ]
+  }
+}

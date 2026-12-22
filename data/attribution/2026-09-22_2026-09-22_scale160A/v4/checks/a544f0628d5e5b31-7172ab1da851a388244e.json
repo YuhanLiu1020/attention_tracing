@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T16:03:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 539,
+    "completion_tokens": 48,
+    "total_tokens": 587,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 155
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "test-time compute",
+        "This gives you test-time compute curves where max effort  does way worse than low because the refusals tank the performance."
+      ]
+    ]
+  }
+}

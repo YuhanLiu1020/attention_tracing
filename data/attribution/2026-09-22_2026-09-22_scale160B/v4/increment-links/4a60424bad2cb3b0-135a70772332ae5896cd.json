@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1966,
+    "completion_tokens": 21,
+    "total_tokens": 1987,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 174
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "MERGE",
+        "Test-Time Compute",
+        "Test-Time Compute Scaling",
+        ""
+      ]
+    ]
+  }
+}

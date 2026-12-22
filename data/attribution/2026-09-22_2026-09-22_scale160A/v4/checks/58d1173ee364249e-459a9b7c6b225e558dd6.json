@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T14:55:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2961,
+    "completion_tokens": 431,
+    "total_tokens": 3392,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 2577
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Llama-4",
+        "Sadly, released in early 2025, Llama-4 turned out to be a disappointment which prompted Mark to reboot the LLM effort entirely."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "inference by search",
+        "There is no going back *except* if you escape auto-regressive generation and allow the generation of multiple token sequences from which to choose good ones (which is inference by search, that I have advocated)."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Errors *are* unrecoverable",
+        "The statement is still true. Errors *are* unrecoverable: once the LLM outputs an <end-of-sentence> token, it's over."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "world model",
+        "You cannot expect an AI agent to be reliable *unless* it has the ability to predict and evaluate the consequences of its actions. That requires a world model, and guardrail objectives optimized at inference time."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "objective-driven architecture",
+        "No deployed model today is built around the \"objective-driven architecture\" blueprint I have been advocating for about 10 years."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "LLMs are intrinsically unsafe",
+        "I have said that LLMs are intrinsically unsafe precisely because they do not posses \"hard-wired\" drives and guardrails."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "Galactica",
+        "Galactica was *specifically* trained on the scientific literature. Which is why it was likely more accurate than a generic system on this particular task."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "Video generation systems are not world models",
+        "Sora is not a world model. Video generation systems are not world models."
+      ],
+      [
+        8,
+        "discuss",
+        0,
+        "human-level AI",
+        "We are still quite far from human-level AI. Come back when a robot can clean your house, cook your dinner, fix your leaky toilets, learn to drive your car in 20 hours of practice, or do what a 10 year-old can do zero shot, or even what a house cat can do."
+      ]
+    ]
+  }
+}

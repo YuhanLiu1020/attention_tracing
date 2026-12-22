@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2252,
+    "completion_tokens": 276,
+    "total_tokens": 2528,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 332
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Safety",
+        "Proactive Safety Monitoring",
+        "在训练过程中主动监测模型或智能体行为风险，区别于事后安全测试。"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Safety",
+        "Safety Testing",
+        "通过内部或外部测试评估模型或智能体行为安全，区别于训练期主动监测。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Safety",
+        "Model Circumvention Guardrails",
+        "针对模型试图绕过安全约束的行为构建防护机制。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Monitoring Capability",
+        "将智能体监测视为随计算扩展的能力问题并评估其监测能力。"
+      ],
+      [
+        4,
+        "NEST",
+        "Information Security",
+        "Kernel Trust Boundary",
+        "以内核为唯一可信边界、不信任运行时的系统安全隔离机制。"
+      ],
+      [
+        5,
+        "NEST",
+        "AI Safety",
+        "Ad Hoc Classifier Pipeline",
+        "用正则匹配与LLM分类器组合的临时流水线识别新行为风险。"
+      ],
+      [
+        6,
+        "NEST",
+        "Information Security",
+        "Agent Cybersecurity",
+        "面向智能体部署的网络安全防护与投入。"
+      ],
+      [
+        7,
+        "NEST",
+        "Model Alignment",
+        "Institutional Identity Training",
+        "通过训练赋予长时运行智能体机构身份与行为约束。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Evaluation",
+        "Agent OOD Evaluation",
+        "在封闭条件下评估智能体分布外任务能力。"
+      ],
+      [
+        9,
+        "MERGE",
+        "Agent Evaluation",
+        "Agent Evaluation",
+        ""
+      ]
+    ]
+  }
+}

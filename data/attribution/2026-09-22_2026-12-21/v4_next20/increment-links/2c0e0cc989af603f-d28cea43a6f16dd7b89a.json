@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:24:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1980,
+    "completion_tokens": 38,
+    "total_tokens": 2018,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 188
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Machine Intelligence",
+        "Idea Basin Over-Exploitation",
+        "智能体或研究者过度利用既有想法空间而抑制探索多样性的现象。"
+      ]
+    ]
+  }
+}

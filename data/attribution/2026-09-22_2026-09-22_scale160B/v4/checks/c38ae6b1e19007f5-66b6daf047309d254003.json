@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:05:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 531,
+    "completion_tokens": 193,
+    "total_tokens": 724,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 147
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "experiment",
+        0,
+        "Gemini Argon",
+        "I tried Gemini Argon in a multi-agent team speedrun using Prime Agent to see if the previous Gemini speedrun in minecraft used the optimal harness or team size"
+      ],
+      [
+        1,
+        "adopt",
+        0,
+        "Prime Agent",
+        "I tried Gemini Argon in a multi-agent team speedrun using Prime Agent to see if the previous Gemini speedrun in minecraft used the optimal harness or team size"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "multi-agent team speedrun",
+        "I tried Gemini Argon in a multi-agent team speedrun using Prime Agent to see if the previous Gemini speedrun in minecraft used the optimal harness or team size"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "optimal harness or team size",
+        "I tried Gemini Argon in a multi-agent team speedrun using Prime Agent to see if the previous Gemini speedrun in minecraft used the optimal harness or team size"
+      ]
+    ]
+  }
+}

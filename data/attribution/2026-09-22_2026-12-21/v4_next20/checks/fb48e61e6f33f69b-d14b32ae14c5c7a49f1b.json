@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:21:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 541,
+    "completion_tokens": 87,
+    "total_tokens": 628,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 157
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "abstractions",
+        "My takeaway is that you need to be careful about the signal that you are losing when you are adding abstractions. The information that is lost by creating a simplified control center can negatively affect throughput."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "simplified control center",
+        "The information that is lost by creating a simplified control center can negatively affect throughput."
+      ]
+    ]
+  }
+}

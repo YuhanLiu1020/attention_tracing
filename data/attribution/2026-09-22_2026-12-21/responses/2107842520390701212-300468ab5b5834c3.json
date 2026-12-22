@@ -1,0 +1,47 @@
+{
+  "unit_id": "2107842520390701212",
+  "at": "2026-12-21T06:50:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1187,
+    "completion_tokens": 157,
+    "total_tokens": 1344,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 163
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Physical Turing Test",
+        "name": "Physical Turing Test",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "It is increasingly clear that humanity will solve the Riemann hypothesis before we pass the Physical Turing Test",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Moravec's paradox",
+        "name": "Moravec's paradox",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "We are not Moravec's paradox-pilled enough.",
+        "ref": -1
+      }
+    ]
+  }
+}

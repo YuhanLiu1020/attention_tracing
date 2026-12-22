@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1525,
+    "completion_tokens": 87,
+    "total_tokens": 1612,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 373
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Sglang v1.0",
+        "name": "SGLang v1.0",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Sglang v1.0 is out. A great milestone!",
+        "ref": -1
+      }
+    ]
+  }
+}

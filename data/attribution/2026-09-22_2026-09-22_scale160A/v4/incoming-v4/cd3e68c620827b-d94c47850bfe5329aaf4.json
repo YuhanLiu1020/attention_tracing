@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:53:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1925,
+    "completion_tokens": 156,
+    "total_tokens": 2081,
+    "prompt_tokens_details": {
+      "cached_tokens": 1791
+    },
+    "prompt_cache_hit_tokens": 1791,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "TPU",
+        "name": "TPU",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "TPU used to be less accessible, because it was tightly bound with a small software stack, like jax and pallas.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "TorchTPU",
+        "name": "TorchTPU",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "TorchTPU is a breakthrough!",
+        "ref": -1
+      }
+    ]
+  }
+}

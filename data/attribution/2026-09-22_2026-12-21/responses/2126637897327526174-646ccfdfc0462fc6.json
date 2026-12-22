@@ -1,0 +1,75 @@
+{
+  "unit_id": "2126637897327526174",
+  "at": "2026-12-21T06:50:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1360,
+    "completion_tokens": 385,
+    "total_tokens": 1745,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 336
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "OpenAI's recent paper on strongly poly-time linear programming",
+        "name": "Strongly-polynomial linear programming",
+        "sector": "math",
+        "leaf": "theory",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Hidden inside OpenAI's recent paper on strongly poly-time linear programming are poly-time algorithms for mean-payoff and parity games.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Parity-game-solving",
+        "name": "Parity-game solving",
+        "sector": "math",
+        "leaf": "theory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Parity-game-solving was one of these rare problems in NP ∩ co-NP (in fact, UP ∩ co-UP) for which no PTIME algorithm was known.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "mean-payoff and parity games",
+        "name": "Mean-payoff and parity games",
+        "sector": "math",
+        "leaf": "theory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Hidden inside OpenAI's recent paper on strongly poly-time linear programming are poly-time algorithms for mean-payoff and parity games.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "model-checking the mu-calculus",
+        "name": "mu-calculus model checking",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "context",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "In particular, model-checking the mu-calculus (modal logic with arbitrarily nested least and greatest fixpoint operators -- includes all reasonable temporal logics as fragments) amounts to parity game solving.",
+        "ref": -1
+      }
+    ]
+  }
+}

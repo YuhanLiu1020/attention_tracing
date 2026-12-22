@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:22:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 537,
+    "completion_tokens": 136,
+    "total_tokens": 673,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 153
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "write amp",
+        "Was your write amp basic/because your vibecoded system wrote all messages from the root in every turn of a conversation?"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "dedup messages",
+        "I have seen some blog posts along these lines of “we cut 20x storage cost because we dedup messages”"
+      ],
+      [
+        2,
+        "question",
+        0,
+        "WAL",
+        "Or is it more fundamental/do you have a WAL, or are you maintaining indexes?"
+      ],
+      [
+        3,
+        "question",
+        0,
+        "maintaining indexes",
+        "Or is it more fundamental/do you have a WAL, or are you maintaining indexes?"
+      ]
+    ]
+  }
+}

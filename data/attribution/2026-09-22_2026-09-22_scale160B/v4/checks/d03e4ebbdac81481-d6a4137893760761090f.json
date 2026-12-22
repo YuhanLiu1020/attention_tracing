@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:23:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 459,
+    "completion_tokens": 43,
+    "total_tokens": 502,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 203
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "cursorbench",
+        "@thefusioncube Well cursorbench is not a public eval and private to cursor, no way to overfit for an external model"
+      ]
+    ]
+  }
+}

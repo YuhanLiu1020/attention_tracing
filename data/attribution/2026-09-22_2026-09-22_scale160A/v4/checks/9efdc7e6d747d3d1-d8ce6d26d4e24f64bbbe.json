@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:22:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 469,
+    "completion_tokens": 52,
+    "total_tokens": 521,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 213
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "MCP tools",
+        "really like the idea of \"intent\" or \"context\" being arguments in MCP tools, so agents communicate their intent to the system and the system can plan accordingly"
+      ]
+    ]
+  }
+}

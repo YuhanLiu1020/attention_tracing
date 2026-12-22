@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T16:06:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 494,
+    "completion_tokens": 65,
+    "total_tokens": 559,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 238
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Tinker",
+        "we keep cutting tinker prices as we make the underlying system more efficient.\nAnd cutting prices has been really good for business, including margins -- which is a nice property of a time-share system like Tinker."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:55:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 598,
+    "completion_tokens": 95,
+    "total_tokens": 693,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 214
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "cognitive autonomy",
+        "My general take is that if the system in question lacks cognitive autonomy, and if the understanding of the problem setup lies substantially with the humans (not the specifics of how to solve it, which can be delegated to an optimization process, but the setup: what the goal is, why we pursue it, what the prerequisites are, etc.), then the system is very much a tool in human hands."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:23:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1968,
+    "completion_tokens": 222,
+    "total_tokens": 2190,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 688
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Muse Ember",
+        "name": "Muse Ember",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We launched Muse Ember, our smallest and most efficient model.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Claude Haiku",
+        "name": "Claude Haiku",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "It delivers more intelligence per dollar than Claude Haiku or GPT Luna.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT Luna",
+        "name": "GPT Luna",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "It delivers more intelligence per dollar than Claude Haiku or GPT Luna.",
+        "ref": -1
+      }
+    ]
+  }
+}

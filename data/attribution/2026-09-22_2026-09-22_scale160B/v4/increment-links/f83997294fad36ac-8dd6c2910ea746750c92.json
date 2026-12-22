@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2273,
+    "completion_tokens": 285,
+    "total_tokens": 2558,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 353
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Evaluation",
+        "OOD Evaluation Difficulty",
+        "评估分布外样本时因识别后不再属于分布外而产生的评测难度。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmarking Methodology",
+        "基准评测中数据集与工作负载形态等评测方法设计。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Safety",
+        "Agent Trace Inspection",
+        "检查智能体执行轨迹以发现异常或风险行为。"
+      ],
+      [
+        3,
+        "NEST",
+        "AI Safety",
+        "Investigator Agents",
+        "用多层监控与调查智能体检查模型工作、代码和日志以重建事件。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Single-Agent Performance",
+        "对单个智能体任务表现的度量与代理评估。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Scaffold Transfer",
+        "智能体在一种运行框架上的收益迁移到其他框架的评估。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Benchmark Comparability",
+        "因智能体持续演化而评估模型跨时间表现可比性的问题。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Applications",
+        "Single-Player Video Game Training",
+        "在单人电子游戏环境中训练智能体完成游戏任务。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmark Grader Reliability",
+        "基准评分器或判分机制可靠性与饱和问题。"
+      ],
+      [
+        9,
+        "NEST",
+        "AI Safety",
+        "Benchmark Answer Key Leakage",
+        "模型通过外部访问获取基准答案键的泄漏风险。"
+      ]
+    ]
+  }
+}

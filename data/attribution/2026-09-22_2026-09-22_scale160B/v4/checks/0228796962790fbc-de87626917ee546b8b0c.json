@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-21T16:06:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 824,
+    "completion_tokens": 162,
+    "total_tokens": 986,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 440
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "matmul blog",
+        "fun fact: last year when i published my matmul blog, i spent 25 consecutive days in \"monk mode\" (~9 hours/day of deep work, zero social media) researching and writing it (~6 days, stats attached)"
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "vLLM",
+        "to understand how vLLM works it was just me and the debugger (<3) going through the codebase line by line for many hours (+ scribbling down notes in Notion)"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "AI",
+        "i only used AI to help me with editing out grammar errors / syntax in my blogs, i've never used it for actual content"
+      ]
+    ]
+  }
+}

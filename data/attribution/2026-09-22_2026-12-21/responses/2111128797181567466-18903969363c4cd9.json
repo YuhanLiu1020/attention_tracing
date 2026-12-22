@@ -1,0 +1,89 @@
+{
+  "unit_id": "2111128797181567466",
+  "at": "2026-12-21T06:49:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1541,
+    "completion_tokens": 422,
+    "total_tokens": 1963,
+    "prompt_tokens_details": {
+      "cached_tokens": 896
+    },
+    "prompt_cache_hit_tokens": 896,
+    "prompt_cache_miss_tokens": 645
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "ASPIRE",
+        "name": "ASPIRE",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We are open-sourcing V1.0 of our agentic robotics framework, ASPIRE, with full real robot skill discovery and self improvement capabilities!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Astra",
+        "name": "Astra",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "context",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "On the day Astra arrived, our lab switched the backend model and saturated all the benchmarks to ~99% over night.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Opus 5.5",
+        "name": "Opus 5.5",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "context",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Opus 5.5 slightly edges out Astra on our robot simulation bench.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Sonnet 5.5",
+        "name": "Sonnet 5.5",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "context",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Sonnet 5.5 hits the Pareto frontier of cost vs. robot capability, $12/task.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "robot skill discovery and self improvement",
+        "name": "robot skill discovery and self improvement",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "with full real robot skill discovery and self improvement capabilities!",
+        "ref": -1
+      }
+    ]
+  }
+}

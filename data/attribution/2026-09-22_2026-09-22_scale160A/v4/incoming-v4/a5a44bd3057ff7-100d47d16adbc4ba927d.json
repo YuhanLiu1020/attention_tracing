@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:08:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2041,
+    "completion_tokens": 284,
+    "total_tokens": 2325,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 761
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "DeepSeek-V4.1-Flash",
+        "name": "DeepSeek-V4.1-Flash",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our DeepSeek-V4.1-Flash benchmarks use real input distributions, realistic expert routing, and the same serving configurations validated on @SemiAnalysis_  AgentX.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "inference benchmarks",
+        "name": "Inference Benchmark Realism",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "It's easy to make inference benchmarks look impressive with random inputs and idealized expert routing. The harder part is making those numbers hold up on real workloads.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Synthetic benchmarks",
+        "name": "Synthetic Benchmarks",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Synthetic benchmarks have their place, but let's be clear about what they actually measure.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 487,
+    "completion_tokens": 73,
+    "total_tokens": 560,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 231
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "TPU's large unified VMEM",
+        "SOTA TPU performance that beats GPU by exploiting TPU's large unified VMEM!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "TPU v7",
+        "Keep in mind that TPU v7 has slightly worse hardware spec (also cheaper) than GB200."
+      ]
+    ]
+  }
+}

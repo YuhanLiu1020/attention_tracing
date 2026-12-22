@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1978,
+    "completion_tokens": 34,
+    "total_tokens": 2012,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 186
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Economics",
+        "AI Industry Purpose",
+        "AI 产业以提升人类繁荣与福祉为目标的定位与价值取向。"
+      ]
+    ]
+  }
+}

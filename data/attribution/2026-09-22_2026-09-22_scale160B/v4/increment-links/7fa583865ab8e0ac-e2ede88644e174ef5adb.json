@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:06:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2224,
+    "completion_tokens": 255,
+    "total_tokens": 2479,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 304
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Evaluation",
+        "Public Benchmark Limitations",
+        "公开基准因过于通用而主要服务大型实验室与研究，对广泛实践者价值有限。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmark Overreliance",
+        "将基准分数当作全流程唯一决策依据的过度依赖问题。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Public Benchmark Skepticism",
+        "对公开基准结果保持审慎怀疑的评估态度。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Private Benchmark Design",
+        "私有基准因充斥半通用指标或任务而难以提供有效评估的设计问题。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmark Error Bars",
+        "基准结果应报告误差范围以避免误导性比较。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmark Vendor Selection",
+        "基准分数过度影响供应商选择而缺乏对底层结果的审查。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmark Meta-Evaluation",
+        "对基准本身进行评估的元评测质量与可靠性问题。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Evaluation",
+        "Private Dynamic Benchmarks",
+        "基准需具备动态更新与私有化特征以防污染和过拟合。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Evaluation",
+        "Open Benchmark Training",
+        "通过开放基准使模型学习特定能力的训练用途。"
+      ]
+    ]
+  }
+}

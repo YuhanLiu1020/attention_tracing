@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T14:53:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 486,
+    "completion_tokens": 33,
+    "total_tokens": 519,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 230
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SGLang",
+        "Meta's production inference also runs on SGLang."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T16:07:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2048,
+    "completion_tokens": 110,
+    "total_tokens": 2158,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 256
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "MoE Activation Sparsity",
+        "模型架构中通过稀疏激活专家减少每 token 计算量的机制。"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "Variance-Preserving Residual Weighting",
+        "模型架构中按通道学习方差保持残差加权以稳定信息传递的机制。"
+      ],
+      [
+        2,
+        "NEST",
+        "Model Architectures",
+        "Ungated ReLU2 FFN",
+        "模型架构中采用无门控 ReLU² 前馈网络的层结构。"
+      ]
+    ]
+  }
+}

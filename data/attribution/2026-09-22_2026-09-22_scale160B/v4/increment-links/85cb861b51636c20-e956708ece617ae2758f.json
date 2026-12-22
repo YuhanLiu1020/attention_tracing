@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2279,
+    "completion_tokens": 164,
+    "total_tokens": 2443,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 359
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Harness Comparison",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Harness Tail Risk",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Patterns",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Team Speedrun",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Applications",
+        "Long-Running Agent Institutions",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Applications",
+        "Autonomous Agent Institutions",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Applications",
+        "Agent Charter Drift",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Scaling",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "Self-Hosted Agent Environments",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Interfaces",
+        ""
+      ]
+    ]
+  }
+}

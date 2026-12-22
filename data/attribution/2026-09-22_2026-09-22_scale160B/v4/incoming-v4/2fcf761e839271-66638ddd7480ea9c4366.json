@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:06:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1953,
+    "completion_tokens": 169,
+    "total_tokens": 2122,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 673
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Evals",
+        "name": "Evaluation Design",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The most important technical skill for FDEs are Evals.  Crafting good evals also require product taste and domain expertise",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "verification",
+        "name": "AI Output Verification",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "As AI does more for you, your job increasingly becomes verification and maintaining awareness of what’s broken/good.",
+        "ref": -1
+      }
+    ]
+  }
+}

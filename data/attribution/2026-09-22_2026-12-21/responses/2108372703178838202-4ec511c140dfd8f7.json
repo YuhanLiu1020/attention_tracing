@@ -1,0 +1,47 @@
+{
+  "unit_id": "2108372703178838202",
+  "at": "2026-12-21T06:50:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1301,
+    "completion_tokens": 176,
+    "total_tokens": 1477,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 277
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI capabilities seem exponential",
+        "name": "AI capability scaling",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "AI capabilities seem exponential in the sense that error rate on ~all benchmarks gets halved in a fixed time increment",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "error rate on ~all benchmarks gets halved in a fixed time increment",
+        "name": "benchmark error-rate halving",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "error rate on ~all benchmarks gets halved in a fixed time increment",
+        "ref": -1
+      }
+    ]
+  }
+}

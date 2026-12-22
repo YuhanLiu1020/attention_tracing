@@ -1,0 +1,61 @@
+{
+  "unit_id": "2123191344822902818",
+  "at": "2026-12-21T06:49:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1204,
+    "completion_tokens": 262,
+    "total_tokens": 1466,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 180
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "infinite latent token demand",
+        "name": "token demand and cost economics",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "There's basically infinite latent token demand across the economy. The only brake is cost.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RoI on token spend",
+        "name": "token spend ROI",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "How much you're willing to spend on tokens is determined by your RoI on token spend, of which companies are increasingly mindful.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "New models keep increasing the RoI on existing use cases AND the scope of valid use cases",
+        "name": "model capability expansion",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "New models keep increasing the RoI on existing use cases AND the scope of valid use cases.",
+        "ref": -1
+      }
+    ]
+  }
+}

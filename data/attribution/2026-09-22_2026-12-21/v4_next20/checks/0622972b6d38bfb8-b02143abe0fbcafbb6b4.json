@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 451,
+    "completion_tokens": 36,
+    "total_tokens": 487,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 195
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GLM 5.4",
+        "GLM 5.4 is now live on prime agent through prime inference"
+      ]
+    ]
+  }
+}

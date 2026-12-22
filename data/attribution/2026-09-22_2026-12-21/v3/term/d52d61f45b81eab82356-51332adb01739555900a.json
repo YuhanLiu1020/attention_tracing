@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:31:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 302,
+    "completion_tokens": 7,
+    "total_tokens": 309,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 174
+  },
+  "decision": {
+    "term": "Test-Time Induction"
+  }
+}

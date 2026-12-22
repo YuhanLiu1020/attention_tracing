@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-22T03:25:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 864,
+    "completion_tokens": 377,
+    "total_tokens": 1241,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 480
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "Quail",
+        "Quail is a query engine that supports AI functions, built on DataFusion."
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "AI functions",
+        "Now, AI functions are good primitives, much like regex or other functions in SQL."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "KV caching",
+        "Quail is focused on developing new research techniques like KV caching and kernels for batch AI functions and multi-AI-function queries."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "batch AI functions",
+        "Quail is focused on developing new research techniques like KV caching and kernels for batch AI functions and multi-AI-function queries."
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "minimize data movement",
+        "Ultimately we always want to (1) minimize data movement—doing processing in the query engine instead of shuttling data back and forth between the LLM and the DB—and (2) minimize \"I/O\" (i.e., # input/output tokens) for the agent answering data questions—having our agents do bulk data analysis in context is needlessly expensive."
+      ],
+      [
+        5,
+        "discuss",
+        1,
+        "small decision models",
+        "Most AI functions are simple enough that small decision models in Quail can answer them well, without invoking a frontier agent."
+      ],
+      [
+        6,
+        "discuss",
+        2,
+        "agents can write hyper-optimized query plans",
+        "Separately, I totally agree that agents can write hyper-optimized query plans themselves given good storage primitives."
+      ],
+      [
+        7,
+        "discuss",
+        2,
+        "amortize",
+        "I believe this will work very well for queries that run repeatedly (where we can amortize the agent-driven optimization cost), as agents can build on our KV caching and batch LLM execution techniques."
+      ],
+      [
+        8,
+        "discuss",
+        2,
+        "declarative data systems",
+        "We still need declarative data systems that will output a reasonable default."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:25:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 560,
+    "completion_tokens": 143,
+    "total_tokens": 703,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 176
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Muse Realtime Voice",
+        "We are launching Muse Realtime Voice, the speech-to-speech model that powers voice in Muse on the Meta Model API."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "speech-to-speech",
+        "We are launching Muse Realtime Voice, the speech-to-speech model that powers voice in Muse on the Meta Model API."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "delegates to a reasoning and agentic text backend",
+        "It’s a conversational voice model that delegates to a reasoning and agentic text backend, so the conversation keeps going while a Muse model, or your own agent, handles complex tasks in the background."
+      ]
+    ]
+  }
+}

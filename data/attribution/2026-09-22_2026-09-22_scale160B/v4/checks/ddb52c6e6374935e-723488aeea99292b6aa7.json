@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T15:05:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 588,
+    "completion_tokens": 48,
+    "total_tokens": 636,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 204
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Anthropic",
+        "You should hopefully know from the flood of CVEs that we and also Anthropic are being assigned."
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

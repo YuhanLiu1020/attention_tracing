@@ -1,0 +1,64 @@
+{
+  "at": "2026-12-21T15:24:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 856,
+    "completion_tokens": 232,
+    "total_tokens": 1088,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 216
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "pretraining",
+        "sharing these data points costs OpenAI less now because other labs are likely to catch up on pretraining soon"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "safety / alignment",
+        "OpenAI’s pretraining team is now squarely bottlenecked by safety / alignment"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "alignment and safety practices",
+        "OpenAI now stands to benefit from other labs (and academia) sharing their alignment and safety practices, since that could unblock its capabilities research"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "shared norms",
+        "I believe frontier model developers should jointly endeavour to establish shared norms for how to evaluate such models and red-team safety cases for them by the time they are first used, including shared transparency standards."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "incentives",
+        "the incentives here feel purely competitive to me"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "common limits",
+        "I further propose common limits, based on perplexity and other measurements, that developers are committed to not crossing until our ability to understand and monitor AI behavior achieves a certain concrete milestone"
+      ],
+      [
+        6,
+        "context"
+      ]
+    ]
+  }
+}

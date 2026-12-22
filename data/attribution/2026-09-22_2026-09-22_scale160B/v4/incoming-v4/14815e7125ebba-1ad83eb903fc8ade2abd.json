@@ -1,0 +1,172 @@
+{
+  "at": "2026-12-21T15:23:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2270,
+    "completion_tokens": 1078,
+    "total_tokens": 3348,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 990
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Inkling-2-Mini",
+        "name": "Inkling-2-Mini",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "I asked Gemini 4 Neon in @antigravity to optimize @thinkymachines Inkling-2-Mini serving on my old M2 Ultra Mac Studio.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini 4 Neon",
+        "name": "Gemini 4 Neon",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "I asked Gemini 4 Neon in @antigravity to optimize @thinkymachines Inkling-2-Mini serving on my old M2 Ultra Mac Studio.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "MLX",
+        "name": "MLX",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "external",
+        "evidence_quote": "hit 140-180 tok/s on decoding delivering 7x the decode speed of stock MLX and >2.2x oMLX + MTP.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "oMLX",
+        "name": "oMLX",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "external",
+        "evidence_quote": "hit 140-180 tok/s on decoding delivering 7x the decode speed of stock MLX and >2.2x oMLX + MTP.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Ollama",
+        "name": "Ollama",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "stock engines / Ollama gave me ~25-35 tok/s for the new looped model, which felt barely usable.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "in-register lossless bit-shift dequantization",
+        "name": "In-Register Bit-Shift Dequantization",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "In-register lossless bit-shift dequantization for NVFP4/MXFP8 via 128-bit loads — completely bypassing the lack of FP4/FP8 hardware on M2 Ultra (fast enough to beat standard MLX even without MTP).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "lack of FP4/FP8 hardware on M2 Ultra",
+        "name": "Low-Precision Hardware Absence",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "completely bypassing the lack of FP4/FP8 hardware on M2 Ultra",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "4-queue LPT (Longest-Processing-Time) indirect MoE scheduling",
+        "name": "LPT Indirect MoE Scheduling",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "4-queue LPT (Longest-Processing-Time) indirect MoE scheduling with double-buffered threadgroup SRAM to eliminate expert load-imbalance tail latency during looped-MoE verification.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "expert load-imbalance tail latency",
+        "name": "Expert Load-Imbalance Tail Latency",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "to eliminate expert load-imbalance tail latency during looped-MoE verification.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "native Metal speculative decoding",
+        "name": "Native Metal Speculative Decoding",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "End-to-end native Metal speculative decoding (DFlash 2) with zero Python/CPU roundtrips per step, verified against a locked numerical correctness suite.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "custom Metal & C++ kernels",
+        "name": "Custom Metal C++ Kernels",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Neon ran dozens of optimization iterations and wrote ~20k lines of custom Metal & C++ kernels from scratch to push the old hardware to its limit.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:21:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 489,
+    "completion_tokens": 35,
+    "total_tokens": 524,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 233
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "accuracy at equal serving cost",
+        "But the question is which one gets you a better accuracy at equal serving cost."
+      ]
+    ]
+  }
+}

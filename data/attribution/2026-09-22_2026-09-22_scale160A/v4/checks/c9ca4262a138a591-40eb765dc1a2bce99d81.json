@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-21T14:53:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 672,
+    "completion_tokens": 77,
+    "total_tokens": 749,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 288
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "imitation learning",
+        "we have billions of hours of training data and still can't successfully train a self-driving system by imitation learning"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "physical world",
+        "AI still has a hard time with the complexity and messiness of the physical world."
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

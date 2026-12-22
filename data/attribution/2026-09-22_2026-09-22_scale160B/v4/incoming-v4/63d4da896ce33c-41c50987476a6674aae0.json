@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2021,
+    "completion_tokens": 99,
+    "total_tokens": 2120,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 741
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "human baselines don't make much sense",
+        "name": "Human Baselines",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "It's also one of these areas though where I think human baselines don't make much sense (because it's also questions of scale & speed)",
+        "ref": -1
+      }
+    ]
+  }
+}

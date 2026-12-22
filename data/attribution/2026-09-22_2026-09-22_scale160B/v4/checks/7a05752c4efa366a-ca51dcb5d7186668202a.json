@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:24:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 457,
+    "completion_tokens": 41,
+    "total_tokens": 498,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 201
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "tree packing",
+        "tree packing is genuinely critical if you do multi-turn rl, we'll be providing a comprehensive technical analysis soon 👀"
+      ]
+    ]
+  }
+}

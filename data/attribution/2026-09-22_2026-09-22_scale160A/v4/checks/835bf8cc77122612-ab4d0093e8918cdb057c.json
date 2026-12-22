@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:21:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 543,
+    "completion_tokens": 143,
+    "total_tokens": 686,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 159
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "adopt",
+        0,
+        "Claude Messages API",
+        "we recently migrated the Claude Messages API from Python to Rust."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Python to Rust",
+        "we recently migrated the Claude Messages API from Python to Rust."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "oracle",
+        "we share how we used the Python API as an oracle, set up verification loops, and had a team of agents fix diffs until Rust matched production's observable behavior."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "agents",
+        "we share how we used the Python API as an oracle, set up verification loops, and had a team of agents fix diffs until Rust matched production's observable behavior."
+      ]
+    ]
+  }
+}

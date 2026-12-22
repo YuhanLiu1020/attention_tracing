@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1907,
+    "completion_tokens": 74,
+    "total_tokens": 1981,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 627
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Gpu clock speed",
+        "name": "GPU Clock Speed",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Gpu clock speed is slower than cpu.",
+        "ref": -1
+      }
+    ]
+  }
+}

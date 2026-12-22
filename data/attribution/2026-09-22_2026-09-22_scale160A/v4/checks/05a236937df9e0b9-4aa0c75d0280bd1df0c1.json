@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T14:54:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 585,
+    "completion_tokens": 64,
+    "total_tokens": 649,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 201
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "auto-regressive",
+        "***auto-regressive*** LLMs have a basic flaw."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "search",
+        "advocate for inference/reasoning by ***search***, as opposed to auto-regressive prediction."
+      ]
+    ]
+  }
+}

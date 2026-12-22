@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2070,
+    "completion_tokens": 99,
+    "total_tokens": 2169,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 790
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "limitations de démos superficiellement cool",
+        "name": "AI Demo Limitations",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "mon détecteur de technical bullshit est assez aiguisé pour devoir signaler au public ébahi les limitations de démos superficiellement cool.",
+        "ref": -1
+      }
+    ]
+  }
+}

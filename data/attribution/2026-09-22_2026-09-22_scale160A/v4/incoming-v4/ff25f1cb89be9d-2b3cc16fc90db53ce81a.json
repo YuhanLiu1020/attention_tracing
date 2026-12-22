@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T16:03:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2263,
+    "completion_tokens": 532,
+    "total_tokens": 2795,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 983
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "context/semantic layers",
+        "name": "Context Semantic Layers",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "100% we can learn a lot from the history of database development to predict the future of context/semantic layers.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "A context layer is lossy by design",
+        "name": "Lossy Context Retrieval",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "A context layer is lossy by design, since the LLM only sees what we put in the context (and maybe progressive disclosure like instructions to read more of the data if it wants).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "every decision about what to retrieve or summarize is also a decision about correctness, which we don’t know how to rigorously model",
+        "name": "Retrieval Correctness Modeling",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "So every decision about what to retrieve or summarize is also a decision about correctness, which we don’t know how to rigorously model.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "company-specific evals",
+        "name": "Company-Specific Evals",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It all comes down to having good, company-specific evals, if I may",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "file systems for the context layer",
+        "name": "File System Context Layers",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Relatedly I am bearish on file systems for the context layer.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "logical/physical data independence",
+        "name": "Logical Physical Data Independence",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "the future of context layers is probably in some logical/physical data independence",
+        "ref": -1
+      }
+    ]
+  }
+}

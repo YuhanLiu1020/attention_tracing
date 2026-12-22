@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2331,
+    "completion_tokens": 304,
+    "total_tokens": 2635,
+    "prompt_tokens_details": {
+      "cached_tokens": 2176
+    },
+    "prompt_cache_hit_tokens": 2176,
+    "prompt_cache_miss_tokens": 155
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Capability Evaluation",
+        "Public Benchmark Quality",
+        "公开基准在样本、标注与评测流程上的质量缺陷及其对能力度量的影响。"
+      ],
+      [
+        1,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Decision Reliability",
+        "基准结果用于模型选型或业务决策时的可靠性与适用边界。"
+      ],
+      [
+        2,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Auditing",
+        "对基准评测过程、评分器失败与结果轨迹进行独立复核和审计。"
+      ],
+      [
+        3,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Validity",
+        "基准分数能否有效外推到目标产品与真实使用场景的效度问题。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Eval Content Filter Triggering",
+        "评测中内容过滤触发是否计入得分以反映真实使用条件。"
+      ],
+      [
+        5,
+        "NEST",
+        "Capability Evaluation",
+        "Public Benchmark Reliability",
+        "公开基准分数作为模型选择依据时的可信度与局限。"
+      ],
+      [
+        6,
+        "NEST",
+        "Capability Evaluation",
+        "OCR Benchmark Score Inflation",
+        "OCR 基准分数提升但实际识别能力未同步提升的分数膨胀现象。"
+      ],
+      [
+        7,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Result Misuse",
+        "将基准结果按表面数值直接用于决策而缺乏分析的使用方式。"
+      ],
+      [
+        8,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Marketing Gap",
+        "基准宣传口径与其实际测量内容之间的不一致。"
+      ],
+      [
+        9,
+        "NEST",
+        "Capability Evaluation",
+        "Public Benchmark Reliability",
+        "公开基准分数作为模型选择依据时的可信度与局限。"
+      ]
+    ]
+  }
+}

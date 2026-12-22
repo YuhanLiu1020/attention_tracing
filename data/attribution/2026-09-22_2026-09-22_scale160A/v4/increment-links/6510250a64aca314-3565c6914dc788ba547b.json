@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:03:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2241,
+    "completion_tokens": 152,
+    "total_tokens": 2393,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 449
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Training Data",
+        "Human Demonstration Data",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Inference Efficiency",
+        "Computational Practicality Efficiency",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Training Data",
+        "Sample Efficiency",
+        ""
+      ],
+      [
+        3,
+        "MERGE",
+        "Training Data",
+        "Training Data",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Model Architectures",
+        "Native Multimodal Training",
+        ""
+      ],
+      [
+        5,
+        "MERGE",
+        "Training Data",
+        "Training Data",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Training Data",
+        "Data Efficiency Gap",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Capability Evaluation",
+        "AI Progress Scaling",
+        ""
+      ],
+      [
+        8,
+        "MERGE",
+        "Scaling Laws",
+        "Scaling Laws",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Capability Evaluation",
+        "AI Capability Scaling",
+        ""
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:21:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1965,
+    "completion_tokens": 186,
+    "total_tokens": 2151,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 685
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Harbor",
+        "name": "Harbor",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I 100% agree that Harbor is one of the most popular tools for evals today, and we actually revamped the evals course over the summer to include a module on it!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI evals",
+        "name": "AI Evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The book, on the other hand, is less about tools & more about conceptual ideas; how to think about AI evals.",
+        "ref": -1
+      }
+    ]
+  }
+}

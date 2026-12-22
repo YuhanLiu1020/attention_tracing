@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2019,
+    "completion_tokens": 106,
+    "total_tokens": 2125,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 739
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scaling experiments",
+        "name": "Multi-Agent Scaling",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "mixed",
+        "relation": "own",
+        "evidence_quote": "yeah, we have some very simple scaling experiments in the paper (more like consecutive agents or lots of independent agents and summing up what they find). Definitely helped a bit, but also less than expected.",
+        "ref": -1
+      }
+    ]
+  }
+}

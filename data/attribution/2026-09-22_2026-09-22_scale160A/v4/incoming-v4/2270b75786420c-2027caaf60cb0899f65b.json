@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:54:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2062,
+    "completion_tokens": 321,
+    "total_tokens": 2383,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 782
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Transformers",
+        "name": "Transformer Substrate",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Transformers are a generic computing substrate.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "fluid intelligence",
+        "name": "Fluid Intelligence",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Once upon a time they were trained to be transductive, resulting in zero fluid intelligence, and now they are trained to be inductive, resulting in substantial fluid intelligence.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inductive",
+        "name": "Inductive Reasoning Paradigm",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "now they are trained to be inductive, resulting in substantial fluid intelligence",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LRMs",
+        "name": "Large Reasoning Models",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "LRMs are a *new idea* from 2024, implemented on top of an older computing substrate, which is how things usually go",
+        "ref": -1
+      }
+    ]
+  }
+}

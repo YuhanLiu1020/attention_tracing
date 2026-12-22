@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 490,
+    "completion_tokens": 66,
+    "total_tokens": 556,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 234
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "extrapolating at 128k evals",
+        "Yeap, they used a very weird recipe and models were already extrapolating at 128k evals."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "release the weights",
+        "We will release the weights soon."
+      ]
+    ]
+  }
+}

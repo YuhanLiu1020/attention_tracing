@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T15:02:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2408,
+    "completion_tokens": 693,
+    "total_tokens": 3101,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1128
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "AlphaProof Code",
+        "name": "AlphaProof Code",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "This proof was done using AlphaProof Code, our new AI framework for formal specification and verification.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "formally verifying a real-world implementation of the #Signal cryptographic protocol at the machine-code level",
+        "name": "Machine-Code Formal Verification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "formally verifying a real-world implementation of the #Signal cryptographic protocol at the machine-code level",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Signal cryptographic protocol",
+        "name": "Signal Cryptographic Protocol",
+        "sector": "safety",
+        "leaf": "cryptography",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "We proved deep computational and symbolic security properties of the entire protocol core of Signal, all the way down to the ARM machine-code level.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "Formal_Verification_of_Signal_4.pdf",
+        "name": "Formal Verification of Signal 4",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "* Paper: https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI for mathematical reasoning",
+        "name": "AI-Assisted Formal Methods",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Thanks to progress in AI for mathematical reasoning, we don’t have to make that choice any more.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "preventable code bugs",
+        "name": "Preventable Code Bugs",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Most cyberattacks, including the AI-powered ones recently in the news, happen because of preventable code bugs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "human-AI collaboration",
+        "name": "Human-AI Verification Collaboration",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "AlphaProof Code offers an early glimpse of what such human-AI collaboration could look like, but many other proposals of this nature will emerge.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open-source community",
+        "name": "Open Source",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We have released all our Lean specs and proofs and plan to work with the open-source community on improving them.",
+        "ref": -1
+      }
+    ]
+  }
+}

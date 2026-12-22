@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:21:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1977,
+    "completion_tokens": 173,
+    "total_tokens": 2150,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 697
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Opus 5.5",
+        "name": "Opus 5.5",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Opus 5.5 medium is a fantastic daily drive / baseline!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Fable 5.2",
+        "name": "Fable 5.2",
+        "sector": "other",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "check out @addyosmani article that gives guidance on when to reach for Fable 5.2 v Opus 5.5.",
+        "ref": -1
+      }
+    ]
+  }
+}

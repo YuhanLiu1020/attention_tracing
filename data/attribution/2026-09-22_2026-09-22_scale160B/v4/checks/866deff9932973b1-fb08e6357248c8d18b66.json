@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:10:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 65,
+    "total_tokens": 574,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Open models",
+        "Open models must be strong and diverse or else our economy will be weak and fragile."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "open models",
+        "Without open models, a few people will decide who gets to build what, which is dangerous and oppressive."
+      ]
+    ]
+  }
+}

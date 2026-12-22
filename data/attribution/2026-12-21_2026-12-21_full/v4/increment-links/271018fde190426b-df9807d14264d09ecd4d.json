@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-22T03:25:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2226,
+    "completion_tokens": 249,
+    "total_tokens": 2475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 434
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Governance",
+        "AI Regulation",
+        "对AI技术开发、部署与使用施加法律或政策约束的监管制度。"
+      ],
+      [
+        1,
+        "NEST",
+        "Recursive Self-Improvement",
+        "AI Research Automation",
+        "利用AI系统自动执行或加速AI研发任务的能力与流程。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Governance",
+        "AI Democratization",
+        "推动AI能力、资源与治理参与向更广泛群体开放和普及。"
+      ],
+      [
+        3,
+        "NEST",
+        "Recursive Self-Improvement",
+        "AI Research Automation",
+        "利用AI系统自动执行或加速AI研发任务的能力与流程。"
+      ],
+      [
+        4,
+        "NEST",
+        "AI Economics",
+        "AI Market Dominance",
+        "AI市场中企业份额、准入壁垒与竞争格局的集中程度。"
+      ],
+      [
+        5,
+        "NEST",
+        "AI Governance",
+        "Proprietary Assistant Information Control",
+        "专有AI助手对用户信息获取与知识分发渠道的控制。"
+      ],
+      [
+        6,
+        "MERGE",
+        "AI Safety",
+        "AI Safety",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "ML Systems",
+        "AI Functions",
+        "在数据库或查询系统中以函数原语形式调用AI模型的能力。"
+      ],
+      [
+        8,
+        "NEST",
+        "ML Systems",
+        "Batch AI Functions",
+        "面向批量或多查询场景的AI函数执行与优化机制。"
+      ]
+    ]
+  }
+}

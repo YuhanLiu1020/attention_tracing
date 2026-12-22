@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 487,
+    "completion_tokens": 57,
+    "total_tokens": 544,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 231
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "latent space",
+        "Once they do reasoning/search in latent space, it will be different."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "token space",
+        "Because they still (largely) perform search and reasoning in token space."
+      ]
+    ]
+  }
+}

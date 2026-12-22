@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1960,
+    "completion_tokens": 92,
+    "total_tokens": 2052,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 680
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Auto Eval plugin for Claude",
+        "name": "Auto Eval plugin for Claude",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "People keep asking about this new Auto Eval plugin for Claude this so I wrote a longer post reviewing it.",
+        "ref": -1
+      }
+    ]
+  }
+}

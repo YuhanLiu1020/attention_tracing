@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:25:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 556,
+    "completion_tokens": 97,
+    "total_tokens": 653,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 172
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini Decisions API",
+        "In case you missed it: we launched the Gemini Decisions API 2 days ago.\n\n- text, image, video, audio, pdf\n- noul: yes/no gates\n- choice: 2 to 255 fixed options\n- score: ordered rubric, 2 to 10 levels recommended\n- 1,000 questions in 1 pass with 0 output tokens."
+      ]
+    ]
+  }
+}

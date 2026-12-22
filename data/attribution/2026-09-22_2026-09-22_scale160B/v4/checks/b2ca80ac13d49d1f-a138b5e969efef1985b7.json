@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:24:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 686,
+    "completion_tokens": 233,
+    "total_tokens": 919,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 302
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini Transcribe 1",
+        "We shipped Gemini Transcribe 1 and Gemini Transcribe Live 1 yesterday, both come with a free tier in Gemini API."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Gemini Transcribe Live 1",
+        "We shipped Gemini Transcribe 1 and Gemini Transcribe Live 1 yesterday, both come with a free tier in Gemini API."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Multi-speaker call notes",
+        "Multi-speaker call notes: separate up to 8 speakers from one mixed track on recordings under 15 minutes"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Domain-heavy transcription",
+        "Domain-heavy transcription: pass up to 1,000 custom terms so medical, legal, or internal jargon spells right"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Phone-line voice agents",
+        "Phone-line voice agents: stream noisy 8 kHz calls over the Live API and capture alphanumeric order codes cleanly"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "Smart mode",
+        "Voice notes and dictation: turn on Smart mode to resolve mid-sentence self-corrections into clean text"
+      ]
+    ]
+  }
+}

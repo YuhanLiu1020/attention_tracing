@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:21:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1973,
+    "completion_tokens": 174,
+    "total_tokens": 2147,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 693
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "eval examples",
+        "name": "Eval Example Viewer",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "the latest skill does instruct Claude to build a viewer for eval examples.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "walk the user through the data first",
+        "name": "Data Walkthrough for Eval Prioritization",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "it *doesn't* walk the user through the data first. i agree that this can help the user prioritize which evals to write.",
+        "ref": -1
+      }
+    ]
+  }
+}

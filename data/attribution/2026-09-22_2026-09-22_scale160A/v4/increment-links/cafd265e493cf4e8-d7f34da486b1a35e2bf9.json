@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2324,
+    "completion_tokens": 268,
+    "total_tokens": 2592,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 404
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Applications",
+        "LLM Research Agents",
+        "智能体自主开展新颖研究任务的应用，排除研究评测方法。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Applications",
+        "LLM Query Planning",
+        "面向新型查询语言的智能体查询规划应用，排除通用任务评测。"
+      ],
+      [
+        2,
+        "NEST",
+        "Scaling Laws",
+        "Model Scale",
+        "模型规模对特定问题可解性的影响，排除推理时计算扩展。"
+      ],
+      [
+        3,
+        "NEST",
+        "Post-Training Methods",
+        "Model Fine-Tuning",
+        "预训练后对模型进行微调的训练阶段设计。"
+      ],
+      [
+        4,
+        "NEST",
+        "Model Compression",
+        "Model Distillation",
+        "通过教师模型蒸馏压缩模型表示与能力。"
+      ],
+      [
+        5,
+        "NEST",
+        "Machine Intelligence",
+        "LLM Cognitive Load",
+        "模型处理任务时的认知负荷现象与度量。"
+      ],
+      [
+        6,
+        "NEST",
+        "Model Alignment",
+        "LLM Activation Steering",
+        "通过激活干预引导模型行为以减少认知负荷。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "LLM Tool Use",
+        "模型调用外部工具完成任务的机制与能力。"
+      ],
+      [
+        8,
+        "NEST",
+        "Inference Efficiency",
+        "Query-Time Trace Analytics",
+        "查询时对追踪数据调用模型的分析开销优化。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Applications",
+        "LLM Disease Research",
+        "利用模型辅助疾病研究的应用，排除非LLM技术。"
+      ]
+    ]
+  }
+}

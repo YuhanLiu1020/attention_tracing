@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:06:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 517,
+    "completion_tokens": 91,
+    "total_tokens": 608,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 261
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "NVFP4",
+        "We will release NVFP4 and MXFP8 checkpoint."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "MXFP8",
+        "The MXFP8 checkpoint has a very marginal 1-2 percentage points gain over the NVFP4 checkpoint over evals (even though model native training is NVFP4), but we don't think its meaningful for any practical use-cases."
+      ]
+    ]
+  }
+}

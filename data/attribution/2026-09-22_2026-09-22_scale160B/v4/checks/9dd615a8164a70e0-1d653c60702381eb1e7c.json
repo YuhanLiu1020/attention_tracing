@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:05:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 740,
+    "completion_tokens": 187,
+    "total_tokens": 927,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 228
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Reflex",
+        "📦 Reflex received the Best Paper Award at the RoboLetics 3.0 workshop! We used egocentric vision  to track thrown boxes and coordinate a humanoid’s whole body to catch them in about a second."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "egocentric vision",
+        "We used egocentric vision  to track thrown boxes and coordinate a humanoid’s whole body to catch them in about a second."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "MolmoAct2",
+        "🤖 MolmoAct2 also received the Best Paper Award at the TAG (G2A) workshop. It’s an open model that connects spatial reasoning to continuous robot actions for real-world tasks."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "spatial reasoning",
+        "It’s an open model that connects spatial reasoning to continuous robot actions for real-world tasks."
+      ]
+    ]
+  }
+}

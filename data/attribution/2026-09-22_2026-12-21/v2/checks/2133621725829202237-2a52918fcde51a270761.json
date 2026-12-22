@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T10:42:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 554,
+    "completion_tokens": 110,
+    "total_tokens": 664,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 170
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SWE-sweep",
+        "One more update to the SWE-sweep leaderboard: Gemini 4 Neon with xhigh effort is No 2 in our ranking!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Gemini 4 Neon",
+        "Gemini 4 Neon with xhigh effort is No 2 in our ranking! Very good scaling with effort parameter"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "effort parameter",
+        "Very good scaling with effort parameter"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

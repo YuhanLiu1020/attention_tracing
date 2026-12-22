@@ -1,0 +1,75 @@
+{
+  "unit_id": "2134010475092566277",
+  "at": "2026-12-21T06:49:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1624,
+    "completion_tokens": 345,
+    "total_tokens": 1969,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 600
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "SuperSonic",
+        "name": "SuperSonic",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Meet SuperSonic, a single humanoid foundation model that simply works out of the box, zero-shot, in the wild.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "whole-body intelligence",
+        "name": "whole-body intelligence",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "SuperSonic gives frontier LLM agents a new faculty: whole-body intelligence.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "bridging System 2 (Astra) and high-frequency System 0 control",
+        "name": "System 2 to System 0 control bridging",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We share our recipes for bridging System 2 (Astra) and high-frequency System 0 control.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Astra",
+        "name": "Astra",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We share our recipes for bridging System 2 (Astra) and high-frequency System 0 control.",
+        "ref": -1
+      }
+    ]
+  }
+}

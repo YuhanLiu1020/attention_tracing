@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:53:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1951,
+    "completion_tokens": 175,
+    "total_tokens": 2126,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 671
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "correctness can be checked automatically",
+        "name": "Automatic Correctness Verification",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Math and coding are the two domains where correctness can be checked automatically, without going through real-world experiments or through human evaluations.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "simulation",
+        "name": "Simulation-Based Verification",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "There are a few other domains where correctness can be checked through simulation (which what recent systems use for robotics).",
+        "ref": -1
+      }
+    ]
+  }
+}

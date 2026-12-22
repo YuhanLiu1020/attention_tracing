@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 463,
+    "completion_tokens": 38,
+    "total_tokens": 501,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 207
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "auto compact",
+        "We do auto compact!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "caching",
+        "Also, caching is improving."
+      ]
+    ]
+  }
+}

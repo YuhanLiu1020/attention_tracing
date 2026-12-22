@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 557,
+    "completion_tokens": 52,
+    "total_tokens": 609,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 173
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Regularizers",
+        "Regularizers are just a way to specify an inductive bias."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "inductive bias",
+        "Regularizers are just a way to specify an inductive bias."
+      ]
+    ]
+  }
+}

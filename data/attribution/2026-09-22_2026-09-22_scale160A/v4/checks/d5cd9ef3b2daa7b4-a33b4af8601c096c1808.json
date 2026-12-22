@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:08:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 513,
+    "completion_tokens": 77,
+    "total_tokens": 590,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 257
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AGY",
+        "But it’s a multi agent experience built natively into AGY. We’re using a ton internally to do very complex tasks with 100s of agents but I’ve recently started doing all my reviews on it as well. It’s much more thorough."
+      ],
+      [
+        1,
+        "unclear"
+      ]
+    ]
+  }
+}

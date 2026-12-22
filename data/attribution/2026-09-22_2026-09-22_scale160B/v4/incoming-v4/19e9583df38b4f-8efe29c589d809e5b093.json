@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:22:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2017,
+    "completion_tokens": 342,
+    "total_tokens": 2359,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 737
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "hunyuan",
+        "name": "hunyuan",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Texture map of hunyuan is bad because it's based on a few views, so blindspots get terribly inpainted.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "blindspots get terribly inpainted",
+        "name": "Multi-View Texture Inpainting",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Texture map of hunyuan is bad because it's based on a few views, so blindspots get terribly inpainted.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "smoothing the mesh first and *then* reducing",
+        "name": "Mesh Smoothing Before Decimation",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "One strategy you might have luck with would be smoothing the mesh first and *then* reducing.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "distance based QEF decimation",
+        "name": "Distance-Based QEF Decimation",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Though I bet distance based QEF decimation should work too.",
+        "ref": -1
+      }
+    ]
+  }
+}

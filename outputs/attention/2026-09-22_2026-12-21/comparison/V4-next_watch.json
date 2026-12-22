@@ -1,0 +1,47 @@
+[
+  {
+    "target_date": "2026-10-15",
+    "topic_id": "parent:79e174062d1b3c0322f5",
+    "topic": "Compute Infrastructure",
+    "breadth": 2,
+    "active_authors": 4,
+    "mean_share": 0.5,
+    "baseline_share": 0.011111111111111112,
+    "delta": 0.4888888888888889,
+    "momentum": 45.0,
+    "strong_ratio": 0.0,
+    "status": "emitted",
+    "reason": "first",
+    "previous_watch": null
+  },
+  {
+    "target_date": "2026-10-24",
+    "topic_id": "parent:b1806c066c2f5adcde09",
+    "topic": "Inference Efficiency",
+    "breadth": 2,
+    "active_authors": 5,
+    "mean_share": 0.21666666666666665,
+    "baseline_share": 0.027777777777777776,
+    "delta": 0.18888888888888888,
+    "momentum": 7.8,
+    "strong_ratio": 0.0,
+    "status": "emitted",
+    "reason": "first",
+    "previous_watch": null
+  },
+  {
+    "target_date": "2026-12-16",
+    "topic_id": "parent:57d6945ca8ee52bbf87d",
+    "topic": "Agent Evaluation",
+    "breadth": 2,
+    "active_authors": 4,
+    "mean_share": 0.375,
+    "baseline_share": 0.011111111111111112,
+    "delta": 0.3638888888888889,
+    "momentum": 33.75,
+    "strong_ratio": 0.0,
+    "status": "emitted",
+    "reason": "first",
+    "previous_watch": null
+  }
+]

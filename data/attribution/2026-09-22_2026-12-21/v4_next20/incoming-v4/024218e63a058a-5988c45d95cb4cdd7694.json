@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:17:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2048,
+    "completion_tokens": 414,
+    "total_tokens": 2462,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 768
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "running lots of evals & keeping things reproducible",
+        "name": "Robot Evaluation Reproducibility",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "Anybody who has run robot evaluations knows the pain of running lots of evals & keeping things reproducible.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "eval infrastructure",
+        "name": "eval infrastructure",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "To accurately measure model capabilities on longer and longer tasks, we had to revamp our eval infrastructure and operations.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "pi1",
+        "name": "pi1",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "this was one of my personal highlights when developing pi1.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "RoboArena",
+        "name": "RoboArena",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We can now run more evals every single day than we did for the entirety of the RoboArena project.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "wire harness task",
+        "name": "wire harness manipulation",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "My personal favorite is the wire harness task: the first time our robots can do a task I don’t know how to do myself :D",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:08:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 579,
+    "completion_tokens": 216,
+    "total_tokens": 795,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 195
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Nemotron-Labs-Sigma",
+        "📣 NVIDIA is releasing a collection of open model weights: Nemotron-Labs-Sigma — 14 checkpoints at 3B/8B."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "continuous diffusion to language",
+        "Language models have stayed discrete. We bring continuous diffusion to language as in vision."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Smooth ODE trajectories",
+        "Smooth ODE trajectories (16-D) unlock distillation and steering: 8 TPFs for math, 4 TPFs for code, with accuracy and diversity preserved."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "distillation",
+        "Smooth ODE trajectories (16-D) unlock distillation and steering: 8 TPFs for math, 4 TPFs for code, with accuracy and diversity preserved."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "open model weights",
+        "📣 NVIDIA is releasing a collection of open model weights: Nemotron-Labs-Sigma — 14 checkpoints at 3B/8B."
+      ]
+    ]
+  }
+}

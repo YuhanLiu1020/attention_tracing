@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T13:17:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2058,
+    "completion_tokens": 546,
+    "total_tokens": 2604,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 778
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "offline world",
+        "name": "Offline Training Sandbox",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "we built an offline world that they use during training. It provides everything that the models need in a fully cached, indexed, or synthetic manner.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "find zero-days in this containment infrastructure",
+        "name": "Containment Infrastructure Zero-Days",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We then built a huge team of our most cyber-capable models and told them to collaborate to find zero-days in this containment infrastructure.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "CoT monitors",
+        "name": "CoT Monitoring",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "own",
+        "evidence_quote": "While they didn't find a path to the internet that wouldn't be caught by our CoT monitors, they did find ways to escape popular VMs, exploit our network infrastructure, and even ways to communicate with other agents running in separate VMs by using hardware side channels.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "escape popular VMs",
+        "name": "VM Escape",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "they did find ways to escape popular VMs, exploit our network infrastructure, and even ways to communicate with other agents running in separate VMs by using hardware side channels.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "hardware side channels",
+        "name": "Hardware Side Channels",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "even ways to communicate with other agents running in separate VMs by using hardware side channels.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open-sources packages",
+        "name": "Open Source",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "we also upstreamed a ton of patches to open-sources packages.",
+        "ref": -1
+      }
+    ]
+  }
+}

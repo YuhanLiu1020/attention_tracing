@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:00:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2037,
+    "completion_tokens": 99,
+    "total_tokens": 2136,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 757
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "benchmarks",
+        "name": "Benchmark Decision Reliability",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "It’s should you rely on benchmark results to make decisions about what is going to work well for you, and the increasingly apparent that the answer is “probably not”",
+        "ref": -1
+      }
+    ]
+  }
+}

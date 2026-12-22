@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 488,
+    "completion_tokens": 53,
+    "total_tokens": 541,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 232
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "intrinsic motivations",
+        "Emotions are the effect of intrinsic motivations or the anticipation of outcome."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "intelligent behavior",
+        "Both of those things are necessary for intelligent behavior."
+      ]
+    ]
+  }
+}

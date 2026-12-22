@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T16:05:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1959,
+    "completion_tokens": 471,
+    "total_tokens": 2430,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 679
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "MCP servers",
+        "name": "MCP Server Integration",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Agent harnesses should replace built-in multi-agent features with an MCP servers of the harness itself.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "multi-agent features",
+        "name": "Multi-Agent Orchestration",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Agent harnesses should replace built-in multi-agent features with an MCP servers of the harness itself.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "loop/cli",
+        "name": "Recursive Agent Loops",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Use the same loop/cli recursively to create new threads ... or search in them.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "MCP events",
+        "name": "MCP Event Subscriptions",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Use MCP events for subscriptions.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "message board collaboration",
+        "name": "Message Board Collaboration",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You could rebuild message board collaboration for model 1 and have orechstrator pattern for model 2",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "orechstrator pattern",
+        "name": "Orchestrator Pattern",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You could rebuild message board collaboration for model 1 and have orechstrator pattern for model 2",
+        "ref": -1
+      }
+    ]
+  }
+}

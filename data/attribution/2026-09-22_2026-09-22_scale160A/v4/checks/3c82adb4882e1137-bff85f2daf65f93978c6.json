@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:03:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 525,
+    "completion_tokens": 75,
+    "total_tokens": 600,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 141
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "agents",
+        "We’re launching a community challenge to replicate every NeurIPS 2026 paper with agents!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "RL training",
+        "We want to see how well agents fare at both replicating new ML research, as well as converting these efforts into high quality environments for RL training."
+      ]
+    ]
+  }
+}

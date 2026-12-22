@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:05:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1904,
+    "completion_tokens": 72,
+    "total_tokens": 1976,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 240
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "looped models",
+        "name": "Looped Models",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "question",
+        "stance": "unknown",
+        "relation": "unknown",
+        "evidence_quote": "Isnt this how looped models leaked",
+        "ref": -1
+      }
+    ]
+  }
+}

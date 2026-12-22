@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-21T13:21:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 665,
+    "completion_tokens": 149,
+    "total_tokens": 814,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 281
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GLM 5.3",
+        "On human evaluation, the model performs better than GLM 5.3 on STEM, CAD, and finance tasks, and performs on par on agentic coding."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "agentic coding",
+        "On human evaluation, the model performs better than GLM 5.3 on STEM, CAD, and finance tasks, and performs on par on agentic coding."
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "ML4",
+        "I'm incredibly thankful to our amazing Science team, who worked like crazy all summer to ship ML4 — and to everyone who kept faith in us."
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "context"
+      ]
+    ]
+  }
+}

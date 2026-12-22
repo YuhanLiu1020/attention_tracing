@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1922,
+    "completion_tokens": 69,
+    "total_tokens": 1991,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 642
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "kimi",
+        "name": "kimi",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "kimi 可一点都不便宜.....",
+        "ref": -1
+      }
+    ]
+  }
+}

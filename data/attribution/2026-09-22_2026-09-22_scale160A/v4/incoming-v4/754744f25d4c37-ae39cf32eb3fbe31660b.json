@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:02:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1954,
+    "completion_tokens": 177,
+    "total_tokens": 2131,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 674
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Perplexity Frontier Research initiative",
+        "name": "Perplexity Frontier Research initiative",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "It was really fun chatting with @sophiadew about our new Perplexity Frontier Research initiative!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "current systems are not good at research",
+        "name": "AI research capability",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "current systems are not good at research. We can make them a lot better, and that's the goal of our effort.",
+        "ref": -1
+      }
+    ]
+  }
+}

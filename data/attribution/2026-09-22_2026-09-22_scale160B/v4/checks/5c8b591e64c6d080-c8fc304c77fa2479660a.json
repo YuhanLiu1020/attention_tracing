@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T16:06:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 555,
+    "completion_tokens": 113,
+    "total_tokens": 668,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 171
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "proactive safety monitoring",
+        "we're taking safety very seriously -- both proactive safety monitoring during training, and safety testing (internal and external)."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "safety testing",
+        "we're taking safety very seriously -- both proactive safety monitoring during training, and safety testing (internal and external)."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "building guardrails",
+        "And we've learnt a lot in training the small model, its ability to try to circumvent and building guardrails for it."
+      ]
+    ]
+  }
+}

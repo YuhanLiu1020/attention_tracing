@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:53:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 503,
+    "completion_tokens": 58,
+    "total_tokens": 561,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 247
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Generative architectures, particularly when they generate discrete symbols, are not the right thing to understand the real world.",
+        "Generative architectures, particularly when they generate discrete symbols, are not the right thing to understand the real world."
+      ]
+    ]
+  }
+}

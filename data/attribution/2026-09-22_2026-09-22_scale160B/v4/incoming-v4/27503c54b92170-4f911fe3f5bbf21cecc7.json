@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-21T15:23:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2056,
+    "completion_tokens": 519,
+    "total_tokens": 2575,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 776
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini API",
+        "name": "Gemini API",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We just rolled out mid-conversation system instructions in the Gemini API 🚀",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "mid-conversation system instructions",
+        "name": "Mid-Conversation System Instructions",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We just rolled out mid-conversation system instructions in the Gemini API 🚀",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "system_input step",
+        "name": "System Input Step",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We added a new system_input step that allows you to change instructions or add/remove tools at any turn, while earlier turns stay cached.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "MCP servers",
+        "name": "MCP Servers",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Add tools on demand, like newly added MCP servers.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Carbon",
+        "name": "Gemini 4 Carbon",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Preview on Gemini 4 Carbon, Neon & Hydrogen.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Neon",
+        "name": "Neon",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Preview on Gemini 4 Carbon, Neon & Hydrogen.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Hydrogen",
+        "name": "Hydrogen",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Preview on Gemini 4 Carbon, Neon & Hydrogen.",
+        "ref": -1
+      }
+    ]
+  }
+}

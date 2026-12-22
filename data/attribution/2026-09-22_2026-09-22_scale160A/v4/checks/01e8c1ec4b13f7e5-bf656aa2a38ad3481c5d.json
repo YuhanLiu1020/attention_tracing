@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 490,
+    "completion_tokens": 68,
+    "total_tokens": 558,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 234
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "pretraining experiments",
+        "I’m doing piles of pretraining experiments atm."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "timescale stuff",
+        "All the timescale stuff just works. It is so nice not to have to tune learning rates and weight decays and all of that nonsense."
+      ]
+    ]
+  }
+}

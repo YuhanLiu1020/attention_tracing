@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:09:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 554,
+    "completion_tokens": 104,
+    "total_tokens": 658,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 170
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "miss rate improvement",
+        "Every incremental % is worth more since the miss rate improvement is what determines the input cost reduction."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "less eviction over longer duration",
+        "Good chunk of the improvement here is more capacity (less eviction over longer duration) and better routing"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "better routing",
+        "Good chunk of the improvement here is more capacity (less eviction over longer duration) and better routing"
+      ]
+    ]
+  }
+}

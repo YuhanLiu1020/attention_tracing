@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T13:17:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1963,
+    "completion_tokens": 168,
+    "total_tokens": 2131,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 683
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Delete operation of CRUD needs more work in the training data",
+        "name": "CRUD Delete Training Coverage",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Delete operation of CRUD needs more work in the training data.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "self-regulating, self-healing systems",
+        "name": "Self-Healing Agent Systems",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Our agents should be creating self-regulating, self-healing systems.",
+        "ref": -1
+      }
+    ]
+  }
+}

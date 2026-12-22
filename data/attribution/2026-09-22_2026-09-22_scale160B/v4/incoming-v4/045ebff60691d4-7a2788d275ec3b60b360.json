@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:05:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1916,
+    "completion_tokens": 210,
+    "total_tokens": 2126,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 636
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Carbon",
+        "name": "Gemini 4 Carbon",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Carbon is #1 on CursorBench and available in Cursor.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "CursorBench",
+        "name": "CursorBench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Carbon is #1 on CursorBench",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Cursor",
+        "name": "Cursor",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "available in Cursor",
+        "ref": -1
+      }
+    ]
+  }
+}

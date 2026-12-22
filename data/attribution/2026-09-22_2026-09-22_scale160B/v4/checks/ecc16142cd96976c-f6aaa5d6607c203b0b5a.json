@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T14:59:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 520,
+    "completion_tokens": 30,
+    "total_tokens": 550,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 136
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "vLLM",
+        "vLLM now supports Vera Rubin!"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

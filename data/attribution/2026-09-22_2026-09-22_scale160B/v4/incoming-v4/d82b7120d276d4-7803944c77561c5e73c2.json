@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1945,
+    "completion_tokens": 88,
+    "total_tokens": 2033,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 665
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "digital theorem provers",
+        "name": "Digital Theorem Provers",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Wasn't the point of digital theorem provers to allow humans to verify or produce proofs without understanding them?",
+        "ref": -1
+      }
+    ]
+  }
+}

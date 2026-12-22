@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:25:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2008,
+    "completion_tokens": 104,
+    "total_tokens": 2112,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 728
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "proving the fundamental theorem of arithmetic in Lean",
+        "name": "Formal Proof Lean",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Finally proved the other direction: https://github.com/unixpickle/learn-lean/blob/main/LearnLean/number_theory.lean#L635",
+        "ref": -1
+      }
+    ]
+  }
+}

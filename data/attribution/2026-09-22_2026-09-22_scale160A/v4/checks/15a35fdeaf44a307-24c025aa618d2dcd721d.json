@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T14:54:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 499,
+    "completion_tokens": 43,
+    "total_tokens": 542,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 243
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Together Compiler",
+        "how we’re using AI to build inference in an RSI inference loop with Together Compiler."
+      ]
+    ]
+  }
+}

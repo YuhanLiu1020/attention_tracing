@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:06:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2113,
+    "completion_tokens": 175,
+    "total_tokens": 2288,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408
+    },
+    "prompt_cache_hit_tokens": 1408,
+    "prompt_cache_miss_tokens": 705
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "DeepSWE",
+        "name": "DeepSWE",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Here, @xeophon and I show a real trace from DeepSWE, and how it radically changed our understanding of the benchmark.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI benchmark",
+        "name": "AI Benchmark Trace Auditing",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It's important to look at least one trace before relying on an AI benchmark, because it always reveals important information.",
+        "ref": -1
+      }
+    ]
+  }
+}

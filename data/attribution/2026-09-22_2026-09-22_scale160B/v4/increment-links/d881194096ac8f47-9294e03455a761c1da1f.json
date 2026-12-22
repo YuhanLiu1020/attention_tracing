@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2286,
+    "completion_tokens": 258,
+    "total_tokens": 2544,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 366
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Evaluation",
+        "Evaluation Harness Mismatch",
+        "评测框架与模型不匹配导致评测结果失真的问题。"
+      ],
+      [
+        1,
+        "NEST",
+        "Machine Intelligence",
+        "LLM Exploration Priors",
+        "大语言模型在探索任务中先验知识有限的问题。"
+      ],
+      [
+        2,
+        "NEST",
+        "Model Compression",
+        "Model Distillation",
+        "通过教师模型输出训练更小模型以减少存储与计算需求。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Product Evaluation",
+        "面向具体产品场景的智能体或模型效果评测。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Product Evaluation",
+        "面向具体产品场景的智能体或模型效果评测。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Tool-Centric Evaluation",
+        "以工具调用为中心而非任务效果为中心的评测方式。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Trace Storage Database",
+        "存储与分析智能体运行轨迹的数据库基础设施。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Evaluation",
+        "Evaluation Tooling",
+        "辅助智能体评测的工具集合与使用方式。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Evaluation",
+        "Evaluation Integration",
+        "将评测嵌入代码库与开发流程的集成方式。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Evaluation",
+        "LLM Judge",
+        "使用大语言模型作为评判者评估输出质量的方法。"
+      ]
+    ]
+  }
+}

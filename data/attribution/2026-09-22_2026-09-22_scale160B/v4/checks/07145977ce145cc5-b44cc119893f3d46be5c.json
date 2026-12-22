@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:01:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 519,
+    "completion_tokens": 124,
+    "total_tokens": 643,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 135
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "vLLM",
+        "FWIW, vLLM is moving in the same direction. We've put a lot of work into isolating model-specific code, and it works really nicely now."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "isolating model-specific code",
+        "We've put a lot of work into isolating model-specific code, and it works really nicely now."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "moving more of the stack to Rust",
+        "We've also been considering moving more of the stack to Rust, and your work makes a strong case for it!"
+      ]
+    ]
+  }
+}

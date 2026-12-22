@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1979,
+    "completion_tokens": 38,
+    "total_tokens": 2017,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 187
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Training Data",
+        "Training Data Contamination",
+        "训练数据中混入评测或目标样本而影响训练与评估有效性的污染问题。"
+      ]
+    ]
+  }
+}

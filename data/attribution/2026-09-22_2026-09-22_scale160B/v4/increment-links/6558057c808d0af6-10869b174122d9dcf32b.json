@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:06:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2276,
+    "completion_tokens": 229,
+    "total_tokens": 2505,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 356
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Compute Infrastructure",
+        "Cross-Hardware Pretraining",
+        "跨多代 GPU 与 TPU 等异构硬件进行预训练适配与运行。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Applications",
+        "Computer-Use Agents",
+        "智能体直接操作图形界面和计算机应用完成数字任务。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Safety",
+        "Agent Failure Accountability",
+        "智能体失败时责任归属与问责机制。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Automated Issue Discovery",
+        "自动发现智能体或系统问题与缺陷的评测方法。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "One-Shot Issue Discovery",
+        "单次运行即发现问题的评测方式。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Automated Evaluators",
+        "自动构建评测器以检测失败模式。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "Uncovered Agent Changes",
+        "分析智能体未被覆盖的行为变化。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Applications",
+        "Agent Experiment Execution",
+        "智能体自主执行实验流程。"
+      ],
+      [
+        8,
+        "NEST",
+        "Compute Infrastructure",
+        "Unified Memory",
+        "统一内存与独立 GPU 的架构取舍。"
+      ]
+    ]
+  }
+}

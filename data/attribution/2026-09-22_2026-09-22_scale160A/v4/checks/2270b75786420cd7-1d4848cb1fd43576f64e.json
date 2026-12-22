@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 621,
+    "completion_tokens": 152,
+    "total_tokens": 773,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 237
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Transformers",
+        "Transformers are a generic computing substrate."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "fluid intelligence",
+        "Once upon a time they were trained to be transductive, resulting in zero fluid intelligence, and now they are trained to be inductive, resulting in substantial fluid intelligence."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "inductive",
+        "Once upon a time they were trained to be transductive, resulting in zero fluid intelligence, and now they are trained to be inductive, resulting in substantial fluid intelligence."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "LRMs",
+        "LRMs are a *new idea* from 2024, implemented on top of an older computing substrate, which is how things usually go"
+      ]
+    ]
+  }
+}

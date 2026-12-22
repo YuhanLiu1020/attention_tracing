@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:07:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 740,
+    "completion_tokens": 196,
+    "total_tokens": 936,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 356
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Quail",
+        "@sh_reya  and colleagues are building Quail, an open-source SQL engine designed from the ground up to be AI-native. Quail jointly plans SQL queries and model inference to maximize KV cache hits and throughput, resulting in dramatically faster, cost-efficient queries (see graphs below)."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "AI functions",
+        "DBs like Snowflake and BigQuery already have AI functions, but these tend to be slow and prohibitively expensive."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "agent traces",
+        "Since agent traces contain structured and unstructured components (prompts, text, etc.), you need to combine traditional SQL with AI functions to make sense of data at scale."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "KV cache hits",
+        "Quail jointly plans SQL queries and model inference to maximize KV cache hits and throughput, resulting in dramatically faster, cost-efficient queries (see graphs below)."
+      ]
+    ]
+  }
+}

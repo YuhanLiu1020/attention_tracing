@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:22:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1997,
+    "completion_tokens": 177,
+    "total_tokens": 2174,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 717
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "Gated DeltaNet-2",
+        "name": "Gated DeltaNet-2",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I am very thrilled that Gated DeltaNet-2 was selected as one of @askalphaxiv's Top 100 Papers of 2026!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "erase and write their own gates",
+        "name": "Gated DeltaNet",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The idea is simple. Give erase and write their own gates.",
+        "ref": -1
+      }
+    ]
+  }
+}

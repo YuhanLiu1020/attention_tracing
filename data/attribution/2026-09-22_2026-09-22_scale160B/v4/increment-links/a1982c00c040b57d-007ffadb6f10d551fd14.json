@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1975,
+    "completion_tokens": 33,
+    "total_tokens": 2008,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 183
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Safety",
+        "Inter-AI Morality",
+        "研究多个 AI 系统之间道德关系与行为规范的领域。"
+      ]
+    ]
+  }
+}

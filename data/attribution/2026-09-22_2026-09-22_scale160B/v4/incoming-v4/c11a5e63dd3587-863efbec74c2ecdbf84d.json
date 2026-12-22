@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T16:05:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2161,
+    "completion_tokens": 628,
+    "total_tokens": 2789,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 881
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "dynamically growing model depth / extremely deep neural networks / looping",
+        "name": "Dynamic Model Depth",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "dynamically growing model depth / extremely deep neural networks / looping",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "lots of ideas in the data constrained regime (\"quadrillion param\" transformers, scaling weight decay, deep/shallow ensembling",
+        "name": "Data-Constrained Training",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "lots of ideas in the data constrained regime (\"quadrillion param\" transformers, scaling weight decay, deep/shallow ensembling",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "hyperball optimizers",
+        "name": "Hyperball Optimizers",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "hyperball optimizers",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "training directly on bytes / removing the tokenizer",
+        "name": "Byte-Level Tokenization",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "training directly on bytes / removing the tokenizer",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "figuring out scaling laws for all of the above",
+        "name": "Scaling Laws",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "and figuring out scaling laws for all of the above (and much more)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "asynchronous multi-cluster training methods",
+        "name": "Asynchronous Multi-Cluster Training",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "asynchronous multi-cluster training methods (@_arohan_ had a nice post on compute islands)",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "overregulation",
+        "name": "AI Overregulation",
+        "sector": "industry",
+        "leaf": "policy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "- overregulation",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "societal backlash",
+        "name": "Societal Backlash",
+        "sector": "industry",
+        "leaf": "policy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "- societal backlash",
+        "ref": -1
+      }
+    ]
+  }
+}

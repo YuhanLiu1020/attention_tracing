@@ -1,0 +1,83 @@
+{
+  "at": "2026-12-21T14:54:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 920,
+    "completion_tokens": 272,
+    "total_tokens": 1192,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 280
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "test-time induction",
+        "AI models would have human-like fluid intelligence, thanks to a new paradigm: test-time induction (modern reasoning models)."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "fluid intelligence",
+        "AI models would have human-like fluid intelligence, thanks to a new paradigm: test-time induction (modern reasoning models)."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "ARC 1",
+        "They score around 5% on ARC 1."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "ARC 2",
+        "Not only would ARC 1 be saturated, but unreleased benchmarks 10x harder (ARC 2) and 100x harder (ARC 3) would be saturated too."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "ARC 3",
+        "Not only would ARC 1 be saturated, but unreleased benchmarks 10x harder (ARC 2) and 100x harder (ARC 3) would be saturated too."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "next-token prediction",
+        "Scaling up next-token prediction based on web text data is hitting a wall."
+      ],
+      [
+        6,
+        "context"
+      ],
+      [
+        7,
+        "context"
+      ],
+      [
+        8,
+        "discuss",
+        0,
+        "Nvidia",
+        "Nvidia would still hold ~80% of the AI compute market."
+      ],
+      [
+        9,
+        "context"
+      ],
+      [
+        10,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:06:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 529,
+    "completion_tokens": 70,
+    "total_tokens": 599,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 145
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "overfitting",
+        "Looking at the decision index benchmarks and wow pervasive overfitting of models!!!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "public + private score",
+        "I'm more likely to use a model that has a high & consistent public + private score vs. those with a huge drift"
+      ]
+    ]
+  }
+}

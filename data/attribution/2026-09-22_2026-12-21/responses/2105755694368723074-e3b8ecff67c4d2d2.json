@@ -1,0 +1,33 @@
+{
+  "unit_id": "2105755694368723074",
+  "at": "2026-12-21T06:50:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1191,
+    "completion_tokens": 86,
+    "total_tokens": 1277,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 167
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "inductive test-time behavior",
+        "name": "latent-space inductive reasoning",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "It's still inductive but in latent space. Same inductive training and inductive test-time behavior.",
+        "ref": -1
+      }
+    ]
+  }
+}

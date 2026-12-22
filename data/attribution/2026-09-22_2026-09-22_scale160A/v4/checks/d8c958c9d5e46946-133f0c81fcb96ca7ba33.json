@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 496,
+    "completion_tokens": 56,
+    "total_tokens": 552,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 240
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GPT-6.1 Sol",
+        "We saw this with Carbon-X, where GPT-6.1 Sol was remarkably good at DNA understanding, but ~2,000x more expensive per task than our specialised model."
+      ]
+    ]
+  }
+}

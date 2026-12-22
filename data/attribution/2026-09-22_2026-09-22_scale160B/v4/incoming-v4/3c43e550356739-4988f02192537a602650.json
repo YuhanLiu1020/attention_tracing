@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:05:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2092,
+    "completion_tokens": 167,
+    "total_tokens": 2259,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 812
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini 3.8 TTS",
+        "name": "Gemini 3.8 TTS",
+        "sector": "creative",
+        "leaf": "audio_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "With Gemini 3.8 TTS you can replicate your voice or design a completely custom one from a prompt",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "voice replication",
+        "name": "Voice Replication",
+        "sector": "creative",
+        "leaf": "audio_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "you can replicate your voice or design a completely custom one from a prompt",
+        "ref": -1
+      }
+    ]
+  }
+}

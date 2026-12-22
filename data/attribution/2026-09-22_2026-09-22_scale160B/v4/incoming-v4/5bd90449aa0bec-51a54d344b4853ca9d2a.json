@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:23:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2181,
+    "completion_tokens": 372,
+    "total_tokens": 2553,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 901
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "megakernel compiler",
+        "name": "Megakernel Compiler",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "an optimal compiler is not always a megakernel compiler.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agentic systems",
+        "name": "Agentic Compiler Systems",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "agentic systems are increasingly well-suited to navigate it.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Together Compiler",
+        "name": "Together Compiler",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Together Compiler is our effort to demonstrate this.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inference workloads",
+        "name": "Inference Workload Optimization",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "simple primitives can achieve SOTA results on real world inference workloads.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "inference optimization",
+        "name": "Inference Optimization",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "members of our team have been investigating what a next-generation system for inference optimization should look like.",
+        "ref": -1
+      }
+    ]
+  }
+}

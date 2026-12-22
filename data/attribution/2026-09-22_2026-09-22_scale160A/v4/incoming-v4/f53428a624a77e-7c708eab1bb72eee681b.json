@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T16:03:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1994,
+    "completion_tokens": 449,
+    "total_tokens": 2443,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 714
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "quail",
+        "name": "quail",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Currently quail is a datafusion extension so you get all of SQL + AI functions.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "datafusion",
+        "name": "DataFusion SQL Extension",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Currently quail is a datafusion extension so you get all of SQL + AI functions.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "duckdb integration",
+        "name": "DuckDB Integration",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "we have a student working on a duckdb integration, and I’m sure a similar recipe will work for other rDBMSes",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "embedded, object store-native storage engines",
+        "name": "Object Store Native Storage",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I am also excited about integrating with embedded, object store-native storage engines like slatedb; lancedb",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "project",
+        "surface": "slatedb",
+        "name": "slatedb",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "like slatedb; lancedb",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "project",
+        "surface": "lancedb",
+        "name": "lancedb",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "like slatedb; lancedb",
+        "ref": -1
+      }
+    ]
+  }
+}

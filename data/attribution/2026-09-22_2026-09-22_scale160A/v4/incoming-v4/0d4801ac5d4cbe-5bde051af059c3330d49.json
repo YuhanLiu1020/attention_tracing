@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1926,
+    "completion_tokens": 74,
+    "total_tokens": 2000,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 646
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "FSD",
+        "name": "FSD",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Then why is FSD still rated Level 2 ?",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "unit_id": "2123470587259732200",
+  "at": "2026-12-21T06:49:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1420,
+    "completion_tokens": 87,
+    "total_tokens": 1507,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 396
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GR00T 2",
+        "name": "GR00T 2",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "This is GR00T 2 controlling real dexterous hands, end to end.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "unit_id": "2109025561544987098",
+  "at": "2026-12-21T06:50:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1257,
+    "completion_tokens": 180,
+    "total_tokens": 1437,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 233
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "fast, closed-loop visuomotor control",
+        "name": "fast closed-loop visuomotor control",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "The goal is to push toward fast, closed-loop visuomotor control rather than relying on slow, high-level reasoning.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Live throws",
+        "name": "live throw robustness",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Live throws are a much more meaningful test of real-world robustness, and that’s precisely what we’re targeting!",
+        "ref": -1
+      }
+    ]
+  }
+}

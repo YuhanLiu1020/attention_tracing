@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:22:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2038,
+    "completion_tokens": 528,
+    "total_tokens": 2566,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 758
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "341M RL gain is mostly from submitting more patches but not patch quality itself",
+        "name": "RL patch submission volume",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "First, it seems like 341M RL gain is mostly from submitting more patches but not patch quality itself.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "pass @ 1 now seems to be stuck around 46% which is probably the ceiling of positive-only training",
+        "name": "Positive-only training ceiling",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Second, pass @ 1 now seems to be stuck around 46% which is probably the ceiling of positive-only training.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL that learns from failures",
+        "name": "Failure-based RL",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Something interesting to do could be RL that learns from failures (not sure if you already had one).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "grpo at a smaller step size",
+        "name": "GRPO step size",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "But with grpo at a smaller step size.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "harness side check like dropping samples that break passing test",
+        "name": "Harness regression filtering",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Also maybe adding a harness side check like dropping samples that break passing test can help.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "masking is really important",
+        "name": "RL masking",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "In general, for swe-like tasks, masking is really important, but that's a discussion for another day.",
+        "ref": -1
+      }
+    ]
+  }
+}

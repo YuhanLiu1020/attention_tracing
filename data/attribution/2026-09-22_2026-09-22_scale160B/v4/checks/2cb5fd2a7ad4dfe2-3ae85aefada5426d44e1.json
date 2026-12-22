@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:05:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 464,
+    "completion_tokens": 37,
+    "total_tokens": 501,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 208
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GR00T 2",
+        "This is GR00T 2 controlling real dexterous hands, end to end."
+      ]
+    ]
+  }
+}

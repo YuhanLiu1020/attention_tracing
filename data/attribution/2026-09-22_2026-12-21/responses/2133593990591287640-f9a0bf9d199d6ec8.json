@@ -1,0 +1,75 @@
+{
+  "unit_id": "2133593990591287640",
+  "at": "2026-12-21T06:50:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1433,
+    "completion_tokens": 316,
+    "total_tokens": 1749,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 409
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Astra 6.2",
+        "name": "Astra 6.2",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Astra 6.2 takes first place and is the first to fully solve all bugs in a single repo (though a small one)!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Fable 5.2",
+        "name": "Fable 5.2",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Fable 5.2 gets close but also costs almost twice.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "find bugs in large repositories",
+        "name": "bug finding in large repositories",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "SWE-sweep challenges models to find bugs in large repositories.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Neon",
+        "name": "Neon",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Neon with xhigh reasoning is actually No 2",
+        "ref": -1
+      }
+    ]
+  }
+}

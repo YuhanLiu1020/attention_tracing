@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-21T15:22:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 643,
+    "completion_tokens": 201,
+    "total_tokens": 844,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 259
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "DeepSeek-V4.1-Flash-1214",
+        "DeepSeek-V4.1-Flash-1214 Unsloth quants are here!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "quants",
+        "DeepSeek-V4.1-Flash-1214 Unsloth quants are here!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "MXFP8",
+        "MXFP8 for now only loads in Unsloth"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "fully lossless MXFP8",
+        "UD-Q8_K_XL uses fully lossless MXFP8 whilst UD-Q4_K_XL uses Q8_0 (RMSE 0.0055) so mainline llama.cpp can load it"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "llama.cpp",
+        "UD-Q4_K_XL uses Q8_0 (RMSE 0.0055) so mainline llama.cpp can load it"
+      ]
+    ]
+  },
+  "format_retry": "b3814d7be23010942f2f27f743d2235ed205ea33196caf3f7577df433b202305.json"
+}

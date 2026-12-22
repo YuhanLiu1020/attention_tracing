@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T10:41:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1291,
+    "completion_tokens": 322,
+    "total_tokens": 1613,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 139
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "SWE-sweep",
+        "name": "SWE-sweep",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "One more update to the SWE-sweep leaderboard: Gemini 4 Neon with xhigh effort is No 2 in our ranking!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Neon",
+        "name": "Gemini 4 Neon",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Neon with xhigh effort is No 2 in our ranking! Very good scaling with effort parameter",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "effort parameter",
+        "name": "reasoning effort parameter",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Very good scaling with effort parameter",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Neon",
+        "name": "Gemini 4 Neon",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I only added the Neon run with default reasoning, not the xhigh one",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 644,
+    "completion_tokens": 85,
+    "total_tokens": 729,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 260
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Agentic workflows",
+        "Agentic workflows work great (and the talk is interesting btw) when you know the project and own the feedback loop."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "agent-generated PRs",
+        "maintainers are increasingly flooded with agent-generated PRs that can be technically valid and well-verified, but still solve problems nobody asked to solve."
+      ]
+    ]
+  }
+}

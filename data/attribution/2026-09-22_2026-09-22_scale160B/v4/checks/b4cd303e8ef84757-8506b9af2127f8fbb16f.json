@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T16:06:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 544,
+    "completion_tokens": 67,
+    "total_tokens": 611,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 160
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SynthID Detector",
+        "SynthID Detector (http://synthid.com) is now publicly available, supporting the Nano Banana 2.1, @OpenAI, @nvidia, Kakao, and soon @Apple."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "unit_id": "2105714225821667558",
+  "at": "2026-12-21T06:49:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1320,
+    "completion_tokens": 71,
+    "total_tokens": 1391,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 296
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Luna",
+        "name": "Luna",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Luna just explores more and also edits more.",
+        "ref": -1
+      }
+    ]
+  }
+}

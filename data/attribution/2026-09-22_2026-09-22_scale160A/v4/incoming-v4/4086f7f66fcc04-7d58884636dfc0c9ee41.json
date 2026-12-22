@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1929,
+    "completion_tokens": 85,
+    "total_tokens": 2014,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 649
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LLM-style methods",
+        "name": "LLM-Style Signal Analysis",
+        "sector": "bio",
+        "leaf": "clinical_ai",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "it's great to see LLM-style methods starting to help sift through the signals",
+        "ref": -1
+      }
+    ]
+  }
+}

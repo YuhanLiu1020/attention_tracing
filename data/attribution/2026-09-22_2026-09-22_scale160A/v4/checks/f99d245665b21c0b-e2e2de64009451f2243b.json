@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-21T14:53:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 552,
+    "completion_tokens": 102,
+    "total_tokens": 654,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 168
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Claude",
+        "Turns out you can just ask Claude to assess the safety of each conversation in context. It catches most of what a prompted classifier does, generalizes to unseen harms, and improves as models do."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "prompted classifier",
+        "It catches most of what a prompted classifier does, generalizes to unseen harms, and improves as models do."
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

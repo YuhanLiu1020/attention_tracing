@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2247,
+    "completion_tokens": 272,
+    "total_tokens": 2519,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 327
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Scaling Laws",
+        "Bitter Lesson",
+        "以计算规模而非人工方法为长期优势来源的通用原则，区别于具体性能-规模关系。"
+      ],
+      [
+        1,
+        "NEST",
+        "Post-Training Methods",
+        "Thought Pattern Training",
+        "通过后训练固化特定思维模式以摊薄推理成本的方法。"
+      ],
+      [
+        2,
+        "NEST",
+        "Post-Training Methods",
+        "Post-Training Mode Collapse",
+        "后训练导致模型输出多样性下降的现象。"
+      ],
+      [
+        3,
+        "NEST",
+        "Training Data",
+        "Training Data Coverage",
+        "训练数据对目标思维模式或能力覆盖程度的度量。"
+      ],
+      [
+        4,
+        "NEST",
+        "Training Data",
+        "Offline Training World",
+        "为训练提供完全缓存、索引或合成环境的离线世界。"
+      ],
+      [
+        5,
+        "NEST",
+        "Post-Training Methods",
+        "LoRA Adapter Training",
+        "使用 LoRA 适配器进行后训练并比较工具调用效率的方法。"
+      ],
+      [
+        6,
+        "MERGE",
+        "Training Data",
+        "Training Data",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Post-Training Methods",
+        "Continued Pre-Training",
+        "在已有模型上继续预训练以扩展语言或领域能力。"
+      ],
+      [
+        8,
+        "MERGE",
+        "Training Data",
+        "Training Data",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Post-Training Methods",
+        "Nvfp4 Training",
+        "在 NVFP4 低精度格式下完成预训练、中期训练和后训练。"
+      ]
+    ]
+  }
+}

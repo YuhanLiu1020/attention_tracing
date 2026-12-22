@@ -1,0 +1,68 @@
+{
+  "at": "2026-12-21T10:42:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 731,
+    "completion_tokens": 281,
+    "total_tokens": 1012,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 347
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "3D perception",
+        "But the 3D perception capability itself underneath is underexplored."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "zero reward",
+        "Without it, open-source models like Qwen can't climb the ladder, because all you get is zero reward on every rollout."
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "Molmo 3",
+        "Molmo 3 studies how to bring 3D perception into a fully open VLM: depth, surface normals, multi-view, 3D boxes and spatial reasoning in one model, with weights, data and code all released."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "3D perception",
+        "But the 3D perception capability itself underneath is underexplored."
+      ],
+      [
+        5,
+        "discuss",
+        2,
+        "3D grounding",
+        "Happy to have worked with the team on its 3D grounding capabilities, building on our previous work, WildDet3D (https://allenai.github.io/WildDet3D)."
+      ],
+      [
+        6,
+        "context"
+      ],
+      [
+        7,
+        "discuss",
+        1,
+        "fully open VLM",
+        "Molmo 3 studies how to bring 3D perception into a fully open VLM: depth, surface normals, multi-view, 3D boxes and spatial reasoning in one model, with weights, data and code all released."
+      ]
+    ]
+  }
+}

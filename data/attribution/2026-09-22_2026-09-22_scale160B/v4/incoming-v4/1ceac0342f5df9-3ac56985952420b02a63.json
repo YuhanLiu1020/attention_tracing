@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:05:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1987,
+    "completion_tokens": 169,
+    "total_tokens": 2156,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 707
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "pervasive overfitting of models",
+        "name": "Benchmark Overfitting",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Looking at the decision index benchmarks and wow pervasive overfitting of models!!!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "huge drift",
+        "name": "Public Private Score Drift",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I'm more likely to use a model that has a high & consistent public + private score vs. those with a huge drift",
+        "ref": -1
+      }
+    ]
+  }
+}

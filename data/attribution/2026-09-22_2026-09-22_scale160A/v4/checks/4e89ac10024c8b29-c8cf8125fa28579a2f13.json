@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:22:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1516,
+    "completion_tokens": 536,
+    "total_tokens": 2052,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 1132
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "NoteBank",
+        "NoteBank (arXiv 2610.15715) is a genuinely neat idea."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "fixed-size state",
+        "Linear attention models compress the whole context into one fixed-size state."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "replay",
+        "The paper calls this feeding back \"replay\", so \"replayed notes\" just means the few notes that were pulled out of the archive and re-read by the model right before it answers."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Gated DeltaNet (GDN)",
+        "And they examine different models such as Gated DeltaNet (GDN), Gated DeltaNet-2 (GDN-2) and Mamba-2."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Gated DeltaNet-2 (GDN-2)",
+        "And they examine different models such as Gated DeltaNet (GDN), Gated DeltaNet-2 (GDN-2) and Mamba-2."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "Mamba-2",
+        "And they examine different models such as Gated DeltaNet (GDN), Gated DeltaNet-2 (GDN-2) and Mamba-2."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "RULER",
+        "They examine 6 retrieval tasks from RULER needle-in-a-haystack at 1M context tokens with 1.3B fully recurrent models that were pretrained on 2K to 4K sequences."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "tasks that need several facts at once",
+        "The simplest single-needle task comes back at 93 to 98% on every backbone, but tasks that need several facts at once lag well behind."
+      ],
+      [
+        8,
+        "discuss",
+        0,
+        "Qwen3.5-9B",
+        "Never the less, they use a Qwen3.5-9B model (which has with 24 GDN blocks and 8 full self-attention blocks at 3:1 ratio)."
+      ],
+      [
+        9,
+        "discuss",
+        0,
+        "LongBench-v2",
+        "On LongBench-v2 they get improvement from 46.1% to 49.3% which is impressive."
+      ],
+      [
+        10,
+        "discuss",
+        0,
+        "MemoryAgentBench",
+        "Also on MemoryAgentBench, they get improvements from 55.7 to 56.8."
+      ],
+      [
+        11,
+        "discuss",
+        0,
+        "sliding-window scheme",
+        "Also, it could be interesting to make the attention less powerful by using a sliding-window scheme and see how much NoteBank can help in a hybrid setting."
+      ]
+    ]
+  }
+}

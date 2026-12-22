@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1989,
+    "completion_tokens": 38,
+    "total_tokens": 2027,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 197
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Swarms",
+        "多个智能体围绕同一目标并行协作并通过消息板等机制共享信息的群体组织方式。"
+      ]
+    ]
+  }
+}

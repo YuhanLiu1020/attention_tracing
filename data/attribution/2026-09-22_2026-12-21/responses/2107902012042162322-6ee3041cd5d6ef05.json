@@ -1,0 +1,33 @@
+{
+  "unit_id": "2107902012042162322",
+  "at": "2026-12-21T06:49:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1221,
+    "completion_tokens": 97,
+    "total_tokens": 1318,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 197
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Haiku 5.5",
+        "name": "Claude Haiku 5.5",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "With Haiku 5.5 it is now easy for you to find a spot on the pareto frontier with any token budget.",
+        "ref": -1
+      }
+    ]
+  }
+}

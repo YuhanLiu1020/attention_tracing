@@ -1,0 +1,72 @@
+{
+  "at": "2026-12-21T11:33:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1234,
+    "completion_tokens": 130,
+    "total_tokens": 1364,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 850
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Alignment",
+        "Alignment Interventions"
+      ],
+      [
+        1,
+        "NEST",
+        "Capability Evaluation",
+        "Human-Level Generality Evaluation"
+      ],
+      [
+        2,
+        "MERGE",
+        "Model Alignment",
+        "Model Alignment"
+      ],
+      [
+        3,
+        "NEST",
+        "Model Alignment",
+        "Safety Routing"
+      ],
+      [
+        4,
+        "NEST",
+        "Capability Evaluation",
+        "Error Rate Halving Time"
+      ],
+      [
+        5,
+        "NEST",
+        "Capability Evaluation",
+        "Jagged Capability Frontier"
+      ],
+      [
+        6,
+        "NEST",
+        "Model Alignment",
+        "Unsafe Model Knowledge Retention"
+      ],
+      [
+        7,
+        "NEST",
+        "Model Alignment",
+        "Alignment Evaluation"
+      ],
+      [
+        8,
+        "NEST",
+        "Capability Evaluation",
+        "Effective Compute Index"
+      ]
+    ]
+  }
+}

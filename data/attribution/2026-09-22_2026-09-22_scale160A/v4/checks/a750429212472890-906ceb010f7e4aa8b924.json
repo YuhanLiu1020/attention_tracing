@@ -1,0 +1,71 @@
+{
+  "at": "2026-12-21T14:54:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 736,
+    "completion_tokens": 330,
+    "total_tokens": 1066,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 352
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "joint embedding predictive architectures (JEPA)",
+        "Until I realized you had to abandon generative models and use joint embedding predictive architectures (JEPA)"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "world models",
+        "Things started to work in the last few years with JEPA and world models."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "video prediction",
+        "I've tried to train models to do video prediction for the better part of the last 20 years, and largely failing for the first 15."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "generative models",
+        "Until I realized you had to abandon generative models and use joint embedding predictive architectures (JEPA)"
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "Llama",
+        "I was very supportive of LLM projects at FAIR (e.g. the project that became Llama), and played a role on convincing Mark to create an AI-first product division around Llama, and pushed to open source Llama-2."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "Llama-2",
+        "I was very supportive of LLM projects at FAIR (e.g. the project that became Llama), and played a role on convincing Mark to create an AI-first product division around Llama, and pushed to open source Llama-2."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "open source",
+        "I was very supportive of LLM projects at FAIR (e.g. the project that became Llama), and played a role on convincing Mark to create an AI-first product division around Llama, and pushed to open source Llama-2."
+      ]
+    ]
+  }
+}

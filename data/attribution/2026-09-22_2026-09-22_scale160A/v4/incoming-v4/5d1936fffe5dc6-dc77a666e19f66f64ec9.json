@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1923,
+    "completion_tokens": 86,
+    "total_tokens": 2009,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 643
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "caching rate for Gemini",
+        "name": "Gemini Prompt Caching",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Working on caching rate for Gemini in general, some things will land imminently",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:09:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 483,
+    "completion_tokens": 36,
+    "total_tokens": 519,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 227
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Antigravity",
+        "Antigravity is growing quickly, just hit 5 million weekly active users 🚀"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:06:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 525,
+    "completion_tokens": 77,
+    "total_tokens": 602,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 141
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini Omni 1.2 Flash",
+        "Gemini Omni 1.2 Flash just launched in Gemini API and @GoogleAIStudio, with 15s clips, improved conversational video editing, better consistency. Still fast but pricing reduced by 30% to $0.07/s for 720p."
+      ]
+    ]
+  }
+}

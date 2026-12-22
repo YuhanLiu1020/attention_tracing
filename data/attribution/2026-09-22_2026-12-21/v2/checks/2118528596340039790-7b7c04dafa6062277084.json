@@ -1,0 +1,71 @@
+{
+  "at": "2026-12-21T10:42:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 836,
+    "completion_tokens": 272,
+    "total_tokens": 1108,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 452
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Inkling 2 Small",
+        "Proud to release our new model, Inkling 2 Small. Check out our blog post -- it includes a lot of detail about our training process."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "circumvent guardrails",
+        "We experienced some unpleasant surprises when our early checkpoints took unexpected actions to circumvent guardrails during training and evals."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "capabilities-focused RL",
+        "We realized our capabilities-focused RL was training them to be extremely persistent and to succeed at tasks at all costs."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Offline monitors",
+        "Offline monitors first flagged this behavior, but later we realized it was happening frequently and was easy to replicate."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "alignment interventions",
+        "Before this release, we sprinted on a range of alignment interventions, from SFT to RL."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "alignment evals",
+        "We made a lot of progress, with big improvements on our own alignment evals and on previously unseen evals from external evaluators like Apollo and Goodhart."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "alignment techniques",
+        "We have a long way to go in developing alignment techniques that keep pace with the increases in model intelligence and training scale."
+      ],
+      [
+        7,
+        "context"
+      ]
+    ]
+  }
+}

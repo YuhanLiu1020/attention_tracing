@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:06:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 573,
+    "completion_tokens": 188,
+    "total_tokens": 761,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 189
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "MCP servers",
+        "Agent harnesses should replace built-in multi-agent features with an MCP servers of the harness itself."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "multi-agent features",
+        "Agent harnesses should replace built-in multi-agent features with an MCP servers of the harness itself."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "loop/cli recursively",
+        "Use the same loop/cli recursively to create new threads ... or search in them."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "MCP events",
+        "Use MCP events for subscriptions."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "message board collaboration",
+        "You could rebuild message board collaboration for model 1 and have orechstrator pattern for model 2"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "orechstrator pattern",
+        "You could rebuild message board collaboration for model 1 and have orechstrator pattern for model 2"
+      ]
+    ]
+  }
+}

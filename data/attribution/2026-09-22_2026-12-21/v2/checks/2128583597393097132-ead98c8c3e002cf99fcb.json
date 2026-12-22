@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T10:42:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 516,
+    "completion_tokens": 99,
+    "total_tokens": 615,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 260
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SWE-sweep",
+        "Congrats to MiniMax on excellent results on SWE-sweep (3.9%) and ProgramBench (40.0% almost resolved)!!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "ProgramBench",
+        "Congrats to MiniMax on excellent results on SWE-sweep (3.9%) and ProgramBench (40.0% almost resolved)!!"
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

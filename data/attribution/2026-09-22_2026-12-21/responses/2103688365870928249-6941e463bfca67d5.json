@@ -1,0 +1,47 @@
+{
+  "unit_id": "2103688365870928249",
+  "at": "2026-12-21T06:49:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1141,
+    "completion_tokens": 143,
+    "total_tokens": 1284,
+    "prompt_tokens_details": {
+      "cached_tokens": 896
+    },
+    "prompt_cache_hit_tokens": 896,
+    "prompt_cache_miss_tokens": 245
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "doesn't understand times",
+        "name": "time understanding",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Gemini still doesn't understand times (8h to go!)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini",
+        "name": "Gemini",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Gemini still doesn't understand times (8h to go!)",
+        "ref": -1
+      }
+    ]
+  }
+}

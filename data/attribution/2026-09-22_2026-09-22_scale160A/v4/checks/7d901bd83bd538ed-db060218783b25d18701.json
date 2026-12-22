@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:21:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 145,
+    "total_tokens": 703,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 174
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Haiku 5.5",
+        "Haiku 5.5 is 20x cheaper than Sonnet 5.5 (for <100k input tok), fast, and great for sub-agent parallelization."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "sub-agent parallelization",
+        "Haiku 5.5 is 20x cheaper than Sonnet 5.5 (for <100k input tok), fast, and great for sub-agent parallelization."
+      ],
+      [
+        3,
+        "build",
+        0,
+        "maps",
+        "i've been building maps w/ many Haiku 5.5 sub-agents that stream drawing commands to a shared canvas:"
+      ]
+    ]
+  }
+}

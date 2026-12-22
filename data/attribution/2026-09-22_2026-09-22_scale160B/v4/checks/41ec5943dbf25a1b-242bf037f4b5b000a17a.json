@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:58:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 546,
+    "completion_tokens": 58,
+    "total_tokens": 604,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 162
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "scaling experiments",
+        "yeah, we have some very simple scaling experiments in the paper (more like consecutive agents or lots of independent agents and summing up what they find). Definitely helped a bit, but also less than expected."
+      ]
+    ]
+  }
+}

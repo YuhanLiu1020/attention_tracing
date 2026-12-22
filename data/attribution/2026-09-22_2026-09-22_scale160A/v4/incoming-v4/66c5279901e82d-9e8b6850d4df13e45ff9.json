@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1950,
+    "completion_tokens": 102,
+    "total_tokens": 2052,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 670
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "ML4",
+        "name": "ML4",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "ML4 is a 1T model with 49B active. Amazing performance across coding, agentic workflows, and multimodal understanding. Competitive with the strongest OSS models, weights drop end of month",
+        "ref": -1
+      }
+    ]
+  }
+}

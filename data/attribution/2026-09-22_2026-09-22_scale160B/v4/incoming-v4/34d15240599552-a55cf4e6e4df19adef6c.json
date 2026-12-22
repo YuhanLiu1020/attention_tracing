@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:02:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1959,
+    "completion_tokens": 80,
+    "total_tokens": 2039,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 679
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "higher efforts",
+        "name": "Test-Time Compute Scaling",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "models can be smarter in higher efforts, therefore solve some problems with less tokens.",
+        "ref": -1
+      }
+    ]
+  }
+}

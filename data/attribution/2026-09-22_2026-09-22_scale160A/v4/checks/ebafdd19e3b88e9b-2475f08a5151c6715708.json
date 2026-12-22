@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:03:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 488,
+    "completion_tokens": 114,
+    "total_tokens": 602,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 232
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LoRA adapter",
+        "Instead of having endless arguments about which (model, harness) pair gives the best vibes, it turns out you can just train a LoRA adapter to be good at each harness separately and swap them at runtime."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "harness",
+        "Instead of having endless arguments about which (model, harness) pair gives the best vibes, it turns out you can just train a LoRA adapter to be good at each harness separately and swap them at runtime."
+      ]
+    ]
+  }
+}

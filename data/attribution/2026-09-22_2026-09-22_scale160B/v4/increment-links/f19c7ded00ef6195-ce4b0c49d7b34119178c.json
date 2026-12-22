@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1972,
+    "completion_tokens": 54,
+    "total_tokens": 2026,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 180
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Reinforcement Learning",
+        "Turn-Level Q-Function",
+        "在强化学习或后训练中，以监督奖励建模方式拟合回合级 Q 函数，用于估计多轮交互中单轮动作的回报。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-21T14:55:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 615,
+    "completion_tokens": 150,
+    "total_tokens": 765,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 231
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Hyenas",
+        "Check out Microsoft FORGE Lab’s work on Hyenas, the system powering MDASH!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "code enrichment technique",
+        "I had the pleasure of working on the code enrichment technique, guiding agents to infer and reason about cross-procedure program specs."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "implicit program specifications",
+        "How can agents reason about implicit program specifications at repository scale to uncover vulnerabilities?"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "cross-procedure program specs",
+        "I had the pleasure of working on the code enrichment technique, guiding agents to infer and reason about cross-procedure program specs."
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-21T10:42:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 553,
+    "completion_tokens": 137,
+    "total_tokens": 690,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 169
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        2,
+        "Reflex",
+        "Introducing Reflex: whole-body humanoid catching in ~1s from egocentric RGB-D only. No mocap, no teleop."
+      ],
+      [
+        1,
+        "discuss",
+        2,
+        "whole-body humanoid catching",
+        "Introducing Reflex: whole-body humanoid catching in ~1s from egocentric RGB-D only. No mocap, no teleop."
+      ],
+      [
+        2,
+        "discuss",
+        2,
+        "egocentric RGB-D",
+        "Introducing Reflex: whole-body humanoid catching in ~1s from egocentric RGB-D only. No mocap, no teleop."
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "context"
+      ]
+    ]
+  }
+}

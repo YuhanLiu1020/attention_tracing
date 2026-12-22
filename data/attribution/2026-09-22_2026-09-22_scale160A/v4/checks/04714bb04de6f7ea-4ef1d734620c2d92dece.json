@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:08:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 543,
+    "completion_tokens": 129,
+    "total_tokens": 672,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 159
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Motionbricks v0.2",
+        "Motionbricks v0.2 is here!\n✅ New SOMA model + Unitree G1, one runtime\n✅ Inbetweener & Scene Preview\n✅ Author interactions without retraining\n✅ ONNX, HF checkpoints, tutorials\nhttps://github.com/NVlabs/motionbricks"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "SOMA model",
+        "✅ New SOMA model + Unitree G1, one runtime"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Author interactions",
+        "✅ Author interactions without retraining"
+      ]
+    ]
+  }
+}

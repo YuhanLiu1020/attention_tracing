@@ -1,0 +1,95 @@
+{
+  "at": "2026-12-21T14:55:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 819,
+    "completion_tokens": 416,
+    "total_tokens": 1235,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 435
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Model-based planning",
+        "Model-based planning (Adjoint state method) goes back to the late 1950/early 1960s, MPC (which includes updating the model online) to the 1970s."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "MPC",
+        "Model-based planning (Adjoint state method) goes back to the late 1950/early 1960s, MPC (which includes updating the model online) to the 1970s."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "RL",
+        "This predates modern formulations of RL by at least a decade."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "value function",
+        "Now, learning a value function or critic is RL-like."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "world model",
+        "But if you already have a good world model making predictions in representation space, the value function is merely a tiny task-specific projection head on top of your world model encoder."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "hierarchical WM",
+        "Ultimately, planning must be hierarchical (with a hierarchical WM) to be efficient and use gradient-based optimization (see our paper on H-JEPA)."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "H-JEPA",
+        "Ultimately, planning must be hierarchical (with a hierarchical WM) to be efficient and use gradient-based optimization (see our paper on H-JEPA)."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "sample efficient",
+        "Planning is *not* sample inefficient, on the contrary it is very sample efficient, allowing to solve unknown problems zero shot."
+      ],
+      [
+        8,
+        "discuss",
+        0,
+        "compute inefficient",
+        "Planning (particularly non-hierarchical) is *compute inefficient*."
+      ],
+      [
+        9,
+        "discuss",
+        0,
+        "amortized inference",
+        "But there are easy ways to accelerate it using \"amortized inference\" (which amounts to training task-dependent, goal-conditioned policies to predict the results of planning)."
+      ],
+      [
+        10,
+        "discuss",
+        0,
+        "generalizes",
+        "It also generalizes much more widely than task-specific policies."
+      ]
+    ]
+  }
+}

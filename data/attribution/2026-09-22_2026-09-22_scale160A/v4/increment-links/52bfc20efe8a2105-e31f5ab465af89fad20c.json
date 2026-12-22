@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1973,
+    "completion_tokens": 37,
+    "total_tokens": 2010,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 181
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Theorem Proving",
+        "Proof Scaling Laws",
+        "研究数学证明搜索中计算量、搜索规模与证明成功率之间规模关系的规律。"
+      ]
+    ]
+  }
+}

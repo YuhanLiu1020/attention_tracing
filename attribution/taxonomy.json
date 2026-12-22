@@ -1,0 +1,77 @@
+{
+  "version": "r1",
+  "layers": {
+    "基础设施与系统": [
+      "infra"
+    ],
+    "模型与算法": [
+      "foundation",
+      "reasoning"
+    ],
+    "智能体与应用": [
+      "agents",
+      "coding",
+      "creative"
+    ],
+    "安全、理论与科学": [
+      "safety",
+      "math",
+      "bio",
+      "physics",
+      "robotics"
+    ],
+    "产业与生态": [
+      "industry"
+    ]
+  },
+  "sectors": {
+    "infra": [
+      "Compute, Chips & Infra",
+      "chips,datacenters,power_supply,inference_engine,edge_deployment,distributed_training,compilers"
+    ],
+    "foundation": [
+      "Foundation Models & Data",
+      "architectures,pretraining,multimodal,data_quality,synthetic_data,model_evaluation,scaling_laws"
+    ],
+    "reasoning": [
+      "Reasoning & Post-training",
+      "reasoning,reinforcement_learning,alignment,distillation,post_training"
+    ],
+    "agents": [
+      "Agents & Context Systems",
+      "orchestration,agent_evaluation,context_engineering,memory,retrieval,tool_use"
+    ],
+    "coding": [
+      "Coding & DevTools",
+      "coding_agents,software_evaluation,developer_tools,software_automation"
+    ],
+    "creative": [
+      "Creative & Multimodal Apps",
+      "image_generation,video_generation,audio_generation,realtime_interaction"
+    ],
+    "safety": [
+      "Safety, Security & Cryptography",
+      "ai_safety,red_teaming,cybersecurity,cryptography,privacy,interpretability"
+    ],
+    "math": [
+      "Math & Formal Verification",
+      "math_reasoning,theorem_proving,formal_verification,theory"
+    ],
+    "bio": [
+      "Bio, Med & Healthcare",
+      "life_sciences,drug_discovery,clinical_ai"
+    ],
+    "physics": [
+      "Physics, Materials & Energy",
+      "physics_simulation,materials,quantum,energy_science"
+    ],
+    "robotics": [
+      "Embodied AI & Robotics",
+      "robot_learning,robot_data,world_models,spatial_intelligence,embodied_agents"
+    ],
+    "industry": [
+      "Industry, Open-Source & Policy",
+      "open_source,commercialization,company_strategy,policy"
+    ]
+  }
+}

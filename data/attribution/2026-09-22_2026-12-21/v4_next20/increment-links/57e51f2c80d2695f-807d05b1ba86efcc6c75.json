@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2190,
+    "completion_tokens": 160,
+    "total_tokens": 2350,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 398
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Training Data",
+        "Data and RL Environments",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Training Data",
+        "CRUD Delete Training Coverage",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Tool Call Overhead",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Training Data",
+        "Data Hillclimbing",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Training Data",
+        "Data Seeding",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Training Data",
+        "Training Data Transparency",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Post-Training Methods",
+        "Agent Tool-Use Training",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Training Data",
+        "Arena Style Preference Data",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "Programmatic Tool-Calling",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Training Data",
+        "Action-Native Training",
+        ""
+      ]
+    ]
+  }
+}

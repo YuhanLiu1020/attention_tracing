@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:24:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1925,
+    "completion_tokens": 83,
+    "total_tokens": 2008,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 645
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agent",
+        "name": "Agent Applications",
+        "sector": "agents",
+        "leaf": "agent_applications",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "I have an agent that reads all my threads and checks wether I forget to go back to them.",
+        "ref": -1
+      }
+    ]
+  }
+}

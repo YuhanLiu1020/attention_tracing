@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:31:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 308,
+    "completion_tokens": 9,
+    "total_tokens": 317,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 180
+  },
+  "decision": {
+    "term": "Inductive Reasoning Paradigm"
+  }
+}

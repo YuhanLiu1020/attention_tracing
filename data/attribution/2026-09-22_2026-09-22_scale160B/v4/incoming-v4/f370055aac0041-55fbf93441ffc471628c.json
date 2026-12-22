@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:02:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1934,
+    "completion_tokens": 179,
+    "total_tokens": 2113,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 142
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "ultra long horizon software factories",
+        "name": "Long-Horizon Software Automation",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I think people underestimate the difficulty in going from human-in-the-loop coding agents to ultra long horizon software factories and managing the tail risk scenarios to keep them working effectively and securely",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "human-in-the-loop coding agents",
+        "name": "Coding Agents",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "going from human-in-the-loop coding agents to ultra long horizon software factories",
+        "ref": -1
+      }
+    ]
+  }
+}

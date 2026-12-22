@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T10:42:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 518,
+    "completion_tokens": 50,
+    "total_tokens": 568,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "price-sensitive latent demand",
+        "Revenue goes up in both cases because there is both a core of price-insensitive demand and huge amount of price-sensitive latent demand."
+      ]
+    ]
+  }
+}

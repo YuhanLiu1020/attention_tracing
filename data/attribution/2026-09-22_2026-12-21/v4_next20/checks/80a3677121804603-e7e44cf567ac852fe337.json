@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:21:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 486,
+    "completion_tokens": 54,
+    "total_tokens": 540,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 230
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "coding agent workflows",
+        "e2e and unit tests are broken with coding agent workflows"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "reward-hacking proof",
+        "We need something more formal and reward-hacking proof"
+      ]
+    ]
+  }
+}

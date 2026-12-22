@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:02:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 605,
+    "completion_tokens": 177,
+    "total_tokens": 782,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 221
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "discovering and patching vulnerabilities in open source codebases",
+        "We are now allocating a significant amount of our frontier compute towards discovering and patching vulnerabilities in open source codebases, fully pro bono."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "local privilege escalation (LPE) vulnerabilities in Linux",
+        "Before AI, security researchers might discover ~20 local privilege escalation (LPE) vulnerabilities in Linux in a typical year."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "upcoming frontier cyber model",
+        "In one week's time, our upcoming frontier cyber model was able to find ~1000 LPE vulnerabilities using about $1M of tokens."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "novel classes of Linux exploitation techniques",
+        "In the process, it was able to discover at least 10 novel classes of Linux exploitation techniques."
+      ]
+    ]
+  }
+}

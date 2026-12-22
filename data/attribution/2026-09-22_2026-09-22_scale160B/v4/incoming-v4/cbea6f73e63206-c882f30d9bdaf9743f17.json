@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:06:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1971,
+    "completion_tokens": 272,
+    "total_tokens": 2243,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 179
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "LLMs have quite limited ability",
+        "name": "LLM Exploration Priors",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Humans use priors for intelligent exploration, but LLMs have quite limited ability.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "save/restore checkpoints",
+        "name": "Checkpoint Branching",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "save/restore checkpoints let the agent choose where to branch and balance explore vs exploit itself.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "NetHack+'s Prime-Agent-Explore",
+        "name": "NetHack+ Prime-Agent-Explore",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "In NetHack+'s Prime-Agent-Explore, save/restore checkpoints let the agent choose where to branch and balance explore vs exploit itself.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1970,
+    "completion_tokens": 41,
+    "total_tokens": 2011,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 178
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Prompt Logit Guidance",
+        "在生成时用提示词条件下的 logits 对基础模型输出进行引导的推理干预机制。"
+      ]
+    ]
+  }
+}

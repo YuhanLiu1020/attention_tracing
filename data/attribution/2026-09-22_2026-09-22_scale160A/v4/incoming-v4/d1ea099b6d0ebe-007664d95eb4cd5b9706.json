@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T14:54:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2070,
+    "completion_tokens": 509,
+    "total_tokens": 2579,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 790
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "auto-regressive LLMs",
+        "name": "Auto-regressive LLMs",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I made statements about the limitations of *auto-regressive* LLMs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "generative architectures",
+        "name": "Generative Architectures",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "My current statement is about the limitations of *generative architectures*, particularly generative architectures that operate in discrete symbol space, of which LLMs are a prime example.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "high-dimensional, continuous, and noisy real-world signals",
+        "name": "High-dimensional Continuous Noisy Signals",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "These architectures simply do not handle high-dimensional, continuous, and noisy real-world signals very well.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "non-generative architectures operating in continuous space",
+        "name": "Non-generative Continuous Architectures",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "For this you need *non-generative* architectures operating in continuous space, such as JEPA.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "JEPA",
+        "name": "JEPA",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "For this you need *non-generative* architectures operating in continuous space, such as JEPA.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "discrete token paradigm",
+        "name": "Discrete Token Paradigm",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But this progress will come by moving away from the LLM / generative / discrete token paradigm.",
+        "ref": -1
+      }
+    ]
+  }
+}

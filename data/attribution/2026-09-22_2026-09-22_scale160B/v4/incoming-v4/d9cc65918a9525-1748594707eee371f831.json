@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:03:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1954,
+    "completion_tokens": 167,
+    "total_tokens": 2121,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 674
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "inference benchmarks",
+        "name": "Inference Benchmark Pitfalls",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "There are many gotchas in inference benchmarks and I’ve seen so many overclaims.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inference engine",
+        "name": "Inference Engine",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Also if you only measure bs=1 that’s not an inference engine that’s a model runner",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 481,
+    "completion_tokens": 68,
+    "total_tokens": 549,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 225
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Qwen4",
+        "we've adapted their RL recipe to Qwen4 to push the pareto frontier of local models"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "RL recipe",
+        "we've adapted their RL recipe to Qwen4 to push the pareto frontier of local models"
+      ]
+    ]
+  }
+}

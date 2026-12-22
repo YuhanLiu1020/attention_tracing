@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1885,
+    "completion_tokens": 67,
+    "total_tokens": 1952,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 605
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Compute",
+        "name": "Compute Infrastructure",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Compute is eating the software",
+        "ref": -1
+      }
+    ]
+  }
+}

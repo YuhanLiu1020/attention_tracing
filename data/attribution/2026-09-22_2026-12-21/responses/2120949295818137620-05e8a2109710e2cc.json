@@ -1,0 +1,47 @@
+{
+  "unit_id": "2120949295818137620",
+  "at": "2026-12-21T06:49:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1223,
+    "completion_tokens": 165,
+    "total_tokens": 1388,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1223
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "automated red teaming",
+        "name": "automated red teaming",
+        "sector": "safety",
+        "leaf": "red_teaming",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Today we’re sharing how we use automated red teaming at Anthropic.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "strong jailbreaks",
+        "name": "jailbreak discovery",
+        "sector": "safety",
+        "leaf": "red_teaming",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We want to find strong jailbreaks early, so we can test and improve our safeguards.",
+        "ref": -1
+      }
+    ]
+  }
+}

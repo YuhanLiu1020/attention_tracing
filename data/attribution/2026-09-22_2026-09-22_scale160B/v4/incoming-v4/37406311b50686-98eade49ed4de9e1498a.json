@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:06:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1948,
+    "completion_tokens": 230,
+    "total_tokens": 2178,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 156
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "System 1",
+        "name": "System 1 Fast Model",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "System 1 is the fast model (jev)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "System 2",
+        "name": "System 2 Slow Reasoning",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "System 2 is the slow reasoning model (LLMs)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "decision model subagent",
+        "name": "Decision Model Subagent",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Decision models are not used by default, but you can ask your agent to run a decision model subagent.",
+        "ref": -1
+      }
+    ]
+  }
+}

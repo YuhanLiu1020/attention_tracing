@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:21:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1930,
+    "completion_tokens": 233,
+    "total_tokens": 2163,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 650
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "DGX Spark",
+        "name": "DGX Spark",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "DGX Spark has optimized kernels already for llama.cpp!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "llama.cpp",
+        "name": "llama.cpp",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "DGX Spark has optimized kernels already for llama.cpp!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Unsloth Desktop",
+        "name": "Unsloth Desktop",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Unsloth Desktop auto detects it as well, and will get the correct llama.cpp prebuilts for your machine!",
+        "ref": -1
+      }
+    ]
+  }
+}

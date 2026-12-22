@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T13:21:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 530,
+    "completion_tokens": 132,
+    "total_tokens": 662,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 146
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "agent experience",
+        "This is why I emphasize agent experience, human agent cognitive load, and CRUD so much."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "human agent cognitive load",
+        "This is why I emphasize agent experience, human agent cognitive load, and CRUD so much."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "CRUD",
+        "This is why I emphasize agent experience, human agent cognitive load, and CRUD so much. Update and delete is important to manage long running systems."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "OOM",
+        "Doing everything from scratch will get penalized by OOM"
+      ]
+    ]
+  }
+}

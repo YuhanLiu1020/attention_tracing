@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1948,
+    "completion_tokens": 101,
+    "total_tokens": 2049,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 668
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT-6.2 Astra",
+        "name": "GPT-6.2 Astra",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "GPT-6.2 Astra is amazing. For $20/month, you can now access a model that surpasses top human intelligence in some domains.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T16:06:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 984,
+    "completion_tokens": 151,
+    "total_tokens": 1135,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 600
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Inkling 2 Small adopts Kimi's attn residuals! :)",
+        "Inkling 2 Small adopts Kimi's attn residuals! :)"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "attn residuals",
+        "Inkling 2 Small adopts Kimi's attn residuals! :)"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Kimi K3",
+        "differences from Kimi K3:"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "conv4",
+        "(plus additionally do local, causal channel independent mixing through conv4)"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "conspicuously missing",
+        "conspicuously missing (could help explain the big bump in compute efficiency :))"
+      ]
+    ]
+  }
+}

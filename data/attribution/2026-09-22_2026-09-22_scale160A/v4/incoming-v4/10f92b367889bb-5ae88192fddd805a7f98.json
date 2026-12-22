@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:22:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2092,
+    "completion_tokens": 271,
+    "total_tokens": 2363,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 812
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "kv caches",
+        "name": "KV Cache Growth",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "But, we can still do better than attention whose kv cache size grows linearly with the context length, and as result at some point you need to evict the kv cache anyways.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "state size is fixed",
+        "name": "Fixed State Size",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "For example, your state size is fixed. Retrieval wont be exact. And as the context gets larger it becomes increasingly important what the state should store vs evict.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "edge device application",
+        "name": "Edge Device Deployment",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "context",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The edge device application is a nice example of where small kv caches are important.",
+        "ref": -1
+      }
+    ]
+  }
+}

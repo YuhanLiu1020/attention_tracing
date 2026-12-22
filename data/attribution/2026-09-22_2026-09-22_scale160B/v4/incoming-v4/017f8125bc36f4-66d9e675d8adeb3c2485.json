@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:55:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1946,
+    "completion_tokens": 251,
+    "total_tokens": 2197,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 666
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "3D / Spatial / Physical agentic tasks",
+        "name": "Physical Agentic Tasks",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "3D / Spatial / Physical agentic tasks will be the next chapter in coding agents and multimodal learning",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "coding agents",
+        "name": "Coding Agents",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "3D / Spatial / Physical agentic tasks will be the next chapter in coding agents and multimodal learning",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "multimodal learning",
+        "name": "Multimodal Learning",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "3D / Spatial / Physical agentic tasks will be the next chapter in coding agents and multimodal learning",
+        "ref": -1
+      }
+    ]
+  }
+}

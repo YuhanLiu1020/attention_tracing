@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-21T15:08:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 529,
+    "completion_tokens": 83,
+    "total_tokens": 612,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 145
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "new evals",
+        "Always great to see new evals where the highest score is less than 15%."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Gemini models",
+        "Also, cool to see the jump from Argon to Carbon and how cost effective the Gemini models are for their level of performance."
+      ]
+    ]
+  }
+}

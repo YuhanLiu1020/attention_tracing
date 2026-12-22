@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 522,
+    "completion_tokens": 51,
+    "total_tokens": 573,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 138
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Generalist Gaming Agent Competition",
+        "日本のX（旧Twitter）界隈では、Kaggleで開催されている新しい「Generalist Gaming Agent Competition」が盛り上がっているようですね。"
+      ]
+    ]
+  }
+}

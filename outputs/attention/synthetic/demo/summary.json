@@ -1,0 +1,20 @@
+{
+  "tag": "合成演示",
+  "start": "2026-01-16",
+  "end": "2026-01-19",
+  "days": 4,
+  "emitted": 2,
+  "suppressed": 1,
+  "peak_breadth": 12,
+  "unique_winning_events": 29,
+  "begin": "2026-01-01",
+  "mode": "observed",
+  "rule": {
+    "cooldown": 5,
+    "min_breadth": 3,
+    "min_momentum": 2.0,
+    "min_strong": 0.3,
+    "repeat_multiple": 2.0
+  },
+  "version": 1
+}

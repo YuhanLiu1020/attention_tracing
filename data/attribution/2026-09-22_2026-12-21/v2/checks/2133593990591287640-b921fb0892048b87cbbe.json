@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T10:42:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 643,
+    "completion_tokens": 157,
+    "total_tokens": 800,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 259
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SWE-sweep",
+        "SWE-sweep challenges models to find bugs in large repositories."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Astra 6.2",
+        "Astra 6.2 takes first place and is the first to fully solve all bugs in a single repo (though a small one)!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Fable 5.2",
+        "Fable 5.2 gets close but also costs almost twice."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "Neon",
+        "Neon with xhigh reasoning is actually No 2"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "find bugs in large repositories",
+        "SWE-sweep challenges models to find bugs in large repositories."
+      ]
+    ]
+  }
+}

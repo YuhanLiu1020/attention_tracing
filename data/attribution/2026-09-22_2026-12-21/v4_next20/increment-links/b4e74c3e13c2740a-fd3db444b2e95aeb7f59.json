@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2248,
+    "completion_tokens": 258,
+    "total_tokens": 2506,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 456
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Formal Verification",
+        "Academic Verification at Scale",
+        "面向大规模学术成果真实性核验的自动化验证流程。"
+      ],
+      [
+        1,
+        "NEST",
+        "Test-Time Compute",
+        "Inference Scaling",
+        "在推理阶段通过扩展搜索或采样计算提升答案质量。"
+      ],
+      [
+        2,
+        "MERGE",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Inference Efficiency",
+        "SSM Inference Caching",
+        "针对状态空间模型推理的缓存复用与状态管理优化。"
+      ],
+      [
+        4,
+        "MERGE",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Inference Efficiency",
+        "Inference Amortization",
+        "通过一次性训练投入分摊后续推理计算成本的机制。"
+      ],
+      [
+        6,
+        "NEST",
+        "ML Systems",
+        "Asymptotic Complexity Analysis",
+        "以增长阶分析系统时间与空间效率的复杂度评估。"
+      ],
+      [
+        7,
+        "NEST",
+        "Context Engineering",
+        "Abstraction Information Loss",
+        "抽象表示引入时对关键信号丢失的识别与控制。"
+      ],
+      [
+        8,
+        "MERGE",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Theorem Proving",
+        "Proof Explanation Gap",
+        "机器生成数学证明向人类解释时的表达缺口。"
+      ]
+    ]
+  }
+}

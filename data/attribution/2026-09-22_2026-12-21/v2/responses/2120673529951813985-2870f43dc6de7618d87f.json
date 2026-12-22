@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:41:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1441,
+    "completion_tokens": 240,
+    "total_tokens": 1681,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 289
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Conversational AI",
+        "name": "conversational AI",
+        "sector": "agents",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Conversational AI is going to transform education and deliver personalized tutoring at scale.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Most current AI tools in education optimize for the wrong thing: getting the answer.",
+        "name": "education AI optimizing for answers over reasoning process",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Most current AI tools in education optimize for the wrong thing: getting the answer.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gakku",
+        "name": "Gakku",
+        "sector": "agents",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Gakku is actually doing that.",
+        "ref": -1
+      }
+    ]
+  }
+}

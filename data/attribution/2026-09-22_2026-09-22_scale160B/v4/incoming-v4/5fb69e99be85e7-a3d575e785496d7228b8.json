@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-21T16:05:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2087,
+    "completion_tokens": 610,
+    "total_tokens": 2697,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 807
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Genie 4",
+        "name": "Genie 4",
+        "sector": "agents",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Genie 4 is the first model we launched on the new Live Interactions API, bringing native WebRTC (with ephemeral tokens) and WebSocket support directly to Interactions and Gemini API.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Live Interactions API",
+        "name": "Live Interactions API",
+        "sector": "agents",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Genie 4 is the first model we launched on the new Live Interactions API, bringing native WebRTC (with ephemeral tokens) and WebSocket support directly to Interactions and Gemini API.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Interactions API",
+        "name": "Interactions API",
+        "sector": "agents",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "When we started building the Interactions API, one of our main goals was making sure standard API calls and real-time and long running sessions share one consistent interface.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini API",
+        "name": "Gemini API",
+        "sector": "agents",
+        "leaf": "realtime_interaction",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "This is part of our ongoing work to improve Gemini API experience.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "WebRTC",
+        "name": "WebRTC",
+        "sector": "agents",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "bringing native WebRTC (with ephemeral tokens) and WebSocket support directly to Interactions and Gemini API.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "WebSocket",
+        "name": "WebSocket",
+        "sector": "agents",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "bringing native WebRTC (with ephemeral tokens) and WebSocket support directly to Interactions and Gemini API.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "real-time and long running sessions",
+        "name": "Real-Time Long-Running Sessions",
+        "sector": "agents",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "one of our main goals was making sure standard API calls and real-time and long running sessions share one consistent interface.",
+        "ref": -1
+      }
+    ]
+  }
+}

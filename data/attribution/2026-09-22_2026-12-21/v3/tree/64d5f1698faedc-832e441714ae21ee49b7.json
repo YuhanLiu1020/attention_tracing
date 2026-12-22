@@ -1,0 +1,66 @@
+{
+  "at": "2026-12-21T11:33:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1190,
+    "completion_tokens": 128,
+    "total_tokens": 1318,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 806
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Differentiable Curve Interpolation"
+      ],
+      [
+        1,
+        "NEST",
+        "Information Security",
+        "Vulnerable Cryptocurrency Wallets"
+      ],
+      [
+        2,
+        "NEST",
+        "Information Security",
+        "Elliptic Curve Cryptography"
+      ],
+      [
+        3,
+        "NEST",
+        "Information Security",
+        "Concrete Security Definitions"
+      ],
+      [
+        4,
+        "NEST",
+        "Information Security",
+        "Secp256k1 Curve"
+      ],
+      [
+        5,
+        "NEST",
+        "Quantum Information",
+        "Quantum Entanglement"
+      ],
+      [
+        6,
+        "NEST",
+        "Quantum Information",
+        "Euclidean Tensor Geometry"
+      ],
+      [
+        7,
+        "NEST",
+        "Quantum Information",
+        "Distance-Weighted Entanglement"
+      ]
+    ]
+  }
+}

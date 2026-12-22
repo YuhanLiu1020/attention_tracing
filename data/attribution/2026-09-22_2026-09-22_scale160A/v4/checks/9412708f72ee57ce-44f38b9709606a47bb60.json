@@ -1,0 +1,92 @@
+{
+  "at": "2026-12-21T14:55:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 340,
+    "total_tokens": 1443,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 719
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "RL",
+        "RL is way too sample inefficient."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "self-supervised",
+        "The main point of the talk was that most of the learning needs to be self-supervised."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "world models",
+        "For the real world, I argued that we have to use world models and planning."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "world models could not be generative",
+        "What didn't realize yet in 2016 is that world models could not be generative."
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "self-supervised",
+        "I though unsupervised (or self-supervised) learning was too ill-defined to be useful."
+      ],
+      [
+        5,
+        "context"
+      ],
+      [
+        6,
+        "discuss",
+        1,
+        "layer-wise unsupervised pre-training",
+        "After 2005, I thought we would need layer-wise unsupervised pre-training to train very deep networks."
+      ],
+      [
+        7,
+        "discuss",
+        1,
+        "sparse auto-encoders",
+        "My students and I worked on sparse auto-encoders to do so."
+      ],
+      [
+        8,
+        "discuss",
+        1,
+        "residual connections",
+        "you can train even deeper networks if you use residual connections (that came in 2015 and was a surprise)."
+      ],
+      [
+        9,
+        "discuss",
+        1,
+        "joint embedding architectures",
+        "there were methods like PIRL, DeepCluster, MOCO, and later DINO, MSN, and others, which were all joint embedding architectures"
+      ],
+      [
+        10,
+        "discuss",
+        1,
+        "pixel reconstruction",
+        "There was a big project at FAIR to do image and video SSL by pixel reconstruction (Masked Auto-Encoder, which is a type of denoising AE)."
+      ]
+    ]
+  }
+}

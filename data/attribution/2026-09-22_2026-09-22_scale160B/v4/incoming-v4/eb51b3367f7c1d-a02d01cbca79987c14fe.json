@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:05:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2141,
+    "completion_tokens": 367,
+    "total_tokens": 2508,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 861
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "OpenAI's recent paper on strongly poly-time linear programming",
+        "name": "Strongly-polynomial linear programming",
+        "sector": "math",
+        "leaf": "theory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Hidden inside OpenAI's recent paper on strongly poly-time linear programming are poly-time algorithms for mean-payoff and parity games.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "parity games",
+        "name": "Parity Games",
+        "sector": "math",
+        "leaf": "theory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Parity-game-solving was one of these rare problems in NP ∩ co-NP (in fact, UP ∩ co-UP) for which no PTIME algorithm was known.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "model-checking the mu-calculus",
+        "name": "Mu-Calculus Model Checking",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "In particular, model-checking the mu-calculus (modal logic with arbitrarily nested least and greatest fixpoint operators -- includes all reasonable temporal logics as fragments) amounts to parity game solving.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "formal verification",
+        "name": "Formal Verification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It was THE open problem in our little world of theoretical formal verification.",
+        "ref": -1
+      }
+    ]
+  }
+}

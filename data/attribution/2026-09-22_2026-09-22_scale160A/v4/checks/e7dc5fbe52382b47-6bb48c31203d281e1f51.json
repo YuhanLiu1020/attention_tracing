@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-21T16:03:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 644,
+    "completion_tokens": 364,
+    "total_tokens": 1008,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 260
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "async RL pipelines",
+        "The talk covers the fundamentals of GRPO, async RL pipelines, and how both are extended to the multi-agent setting."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "multi-agent setting",
+        "The talk covers the fundamentals of GRPO, async RL pipelines, and how both are extended to the multi-agent setting."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "how weight sync works",
+        "I also discuss several engineering details that aren't typically covered in courses, including:\n\n> how weight sync works"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "dynamic KV-cache balancing",
+        "I also discuss several engineering details that aren't typically covered in courses, including:\n\n> how weight sync works\n> dynamic KV-cache balancing"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "footguns with tokenization (TITO)",
+        "I also discuss several engineering details that aren't typically covered in courses, including:\n\n> how weight sync works\n> dynamic KV-cache balancing\n> footguns with tokenization (TITO)"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "prefix-trees",
+        "I also discuss several engineering details that aren't typically covered in courses, including:\n\n> how weight sync works\n> dynamic KV-cache balancing\n> footguns with tokenization (TITO)\n> how we use prefix-trees and tree-attn to train on long rollouts efficiently."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "tree-attn",
+        "I also discuss several engineering details that aren't typically covered in courses, including:\n\n> how weight sync works\n> dynamic KV-cache balancing\n> footguns with tokenization (TITO)\n> how we use prefix-trees and tree-attn to train on long rollouts efficiently."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1987,
+    "completion_tokens": 99,
+    "total_tokens": 2086,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 707
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vLLM",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "2.2k new contributors, 15k merged PRs, almost 100k stars. 2026 has been a wild year for vLLM.",
+        "ref": -1
+      }
+    ]
+  }
+}

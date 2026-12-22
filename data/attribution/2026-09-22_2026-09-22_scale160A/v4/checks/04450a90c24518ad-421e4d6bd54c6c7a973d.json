@@ -1,0 +1,71 @@
+{
+  "at": "2026-12-21T15:22:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 774,
+    "completion_tokens": 326,
+    "total_tokens": 1100,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 390
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "pretraining ladder",
+        "The pretraining ladder and the loss curves are still there and you can track loss separately for each data source including the chat and agentic data, which is a much smoother signal than the benchmarks."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "loss curves",
+        "The pretraining ladder and the loss curves are still there and you can track loss separately for each data source including the chat and agentic data, which is a much smoother signal than the benchmarks."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "ablation",
+        "Run a fixed, cheap posttraining recipe on a checkpoint and look at the final model. Hold one side fixed, change the other, and you can see which side a regression is coming from."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "schedule",
+        "The point is that the schedule is one plan both sides can see, and you can still branch from any checkpoint to run an ablation."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "branch it into different products",
+        "On pivots, you still get a base checkpoint, and you can still branch it into different products."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "general stuff early",
+        "I'd put the general stuff early (broad knowledge, long context, basic tool use) and keep the product-specific stuff late, where it's cheap to change."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "product-specific stuff late",
+        "I'd put the general stuff early (broad knowledge, long context, basic tool use) and keep the product-specific stuff late, where it's cheap to change."
+      ]
+    ]
+  }
+}

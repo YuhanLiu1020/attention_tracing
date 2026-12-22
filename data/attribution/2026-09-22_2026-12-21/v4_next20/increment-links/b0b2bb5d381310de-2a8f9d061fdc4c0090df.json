@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T13:22:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2162,
+    "completion_tokens": 216,
+    "total_tokens": 2378,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 242
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Software Testing",
+        "Coding Agent Test Reliability",
+        "编码智能体工作流中端到端与单元测试的可靠性问题。"
+      ],
+      [
+        1,
+        "NEST",
+        "Coding Agents",
+        "Agentic Coding",
+        "以智能体自主完成代码理解、生成和修改的编码方式。"
+      ],
+      [
+        2,
+        "MERGE",
+        "Coding Agents",
+        "Coding Agents",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Harnesses",
+        "Code Mode",
+        "智能体通过代码执行与读写环境交互的运行模式。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Code Mode",
+        "智能体通过代码执行与读写环境交互的运行模式。"
+      ],
+      [
+        5,
+        "NEST",
+        "Coding Agents",
+        "Code Enrichment",
+        "引导智能体推断并推理跨过程程序规格的代码增强技术。"
+      ],
+      [
+        6,
+        "NEST",
+        "Coding Agents",
+        "Implicit Program Specifications",
+        "智能体在仓库规模下推断隐式程序规格以发现漏洞。"
+      ],
+      [
+        7,
+        "NEST",
+        "Coding Agents",
+        "Cross-Procedure Program Specs",
+        "跨过程程序规格的推断与推理。"
+      ]
+    ]
+  }
+}

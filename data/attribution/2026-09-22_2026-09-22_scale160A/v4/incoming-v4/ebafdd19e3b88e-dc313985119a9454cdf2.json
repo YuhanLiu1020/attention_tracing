@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:02:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1935,
+    "completion_tokens": 165,
+    "total_tokens": 2100,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 655
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LoRA adapter",
+        "name": "LoRA Adapter",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "it turns out you can just train a LoRA adapter to be good at each harness separately and swap them at runtime.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "harness",
+        "name": "Agent Harnesses",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "train a LoRA adapter to be good at each harness separately and swap them at runtime.",
+        "ref": -1
+      }
+    ]
+  }
+}

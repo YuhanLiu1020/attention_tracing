@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-22T03:25:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 462,
+    "completion_tokens": 46,
+    "total_tokens": 508,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 206
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "complexity",
+        "In software, complexity is very easy to add and very hard to remove. You have to be constantly spending cognitive energy to keep system entropy in check."
+      ]
+    ]
+  }
+}

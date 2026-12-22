@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 472,
+    "completion_tokens": 56,
+    "total_tokens": 528,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 216
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Perplexity Teammate",
+        "It's been very exciting to see Perplexity Teammate in development. It's really a paradigm for the future, using AI for meaningful work, with persistence and continuity."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T14:55:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 497,
+    "completion_tokens": 56,
+    "total_tokens": 553,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 241
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "auto-regressive prediction",
+        "Math and coding are done through massive search for good answers.\nKind of like chess and go playing.\nThat's no-longer auto-regressive prediction."
+      ]
+    ]
+  }
+}

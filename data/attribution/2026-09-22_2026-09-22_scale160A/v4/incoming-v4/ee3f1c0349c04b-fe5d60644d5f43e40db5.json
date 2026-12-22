@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1915,
+    "completion_tokens": 99,
+    "total_tokens": 2014,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 635
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Distances to goals",
+        "name": "Goal Distance Asymmetry",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Distances to goals cannot be distances in state space. \nThey can be asymmetrical: it's harder to climb up a hill than to climb down.",
+        "ref": -1
+      }
+    ]
+  }
+}

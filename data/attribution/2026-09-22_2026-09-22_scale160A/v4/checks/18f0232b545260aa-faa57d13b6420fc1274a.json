@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T14:54:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 72,
+    "total_tokens": 581,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Together Compiler",
+        "Super excited to (officially) share Together Compiler with the world! This is our opinionated take at @togethercompute about how to scale inference in an increasingly polymorphic world (many models, archs, traffic, hardware)."
+      ],
+      [
+        1,
+        "unclear"
+      ]
+    ]
+  }
+}

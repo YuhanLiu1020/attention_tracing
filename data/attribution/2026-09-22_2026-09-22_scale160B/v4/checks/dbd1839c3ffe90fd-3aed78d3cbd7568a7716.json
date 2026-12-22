@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:58:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 464,
+    "completion_tokens": 43,
+    "total_tokens": 507,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 208
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "vision capabilities",
+        "im hearing that vision capabilities may not be as good as qwen unfortunately but maybe it is just isometric game maps as the issue"
+      ]
+    ]
+  }
+}

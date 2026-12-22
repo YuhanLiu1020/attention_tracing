@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:08:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1982,
+    "completion_tokens": 262,
+    "total_tokens": 2244,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 702
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "aligned",
+        "name": "Model Alignment",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I think stuff like this is actually the key to making the model aligned.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "hack this env",
+        "name": "Reward Hacking",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "You _want_ the model to be saying “I know I could hack this env, but I won’t because that would train me to be mid-aligned, and it may mean I perform worse in evals without the same vulnerabilities”.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "efficiently train models to do that",
+        "name": "Efficient Alignment Training",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We just need to work out how to efficiently train models to do that…",
+        "ref": -1
+      }
+    ]
+  }
+}

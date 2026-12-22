@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T14:55:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 492,
+    "completion_tokens": 58,
+    "total_tokens": 550,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 236
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Transformer architecture",
+        "Anthropic was built on JAX (for a long time they were the #1 JAX user by compute spend), on the Transformer architecture, on a decade of open publishing."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

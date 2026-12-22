@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-21T15:09:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 518,
+    "completion_tokens": 58,
+    "total_tokens": 576,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Carbon",
+        "Paid Pro users will now have access to Carbon"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Hydrogen",
+        "Hydrogen will be available to all users as promised!"
+      ],
+      [
+        3,
+        "mention"
+      ]
+    ]
+  }
+}

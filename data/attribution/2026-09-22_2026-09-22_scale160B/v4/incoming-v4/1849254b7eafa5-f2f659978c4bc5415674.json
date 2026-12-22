@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1980,
+    "completion_tokens": 96,
+    "total_tokens": 2076,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 700
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pretrained LLMs",
+        "name": "Pretrained LLM Reasoning",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Even pretrained LLMs with no RL/fine-tuning can so plenty of difficult reasoning and problem solving, so parrot is quite a harsh assessment.",
+        "ref": -1
+      }
+    ]
+  }
+}

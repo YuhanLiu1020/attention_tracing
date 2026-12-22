@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:07:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 615,
+    "completion_tokens": 163,
+    "total_tokens": 778,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 231
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Verifying Everything with AI",
+        "Thrilled to give a keynote at #POPL2027, a full 21 years after my first POPL paper, and to visit Mexico City for the first time! \n\nhttps://popl27.sigplan.org/details/POPL-2027-popl-research-papers/111/Verifying-Everything-with-AI\n\nI'll mostly talk about these three efforts:\n* https://deepmind.google/blog/introducing-alphaproof-code/\n* https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/\n* https://www.cslib.io/cslib-frontier/guide/"
+      ]
+    ]
+  }
+}

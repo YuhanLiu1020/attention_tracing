@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 510,
+    "completion_tokens": 78,
+    "total_tokens": 588,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 254
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Agent manager",
+        "Two tools:\n\n- Agent manager to have all subs in one place: https://github.com/huggingface/agent-manager"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Msgboard",
+        "- Msgboard for human x agent collaboration: https://github.com/huggingface/msgboard"
+      ]
+    ]
+  }
+}

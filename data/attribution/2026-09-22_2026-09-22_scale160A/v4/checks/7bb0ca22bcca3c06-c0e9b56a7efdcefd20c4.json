@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T15:22:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 567,
+    "completion_tokens": 103,
+    "total_tokens": 670,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 183
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "explicit curriculum",
+        "My proposal has a built-in explicit curriculum that envisions the entire needs, from data to context extension to etc., within one unified framework."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "hybrid pertaining and sft",
+        "And we almost don’t change the underlying training algorithms of any of these algorithms (maybe except for hybrid pertaining and sft which is a very minor change in masking and loss)."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T10:41:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1459,
+    "completion_tokens": 437,
+    "total_tokens": 1896,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 307
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI buildout",
+        "name": "AI buildout",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Either you believe the AI buildout is over, that AI was a flash in the pan, and that the need for compute has already peaked... or this a rare buying opportunity.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GPU spot prices",
+        "name": "GPU spot prices",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "GPU spot prices keep rising and it's hard to secure capacity.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "HBM and DRAM production",
+        "name": "HBM and DRAM production",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "HBM and DRAM production is effectively sold out through 2029, with chip and memory supply projected to stay tight until well into the 2030s.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "frontier training compute",
+        "name": "frontier training compute",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "frontier training compute is doubling every ~5 months, and model capabilities are scaling over twice as fast as they did pre-reasoning.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Inference",
+        "name": "inference economics",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Inference is profitable with 70-85% margins, and demand is growing geometrically.",
+        "ref": -1
+      }
+    ]
+  }
+}

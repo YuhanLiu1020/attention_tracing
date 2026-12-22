@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 507,
+    "completion_tokens": 27,
+    "total_tokens": 534,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 251
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "lightweight signal",
+        "Basically any lightweight signal of relevance and truthfulness"
+      ]
+    ]
+  }
+}

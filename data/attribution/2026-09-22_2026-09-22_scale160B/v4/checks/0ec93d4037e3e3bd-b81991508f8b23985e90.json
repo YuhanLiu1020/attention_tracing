@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:10:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 498,
+    "completion_tokens": 50,
+    "total_tokens": 548,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 242
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "cloudflare tunnels",
+        "We are adding it, but it requires $4.5 per tunnel cloudflare tunnels to work, and will only be available to subscribers"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

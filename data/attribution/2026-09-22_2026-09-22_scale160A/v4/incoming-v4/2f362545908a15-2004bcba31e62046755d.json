@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1950,
+    "completion_tokens": 98,
+    "total_tokens": 2048,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 670
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "remote agents in Antigravity",
+        "name": "Antigravity",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We’ve rolled out remote agents in Antigravity to all free, plus, and pro trial users  (previously paid pro and ultra only)!",
+        "ref": -1
+      }
+    ]
+  }
+}

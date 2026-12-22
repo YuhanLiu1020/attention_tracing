@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:24:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 469,
+    "completion_tokens": 42,
+    "total_tokens": 511,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 213
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Neon code-to-poster",
+        "Gemini 4 Neon code-to-poster. Written in deterministic Python with zero image models."
+      ]
+    ]
+  }
+}

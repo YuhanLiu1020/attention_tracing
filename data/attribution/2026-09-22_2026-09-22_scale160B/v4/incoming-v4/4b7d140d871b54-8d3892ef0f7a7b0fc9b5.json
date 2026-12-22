@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:06:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2245,
+    "completion_tokens": 397,
+    "total_tokens": 2642,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 965
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "BLIP-3D",
+        "name": "BLIP-3D",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Everything is open — weights, 3-stage training & data pipeline, 1.92M training-ready assets, leak-free benchmark, and an interactive demo:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "dataset",
+        "surface": "1.92M training-ready assets",
+        "name": "1.92M training-ready assets",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "1.92M training-ready assets",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "leak-free benchmark",
+        "name": "leak-free benchmark",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "leak-free benchmark",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "3-stage training & data pipeline",
+        "name": "Three-Stage Training Pipeline",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "3-stage training & data pipeline",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Everything is open",
+        "name": "Open Research",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Everything is open — weights, 3-stage training & data pipeline, 1.92M training-ready assets, leak-free benchmark, and an interactive demo:",
+        "ref": -1
+      }
+    ]
+  }
+}

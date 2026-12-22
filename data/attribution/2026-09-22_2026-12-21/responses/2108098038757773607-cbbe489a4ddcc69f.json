@@ -1,0 +1,47 @@
+{
+  "unit_id": "2108098038757773607",
+  "at": "2026-12-21T06:50:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1200,
+    "completion_tokens": 149,
+    "total_tokens": 1349,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 176
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "edge deployment",
+        "name": "edge deployment",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "exactly in the end we need edge deployment",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "edge + cloud system",
+        "name": "edge-cloud hybrid system",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "it could also be an edge + cloud system, which might require an even longer infrastructure shift",
+        "ref": -1
+      }
+    ]
+  }
+}

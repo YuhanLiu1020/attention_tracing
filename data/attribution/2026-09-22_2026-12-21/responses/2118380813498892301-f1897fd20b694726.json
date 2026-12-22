@@ -1,0 +1,103 @@
+{
+  "unit_id": "2118380813498892301",
+  "at": "2026-12-21T06:50:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1574,
+    "completion_tokens": 512,
+    "total_tokens": 2086,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 550
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "VFlash",
+        "name": "VFlash",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Introducing VFlash: parsing the visual world in parallel at unmatched speeds for Physical AI.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "cascading errors of autoregressive decoding",
+        "name": "autoregressive decoding cascading errors",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "The intuition is that VFlash avoids the cascading errors of autoregressive decoding, where every coordinate is written in ink and every later point loses the chance to backspace.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "parallel decoding of fixed-length geometric outputs",
+        "name": "parallel geometric output decoding",
+        "sector": "robotics",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Instead of decoding one token at a time, we can output the entire geometric shape in one go.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "robot inference speedup on edge GPUs",
+        "name": "edge robot inference acceleration",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "VFlash enables up to 12x faster action decoding and a 5.1x overall robot inference speedup on edge GPUs like the Jetson Thor and DGX Spark.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Jetson Thor",
+        "name": "Jetson Thor",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "on edge GPUs like the Jetson Thor and DGX Spark",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "DGX Spark",
+        "name": "DGX Spark",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "on edge GPUs like the Jetson Thor and DGX Spark",
+        "ref": -1
+      }
+    ]
+  }
+}

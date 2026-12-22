@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-21T16:06:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2177,
+    "completion_tokens": 113,
+    "total_tokens": 2290,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 257
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Information Security",
+        "VM Escape",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Information Security",
+        "Hardware Side Channels",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Information Security",
+        "Infrastructure Vulnerability Discovery",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Information Security",
+        "Open Source Vulnerability Discovery",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Information Security",
+        "Linux Privilege Escalation Vulnerabilities",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Information Security",
+        "Linux Exploitation Techniques",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Information Security",
+        "Vulnerability Patching",
+        ""
+      ]
+    ]
+  }
+}

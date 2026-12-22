@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2178,
+    "completion_tokens": 159,
+    "total_tokens": 2337,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 258
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Simulation Evaluation",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "Simulation Awareness",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Input-Output Test Blind Spots",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Production Trace Replay",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Environment Reconstruction",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Misleading Simulation Pitfalls",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "Simulation Fidelity Validation",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Evaluation",
+        "Evaluation Tooling",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "Harness Performance Consistency",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harness Validity",
+        ""
+      ]
+    ]
+  }
+}

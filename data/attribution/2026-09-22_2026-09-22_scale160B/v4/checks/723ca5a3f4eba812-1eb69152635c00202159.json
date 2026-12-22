@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:06:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1423,
+    "completion_tokens": 419,
+    "total_tokens": 1842,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 1039
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Nemotron 3.5 Super",
+        "Very excited to announce our new models: Nemotron 3.5 Super and Lightning!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Nemotron 3.5 Lightning",
+        "Very excited to announce our new models: Nemotron 3.5 Super and Lightning!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "SWE-bench Pro",
+        "Super scores 51.78% on SWE-bench Pro (better than Nemotron 3 Ultra despite ~4.6× fewer active params!)"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "MoE Hybrid Mamba-Transformer",
+        "arch: MoE Hybrid Mamba-Transformer designed for efficient inference, with a 1M token ctx window, and native speculative decoding (via MTP)"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "speculative decoding",
+        "arch: MoE Hybrid Mamba-Transformer designed for efficient inference, with a 1M token ctx window, and native speculative decoding (via MTP)"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "MTP boosting",
+        "Post-training ends with MTP boosting to better align the drafter and reduce recursive train–inference mismatch; this improves Super's SPEED-Bench acceptance length by 21.8% (to 4.612 tokens)"
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "SPEED-Bench",
+        "Post-training ends with MTP boosting to better align the drafter and reduce recursive train–inference mismatch; this improves Super's SPEED-Bench acceptance length by 21.8% (to 4.612 tokens)"
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "LC extension",
+        "- LC extension: 35B tokens at 1M"
+      ],
+      [
+        8,
+        "discuss",
+        0,
+        "Agentic SWE mid-training",
+        "- Agentic SWE mid-training: 65.4B tokens at 256K (uses whole repos, issue-PR pairs, commit histories, etc.); DeepSWE pass@1 improves from 6.4 -> 10.4"
+      ]
+    ]
+  }
+}

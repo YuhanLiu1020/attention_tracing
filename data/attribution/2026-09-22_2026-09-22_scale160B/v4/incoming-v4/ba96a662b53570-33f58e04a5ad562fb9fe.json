@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:05:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1946,
+    "completion_tokens": 230,
+    "total_tokens": 2176,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 666
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "nous portal subscription",
+        "name": "nous portal subscription",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Use a nous portal subscription. Then everything always works without fail.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "hermes",
+        "name": "hermes",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "People keep treating hermes like if you DIY it'll be as smooth as grokbot.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "grokbot",
+        "name": "grokbot",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "People keep treating hermes like if you DIY it'll be as smooth as grokbot.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1973,
+    "completion_tokens": 35,
+    "total_tokens": 2008,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 181
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Economics",
+        "RL Group Generation Cost",
+        "强化学习训练中增大采样组规模带来的生成时间与算力成本。"
+      ]
+    ]
+  }
+}

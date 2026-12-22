@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1926,
+    "completion_tokens": 88,
+    "total_tokens": 2014,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "SSD cache hit rate",
+        "name": "SSD Cache Hit Rate",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "整体来看SSD cache hit rate提升带来的收益 > 硬盘带宽引入的latency",
+        "ref": -1
+      }
+    ]
+  }
+}

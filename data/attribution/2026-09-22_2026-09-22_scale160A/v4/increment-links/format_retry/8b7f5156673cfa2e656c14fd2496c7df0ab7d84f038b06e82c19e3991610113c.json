@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2341,
+    "completion_tokens": 268,
+    "total_tokens": 2609,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 2213
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Test-Time Compute",
+        "Chain-of-Thought Reasoning",
+        "推理时通过生成并评估多条离散 token 序列进行搜索，而非自回归预测。"
+      ],
+      [
+        1,
+        "NEST",
+        "Test-Time Compute",
+        "Discrete Token Search",
+        "在离散 token 序列空间内生成并评估多个候选的推理时搜索。"
+      ],
+      [
+        2,
+        "NEST",
+        "Test-Time Compute",
+        "Generation Selection Search Efficiency",
+        "对生成-选择式离散序列搜索进行效率优化的推理时策略。"
+      ],
+      [
+        3,
+        "NEST",
+        "Test-Time Compute",
+        "Discrete Token Sequence Search",
+        "将推理时搜索限制在离散 token 序列空间的策略。"
+      ],
+      [
+        4,
+        "NEST",
+        "Test-Time Compute",
+        "Discrete Token Search",
+        "在离散 token 序列空间内生成并评估多个候选的推理时搜索。"
+      ],
+      [
+        5,
+        "NEST",
+        "Test-Time Compute",
+        "Inference-Time Search",
+        "在推理阶段对多个候选进行搜索评估以提升答案的策略。"
+      ],
+      [
+        6,
+        "MERGE",
+        "Learning Generalization",
+        "Inductive Reasoning Paradigm",
+        ""
+      ],
+      [
+        7,
+        "MERGE",
+        "Test-Time Compute",
+        "Test-Time Compute",
+        ""
+      ],
+      [
+        8,
+        "MERGE",
+        "Test-Time Compute",
+        "Test-Time Compute",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Robot Control",
+        "Causal Discrete Reasoning",
+        "在机器人控制回路中显式引入因果性与离散推理的机制。"
+      ]
+    ]
+  }
+}

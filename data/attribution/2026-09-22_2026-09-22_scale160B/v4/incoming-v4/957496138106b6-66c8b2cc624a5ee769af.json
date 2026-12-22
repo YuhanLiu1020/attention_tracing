@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:02:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1996,
+    "completion_tokens": 159,
+    "total_tokens": 2155,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 716
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "public benchmarks",
+        "name": "Public Benchmark Skepticism",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "This should give you healthy skepticism of all public benchmarks.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "private evals",
+        "name": "Private Task-Specific Evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "You need to do your own private evals on your specific tasks to know what’s “better”",
+        "ref": -1
+      }
+    ]
+  }
+}

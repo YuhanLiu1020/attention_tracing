@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:16:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1923,
+    "completion_tokens": 79,
+    "total_tokens": 2002,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 771
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "eval support",
+        "name": "Small Model Evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We havent really targeted small models but thinking of providing more eval support for it",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2258,
+    "completion_tokens": 222,
+    "total_tokens": 2480,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 338
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Reinforcement Learning",
+        "Reinforcement Learning",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Reinforcement Learning",
+        "RL New Skill Acquisition",
+        "强化学习是否真正获得新技能而非仅提升已有能力。"
+      ],
+      [
+        2,
+        "NEST",
+        "Reinforcement Learning",
+        "Reinforcement Learning",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Post-Training Methods",
+        "Reinforcement Learning in Pretraining",
+        "在预训练阶段引入强化学习信号。"
+      ],
+      [
+        4,
+        "NEST",
+        "Reinforcement Learning",
+        "Reinforcement Learning",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Reinforcement Learning",
+        "Outcome-Based RL",
+        "以最终结果奖励驱动的强化学习。"
+      ],
+      [
+        6,
+        "NEST",
+        "Reinforcement Learning",
+        "Failure-Based RL",
+        "从失败轨迹中学习策略的强化学习。"
+      ],
+      [
+        7,
+        "NEST",
+        "Reinforcement Learning",
+        "RL Masking",
+        "强化学习训练中对损失或样本进行掩码。"
+      ],
+      [
+        8,
+        "NEST",
+        "Reinforcement Learning",
+        "Reinforcement Learning",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Reinforcement Learning",
+        "Reinforcement Learning",
+        ""
+      ]
+    ]
+  }
+}

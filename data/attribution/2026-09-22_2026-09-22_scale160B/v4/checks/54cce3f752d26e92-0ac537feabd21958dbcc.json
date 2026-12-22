@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-21T15:23:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 531,
+    "completion_tokens": 56,
+    "total_tokens": 587,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 147
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "tiered",
+        "the big win of our \"tiered\" system is that we are able to efficiently validate increasingly rigorous correctness checks!"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

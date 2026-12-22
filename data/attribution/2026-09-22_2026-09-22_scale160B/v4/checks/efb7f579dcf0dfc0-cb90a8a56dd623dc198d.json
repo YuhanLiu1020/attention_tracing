@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-21T15:09:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 704,
+    "completion_tokens": 144,
+    "total_tokens": 848,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 320
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "RoboTrack",
+        "Introducing RoboTrack, a data suite for point tracking in robotics."
+      ],
+      [
+        1,
+        "unclear"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "point tracking",
+        "🤖 Introducing RoboTrack, a data suite for point tracking in robotics."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "RoboTrack",
+        "Introducing RoboTrack, a data suite for point tracking in robotics."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "From a single demo, our trackers can guide a robot to pipette into a vial.",
+        "From a single demo, our trackers can guide a robot to pipette into a vial."
+      ],
+      [
+        5,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1331,
+    "completion_tokens": 79,
+    "total_tokens": 1410,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 179
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Memory",
+        "name": "agent memory",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Memory is too important for Ant to be discussing their main research bets out in the open like this.",
+        "ref": -1
+      }
+    ]
+  }
+}

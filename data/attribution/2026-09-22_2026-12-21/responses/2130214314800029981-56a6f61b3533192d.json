@@ -1,0 +1,61 @@
+{
+  "unit_id": "2130214314800029981",
+  "at": "2026-12-21T06:50:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1274,
+    "completion_tokens": 238,
+    "total_tokens": 1512,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 250
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "BLIP-3D",
+        "name": "BLIP-3D",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We hope everyone can try out BLIP-3D and build upon it.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "the next version",
+        "name": "BLIP-3D next version",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We're currently training the next version and hope to release a high-resolution and more stable version soon!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "high-resolution and more stable version",
+        "name": "high-resolution stability",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "hope to release a high-resolution and more stable version soon!",
+        "ref": -1
+      }
+    ]
+  }
+}

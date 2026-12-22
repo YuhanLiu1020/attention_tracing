@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1982,
+    "completion_tokens": 31,
+    "total_tokens": 2013,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 190
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Generative Media",
+        "Video Prediction",
+        "生成模型对未来视频帧或视频序列的预测与生成。"
+      ]
+    ]
+  }
+}

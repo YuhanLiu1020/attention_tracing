@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1934,
+    "completion_tokens": 81,
+    "total_tokens": 2015,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 654
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Agentic coding",
+        "name": "Agentic Coding Abstractions",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Agentic coding benefits from powerful abstractions, just like humans do.",
+        "ref": -1
+      }
+    ]
+  }
+}

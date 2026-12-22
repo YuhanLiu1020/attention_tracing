@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:05:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1929,
+    "completion_tokens": 88,
+    "total_tokens": 2017,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 649
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "dataset",
+        "surface": "1k high-quality terminal environments",
+        "name": "1k high-quality terminal environments",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "New drop of 1k high-quality terminal environments from Hugging Face legend @Weyaxi",
+        "ref": -1
+      }
+    ]
+  }
+}

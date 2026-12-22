@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T16:06:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 676,
+    "completion_tokens": 304,
+    "total_tokens": 980,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 292
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini Decisions API",
+        "Our new Gemini Decisions API, powered by Gemini Decision 1, evaluates text, images, video, PDFs, or audio across up to 256K tokens against up to 1,000 isolated questions with 0 output tokens billed."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Gemini Decision 1",
+        "Our new Gemini Decisions API, powered by Gemini Decision 1, evaluates text, images, video, PDFs, or audio across up to 256K tokens against up to 1,000 isolated questions with 0 output tokens billed."
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "Gemini Managed Agents",
+        "Gemini Managed Agents now supports self-hosted environments. We run model inference and the agent loop on Google infrastructure while bash commands and file edits execute inside your compute over outbound HTTPS."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "self-hosted environments",
+        "Gemini Managed Agents now supports self-hosted environments. We run model inference and the agent loop on Google infrastructure while bash commands and file edits execute inside your compute over outbound HTTPS."
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "gemini-api CLI",
+        "Test it locally in TypeScript with our open-source gemini-api CLI, or deploy on Modal, E2B, Cloudflare, Daytona, Fly, Vercel, or Cloud Run: https://aistudio.google.com/docs/agent-environment?e=0#self-hosted-environments"
+      ]
+    ]
+  }
+}

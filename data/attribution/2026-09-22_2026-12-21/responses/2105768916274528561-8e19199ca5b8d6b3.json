@@ -1,0 +1,47 @@
+{
+  "unit_id": "2105768916274528561",
+  "at": "2026-12-21T06:49:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1383,
+    "completion_tokens": 150,
+    "total_tokens": 1533,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 359
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "human baseline",
+        "name": "human baseline",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "how would you measure a human baseline on a bench like this?",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "human baselines",
+        "name": "human baseline",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "human baselines don't make much sense (because it's also questions of scale & speed)",
+        "ref": -1
+      }
+    ]
+  }
+}

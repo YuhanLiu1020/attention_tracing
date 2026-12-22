@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:55:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 465,
+    "completion_tokens": 41,
+    "total_tokens": 506,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 209
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Renormalization Group Theory",
+        "Physicists also have a theoretical tool for certain types of coarse-graining called Renormalization Group Theory."
+      ]
+    ]
+  }
+}

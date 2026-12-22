@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T14:58:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 531,
+    "completion_tokens": 68,
+    "total_tokens": 599,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 147
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SWE-sweep",
+        "SWE-sweep benchmarks this on 100 repos, 22 languages, 4k real bugs (numpy, php interpreter, lean kernel). Top models get <5%."
+      ],
+      [
+        1,
+        "unclear"
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

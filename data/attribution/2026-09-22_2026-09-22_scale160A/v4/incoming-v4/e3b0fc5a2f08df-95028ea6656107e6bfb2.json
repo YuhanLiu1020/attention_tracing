@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2058,
+    "completion_tokens": 166,
+    "total_tokens": 2224,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 778
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "polymorphic inference",
+        "name": "Polymorphic Inference",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "@simran_s_arora and I wrote a little blog on our view of polymorphic inference and the implications for our research agenda.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "paper",
+        "surface": "paper",
+        "name": "paper",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Check out the paper for results, details, and a lot more!",
+        "ref": -1
+      }
+    ]
+  }
+}

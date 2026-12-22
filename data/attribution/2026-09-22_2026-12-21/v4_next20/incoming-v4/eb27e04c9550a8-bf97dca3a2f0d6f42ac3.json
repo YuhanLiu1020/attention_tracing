@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1934,
+    "completion_tokens": 87,
+    "total_tokens": 2021,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 654
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "persistent mode",
+        "name": "Persistent Mode",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I'm really excited we got persistent mode out! Persistent mode can run for longer, but it leads to better outputs.",
+        "ref": -1
+      }
+    ]
+  }
+}

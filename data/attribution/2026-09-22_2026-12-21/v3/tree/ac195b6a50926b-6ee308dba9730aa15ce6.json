@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-21T11:33:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1324,
+    "completion_tokens": 152,
+    "total_tokens": 1476,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1324
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Robot Learning",
+        "VLA Architecture Choices"
+      ],
+      [
+        1,
+        "NEST",
+        "Robot Learning",
+        "VLM Training"
+      ],
+      [
+        2,
+        "NEST",
+        "Reasoning Models",
+        "High-Level Reasoning"
+      ],
+      [
+        3,
+        "NEST",
+        "Robot Control",
+        "Long-Horizon Tasks"
+      ],
+      [
+        4,
+        "NEST",
+        "Robot Learning",
+        "Robotic Systems"
+      ],
+      [
+        5,
+        "NEST",
+        "Scaling Laws",
+        "Robotics Scaling"
+      ],
+      [
+        6,
+        "NEST",
+        "Robot Learning",
+        "Zero Reward Rollouts"
+      ],
+      [
+        7,
+        "NEST",
+        "Inference Efficiency",
+        "Autoregressive Decoding Cascading Errors"
+      ],
+      [
+        8,
+        "NEST",
+        "Robot Control",
+        "Real Robot Policy Deployment"
+      ],
+      [
+        9,
+        "NEST",
+        "Robot Control",
+        "High-Frequency System 0 Control"
+      ]
+    ]
+  }
+}

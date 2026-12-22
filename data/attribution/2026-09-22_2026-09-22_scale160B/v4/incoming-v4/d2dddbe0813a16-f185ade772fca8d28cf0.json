@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:06:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1961,
+    "completion_tokens": 153,
+    "total_tokens": 2114,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 681
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Benchmarks",
+        "name": "Benchmark Quality Control",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "OMG are you getting emails people asking you to QC Benchmarks?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Benchlord",
+        "name": "Benchmark Auditing",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I think the looming threat of Benchlord is good enough to fix things.",
+        "ref": -1
+      }
+    ]
+  }
+}

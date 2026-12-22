@@ -1,0 +1,89 @@
+{
+  "unit_id": "2128915936073957815",
+  "at": "2026-12-21T06:50:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1307,
+    "completion_tokens": 388,
+    "total_tokens": 1695,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 283
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Keras 3",
+        "name": "Keras 3",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "a large-scale production system migration from TF to JAX using Keras 3.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "migration from TF to JAX",
+        "name": "TF to JAX migration",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "a large-scale production system migration from TF to JAX using Keras 3.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inference speedup",
+        "name": "inference speedup",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Observed: 2.6x inference speedup, -80% cheaper training!",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "custom training",
+        "name": "custom training",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "The way custom training is implemented works natively across backends",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "topic",
+        "surface": "JAX + Keras",
+        "name": "JAX + Keras",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "This is where JAX + Keras shines.",
+        "ref": -1
+      }
+    ]
+  }
+}

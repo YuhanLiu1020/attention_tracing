@@ -1,0 +1,33 @@
+{
+  "unit_id": "2105756269336482260",
+  "at": "2026-12-21T06:50:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1267,
+    "completion_tokens": 80,
+    "total_tokens": 1347,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 243
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LRMs",
+        "name": "LRMs",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "LRMs are at the second to last stage here. It was a big leap indeed.",
+        "ref": -1
+      }
+    ]
+  }
+}

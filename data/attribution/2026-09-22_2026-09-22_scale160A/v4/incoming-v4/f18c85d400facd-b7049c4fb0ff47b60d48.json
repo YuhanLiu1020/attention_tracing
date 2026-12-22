@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T14:53:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2070,
+    "completion_tokens": 529,
+    "total_tokens": 2599,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 150
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "PD Disagg",
+        "name": "PD Disaggregation",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "This is such an interesting analysis of PD Disagg from a quantitative view.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "removal of interruption between prefill and decode batches",
+        "name": "Prefill Decode Batch Interruption",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Most people know the speedup of PD disagg comes from the removal of interruption between prefill and decode batches.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "PD Disagg",
+        "name": "PD Disaggregation",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Still, I think the most important function of PD Disagg is to respect the difference computing pattern between prefill workload and decode workload.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "different computing pattern between prefill workload and decode workload",
+        "name": "Prefill Decode Compute Pattern Mismatch",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Still, I think the most important function of PD Disagg is to respect the difference computing pattern between prefill workload and decode workload.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "EP size",
+        "name": "Expert Parallelism Size",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "a classic example would be a small EP size on Prefill combined with a large EP size on decode...",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "CP on prefill and TP on decode",
+        "name": "Prefill Decode Parallelism Configuration",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "In some other cases we need CP on prefill and TP on decode.",
+        "ref": -1
+      }
+    ]
+  }
+}

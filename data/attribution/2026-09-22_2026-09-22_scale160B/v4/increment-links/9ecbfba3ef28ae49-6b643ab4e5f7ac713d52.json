@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2291,
+    "completion_tokens": 274,
+    "total_tokens": 2565,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 371
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Zero-Jacobian Fine-Tuning",
+        "针对微调中零雅可比导致梯度失效、需平滑处理的参数更新问题。"
+      ],
+      [
+        1,
+        "NEST",
+        "Research Economics",
+        "Fine-Tuning Expertise Cost",
+        "微调所需专业能力投入及其规模化摊销成本。"
+      ],
+      [
+        2,
+        "MERGE",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Context Engineering",
+        "Long Session Context Rot",
+        "长会话中上下文随交互累积而退化失效的问题。"
+      ],
+      [
+        4,
+        "NEST",
+        "Model Architectures",
+        "Context-Dependent Tokenization",
+        "分词随推理上下文动态变化而非固定的机制。"
+      ],
+      [
+        5,
+        "NEST",
+        "Information Security",
+        "Range Request Model Auditing",
+        "利用范围请求对模型文件进行低成本审计。"
+      ],
+      [
+        6,
+        "MERGE",
+        "Context Engineering",
+        "Context Compaction",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "AI Safety",
+        "Fine-Tuning for Detector Evasion",
+        "通过微调使模型输出规避 AI 检测器识别。"
+      ],
+      [
+        8,
+        "NEST",
+        "Post-Training Methods",
+        "Human-Style Fine-Tuning",
+        "用人类文本与事后生成提示微调以模仿人类写作风格。"
+      ],
+      [
+        9,
+        "NEST",
+        "Model Architectures",
+        "Model Weight Interpolation",
+        "在基础模型与微调模型权重之间插值以恢复性能。"
+      ]
+    ]
+  }
+}

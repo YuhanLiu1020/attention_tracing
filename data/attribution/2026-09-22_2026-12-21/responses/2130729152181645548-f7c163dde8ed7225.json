@@ -1,0 +1,47 @@
+{
+  "unit_id": "2130729152181645548",
+  "at": "2026-12-21T06:50:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1171,
+    "completion_tokens": 142,
+    "total_tokens": 1313,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 147
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Nscale",
+        "name": "Nscale",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "We decided to end the Nscale agreement.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "full-stack offering",
+        "name": "full-stack AI platform",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We’re excited to build a full-stack offering.",
+        "ref": -1
+      }
+    ]
+  }
+}

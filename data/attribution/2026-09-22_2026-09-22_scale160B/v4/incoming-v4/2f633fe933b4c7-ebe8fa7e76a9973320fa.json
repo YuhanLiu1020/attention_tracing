@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:05:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1957,
+    "completion_tokens": 351,
+    "total_tokens": 2308,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 677
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "text+vision",
+        "name": "Multimodal Vision Input",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Ok it's crazy what you can do with text+vision",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "vision",
+        "name": "Vision Input Performance",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Adding vision can improve performance for text-based tasks",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "OCR",
+        "name": "OCR",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "OCR is trivial, so you don't need any prompt engineering",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "prompt engineering",
+        "name": "Prompt Engineering",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "OCR is trivial, so you don't need any prompt engineering",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "vision inputs",
+        "name": "Vision Input Cost",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It stays fast and cheap, even with extra vision inputs",
+        "ref": -1
+      }
+    ]
+  }
+}

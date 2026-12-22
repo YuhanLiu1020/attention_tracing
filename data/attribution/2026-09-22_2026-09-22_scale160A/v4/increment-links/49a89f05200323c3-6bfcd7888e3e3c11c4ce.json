@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:03:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2276,
+    "completion_tokens": 166,
+    "total_tokens": 2442,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 356
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Capability Evaluation",
+        "LLM Arithmetic Learning",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Capability Evaluation",
+        "LLM Biology Difficulty",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Model Compression",
+        "BF16 LLM Weight Compression",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Applications",
+        "Few-Shot Biological Design",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Inference Efficiency",
+        "LLM Task Inefficiency",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Training Data",
+        "Multi-Stage Training Data",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "AI Safety",
+        "LLM Hallucinations",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Capability Evaluation",
+        "DNA Understanding",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Training Data",
+        "DNA Language Data Mixture",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Training Data",
+        "Pretraining Webtext Data",
+        ""
+      ]
+    ]
+  }
+}

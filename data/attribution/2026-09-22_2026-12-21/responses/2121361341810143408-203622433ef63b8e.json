@@ -1,0 +1,61 @@
+{
+  "unit_id": "2121361341810143408",
+  "at": "2026-12-21T06:49:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1272,
+    "completion_tokens": 238,
+    "total_tokens": 1510,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 248
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "luna xhigh",
+        "name": "Luna xhigh",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "when we initially launched, luna xhigh would've been my recommendation because it was so cheap for its performance",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4",
+        "name": "Gemini 4",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Now Gemini 4 seems to be top (we haven't updated the leaderboard yet, but they reported up to 13.5%)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "leaderboard",
+        "name": "leaderboard",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "we haven't updated the leaderboard yet",
+        "ref": -1
+      }
+    ]
+  }
+}

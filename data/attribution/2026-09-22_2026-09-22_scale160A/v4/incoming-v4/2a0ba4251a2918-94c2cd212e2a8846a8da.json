@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1913,
+    "completion_tokens": 85,
+    "total_tokens": 1998,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 249
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "tok/s per GPU",
+        "name": "GPU Inference Throughput",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "654K → 1.09M tok/s per GPU in 4 days.",
+        "ref": -1
+      }
+    ]
+  }
+}

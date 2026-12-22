@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2277,
+    "completion_tokens": 198,
+    "total_tokens": 2475,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 357
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Reinforcement Learning",
+        "Reinforcement Learning",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Robot Coordination",
+        "多机器人之间的分工、协调与调度，区别于单机器人顺序执行。"
+      ],
+      [
+        2,
+        "NEST",
+        "Robot Control",
+        "Sequential Single-Robot Execution",
+        "单机器人按顺序完成全部任务的控制执行方式。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Orchestration",
+        "Pretraining Debugging",
+        "用多智能体并行辅助预训练模型调试的任务应用。"
+      ],
+      [
+        4,
+        "NEST",
+        "Coding Agents",
+        "Coding Agents",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Capability Evaluation",
+        "Coding Capability",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Model Alignment",
+        "Reward Hacking",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Model Alignment",
+        "RL Reward Model Robustness",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Applications",
+        "RL Environment Generation",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Applications",
+        "Robot-Use Agents",
+        ""
+      ]
+    ]
+  }
+}

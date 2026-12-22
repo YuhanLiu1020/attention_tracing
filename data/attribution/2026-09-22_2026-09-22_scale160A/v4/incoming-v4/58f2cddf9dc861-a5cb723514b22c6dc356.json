@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T14:54:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2144,
+    "completion_tokens": 433,
+    "total_tokens": 2577,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 864
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Mathematical proof",
+        "name": "Mathematical Proof",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Mathematical proof is a domain where the mere manipulation of symbols is one substrate of reasoning.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "self-improve",
+        "name": "Recursive Self-Improvement",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "AI mathematicians can self-improve because it is easy to verify automatically the correctness of a proof.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "verify automatically the correctness of a proof",
+        "name": "Automatic Proof Verification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "This allows AI systems to generate lots and lots of possible proofs, verify which ones lead somewhere interesting, and fine-tune itself to generate more of those.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "fine-tune itself",
+        "name": "Self Fine-Tuning",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "This allows AI systems to generate lots and lots of possible proofs, verify which ones lead somewhere interesting, and fine-tune itself to generate more of those.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Riemann hypothesis claim",
+        "name": "Riemann Hypothesis Claim",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "see the Riemann hypothesis claim, and think \"OMG, AI has reached superintelligence 😱\"",
+        "ref": -1
+      }
+    ]
+  }
+}

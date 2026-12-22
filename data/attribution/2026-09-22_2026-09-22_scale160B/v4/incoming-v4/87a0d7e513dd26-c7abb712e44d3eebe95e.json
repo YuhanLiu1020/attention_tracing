@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T16:05:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2029,
+    "completion_tokens": 572,
+    "total_tokens": 2601,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 749
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Neon",
+        "name": "Gemini 4 Neon",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Today we are releasing Gemini 4 Neon. 🚀 Faster than Carbon and more capable as Hydrogen. #3 on AA, #1 on CursorBench, #3 Agents Last Exam. Price $3/$15.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "CursorBench",
+        "name": "CursorBench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "#1 on CursorBench",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "Agents Last Exam",
+        "name": "Agents Last Exam",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "#3 Agents Last Exam",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini API",
+        "name": "Gemini API",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "available in:\n- Gemini API & AI Studio (paid)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "AI Studio",
+        "name": "AI Studio",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "available in:\n- Gemini API & AI Studio (paid)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Antigravity",
+        "name": "Antigravity",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "- Antigravity & Gemini app (Pro/Ultra)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini app",
+        "name": "Gemini app",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "- Antigravity & Gemini app (Pro/Ultra)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Google Cloud",
+        "name": "Google Cloud",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "- Google Cloud",
+        "ref": -1
+      }
+    ]
+  }
+}

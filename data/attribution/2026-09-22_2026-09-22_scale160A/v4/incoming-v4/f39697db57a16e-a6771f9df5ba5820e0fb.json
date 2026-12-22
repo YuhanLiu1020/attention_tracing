@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:09:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1998,
+    "completion_tokens": 192,
+    "total_tokens": 2190,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 718
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "code pretraining",
+        "name": "Code Pretraining",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We're building a solid code pretraining team at NV.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "if you can use an open model in your workflow; would *love love love* to hear where it breaks or underperforms in real usage",
+        "name": "Open Model Real Usage Failures",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "if you can use an open model in your workflow; would *love love love* to hear where it breaks or underperforms in real usage.",
+        "ref": -1
+      }
+    ]
+  }
+}

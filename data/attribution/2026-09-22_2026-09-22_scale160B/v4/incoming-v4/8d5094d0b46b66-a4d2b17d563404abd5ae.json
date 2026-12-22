@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:06:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2032,
+    "completion_tokens": 325,
+    "total_tokens": 2357,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 752
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "mini-swe-agent",
+        "name": "mini-swe-agent",
+        "sector": "agents",
+        "leaf": "agent_harnesses",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "mini-swe-agent is still extremely relevant as baseline and still often beats Claude Code on new benchmarks out of the box.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude Code",
+        "name": "Claude Code",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "still often beats Claude Code on new benchmarks out of the box",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "swe-agent",
+        "name": "swe-agent",
+        "sector": "agents",
+        "leaf": "agent_harnesses",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "swe-agent and mini-swe-agent have now >30k stars together!",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "project",
+        "surface": "SWE-agent",
+        "name": "SWE-agent",
+        "sector": "agents",
+        "leaf": "agent_harnesses",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "SWE-agent was started by @closji and @jyangballin at Princeton, almost 3 years ago now! Way ahead of its time",
+        "ref": -1
+      }
+    ]
+  }
+}

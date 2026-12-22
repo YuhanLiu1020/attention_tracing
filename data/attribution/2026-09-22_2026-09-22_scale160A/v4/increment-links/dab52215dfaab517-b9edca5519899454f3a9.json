@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:04:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2193,
+    "completion_tokens": 152,
+    "total_tokens": 2345,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 273
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Test-Time Compute",
+        "Inference-Time Search",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Test-Time Compute",
+        "Latent Space Search",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Context Engineering",
+        "Document Token Sparsity",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Reasoning Models",
+        "Linear Model Reasoning",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Test-Time Compute",
+        "Slow Thinking System Routing",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Reasoning Models",
+        "Exact Retrieval Requirement",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Reasoning Models",
+        "Iterative Reasoning Loops",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Reasoning Models",
+        "Token Polishing in Loops",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Reasoning Models",
+        "Reasoning Capability",
+        ""
+      ]
+    ]
+  }
+}

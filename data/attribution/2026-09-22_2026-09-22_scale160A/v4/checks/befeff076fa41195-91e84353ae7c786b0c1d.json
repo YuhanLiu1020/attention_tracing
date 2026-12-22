@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:22:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 623,
+    "completion_tokens": 243,
+    "total_tokens": 866,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 239
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Qwen4",
+        "Local AI is growing rapidly with Qwen4."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Unsloth Qwen4 GGUFs",
+        "In just 4 days, Unsloth Qwen4 GGUFs were downloaded 200-500GB every second - our fastest downloaded quants ever!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "engrams / lookup tables",
+        "Especially engrams / lookup tables where the cost of FLOPs for inference is so small, that placing them on the SSD works fine - and because it's only reads and not writes, the SSD does not wear out that much!"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "scaling laws",
+        "Engrams, sparse atn & MoEs are what make local shine & it's the \"cheatcode\" for scaling laws - keeping inference costs constant whilst params can still scale!"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "keeping inference costs constant whilst params can still scale",
+        "Engrams, sparse atn & MoEs are what make local shine & it's the \"cheatcode\" for scaling laws - keeping inference costs constant whilst params can still scale!"
+      ]
+    ]
+  }
+}

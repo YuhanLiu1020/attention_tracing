@@ -1,0 +1,222 @@
+[
+  {
+    "user_id": "23724401",
+    "id": "xid_23724401",
+    "handle": "danielrjiang",
+    "name": "Daniel Jiang",
+    "stratum": "agents",
+    "split": "development",
+    "listed_role": "Staff Research Scientist",
+    "posts": 3,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "855688826",
+    "id": "xid_855688826",
+    "handle": "sethkarten",
+    "name": "Seth Karten",
+    "stratum": "agents",
+    "split": "validation",
+    "listed_role": null,
+    "posts": 391,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "981050629",
+    "id": "xid_981050629",
+    "handle": "bansalg_",
+    "name": "Gagan Bansal",
+    "stratum": "agents",
+    "split": "validation",
+    "listed_role": "Staff Research Scientist",
+    "posts": 9,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "962754707369242624",
+    "id": "xid_962754707369242624",
+    "handle": "fakhourysm",
+    "name": "Sarah Fakhoury",
+    "stratum": "agents",
+    "split": "test",
+    "listed_role": "Senior Researcher",
+    "posts": 3,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "332600142",
+    "id": "xid_332600142",
+    "handle": "Eric_Wallace_",
+    "name": "Eric Wallace",
+    "stratum": "evaluation",
+    "split": "validation",
+    "listed_role": "Researcher",
+    "posts": 15,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "908728623988953089",
+    "id": "xid_908728623988953089",
+    "handle": "ethanjperez",
+    "name": "Ethan Perez",
+    "stratum": "evaluation",
+    "split": "validation",
+    "listed_role": "Alignment team lead",
+    "posts": 14,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "24480294",
+    "id": "xid_24480294",
+    "handle": "JesseDodge",
+    "name": "Jesse Dodge",
+    "stratum": "evaluation",
+    "split": "test",
+    "listed_role": "Research Scientist",
+    "posts": 16,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "1071515035581734912",
+    "id": "xid_1071515035581734912",
+    "handle": "jay4w",
+    "name": "Zijie J. Wang",
+    "stratum": "evaluation",
+    "split": "test",
+    "listed_role": "Safety researcher",
+    "posts": 2,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "568879807",
+    "id": "xid_568879807",
+    "handle": "tri_dao",
+    "name": "Tri Dao",
+    "stratum": "infra",
+    "split": "development",
+    "listed_role": "Co-Founder and Chief Scientist",
+    "posts": 8,
+    "seed_role": "technical_founder"
+  },
+  {
+    "user_id": "798664593056862208",
+    "id": "xid_798664593056862208",
+    "handle": "aurickq",
+    "name": "Aurick Qiao",
+    "stratum": "infra",
+    "split": "development",
+    "listed_role": null,
+    "posts": 3,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "1028112376162205696",
+    "id": "xid_1028112376162205696",
+    "handle": "banghuaz",
+    "name": "Banghua Zhu",
+    "stratum": "infra",
+    "split": "validation",
+    "listed_role": "Co-Founder and CTO",
+    "posts": 45,
+    "seed_role": "technical_founder"
+  },
+  {
+    "user_id": "1817259885756878848",
+    "id": "xid_1817259885756878848",
+    "handle": "baizhou_zh83925",
+    "name": "Baizhou Zhang",
+    "stratum": "infra",
+    "split": "validation",
+    "listed_role": "Member of Technical Staff",
+    "posts": 18,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "3377714115",
+    "id": "xid_3377714115",
+    "handle": "KarlPertsch",
+    "name": "Karl Pertsch",
+    "stratum": "physical",
+    "split": "development",
+    "listed_role": null,
+    "posts": 3,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "1103951136",
+    "id": "xid_1103951136",
+    "handle": "SirrahChan",
+    "name": "Harris Chan",
+    "stratum": "physical",
+    "split": "validation",
+    "listed_role": "Research Scientist",
+    "posts": 6,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "42234513",
+    "id": "xid_42234513",
+    "handle": "koustuvsinha",
+    "name": "Koustuv Sinha",
+    "stratum": "physical",
+    "split": "validation",
+    "listed_role": "Research Scientist",
+    "posts": 5,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "1172321171670360064",
+    "id": "xid_1172321171670360064",
+    "handle": "SurajNair_1",
+    "name": "Suraj Nair",
+    "stratum": "physical",
+    "split": "test",
+    "listed_role": null,
+    "posts": 4,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "1318352046685290498",
+    "id": "xid_1318352046685290498",
+    "handle": "ZexuanZhong",
+    "name": "Zexuan Zhong",
+    "stratum": "training",
+    "split": "development",
+    "listed_role": "AI Research Scientist",
+    "posts": 2,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "825088493764407298",
+    "id": "xid_825088493764407298",
+    "handle": "polynoamial",
+    "name": "Noam Brown",
+    "stratum": "training",
+    "split": "validation",
+    "listed_role": null,
+    "posts": 42,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "1765376533206556672",
+    "id": "xid_1765376533206556672",
+    "handle": "Real_HDong",
+    "name": "Harry Dong",
+    "stratum": "training",
+    "split": "validation",
+    "listed_role": "Member of Technical Staff",
+    "posts": 1,
+    "seed_role": "researcher"
+  },
+  {
+    "user_id": "806058672619212800",
+    "id": "xid_806058672619212800",
+    "handle": "GuillaumeLample",
+    "name": "Guillaume Lample",
+    "stratum": "training",
+    "split": "test",
+    "listed_role": "Cofounder & Chief Scientist",
+    "posts": 14,
+    "seed_role": "technical_founder"
+  }
+]

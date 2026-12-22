@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:22:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2260,
+    "completion_tokens": 483,
+    "total_tokens": 2743,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 980
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "aligning models during RSI",
+        "name": "Recursive Self-Improvement",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "It is a fairly common claim that aligning current models is tractable but aligning models during RSI is an open problem",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "human labor is bounded in quantity and quality",
+        "name": "Bounded Human Oversight",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I think the key property that makes alignment more worrying with more powerful AIs is that human labor is bounded in quantity and quality, so therefore a much bigger fraction of the checks-and-balances for alignment of more powerful AIs is owned by other AIs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "checks-and-balances AIs",
+        "name": "AI Oversight",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "We need be worried both about the capability and alignment of those checks-and-balances AIs; both incapable or unaligned AIs doing checks-and-balances work will miss details or exaggerate severity of issues (FPs and FNs)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "alignment",
+        "name": "Model Alignment",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "From this perspective both now and in future we need to train AIs that are more capable at check-and-balances and are aligned.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "model organisms research",
+        "name": "Model Organisms",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "with pause/slowdown we get tons of time for model organisms research, testing of new alignment training techniques",
+        "ref": -1
+      }
+    ]
+  }
+}

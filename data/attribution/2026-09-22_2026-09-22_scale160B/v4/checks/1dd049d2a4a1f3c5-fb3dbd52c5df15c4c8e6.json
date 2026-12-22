@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:23:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 506,
+    "completion_tokens": 48,
+    "total_tokens": 554,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 250
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "continued pre-training",
+        "We'll try to add it to the next model. But if you feel adventurous, we released a Colab notebook to add Turkish via continued pre-training"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "unit_id": "2105721221161664862",
+  "at": "2026-12-21T06:49:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1208,
+    "completion_tokens": 92,
+    "total_tokens": 1300,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 184
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "introducing new bugs",
+        "name": "regression test coverage for bug fixes",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Regarding introducing new bugs, if it fails one of the regression tests, then the entire score will be 0",
+        "ref": -1
+      }
+    ]
+  }
+}

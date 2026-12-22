@@ -1,0 +1,144 @@
+{
+  "at": "2026-12-21T16:05:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2110,
+    "completion_tokens": 679,
+    "total_tokens": 2789,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 830
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Argon",
+        "name": "Gemini 4 Argon",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Argon is now live in the Gemini API and @GoogleAIStudio 🎉",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4",
+        "name": "Gemini 4",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "With Gemini 4 you should spend most of your time writing a clear goal and a way to check the result.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "SGLang",
+        "name": "SGLang",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "2.9x the throughput increases in SGLang for Gemma 4",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemma 4",
+        "name": "Gemma 4",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "2.9x the throughput increases in SGLang for Gemma 4",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "ADK",
+        "name": "ADK",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Improved session creation in ADK by 40%",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Chrome",
+        "name": "Chrome",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "A months-long Chrome refactor at ~4x the usual pace",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Antigravity",
+        "name": "Antigravity",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Also rolling out in @Antigravity (Google AI Ultra)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "GeminiApp",
+        "name": "GeminiApp",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "and the @GeminiApp and AI Mode in Search (Google AI Pro and Ultra)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "AI Mode in Search",
+        "name": "AI Mode in Search",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "and the @GeminiApp and AI Mode in Search (Google AI Pro and Ultra)",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1960,
+    "completion_tokens": 110,
+    "total_tokens": 2070,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 680
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "review for affiliated researchers",
+        "name": "Affiliated Researcher Review",
+        "sector": "industry",
+        "leaf": "policy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "why do we need review for affiliated researchers? They already have to prove their idea to the dozens of other authors on their paper, their PI, and their institution. The review itself does not stop the authors from releasing their work.",
+        "ref": -1
+      }
+    ]
+  }
+}

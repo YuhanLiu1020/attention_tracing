@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:23:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 496,
+    "completion_tokens": 74,
+    "total_tokens": 570,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 240
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AI image generation",
+        "Maybe it was the AI image generation; Dems just cared more about artists or even just truthful real images? And personally it kind of makes me regret having worked on image generation for so long. But the tech *is* really cool. I just acknowledge that it hurt the discourse."
+      ]
+    ]
+  }
+}

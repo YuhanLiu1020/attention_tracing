@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-21T16:02:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2015,
+    "completion_tokens": 572,
+    "total_tokens": 2587,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 735
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Qwen3-14B",
+        "name": "Qwen3-14B",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Off the shelf, Qwen3-14B gave a learning signal on 17% of our prompts.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "learning signal",
+        "name": "Domain Learning Signal",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Off the shelf, Qwen3-14B gave a learning signal on 17% of our prompts. After mid-training on 300B tokens of DNA and text, 42%",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "mid-training",
+        "name": "Domain Mid-Training",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "After mid-training on 300B tokens of DNA and text, 42%",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "dataset",
+        "surface": "FineDNA",
+        "name": "FineDNA",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our recipe for mid-training and post-training on FineDNA is fully open and we hope these lessons on breaking past the distillation ceiling help model builders do the same in new domains!",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "distillation ceiling",
+        "name": "Distillation Ceiling",
+        "sector": "reasoning",
+        "leaf": "distillation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "we hope these lessons on breaking past the distillation ceiling help model builders do the same in new domains!",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "post-training",
+        "name": "Post-Training Methods",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our recipe for mid-training and post-training on FineDNA is fully open",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "fully open",
+        "name": "Open Research",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our recipe for mid-training and post-training on FineDNA is fully open",
+        "ref": -1
+      }
+    ]
+  }
+}

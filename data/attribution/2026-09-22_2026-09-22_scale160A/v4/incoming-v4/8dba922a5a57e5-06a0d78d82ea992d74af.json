@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:21:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1995,
+    "completion_tokens": 243,
+    "total_tokens": 2238,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 715
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Fisher-R1",
+        "name": "Fisher-R1",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We RL post-trained LLMs to be better at statistical reasoning + inference, which are critical for agentic science.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "P-Bench",
+        "name": "P-Bench",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We also introduce P-Bench to evaluate hypothesis-testing ability",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL post-trained",
+        "name": "Reinforcement Learning Post-Training",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We RL post-trained LLMs to be better at statistical reasoning + inference, which are critical for agentic science.",
+        "ref": -1
+      }
+    ]
+  }
+}

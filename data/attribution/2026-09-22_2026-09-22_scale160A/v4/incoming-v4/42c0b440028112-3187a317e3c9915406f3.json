@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:09:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2194,
+    "completion_tokens": 388,
+    "total_tokens": 2582,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 914
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "Contrastive Distribution Matching for Amortized SMC in Discrete Diffusion",
+        "name": "Contrastive Distribution Matching for Amortized SMC in Discrete Diffusion",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Contrastive Distribution Matching for Amortized SMC in Discrete Diffusion",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "Continuous Diffusion Scales Competitively with Discrete Diffusion for Language",
+        "name": "Continuous Diffusion Scales Competitively with Discrete Diffusion for Language",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Continuous Diffusion Scales Competitively with Discrete Diffusion for Language",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "Flow Map Denoisers: Traversing the Distortion-Perception Plane for Inverse Problems",
+        "name": "Flow Map Denoisers: Traversing the Distortion-Perception Plane for Inverse Problems",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Flow Map Denoisers: Traversing the Distortion-Perception Plane for Inverse Problems",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "DiLaDiff: Distilled Latent-augmented Diffusion for Language Modeling",
+        "name": "DiLaDiff: Distilled Latent-augmented Diffusion for Language Modeling",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "DiLaDiff: Distilled Latent-augmented Diffusion for Language Modeling",
+        "ref": -1
+      }
+    ]
+  }
+}

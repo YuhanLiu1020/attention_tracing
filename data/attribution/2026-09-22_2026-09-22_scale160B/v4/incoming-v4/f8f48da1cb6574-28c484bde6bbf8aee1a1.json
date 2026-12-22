@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:22:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1949,
+    "completion_tokens": 168,
+    "total_tokens": 2117,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 669
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "AuditBench",
+        "name": "AuditBench",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "My MATS scholar Elias did a great job root-causing oddities in the AuditBench models and we've now re-released the model organisms!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "debugging post-training",
+        "name": "Post-Training Debugging",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The thread is a great example of debugging post-training",
+        "ref": -1
+      }
+    ]
+  }
+}

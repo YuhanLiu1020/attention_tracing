@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1919,
+    "completion_tokens": 81,
+    "total_tokens": 2000,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 639
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL env data",
+        "name": "RL Environment Data",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Who do you think is the largest buyer of RL env data this year?",
+        "ref": -1
+      }
+    ]
+  }
+}

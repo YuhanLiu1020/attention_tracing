@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:07:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 550,
+    "completion_tokens": 120,
+    "total_tokens": 670,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 166
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Grader not properly sandboxed from model to prevent cheating like overwriting the grader.",
+        "Grader not properly sandboxed from model to prevent cheating like overwriting the grader."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Using a neutered harness or harness inappropriate for a model.",
+        "Using a neutered harness or harness inappropriate for a model."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Locked down / constrained internet access to prevent looking up the answer.",
+        "Locked down / constrained internet access to prevent looking up the answer."
+      ]
+    ]
+  }
+}

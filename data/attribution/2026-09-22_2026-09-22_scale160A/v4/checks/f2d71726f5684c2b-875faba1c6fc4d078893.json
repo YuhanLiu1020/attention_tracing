@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:03:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 463,
+    "completion_tokens": 40,
+    "total_tokens": 503,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 207
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Astra",
+        "Astra seems smarter than Sol."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Sol",
+        "Astra seems smarter than Sol."
+      ]
+    ]
+  }
+}

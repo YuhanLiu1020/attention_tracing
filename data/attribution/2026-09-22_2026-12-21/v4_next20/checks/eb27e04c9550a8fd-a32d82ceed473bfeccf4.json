@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 469,
+    "completion_tokens": 41,
+    "total_tokens": 510,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 213
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "persistent mode",
+        "I'm really excited we got persistent mode out! Persistent mode can run for longer, but it leads to better outputs."
+      ]
+    ]
+  }
+}

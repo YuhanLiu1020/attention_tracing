@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T14:55:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2102,
+    "completion_tokens": 675,
+    "total_tokens": 2777,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 822
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT6-Astra",
+        "name": "GPT6-Astra",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "What GPT6-Astra tells us is that scaling spatial and 3D understanding rather than scaling action leads to better robotic manipulation.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scaling spatial and 3D understanding",
+        "name": "3D Grounding",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "What GPT6-Astra tells us is that scaling spatial and 3D understanding rather than scaling action leads to better robotic manipulation.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scaling action",
+        "name": "Action Scaling",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "scaling spatial and 3D understanding rather than scaling action leads to better robotic manipulation.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "train a policy directly from a 3D understading model, not a VLM",
+        "name": "3D Policy Training",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We take a minimalist approach: what if we train a policy directly from a 3D understading model, not a VLM?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "VLAs",
+        "name": "VLAs",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Surprisingly, it outperforms most larger VLAs and WAMs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "WAMs",
+        "name": "WAMs",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Surprisingly, it outperforms most larger VLAs and WAMs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Grounding Action Model",
+        "name": "Grounding Action Model",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Introducing Grounding Action Model—a brand new and SOTA policy train from a small 3D box detector WildDet3D",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "WildDet3D",
+        "name": "WildDet3D",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "a brand new and SOTA policy train from a small 3D box detector WildDet3D",
+        "ref": -1
+      }
+    ]
+  }
+}

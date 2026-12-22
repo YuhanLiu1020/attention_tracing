@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-21T15:07:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 728,
+    "completion_tokens": 104,
+    "total_tokens": 832,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 344
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "codex",
+        "For coding agents like codex, you can create a plugin that lets people send session history somewhere.  In fact, codex has something similar itself called /feedback 😃"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "synthetic data",
+        "Also don’t forget about talking to your users and gathering failure models and then trying to simulate or reproduce their issues with synthetic data or inputs"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

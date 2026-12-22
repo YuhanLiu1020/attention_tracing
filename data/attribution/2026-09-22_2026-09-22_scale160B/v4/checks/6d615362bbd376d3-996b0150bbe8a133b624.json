@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:01:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 571,
+    "completion_tokens": 76,
+    "total_tokens": 647,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 187
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "benchmarks",
+        "Lastly I’m sure these benchmarks are made with the best intentions and hard work, this isn’t about that!  It’s should you rely on benchmark results to make decisions about what is going to work well for you, and the increasingly apparent that the answer is “probably not”"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "at": "2026-12-21T16:07:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2237,
+    "completion_tokens": 130,
+    "total_tokens": 2367,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 445
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Safety",
+        "Chain-of-Thought Monitoring",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "AI Safety",
+        "Model Misalignment Detection",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "AI Safety",
+        "Containment Holes",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "AI Safety",
+        "Training-Time Monitoring",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "AI Safety",
+        "Chain-of-Thought Monitoring",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "AI Safety",
+        "Agentic Monitoring",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Software Testing",
+        "Multimodal Voice Audio Testing",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Software Testing",
+        "Getusermedia Audio Capture",
+        ""
+      ]
+    ]
+  },
+  "format_retry": "b70cff5b24ebf6d073466344b18471f2a5a90ae26371faac1418dbd1d48cde62.json"
+}

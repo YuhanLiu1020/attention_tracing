@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:04:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2205,
+    "completion_tokens": 208,
+    "total_tokens": 2413,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 285
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Training Data",
+        "Pretraining Corpus Composition",
+        "预训练语料中不同来源与标注类别的配比构成。"
+      ],
+      [
+        1,
+        "NEST",
+        "Scaling Laws",
+        "Data Compute Scaling",
+        "数据量与计算量作为泛化能力乘数的规模关系。"
+      ],
+      [
+        2,
+        "MERGE",
+        "Scaling Laws",
+        "Scaling Laws",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "AI Economics",
+        "Compute Cost",
+        "算力供给与使用成本的经济性。"
+      ],
+      [
+        4,
+        "NEST",
+        "AI Economics",
+        "Data Value",
+        "训练数据相对算力资源的经济价值。"
+      ],
+      [
+        5,
+        "NEST",
+        "Training Data",
+        "Data Selection",
+        "训练数据的选择与筛选策略。"
+      ],
+      [
+        6,
+        "NEST",
+        "Training Data",
+        "Data Mixing",
+        "训练数据不同来源的混合配比。"
+      ],
+      [
+        7,
+        "NEST",
+        "Training Data",
+        "Synthetic Data Generation",
+        "合成训练数据的生成与使用。"
+      ],
+      [
+        8,
+        "NEST",
+        "Scaling Laws",
+        "Next-Token Prediction Scaling",
+        "基于网络文本的下一词预测规模扩展及其瓶颈。"
+      ]
+    ]
+  }
+}

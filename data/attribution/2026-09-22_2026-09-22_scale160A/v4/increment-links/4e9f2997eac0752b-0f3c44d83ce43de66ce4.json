@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2268,
+    "completion_tokens": 166,
+    "total_tokens": 2434,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 348
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Harness Structural Debt",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Harness Structural Debt",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent RL",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Systems",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Orchestration",
+        "Idea Basin Escape",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Orchestration",
+        "Harness-Agnostic Agent Management",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Applications",
+        "Human-Agent Collaboration",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Usage Limit Handoff",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Model Architectures",
+        "SAE Feature Extraction",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Applications",
+        "Agentic Tasks",
+        ""
+      ]
+    ]
+  }
+}

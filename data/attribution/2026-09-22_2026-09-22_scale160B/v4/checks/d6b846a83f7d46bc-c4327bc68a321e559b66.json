@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:07:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 532,
+    "completion_tokens": 71,
+    "total_tokens": 603,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 148
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "evals",
+        "I try to fold in evals into the codebase moreso than making the codebase bend to the evals."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "observability layer",
+        "Having a good observability layer that can store and query traces is a great starting point"
+      ]
+    ]
+  }
+}

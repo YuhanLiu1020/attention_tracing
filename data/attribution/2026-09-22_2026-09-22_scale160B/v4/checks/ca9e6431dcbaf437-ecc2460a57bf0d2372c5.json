@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:07:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 675,
+    "completion_tokens": 226,
+    "total_tokens": 901,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 291
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "drivingbench",
+        "the new @drivingbench blog on prime agent driving a real car is VERY VERY nice, especially the continual harness refinement ablation in section 5.1"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "continual harness refinement",
+        "between-attempt continual harness refinement acts like an online learning loop by alternating acting and refining tools + memories"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "persistent code in the python kernel",
+        "persistent code in the python kernel + programmatic tool calling let the agent act faster than it thinks and keep calibrated perception/control tools alive in RAM across compactions instead of losing them to text summaries"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "programmatic tool calling",
+        "persistent code in the python kernel + programmatic tool calling let the agent act faster than it thinks and keep calibrated perception/control tools alive in RAM across compactions instead of losing them to text summaries"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "real-time",
+        "a real car that keeps moving while the model thinks has the exact same constraints as real-time video games"
+      ]
+    ]
+  }
+}

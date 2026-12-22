@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 510,
+    "completion_tokens": 76,
+    "total_tokens": 586,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 254
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "vLLM",
+        "Inferact will build an autonomous inference system around vLLM, one that improves the engine and improves itself."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "autonomous inference system",
+        "Inferact will build an autonomous inference system around vLLM, one that improves the engine and improves itself."
+      ]
+    ]
+  }
+}

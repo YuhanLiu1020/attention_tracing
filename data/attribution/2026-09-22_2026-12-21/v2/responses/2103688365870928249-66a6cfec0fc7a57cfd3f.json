@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:40:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1224,
+    "completion_tokens": 75,
+    "total_tokens": 1299,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 200
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini",
+        "name": "Gemini",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Gemini still doesn't understand times (8h to go!)",
+        "ref": -1
+      }
+    ]
+  }
+}

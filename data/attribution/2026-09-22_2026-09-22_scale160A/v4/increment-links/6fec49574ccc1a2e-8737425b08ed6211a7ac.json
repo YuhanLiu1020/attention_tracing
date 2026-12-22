@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:04:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2045,
+    "completion_tokens": 73,
+    "total_tokens": 2118,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Command Approval Modes",
+        "单智能体运行框架中按风险与自动化程度切换命令审批策略的交互模式。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Background Command Timeout",
+        "单智能体运行框架对后台长时命令设置超时与等待策略的执行控制。"
+      ]
+    ]
+  }
+}

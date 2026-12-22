@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1948,
+    "completion_tokens": 106,
+    "total_tokens": 2054,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 668
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "capture of the main medium to disseminate knowledge and information by a handful of secretive companies",
+        "name": "Information Dissemination Concentration",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The main cause of concern is the capture of the main medium to disseminate knowledge and information by a handful of secretive companies.",
+        "ref": -1
+      }
+    ]
+  }
+}

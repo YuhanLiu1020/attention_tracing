@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-21T10:42:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 673,
+    "completion_tokens": 268,
+    "total_tokens": 941,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 289
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Real-to-Sim-to-Real with GPT",
+        "Building WildTrack3D made one thing clear to us: Real-to-Sim-to-Real with GPT can be the next major source for 3D model training."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "GPT coding agents",
+        "GPT coding agents are now realistic enough to synthesize diverse 3D worlds in Blender with exact 3D labels — feeding directly back into training real-world 3D perception models."
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "WildTrack3D-2M",
+        "Try our Real-to-Sim data: http://huggingface.co/datasets/weikaih/WildTrack3D-2M"
+      ],
+      [
+        4,
+        "build",
+        0,
+        "WildTrack3D",
+        "Building WildTrack3D made one thing clear to us: Real-to-Sim-to-Real with GPT can be the next major source for 3D model training."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "zero-shot 3D tracking on unseen real videos",
+        "We already generated 469 worlds, 8.6K videos, and 91K metric 3D tracks, and mixing them into WildTrack3D directly improves zero-shot 3D tracking on unseen real videos."
+      ]
+    ]
+  }
+}

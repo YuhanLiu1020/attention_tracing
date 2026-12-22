@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:21:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1954,
+    "completion_tokens": 156,
+    "total_tokens": 2110,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 674
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Molmo 3",
+        "name": "Molmo 3",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Molmo 3 can see in 3D, and it's Open weight, Open data for the community!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Open weight",
+        "name": "Open Weight Release",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "it's Open weight, Open data for the community!",
+        "ref": -1
+      }
+    ]
+  }
+}

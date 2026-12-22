@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-22T03:25:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 484,
+    "completion_tokens": 57,
+    "total_tokens": 541,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 228
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LLMs",
+        "I'm not anti-LLMs.\nThey are super useful.\nI use them every day like everyone else.\nI just know they are the wrong paradigm to take us to human-level intelligence."
+      ]
+    ]
+  }
+}

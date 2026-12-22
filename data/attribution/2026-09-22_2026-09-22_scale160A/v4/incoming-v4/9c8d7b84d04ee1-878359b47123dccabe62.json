@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1947,
+    "completion_tokens": 85,
+    "total_tokens": 2032,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 155
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "existential risk",
+        "name": "Existential Risk",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "the nuclear example is super helpful to have in my pocket when discussing existential risk, safety, etc.",
+        "ref": -1
+      }
+    ]
+  }
+}

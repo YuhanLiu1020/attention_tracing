@@ -1,0 +1,33 @@
+{
+  "unit_id": "2121713835555889354",
+  "at": "2026-12-21T06:50:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1236,
+    "completion_tokens": 93,
+    "total_tokens": 1329,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 212
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "how to surface behaviors that are weird but permitted by the specification",
+        "name": "specification loophole discovery",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The question though is how to surface behaviors that are weird but permitted by the specification.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2266,
+    "completion_tokens": 264,
+    "total_tokens": 2530,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 474
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Reinforcement Learning",
+        "Reinforcement Learning Environments",
+        "用于智能体交互与策略训练的环境构建、生成与供给。"
+      ],
+      [
+        1,
+        "NEST",
+        "Reinforcement Learning",
+        "Reinforcement Learning",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Reinforcement Learning",
+        "Reinforcement Learning",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Reinforcement Learning",
+        "RL Reward Model Robustness",
+        "提升强化学习奖励模型对特定输出的鲁棒性。"
+      ],
+      [
+        4,
+        "NEST",
+        "Reinforcement Learning",
+        "RL Environment Generation",
+        "自动生成强化学习训练环境。"
+      ],
+      [
+        5,
+        "NEST",
+        "Reinforcement Learning",
+        "Alphazero Search Training",
+        "结合搜索与自我对弈训练的强化学习范式。"
+      ],
+      [
+        6,
+        "NEST",
+        "Reinforcement Learning",
+        "Human Baseline Initialization",
+        "以人类基线初始化策略以引导强化学习探索。"
+      ],
+      [
+        7,
+        "NEST",
+        "Reinforcement Learning",
+        "Batch-Online Multi-Turn RL",
+        "无模拟器的批量在线多轮强化学习训练。"
+      ],
+      [
+        8,
+        "NEST",
+        "Reinforcement Learning",
+        "Turn-Level Q-Function",
+        "通过监督奖励建模拟合轮级 Q 函数。"
+      ],
+      [
+        9,
+        "NEST",
+        "Reinforcement Learning",
+        "Single-Turn GRPO",
+        "以奖励模型为信号的单轮 GRPO 优化。"
+      ]
+    ]
+  }
+}

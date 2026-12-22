@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:31:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 250,
+    "completion_tokens": 6,
+    "total_tokens": 256,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 250
+  },
+  "decision": {
+    "term": "Instruction Cache"
+  }
+}

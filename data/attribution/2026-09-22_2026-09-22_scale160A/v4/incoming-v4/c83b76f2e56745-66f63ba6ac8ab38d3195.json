@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:21:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1998,
+    "completion_tokens": 141,
+    "total_tokens": 2139,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 718
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open",
+        "name": "Open Source",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "we know that AI must be open and community driven.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Alliance",
+        "name": "Alliance",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We are launching a new Alliance (soon) to organize and bring people together:",
+        "ref": -1
+      }
+    ]
+  }
+}

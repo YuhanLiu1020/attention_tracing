@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1981,
+    "completion_tokens": 48,
+    "total_tokens": 2029,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 189
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Theorem Proving",
+        "AI-Driven Mathematical Discovery",
+        "以AI系统自主提出数学猜想、发现新数学结构或证明新定理的探索过程，区别于对给定命题的证明搜索。"
+      ]
+    ]
+  }
+}

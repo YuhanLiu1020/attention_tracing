@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 467,
+    "completion_tokens": 51,
+    "total_tokens": 518,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 211
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini Neon",
+        "Gemini Neon is the only model I’ve used in the last year that doesn’t have insufferable communication. It feels like talking with an intelligent person."
+      ]
+    ]
+  }
+}

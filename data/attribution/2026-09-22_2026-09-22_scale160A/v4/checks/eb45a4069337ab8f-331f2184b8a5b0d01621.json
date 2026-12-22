@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:08:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 572,
+    "completion_tokens": 155,
+    "total_tokens": 727,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 188
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "continuous diffusion language models",
+        "Excited to share our work on the first large-scale (3B/8B) continuous diffusion language models!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "masked dLMs",
+        "By leveraging smooth continuous trajectories, we achieve competitive pass@1 and superior pass@k reasoning w.r.t. masked dLMs, and graceful quality retention at low NFEs."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "single/few-step decoding",
+        "This is an important step toward single/few-step decoding and efficient RL post-training at scale."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "RL post-training",
+        "This is an important step toward single/few-step decoding and efficient RL post-training at scale."
+      ]
+    ]
+  }
+}

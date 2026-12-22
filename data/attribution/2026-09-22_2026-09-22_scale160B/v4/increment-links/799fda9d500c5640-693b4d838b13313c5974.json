@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:07:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2246,
+    "completion_tokens": 303,
+    "total_tokens": 2549,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 326
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Post-Training Compute Allocation",
+        "后训练阶段计算资源在预训练、中期训练与强化学习之间的分配与预算。"
+      ],
+      [
+        1,
+        "NEST",
+        "Inference Efficiency",
+        "Training Efficiency",
+        "训练过程中以更少计算达到目标损失或能力的效率优化。"
+      ],
+      [
+        2,
+        "NEST",
+        "Post-Training Methods",
+        "Pretraining Pipeline Design",
+        "预训练及后续阶段级联流程的结构设计与阶段组合。"
+      ],
+      [
+        3,
+        "NEST",
+        "Robot Learning",
+        "Simulation Transfer Gap",
+        "仿真环境训练策略迁移到真实环境时的性能差距与评估。"
+      ],
+      [
+        4,
+        "NEST",
+        "Reinforcement Learning",
+        "Agentic Grading",
+        "用智能体对强化学习样本或答案进行判定与评分的机制。"
+      ],
+      [
+        5,
+        "NEST",
+        "Post-Training Methods",
+        "Three-Stage Training Pipeline",
+        "预训练、中期训练与后训练三阶段训练及数据流程设计。"
+      ],
+      [
+        6,
+        "NEST",
+        "Spatial Perception",
+        "Metric Depth Estimation",
+        "从图像预测具有真实尺度信息的深度值。"
+      ],
+      [
+        7,
+        "NEST",
+        "Coding Agents",
+        "Agentic Coding",
+        "以智能体自主完成代码理解、生成与修改的编程方式。"
+      ],
+      [
+        8,
+        "NEST",
+        "Coding Agents",
+        "Agentic Coding",
+        "以智能体自主完成代码理解、生成与修改的编程方式。"
+      ],
+      [
+        9,
+        "NEST",
+        "Model Alignment",
+        "Preference Feedback Loop",
+        "将偏好投票反馈用于模型或用户自身技能与提示的迭代优化。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:21:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2106,
+    "completion_tokens": 409,
+    "total_tokens": 2515,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 826
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "CORAL",
+        "name": "CORAL",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our new @NatureGenet paper introduces #CORAL🪸, a probabilistic deep generative model that bridges them.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "immunotherapy resistance in liver cancer",
+        "name": "Immunotherapy Resistance",
+        "sector": "bio",
+        "leaf": "clinical_ai",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Applied to spatial transcriptomics + proteomics, it identified cells linked to immunotherapy resistance in liver cancer.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "spatial transcriptomics + proteomics",
+        "name": "Spatial Transcriptomics Proteomics",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Applied to spatial transcriptomics + proteomics, it identified cells linked to immunotherapy resistance in liver cancer.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "graph attention",
+        "name": "Graph Attention",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "CORAL integrates diverse spatial data types via graph attention to infer niches, interactions and generate missing data.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "generate missing data",
+        "name": "Missing Data Imputation",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "CORAL integrates diverse spatial data types via graph attention to infer niches, interactions and generate missing data.",
+        "ref": -1
+      }
+    ]
+  }
+}

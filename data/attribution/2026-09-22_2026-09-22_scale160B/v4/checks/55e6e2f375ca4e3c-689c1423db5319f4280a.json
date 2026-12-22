@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:25:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 472,
+    "completion_tokens": 51,
+    "total_tokens": 523,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 216
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Flash v4.1",
+        "DeepSeek's latest model, Flash v4.1, is now available in Hermes Agent through Nous Portal & OpenRouter"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

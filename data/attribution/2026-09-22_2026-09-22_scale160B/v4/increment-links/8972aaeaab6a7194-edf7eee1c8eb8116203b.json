@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2278,
+    "completion_tokens": 270,
+    "total_tokens": 2548,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 358
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Robot Learning",
+        "Action Scaling",
+        "机器人操作中通过扩展动作数据与动作空间而非仅扩展空间理解来提升策略能力。"
+      ],
+      [
+        1,
+        "NEST",
+        "Robot Learning",
+        "3D Policy Training",
+        "直接基于三维理解模型训练机器人操作策略，而非依赖视觉语言模型。"
+      ],
+      [
+        2,
+        "MERGE",
+        "Scaling Laws",
+        "Scaling Laws",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Scaling Laws",
+        "Ensemble Scaling",
+        "通过训练多个独立模型并平均预测来扩展计算，而非仅扩大单个模型参数。"
+      ],
+      [
+        4,
+        "MERGE",
+        "Scaling Laws",
+        "Scaling Laws",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Scaling Laws",
+        "Frontier Model Scaling",
+        "前沿模型训练规模与算力投入的扩展趋势及时间尺度。"
+      ],
+      [
+        6,
+        "NEST",
+        "Robot Learning",
+        "Real Robot Policy Generalization",
+        "训练可直接部署到真实机器人并跨场景泛化的操作策略。"
+      ],
+      [
+        7,
+        "NEST",
+        "Robot Learning",
+        "Robotics Scaling",
+        "机器人学习中扩展对象与扩展规模并重的策略扩展问题。"
+      ],
+      [
+        8,
+        "NEST",
+        "Scaling Laws",
+        "Multi-Axis Model Scaling",
+        "沿参数、数据等多个轴同时扩展模型并叠加收益。"
+      ],
+      [
+        9,
+        "NEST",
+        "Robot Learning",
+        "Sim-to-Sim Gap",
+        "不同仿真环境之间策略迁移的性能差异与缓解。"
+      ]
+    ]
+  }
+}

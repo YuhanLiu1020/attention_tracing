@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:21:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2057,
+    "completion_tokens": 434,
+    "total_tokens": 2491,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 777
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scaling 1,000 Fable 5.2 agents",
+        "name": "Multi-Agent Scaling",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "i talk about scaling 1,000 Fable 5.2 agents to formalize Fermat’s Last Theorem.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "formalize Fermat’s Last Theorem",
+        "name": "Theorem Proving",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "i talk about scaling 1,000 Fable 5.2 agents to formalize Fermat’s Last Theorem.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "“dreaming” to help Claude build, organize + correct its memory",
+        "name": "Agent Memory",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "i also talk about “dreaming” to help Claude build, organize + correct its memory.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Fable 5.2",
+        "name": "Fable 5.2",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "i talk about scaling 1,000 Fable 5.2 agents to formalize Fermat’s Last Theorem.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude",
+        "name": "Claude",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "i also talk about “dreaming” to help Claude build, organize + correct its memory.",
+        "ref": -1
+      }
+    ]
+  }
+}

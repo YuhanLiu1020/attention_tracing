@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2034,
+    "completion_tokens": 278,
+    "total_tokens": 2312,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 754
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "superhuman intelligence",
+        "name": "Superhuman Intelligence Claims",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "If you claim they have \"superhuman intelligence\" , you are just as wrong as the generations of AI scientists and engineers who have made such predictions over the last 7 decades.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "real-world physical tasks",
+        "name": "Real-World Physical Task Performance",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Because, with few exceptions, they are not nearly as good as animals (let alone humans) at real-world physical tasks.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "learn new tasks very quickly",
+        "name": "Rapid Task Learning",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "They are certainly not as good in their ability to learn new tasks very quickly, or to accomplish new tasks with no prior training.",
+        "ref": -1
+      }
+    ]
+  }
+}

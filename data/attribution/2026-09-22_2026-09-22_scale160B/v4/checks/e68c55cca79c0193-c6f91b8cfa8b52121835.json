@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:07:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 627,
+    "completion_tokens": 179,
+    "total_tokens": 806,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 243
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "product evals",
+        "You shouldn't overindex on \"tools\" for product evals."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "tools",
+        "Overly focusing on tools is crutch that will hurt you, especially since you have coding agents that customize things for your product."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "coding agents",
+        "Overly focusing on tools is crutch that will hurt you, especially since you have coding agents that customize things for your product."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "database",
+        "One piece of infrastructure that is helpful is a database to store and analyze your traces, other than that be skeptical of tools, and only incrementally add them when absolutely necessary."
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "tools",
+        "That being said I still use tools, I'm just not obsessed with them as the golden bullet."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "node_id": "term:2193cd66a2f6d723f054",
+    "researcher_id": "xid_1365020011123773442",
+    "conversation_id": "2135031562483994852",
+    "first_at": "2026-12-21T15:31:51Z",
+    "available_at": "2026-12-21T15:31:51Z",
+    "event_ids": [
+      "inc-3cdbcea3a2b822326d0d7298"
+    ]
+  },
+  {
+    "node_id": "term:574e50209470ae015c12",
+    "researcher_id": "xid_48008938",
+    "conversation_id": "2134926606841860117",
+    "first_at": "2026-12-21T14:05:19Z",
+    "available_at": "2026-12-21T14:05:19Z",
+    "event_ids": [
+      "inc-157c8766544447f7c9fc47d3"
+    ]
+  },
+  {
+    "node_id": "term:7602ddafec194ec03f38",
+    "researcher_id": "xid_825088493764407298",
+    "conversation_id": "2135017304492564807",
+    "first_at": "2026-12-21T14:19:26Z",
+    "available_at": "2026-12-21T14:19:26Z",
+    "event_ids": [
+      "inc-b7bb3b2d4507905d3df6b4df"
+    ]
+  },
+  {
+    "node_id": "term:ab513aa61f93e81251be",
+    "researcher_id": "xid_825088493764407298",
+    "conversation_id": "2135017304492564807",
+    "first_at": "2026-12-21T14:19:26Z",
+    "available_at": "2026-12-21T14:19:26Z",
+    "event_ids": [
+      "inc-40b7e98eb6be775a51dd0c4a"
+    ]
+  },
+  {
+    "node_id": "term:b5ff14480dd47f34e3db",
+    "researcher_id": "xid_48008938",
+    "conversation_id": "2134926606841860117",
+    "first_at": "2026-12-21T14:05:19Z",
+    "available_at": "2026-12-21T14:05:19Z",
+    "event_ids": [
+      "inc-c80d01b9bc9fa0128c5001df"
+    ]
+  },
+  {
+    "node_id": "term:b5ff14480dd47f34e3db",
+    "researcher_id": "xid_825088493764407298",
+    "conversation_id": "2135017304492564807",
+    "first_at": "2026-12-21T14:19:26Z",
+    "available_at": "2026-12-21T14:19:26Z",
+    "event_ids": [
+      "inc-606fb85d09ca604458bb7804"
+    ]
+  }
+]

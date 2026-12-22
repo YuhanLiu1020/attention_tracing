@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:01:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 452,
+    "completion_tokens": 37,
+    "total_tokens": 489,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 196
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "open weight models",
+        "We now have a platform for SFT & RL. This is why open weight models are great"
+      ]
+    ]
+  }
+}

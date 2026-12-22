@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1935,
+    "completion_tokens": 93,
+    "total_tokens": 2028,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 655
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "guardrails",
+        "name": "AI Safety Guardrails",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "make sure we have the right guardrails. We want to get this out as soon as we can but cannot take safety and security lightly.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "unit_id": "2111507711653564543",
+  "at": "2026-12-21T06:50:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1267,
+    "completion_tokens": 237,
+    "total_tokens": 1504,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 243
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "total\" automation of software engineering",
+        "name": "software engineering automation",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Some observations about the \"total\" automation of software engineering:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "moves the bottlenecks elsewhere",
+        "name": "automation bottleneck shift",
+        "sector": "coding",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Automating one aspect of a system creates its own friction and moves the bottlenecks elsewhere.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agents write ~100% of the code",
+        "name": "agentic code generation",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "They largely don't write code anymore, agents write ~100% of the code.",
+        "ref": -1
+      }
+    ]
+  }
+}

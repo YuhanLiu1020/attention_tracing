@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-21T15:23:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 595,
+    "completion_tokens": 96,
+    "total_tokens": 691,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 211
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "TRL v1.16",
+        "TRL v1.16 now supports AWS Trainium!"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "AWS Trainium",
+        "TRL v1.16 now supports AWS Trainium!"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "sequence-length handling",
+        "get up to 2× faster training on Trainium2 with smarter sequence-length handling."
+      ]
+    ]
+  }
+}

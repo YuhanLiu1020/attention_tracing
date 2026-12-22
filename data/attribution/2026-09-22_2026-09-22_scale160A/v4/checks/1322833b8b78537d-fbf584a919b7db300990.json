@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T16:03:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 725,
+    "completion_tokens": 217,
+    "total_tokens": 942,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 341
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "trace analytics",
+        "The simple reason we currently do not have trace analytics solutions is: the growth in model capabilities has been outpacing the need to manage traces (and generally, context) well"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "atomic unit",
+        "no consensus on what the atomic unit to analyze is (eg a message or a trajectory? actually what even is a trajectory?)"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "different workloads",
+        "different users have VASTLY different workloads. eg people who train models are asking different questions from people creating training data or people building agentic products."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "data management awareness",
+        "lack of general data management awareness: eg over the last decade, the collective of people may have forgotten about the relational data model"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "RSI",
+        "I don’t believe we need trace analytics to achieve “RSI” (whatever that is) but I believe we’ll need it to make efficient and reliable businesses on top of AI"
+      ]
+    ]
+  }
+}

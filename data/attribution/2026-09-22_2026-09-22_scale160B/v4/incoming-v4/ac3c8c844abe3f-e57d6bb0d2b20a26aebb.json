@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:58:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1917,
+    "completion_tokens": 73,
+    "total_tokens": 1990,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Compaction",
+        "name": "Context Compaction",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Compaction is just a subagent with special privileges",
+        "ref": -1
+      }
+    ]
+  }
+}

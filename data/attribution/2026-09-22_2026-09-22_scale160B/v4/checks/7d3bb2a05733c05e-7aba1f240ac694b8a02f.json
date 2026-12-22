@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:09:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 505,
+    "completion_tokens": 93,
+    "total_tokens": 598,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 249
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "上下文窗口",
+        "我也遇到了， 跟上下文窗口、工具调用次数、轮次关系还挺大的。"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "工具调用次数",
+        "我也遇到了， 跟上下文窗口、工具调用次数、轮次关系还挺大的。"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "压缩次数",
+        "稍微大一点就 turn 次数会涨很快压缩次数也会比 sol 多"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:10:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1917,
+    "completion_tokens": 97,
+    "total_tokens": 2014,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 637
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "hermes-agent-self-evolution",
+        "name": "hermes-agent-self-evolution",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Instead we have hermes agents running thier own research factory:\n\nhttps://github.com/NousResearch/hermes-agent-self-evolution",
+        "ref": -1
+      }
+    ]
+  }
+}

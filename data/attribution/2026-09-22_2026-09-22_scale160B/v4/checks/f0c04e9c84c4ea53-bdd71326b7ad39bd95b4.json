@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:01:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 477,
+    "completion_tokens": 38,
+    "total_tokens": 515,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 221
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "evals on our evals",
+        "We need to be doing evals on our evals"
+      ]
+    ]
+  }
+}

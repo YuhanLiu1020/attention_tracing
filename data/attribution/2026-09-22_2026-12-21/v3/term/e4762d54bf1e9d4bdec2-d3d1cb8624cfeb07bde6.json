@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:32:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 417,
+    "completion_tokens": 8,
+    "total_tokens": 425,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 161
+  },
+  "decision": {
+    "term": "Offline Experience Mining"
+  }
+}

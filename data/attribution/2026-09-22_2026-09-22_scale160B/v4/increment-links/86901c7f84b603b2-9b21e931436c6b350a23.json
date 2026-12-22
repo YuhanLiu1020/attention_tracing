@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:06:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1968,
+    "completion_tokens": 35,
+    "total_tokens": 2003,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 176
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Evaluation",
+        "Grader Awareness",
+        "智能体对评测评分机制或评分器存在的察觉及其对评测表现的影响。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:08:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 585,
+    "completion_tokens": 212,
+    "total_tokens": 797,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 201
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "formally verifying",
+        "Delighted to share the the work of my team at\n@GoogleDeepMind: formally verifying a real-world implementation of the #Signal cryptographic protocol at the machine-code level."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "machine-code level",
+        "Delighted to share the the work of my team at\n@GoogleDeepMind: formally verifying a real-world implementation of the #Signal cryptographic protocol at the machine-code level."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Signal cryptographic protocol",
+        "Delighted to share the the work of my team at\n@GoogleDeepMind: formally verifying a real-world implementation of the #Signal cryptographic protocol at the machine-code level."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "AlphaProof Code",
+        "The proof was done using AlphaProof Code, our new AI framework for formal specification and verification."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "AI framework for formal specification and verification",
+        "The proof was done using AlphaProof Code, our new AI framework for formal specification and verification."
+      ]
+    ]
+  }
+}

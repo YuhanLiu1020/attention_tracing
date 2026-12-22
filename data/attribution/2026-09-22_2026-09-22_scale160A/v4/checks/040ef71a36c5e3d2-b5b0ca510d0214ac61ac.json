@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:22:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 680,
+    "completion_tokens": 212,
+    "total_tokens": 892,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 296
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "synthetic generation",
+        "Also the web doesn't have these trajectories, so we should rely on synthetic generation anyways."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "agentic data",
+        "We got the agentic data we use in posttraining, we can produce the same kind of data for pretraining, with a stronger teacher and at longer context, which is based on a curriculum I will discuss below."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "curriculum",
+        "We need to have a curriculum which decides the data and context window jointly."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "extend the context",
+        "First, we have to extend the context at some point anyway, so we do it progressively inside the same run and bring in the agentic data once the window is big enough to hold it."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "co-designed training",
+        "In co-designed training you decide when the model sees what based on the curriculum I described above, so the best data can come late into the training."
+      ]
+    ]
+  }
+}

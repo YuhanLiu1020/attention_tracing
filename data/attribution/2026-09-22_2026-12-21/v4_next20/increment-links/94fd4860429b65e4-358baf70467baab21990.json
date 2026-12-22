@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2269,
+    "completion_tokens": 258,
+    "total_tokens": 2527,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 477
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Safety",
+        "Multi-Agent Economic Safety",
+        "多智能体经济系统中的安全风险与对齐防护。"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Safety",
+        "Containment Infrastructure Zero-Days",
+        "发现智能体隔离与约束基础设施中的零日漏洞。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Safety",
+        "Chain-of-Thought Monitoring",
+        "通过思维链监控与调查智能体审查模型行为。"
+      ],
+      [
+        3,
+        "NEST",
+        "AI Safety",
+        "Model Misalignment Detection",
+        "识别模型行为偏离预期目标的对齐风险。"
+      ],
+      [
+        4,
+        "NEST",
+        "AI Safety",
+        "Containment Gap Detection",
+        "检测模型隔离与约束机制中的缺口。"
+      ],
+      [
+        5,
+        "NEST",
+        "AI Safety",
+        "Chain-of-Thought Monitoring",
+        "通过思维链监控与调查智能体审查模型行为。"
+      ],
+      [
+        6,
+        "NEST",
+        "AI Safety",
+        "Agentic Monitoring",
+        "由智能体执行对模型或智能体行为的监测。"
+      ],
+      [
+        7,
+        "NEST",
+        "AI Safety",
+        "Agent Monitoring Capability",
+        "评估和扩展智能体行为监测的能力。"
+      ],
+      [
+        8,
+        "NEST",
+        "AI Safety",
+        "Agent Cybersecurity",
+        "面向智能体系统的网络安全防护与投入。"
+      ],
+      [
+        9,
+        "NEST",
+        "AI Safety",
+        "Chain-of-Thought Monitoring",
+        "通过思维链监控与调查智能体审查模型行为。"
+      ]
+    ]
+  }
+}

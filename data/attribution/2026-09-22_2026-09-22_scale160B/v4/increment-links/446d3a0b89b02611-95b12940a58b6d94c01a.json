@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:06:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2296,
+    "completion_tokens": 258,
+    "total_tokens": 2554,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 376
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Compute Infrastructure",
+        "Day-0 Hardware Support",
+        "新硬件发布当日即完成模型或推理栈适配的支持能力。"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "Fixed-Weight Transformer",
+        "权重固定、通过结构重实现计算过程的 Transformer 变体。"
+      ],
+      [
+        2,
+        "NEST",
+        "ML Systems",
+        "Rust Inference Stack Migration",
+        "将推理运行时与工具链迁移到 Rust 的工程实践。"
+      ],
+      [
+        3,
+        "NEST",
+        "ML Systems",
+        "Safetensors Weight Format",
+        "仅承载张量权重、不携带可执行代码的模型权重存储格式。"
+      ],
+      [
+        4,
+        "NEST",
+        "Inference Efficiency",
+        "Multi-Vendor Inference",
+        "在多个推理服务商之间分配负载的部署方式。"
+      ],
+      [
+        5,
+        "MERGE",
+        "Inference Efficiency",
+        "Polymorphic Inference",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Inference Efficiency",
+        "Agentic Inference Primitives",
+        "面向智能体工作负载的基础推理原语与优化接口。"
+      ],
+      [
+        7,
+        "NEST",
+        "ML Systems",
+        "Megakernel Baselines",
+        "将多个算子融合为单一内核的推理实现基线。"
+      ],
+      [
+        8,
+        "NEST",
+        "Model Architectures",
+        "Autoregressive Decoding Error Cascading",
+        "自回归逐坐标生成中早期误差向后续输出传播的现象。"
+      ]
+    ]
+  }
+}

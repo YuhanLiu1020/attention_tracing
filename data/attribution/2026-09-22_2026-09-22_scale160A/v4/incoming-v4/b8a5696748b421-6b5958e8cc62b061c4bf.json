@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:21:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1978,
+    "completion_tokens": 259,
+    "total_tokens": 2237,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 698
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "HybridAgent",
+        "name": "HybridAgent",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Excited to introduce #HybridAgent!\n\nNew architecture that reasons in latent space and acts through text. Smarter, 2× faster and 3× cheaper than standard LLMs, with fully readable latent thoughts!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "latent space reasoning",
+        "name": "Latent Space Reasoning",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "New architecture that reasons in latent space and acts through text.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL and SFT pipelines",
+        "name": "RL and SFT Pipelines",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We also open-source the RL and SFT pipelines for training hybrid models.",
+        "ref": -1
+      }
+    ]
+  }
+}

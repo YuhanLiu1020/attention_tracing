@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T13:21:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 547,
+    "completion_tokens": 88,
+    "total_tokens": 635,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 163
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Agent/ harness design",
+        "Agent/ harness design is very much a systems problem and the performance scales more than a sum of its part."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "co-design",
+        "And that also includes the model. We emphasize co-design"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "evals",
+        "Nothing fancy here. Just good ol’ primitives and evals."
+      ]
+    ]
+  }
+}

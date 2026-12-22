@@ -1,0 +1,58 @@
+{
+  "at": "2026-12-21T15:05:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 820,
+    "completion_tokens": 192,
+    "total_tokens": 1012,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 308
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "VFlash",
+        "VFlash enables up to 12x faster action decoding and a 5.1x overall robot inference speedup on edge GPUs like the Jetson Thor and DGX Spark."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "parallel",
+        "Introducing VFlash: parsing the visual world in parallel at unmatched speeds for Physical AI."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "cascading errors",
+        "The intuition is that VFlash avoids the cascading errors of autoregressive decoding, where every coordinate is written in ink and every later point loses the chance to backspace."
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "edge GPUs",
+        "VFlash enables up to 12x faster action decoding and a 5.1x overall robot inference speedup on edge GPUs like the Jetson Thor and DGX Spark."
+      ],
+      [
+        6,
+        "mention"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:06:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 527,
+    "completion_tokens": 111,
+    "total_tokens": 638,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 143
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Passing API keys or secrets as normal env lets any dependency in your agent's sandbox read and potentially leak them.",
+        "Passing API keys or secrets as normal env lets any dependency in your agent's sandbox read and potentially leak them."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Credentials API for Gemini Managed Agents",
+        "The Credentials API for Gemini Managed Agents keeps secrets secure and injects them on the wire only for trusted domains, so sandboxed code can't access raw tokens."
+      ]
+    ]
+  }
+}

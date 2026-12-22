@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:54:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 476,
+    "completion_tokens": 37,
+    "total_tokens": 513,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 220
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "open source/open weight AI",
+        "Jensen was one of the most staunchly advocates of open source/open weight AI."
+      ]
+    ]
+  }
+}

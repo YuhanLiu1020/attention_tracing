@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2261,
+    "completion_tokens": 252,
+    "total_tokens": 2513,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 341
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Open Research",
+        "Open Source Evals",
+        "开放评测数据或基准的许可与署名要求。"
+      ],
+      [
+        1,
+        "NEST",
+        "Open Research",
+        "Open Source Models",
+        "开放模型权重、代码与数据的发布共享。"
+      ],
+      [
+        2,
+        "NEST",
+        "Reasoning Models",
+        "Pretrained LLM Reasoning",
+        "预训练模型未经后训练即具备的多步推理能力。"
+      ],
+      [
+        3,
+        "NEST",
+        "Open Research",
+        "Large-Scale Open Source",
+        "大规模开源项目的协作与维护影响。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Applications",
+        "LLM Generated Peer Review",
+        "LLM 自动生成同行评审意见的应用。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Applications",
+        "Agent-Generated Pull Requests",
+        "智能体自动生成代码拉取请求的应用。"
+      ],
+      [
+        6,
+        "NEST",
+        "Embodied Intelligence",
+        "VLA Architecture",
+        "视觉语言动作模型的结构选择与设计。"
+      ],
+      [
+        7,
+        "NEST",
+        "Robot Learning",
+        "VLM Training",
+        "视觉语言模型训练对机器人技能学习的迁移。"
+      ],
+      [
+        8,
+        "NEST",
+        "Open Research",
+        "Open VLA Release",
+        "开放视觉语言动作模型权重、代码与数据的发布。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Evaluation",
+        "LLM Judge",
+        "以 LLM 作为评测器的成本与可靠性权衡。"
+      ]
+    ]
+  }
+}

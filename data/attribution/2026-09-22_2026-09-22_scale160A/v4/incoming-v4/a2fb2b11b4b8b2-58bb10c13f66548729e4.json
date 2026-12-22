@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:02:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1945,
+    "completion_tokens": 85,
+    "total_tokens": 2030,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 665
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "context layers",
+        "name": "Context Layers",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I think context layers will stick around, but, as you say, humans won’t be creating all of it",
+        "ref": -1
+      }
+    ]
+  }
+}

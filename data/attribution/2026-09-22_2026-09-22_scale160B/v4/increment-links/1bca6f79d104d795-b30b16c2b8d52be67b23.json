@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1961,
+    "completion_tokens": 32,
+    "total_tokens": 1993,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 169
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Orchestration",
+        "Sub Agents",
+        "多个子智能体在任务中分工协作与调度的机制。"
+      ]
+    ]
+  }
+}

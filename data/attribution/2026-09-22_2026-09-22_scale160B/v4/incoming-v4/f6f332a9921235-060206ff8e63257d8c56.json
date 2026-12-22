@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1900,
+    "completion_tokens": 82,
+    "total_tokens": 1982,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 620
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "d1-ultra",
+        "name": "d1-ultra",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Two #1 in two leaderboards for d1-ultra today 🍾",
+        "ref": -1
+      }
+    ]
+  }
+}

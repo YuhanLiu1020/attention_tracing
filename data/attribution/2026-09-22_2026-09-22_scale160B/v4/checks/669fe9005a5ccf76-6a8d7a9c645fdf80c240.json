@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:05:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 492,
+    "completion_tokens": 56,
+    "total_tokens": 548,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 236
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Gemini 4",
+        "Gemini 4 announced record scores in their new model card (13.5% !!) for all I know they're the top model right now for this"
+      ]
+    ]
+  }
+}

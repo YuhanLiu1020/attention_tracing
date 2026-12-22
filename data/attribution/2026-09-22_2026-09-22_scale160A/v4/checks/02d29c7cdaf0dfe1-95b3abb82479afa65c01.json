@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:54:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 516,
+    "completion_tokens": 30,
+    "total_tokens": 546,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 260
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "V-JEPA",
+        "V-JEPA, I-JEPA, and you just wait."
+      ]
+    ]
+  }
+}

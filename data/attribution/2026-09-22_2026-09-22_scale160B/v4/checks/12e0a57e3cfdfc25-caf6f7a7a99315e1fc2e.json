@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:59:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 506,
+    "completion_tokens": 72,
+    "total_tokens": 578,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 250
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gem 4",
+        "Gem 4 is finally here! First public release that I directly worked on, and honored to have contributed to this model's reasoning recipe."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "output limit",
+        "One visible thing I pushed for was extending our output limit beyond 64k."
+      ]
+    ]
+  }
+}

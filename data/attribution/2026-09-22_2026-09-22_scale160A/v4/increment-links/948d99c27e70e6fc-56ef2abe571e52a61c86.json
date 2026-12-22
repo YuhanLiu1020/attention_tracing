@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1964,
+    "completion_tokens": 33,
+    "total_tokens": 1997,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 172
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Robot Control",
+        "Robot AI",
+        "面向机器人实时运动与执行的人工智能控制方法，排除机器人技能学习。"
+      ]
+    ]
+  }
+}

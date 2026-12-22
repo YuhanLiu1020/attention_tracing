@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:24:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 662,
+    "completion_tokens": 137,
+    "total_tokens": 799,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 278
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GPT-4",
+        "turns out GPT-4's pretraining compute was hiding in the javascript of OpenAI's scaling law plots (lol): ~1.235e25 FLOPs"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "pretraining compute",
+        "turns out GPT-4's pretraining compute was hiding in the javascript of OpenAI's scaling law plots (lol): ~1.235e25 FLOPs"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "post-training",
+        "so possibly 13T token number includes also post-training or something, just speculating based on the public data i've seen :)"
+      ]
+    ]
+  }
+}

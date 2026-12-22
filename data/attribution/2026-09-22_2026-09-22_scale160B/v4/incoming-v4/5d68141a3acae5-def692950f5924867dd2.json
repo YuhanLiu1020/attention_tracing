@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:05:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1979,
+    "completion_tokens": 165,
+    "total_tokens": 2144,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 699
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "synthetic turns with concise inputs/outputs",
+        "name": "Synthetic Concise Turn Workloads",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "If understand your tests correctly you used synthetic turns with concise inputs/outputs which could explain the difference.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Current normal coding workloads",
+        "name": "Normal Coding Workloads",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Current normal coding workloads shouldn't be much affected.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "unit_id": "2110756584611516512",
+  "at": "2026-12-21T06:50:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1285,
+    "completion_tokens": 151,
+    "total_tokens": 1436,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 261
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gakku",
+        "name": "Gakku",
+        "sector": "creative",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Gakku is an AI mentoring app for K-12 students.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "conversational AI",
+        "name": "conversational AI",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "context",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I truly believe conversational AI will drive the biggest educational leap of our generation.",
+        "ref": -1
+      }
+    ]
+  }
+}

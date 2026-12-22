@@ -1,0 +1,61 @@
+{
+  "unit_id": "2113709574654148873",
+  "at": "2026-12-21T06:49:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1312,
+    "completion_tokens": 251,
+    "total_tokens": 1563,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 288
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "memory scales with the # of recurrences from the KV cache",
+        "name": "KV cache memory scaling in looped models",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "memory scales with the # of recurrences from the KV cache",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "BeNice!",
+        "name": "BeNice!",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our method BeNice! fixes this by making it possible to share KV caches across the recurrences",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "share KV caches across the recurrences",
+        "name": "KV cache sharing across recurrences",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "making it possible to share KV caches across the recurrences",
+        "ref": -1
+      }
+    ]
+  }
+}

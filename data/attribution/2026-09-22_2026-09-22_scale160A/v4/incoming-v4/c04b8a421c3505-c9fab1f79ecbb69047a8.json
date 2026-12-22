@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T14:54:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2110,
+    "completion_tokens": 379,
+    "total_tokens": 2489,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 830
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 1,
+        "kind": "product",
+        "surface": "FSD",
+        "name": "FSD",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "This is way better than FSD, which is rated Level 2.",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "product",
+        "surface": "FSD",
+        "name": "FSD",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "There are situations in which FSD will screw up and you'll have to take over.",
+        "ref": -1
+      },
+      {
+        "part": 3,
+        "kind": "product",
+        "surface": "FSD",
+        "name": "FSD",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "If you know when to take over, FSD is useful and relatively safe.",
+        "ref": -1
+      },
+      {
+        "part": 4,
+        "kind": "topic",
+        "surface": "independent evaluation agency",
+        "name": "Independent Evaluation Agency",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Statistics need to be published before they can be read and confirmed by an independent evaluation agency before they can be believed.",
+        "ref": -1
+      },
+      {
+        "part": 5,
+        "kind": "product",
+        "surface": "FSD",
+        "name": "FSD",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I own a recent Tesla S with FSD.",
+        "ref": -1
+      }
+    ]
+  }
+}

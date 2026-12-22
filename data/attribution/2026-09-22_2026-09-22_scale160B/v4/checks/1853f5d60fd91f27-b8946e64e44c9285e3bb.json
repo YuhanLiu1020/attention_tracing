@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 512,
+    "completion_tokens": 168,
+    "total_tokens": 680,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 256
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "magpie",
+        "给 @yetone 的 magpie 提了一个 pr 添加  qwen code 支持 https://github.com/yetone/magpie/pull/1311 还在准备  e2e/测试截图呢，没想到已经合并了， 并且预计马上就会出一个版本， 不愧是 \"高频发版机\" !"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "qwen code",
+        "给 @yetone 的 magpie 提了一个 pr 添加  qwen code 支持 https://github.com/yetone/magpie/pull/1311 还在准备  e2e/测试截图呢，没想到已经合并了， 并且预计马上就会出一个版本， 不愧是 \"高频发版机\" !"
+      ]
+    ]
+  }
+}

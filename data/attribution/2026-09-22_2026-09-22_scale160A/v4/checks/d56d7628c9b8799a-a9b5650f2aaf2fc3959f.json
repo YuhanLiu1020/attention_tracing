@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T14:53:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 566,
+    "completion_tokens": 105,
+    "total_tokens": 671,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 182
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Kylon app",
+        "The Kylon app fixes this by running Claude Code and Codex in a shared, multiplayer environment."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Claude Code",
+        "The Kylon app fixes this by running Claude Code and Codex in a shared, multiplayer environment."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Codex",
+        "The Kylon app fixes this by running Claude Code and Codex in a shared, multiplayer environment."
+      ]
+    ]
+  }
+}

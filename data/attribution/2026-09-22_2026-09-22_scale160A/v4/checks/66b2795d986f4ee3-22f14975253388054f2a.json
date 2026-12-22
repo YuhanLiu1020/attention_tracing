@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-21T16:03:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 619,
+    "completion_tokens": 168,
+    "total_tokens": 787,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 235
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "build",
+        0,
+        "minimal Slack clone",
+        "we built a minimal Slack clone to act as the message board (similar to Avalon-M1 from @GenReasoning)"
+      ],
+      [
+        2,
+        "build",
+        0,
+        "lightweight controller",
+        "we built a lightweight controller to both define the swarm objectives and monitor for failures etc"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "swarm",
+        "the task was defined via a “system prompt” for the swarm, with a brief bit of detail on what we wanted to build, how to communicate / collaborate etc"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "blind to the eval",
+        "Crucially, the swarm was blind to the eval, so all the improvements came directly from the swarm trying to build the best chatbot it could under the constraints :)"
+      ]
+    ]
+  }
+}

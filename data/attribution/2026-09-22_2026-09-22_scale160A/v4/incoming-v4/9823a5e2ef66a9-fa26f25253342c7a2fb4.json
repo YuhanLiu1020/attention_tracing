@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:02:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1963,
+    "completion_tokens": 168,
+    "total_tokens": 2131,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 683
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "functional in-context learning",
+        "name": "Functional In-Context Learning",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "My collaborator @QiuyiLi2 and colleagues explored a related idea in GENERator-v2 under “functional in-context learning.”",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "few-shot biological design",
+        "name": "Few-Shot Biological Design",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Interesting to see few-shot biological design taking this further.",
+        "ref": -1
+      }
+    ]
+  }
+}

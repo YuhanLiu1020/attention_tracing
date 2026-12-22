@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:05:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1969,
+    "completion_tokens": 240,
+    "total_tokens": 2209,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 689
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "better prompting to provide all the necessary inputs",
+        "name": "Prompt Input Specification",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "With better prompting to provide all the necessary inputs, the model became very good at it.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Image didn't help here",
+        "name": "Multimodal Input Necessity",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "Image didn't help here, text already provides everything it needs.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "product",
+        "surface": "d1 Playground",
+        "name": "d1 Playground",
+        "sector": "agents",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You can test them all on d1 Playground https://d1.liquid.ai",
+        "ref": -1
+      }
+    ]
+  }
+}

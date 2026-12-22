@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1987,
+    "completion_tokens": 54,
+    "total_tokens": 2041,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 195
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Reinforcement Learning",
+        "Batch-Online Multi-Turn RL",
+        "多轮交互强化学习在无模拟器条件下以批在线近似策略迭代训练，区别于单轮强化学习与预训练后训练配方。"
+      ]
+    ]
+  }
+}

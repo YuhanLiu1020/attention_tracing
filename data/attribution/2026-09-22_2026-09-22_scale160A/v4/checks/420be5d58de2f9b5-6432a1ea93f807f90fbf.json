@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T14:53:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 637,
+    "completion_tokens": 96,
+    "total_tokens": 733,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "non-verifiable areas",
+        "Model performance in non-verifiable areas has kept improving steadily, albeit much slower than for math and code."
+      ],
+      [
+        2,
+        "question",
+        0,
+        "RLVR",
+        "What if the jagged frontier is mainly math + code (which you can push arbitrarily far with RLVR), and everything else starts to plateau because it is still bottlenecked by human generated data?"
+      ]
+    ]
+  }
+}

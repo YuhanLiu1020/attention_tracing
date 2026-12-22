@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:55:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2423,
+    "completion_tokens": 357,
+    "total_tokens": 2780,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1143
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 2,
+        "kind": "topic",
+        "surface": "evals",
+        "name": "Evaluation Workflow Design",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "The workflow creates evals before looking at data, and has you correct its mistakes.  I believe you should be looking at data first to inform your understanding and to prioritize what to work on before trying to write evals.",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "problem",
+        "surface": "The evaluators it scoped were too broad, and bundled too many types of failures at once.",
+        "name": "Overbroad Evaluator Scoping",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The evaluators it scoped were too broad, and bundled too many types of failures at once.",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "topic",
+        "surface": "issue discovery",
+        "name": "Automated Issue Discovery",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I was impressed by out of the box ability for issue discovery that other auto-eval approaches haven't been able to find!",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "topic",
+        "surface": "annotation app",
+        "name": "Custom Annotation Tooling",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "You should create your own annotation app instead.",
+        "ref": -1
+      }
+    ]
+  }
+}

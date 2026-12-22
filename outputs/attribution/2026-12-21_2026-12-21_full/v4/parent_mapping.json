@@ -1,0 +1,328 @@
+[
+  {
+    "node_id": "parent:102ef76177ccbf3d15f5",
+    "researcher_id": "xid_1365020011123773442",
+    "conversation_id": "2134837813451329806",
+    "first_at": "2026-12-21T06:10:18Z",
+    "available_at": "2026-12-21T06:10:18Z",
+    "event_ids": [
+      "inc-6c101b1badfd83e4ac4b103d"
+    ]
+  },
+  {
+    "node_id": "parent:24480ce449f2e9e76360",
+    "researcher_id": "xid_806058672619212800",
+    "conversation_id": "2135121753777348627",
+    "first_at": "2026-12-21T21:14:29Z",
+    "available_at": "2026-12-21T21:14:29Z",
+    "event_ids": [
+      "inc-a5069dcfdb25a2c6efd821bc"
+    ]
+  },
+  {
+    "node_id": "parent:3b70c0f3bdd6d764c6ca",
+    "researcher_id": "xid_48008938",
+    "conversation_id": "2134926606841860117",
+    "first_at": "2026-12-21T14:05:19Z",
+    "available_at": "2026-12-21T14:05:19Z",
+    "event_ids": [
+      "inc-157c8766544447f7c9fc47d3"
+    ]
+  },
+  {
+    "node_id": "parent:3b70c0f3bdd6d764c6ca",
+    "researcher_id": "xid_907007346546810881",
+    "conversation_id": "2135065256313676267",
+    "first_at": "2026-12-21T17:29:59Z",
+    "available_at": "2026-12-21T17:29:59Z",
+    "event_ids": [
+      "inc-936dd5b28336ee4fceb65557"
+    ]
+  },
+  {
+    "node_id": "parent:3b70c0f3bdd6d764c6ca",
+    "researcher_id": "xid_48008938",
+    "conversation_id": "2135034624786997358",
+    "first_at": "2026-12-21T20:16:57Z",
+    "available_at": "2026-12-21T20:16:57Z",
+    "event_ids": [
+      "inc-194a88e06da91e10b823723e"
+    ]
+  },
+  {
+    "node_id": "parent:56c5d170d79fa7044453",
+    "researcher_id": "xid_907007346546810881",
+    "conversation_id": "2135065256313676267",
+    "first_at": "2026-12-21T17:29:59Z",
+    "available_at": "2026-12-21T17:29:59Z",
+    "event_ids": [
+      "inc-b4b3d58b2e54b5d4c798e7d4"
+    ]
+  },
+  {
+    "node_id": "parent:56c5d170d79fa7044453",
+    "researcher_id": "xid_825088493764407298",
+    "conversation_id": "2135017304492564807",
+    "first_at": "2026-12-21T14:19:26Z",
+    "available_at": "2026-12-21T18:17:29Z",
+    "event_ids": [
+      "inc-40b7e98eb6be775a51dd0c4a"
+    ]
+  },
+  {
+    "node_id": "parent:644add8e79121a1c5e79",
+    "researcher_id": "xid_48008938",
+    "conversation_id": "2135034624786997358",
+    "first_at": "2026-12-21T20:16:57Z",
+    "available_at": "2026-12-21T20:16:57Z",
+    "event_ids": [
+      "inc-a9c194d3bbd225e0ed9c96de"
+    ]
+  },
+  {
+    "node_id": "parent:8c3d768957184f909edf",
+    "researcher_id": "xid_907007346546810881",
+    "conversation_id": "2135065256313676267",
+    "first_at": "2026-12-21T17:29:59Z",
+    "available_at": "2026-12-21T17:29:59Z",
+    "event_ids": [
+      "inc-cb8979f805b65a650c522922"
+    ]
+  },
+  {
+    "node_id": "parent:8c3d768957184f909edf",
+    "researcher_id": "xid_48008938",
+    "conversation_id": "2135113630563606782",
+    "first_at": "2026-12-21T20:49:05Z",
+    "available_at": "2026-12-21T20:49:05Z",
+    "event_ids": [
+      "inc-c0dda2be37b3da94b47433a4"
+    ]
+  },
+  {
+    "node_id": "parent:93b174ffb9e4a9be2d0b",
+    "researcher_id": "xid_39202644",
+    "conversation_id": "2135099710675570821",
+    "first_at": "2026-12-21T19:46:54Z",
+    "available_at": "2026-12-21T19:46:54Z",
+    "event_ids": [
+      "inc-bf5c6d126ea99ce4e003a6c7"
+    ]
+  },
+  {
+    "node_id": "parent:a1a5fd04a178c86df3dc",
+    "researcher_id": "xid_48008938",
+    "conversation_id": "2135034624786997358",
+    "first_at": "2026-12-21T20:16:57Z",
+    "available_at": "2026-12-21T20:16:57Z",
+    "event_ids": [
+      "inc-5f5e676773477a97c0781b76"
+    ]
+  },
+  {
+    "node_id": "parent:b1806c066c2f5adcde09",
+    "researcher_id": "xid_2286218053",
+    "conversation_id": "2135136526011080923",
+    "first_at": "2026-12-21T23:31:49Z",
+    "available_at": "2026-12-21T23:31:49Z",
+    "event_ids": [
+      "inc-56b887c02d162d455e4bd186"
+    ]
+  },
+  {
+    "node_id": "parent:c3cd30bf4352426211c7",
+    "researcher_id": "xid_225054090",
+    "conversation_id": "2135077173988139485",
+    "first_at": "2026-12-21T18:17:20Z",
+    "available_at": "2026-12-21T18:17:20Z",
+    "event_ids": [
+      "inc-66c30ddff9fa6cf09e750dd9"
+    ]
+  },
+  {
+    "node_id": "parent:c75faa1b1d51fbb45b4f",
+    "researcher_id": "xid_48008938",
+    "conversation_id": "2134926606841860117",
+    "first_at": "2026-12-21T14:05:19Z",
+    "available_at": "2026-12-21T14:05:19Z",
+    "event_ids": [
+      "inc-c80d01b9bc9fa0128c5001df"
+    ]
+  },
+  {
+    "node_id": "parent:c75faa1b1d51fbb45b4f",
+    "researcher_id": "xid_225054090",
+    "conversation_id": "2135077173988139485",
+    "first_at": "2026-12-21T18:17:20Z",
+    "available_at": "2026-12-21T18:17:20Z",
+    "event_ids": [
+      "inc-091a9d4a5e955bf7c3992da2"
+    ]
+  },
+  {
+    "node_id": "parent:c75faa1b1d51fbb45b4f",
+    "researcher_id": "xid_825088493764407298",
+    "conversation_id": "2135017304492564807",
+    "first_at": "2026-12-21T14:19:26Z",
+    "available_at": "2026-12-21T18:17:29Z",
+    "event_ids": [
+      "inc-b7bb3b2d4507905d3df6b4df"
+    ]
+  },
+  {
+    "node_id": "parent:c75faa1b1d51fbb45b4f",
+    "researcher_id": "xid_48008938",
+    "conversation_id": "2134852515825090567",
+    "first_at": "2026-12-21T20:24:25Z",
+    "available_at": "2026-12-21T20:24:25Z",
+    "event_ids": [
+      "inc-8645406d74c8af184f8dc171"
+    ]
+  },
+  {
+    "node_id": "parent:c7b4703b12fb44fa223b",
+    "researcher_id": "xid_1365020011123773442",
+    "conversation_id": "2134739956505448473",
+    "first_at": "2026-12-21T02:07:21Z",
+    "available_at": "2026-12-21T02:07:21Z",
+    "event_ids": [
+      "inc-d62275c353a9e63a8aca920f"
+    ]
+  },
+  {
+    "node_id": "parent:c7b4703b12fb44fa223b",
+    "researcher_id": "xid_39202644",
+    "conversation_id": "2135099710675570821",
+    "first_at": "2026-12-21T19:46:54Z",
+    "available_at": "2026-12-21T19:46:54Z",
+    "event_ids": [
+      "inc-2c60002a69ea521d49f575d9"
+    ]
+  },
+  {
+    "node_id": "parent:c7b4703b12fb44fa223b",
+    "researcher_id": "xid_855688826",
+    "conversation_id": "2135117513482768726",
+    "first_at": "2026-12-21T21:37:04Z",
+    "available_at": "2026-12-21T21:37:04Z",
+    "event_ids": [
+      "inc-5d0e5ff4b8efff11a03b96ee",
+      "inc-ae88ab4b1f4e0c5520a55ba3"
+    ]
+  },
+  {
+    "node_id": "parent:dd7806c6d3a20b248454",
+    "researcher_id": "xid_68746721",
+    "conversation_id": "2135076988218146893",
+    "first_at": "2026-12-21T18:16:36Z",
+    "available_at": "2026-12-21T18:16:36Z",
+    "event_ids": [
+      "inc-910a812315b2a0f94e808e9f"
+    ]
+  },
+  {
+    "node_id": "parent:e391b2c2a97fffe50213",
+    "researcher_id": "xid_225054090",
+    "conversation_id": "2135077173988139485",
+    "first_at": "2026-12-21T18:17:20Z",
+    "available_at": "2026-12-21T18:17:20Z",
+    "event_ids": [
+      "inc-4d11bf8b23fcdc4230857487"
+    ]
+  },
+  {
+    "node_id": "parent:e603ebae9c68a33f56af",
+    "researcher_id": "xid_1365020011123773442",
+    "conversation_id": "2134731864401404342",
+    "first_at": "2026-12-21T01:51:01Z",
+    "available_at": "2026-12-21T01:51:01Z",
+    "event_ids": [
+      "inc-6745cd9f74f655fb9806c6e4"
+    ]
+  },
+  {
+    "node_id": "parent:e603ebae9c68a33f56af",
+    "researcher_id": "xid_1365020011123773442",
+    "conversation_id": "2135031562483994852",
+    "first_at": "2026-12-21T15:31:51Z",
+    "available_at": "2026-12-21T15:31:51Z",
+    "event_ids": [
+      "inc-3cdbcea3a2b822326d0d7298"
+    ]
+  },
+  {
+    "node_id": "parent:e603ebae9c68a33f56af",
+    "researcher_id": "xid_51590414",
+    "conversation_id": "2135099347897598290",
+    "first_at": "2026-12-21T19:45:27Z",
+    "available_at": "2026-12-21T19:45:27Z",
+    "event_ids": [
+      "inc-a0546647824bc8d2d3e61a1e"
+    ]
+  },
+  {
+    "node_id": "parent:e603ebae9c68a33f56af",
+    "researcher_id": "xid_855688826",
+    "conversation_id": "2135103664398410221",
+    "first_at": "2026-12-21T20:02:36Z",
+    "available_at": "2026-12-21T20:02:36Z",
+    "event_ids": [
+      "inc-801c7eca7011232281da45ea"
+    ]
+  },
+  {
+    "node_id": "parent:e603ebae9c68a33f56af",
+    "researcher_id": "xid_2286218053",
+    "conversation_id": "2135136526011080923",
+    "first_at": "2026-12-21T23:31:49Z",
+    "available_at": "2026-12-21T23:31:49Z",
+    "event_ids": [
+      "inc-07c966c0a8dcbc4ee8edc827",
+      "inc-ddd265f0925bfd20e190c707"
+    ]
+  },
+  {
+    "node_id": "parent:e811c7c0818c5cb11665",
+    "researcher_id": "xid_2286218053",
+    "conversation_id": "2135136526011080923",
+    "first_at": "2026-12-21T23:31:49Z",
+    "available_at": "2026-12-21T23:31:49Z",
+    "event_ids": [
+      "inc-319f9dde45a16cfe450c27a8",
+      "inc-6f758952502e91aebd3e98a1",
+      "inc-90c1f48b8e29fc46f14955f4",
+      "inc-e2b116f02d67fe6b6879ddda",
+      "inc-f5a3364e3949fda5244ad3c3"
+    ]
+  },
+  {
+    "node_id": "parent:f3efd8aa5135338e14f8",
+    "researcher_id": "xid_855688826",
+    "conversation_id": "2134341239319441841",
+    "first_at": "2026-12-21T18:00:49Z",
+    "available_at": "2026-12-21T18:00:49Z",
+    "event_ids": [
+      "inc-dd9f4824d3ce6e4b6d6f32e6"
+    ]
+  },
+  {
+    "node_id": "parent:f4127adc03defe383246",
+    "researcher_id": "xid_1365020011123773442",
+    "conversation_id": "2134842393216332204",
+    "first_at": "2026-12-21T02:48:40Z",
+    "available_at": "2026-12-21T02:48:40Z",
+    "event_ids": [
+      "inc-50508c6cffe487ad4b067a80"
+    ]
+  },
+  {
+    "node_id": "parent:f52c4ff2732f7f3ea039",
+    "researcher_id": "xid_855688826",
+    "conversation_id": "2135117513482768726",
+    "first_at": "2026-12-21T21:37:04Z",
+    "available_at": "2026-12-21T21:37:04Z",
+    "event_ids": [
+      "inc-1794f0068bc0b8b17aacc37b"
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1964,
+    "completion_tokens": 37,
+    "total_tokens": 2001,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 172
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Information Security",
+        "Brotli Decoding Vulnerability",
+        "针对 Brotli 解码实现中内存安全缺陷的识别与防护。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,648 @@
+[
+  {
+    "label": "symbolic learning",
+    "sectors": [
+      "reasoning"
+    ],
+    "authors": 2,
+    "conversations": 2,
+    "examples": [
+      {
+        "event_id": "2130341642448347595-0",
+        "url": "https://x.com/WeiLiu99/status/2130341642448347595",
+        "surface": "symbolic learning",
+        "quote": "make symbolic learning great again :)"
+      },
+      {
+        "event_id": "2132246134001394155-0",
+        "url": "https://x.com/fchollet/status/2132246134001394155",
+        "surface": "symbolic learning",
+        "quote": "code is an excellent fit for symbolic learning"
+      }
+    ]
+  },
+  {
+    "label": "AI for scientific discovery",
+    "sectors": [
+      "other"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2127826606022685128-3",
+        "url": "https://x.com/BoyuanChen0/status/2127826606022685128",
+        "surface": "accelerate scientific discovery",
+        "quote": "working to accelerate scientific discovery"
+      }
+    ]
+  },
+  {
+    "label": "AI recursive self-improvement",
+    "sectors": [
+      "reasoning"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2108617137241911723-0",
+        "url": "https://x.com/fchollet/status/2108617137241911723",
+        "surface": "AI RSI",
+        "quote": "I fully believe AI RSI is already happening and will accelerate in the future. But I do not believe this leads to an \"intelligence explosion\""
+      }
+    ]
+  },
+  {
+    "label": "Geometry-semantics-material unification",
+    "sectors": [
+      "creative"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2130019932410933746-2",
+        "url": "https://x.com/weikaih04/status/2130019932410933746",
+        "surface": "Geometry lives in dense pixels; semantics and materials live in language.",
+        "quote": "Geometry lives in dense pixels; semantics and materials live in language."
+      }
+    ]
+  },
+  {
+    "label": "LM compression performance gap",
+    "sectors": [
+      "coding"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2131041712395211104-2",
+        "url": "https://x.com/klieret/status/2131041712395211104",
+        "surface": "LMs can’t even catch up to the best known solution",
+        "quote": "On datasets like Wikipedia, LMs can’t even catch up to the best known solution."
+      }
+    ]
+  },
+  {
+    "label": "P&L objective function",
+    "sectors": [
+      "agents"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2119843249980662241-2",
+        "url": "https://x.com/fchollet/status/2119843249980662241",
+        "surface": "P&L as the objective function",
+        "quote": "Just P&L as the objective function and the market as the feedback signal."
+      }
+    ]
+  },
+  {
+    "label": "RSI bottleneck",
+    "sectors": [
+      "foundation"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2107626543510163804-0",
+        "url": "https://x.com/fchollet/status/2107626543510163804",
+        "surface": "RSI bottleneck",
+        "quote": "the fact that this needs to be done is a potential RSI bottleneck"
+      }
+    ]
+  },
+  {
+    "label": "RSI inference loop",
+    "sectors": [
+      "infra"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2120228852010283203-3",
+        "url": "https://x.com/realdanfu/status/2120228852010283203",
+        "surface": "RSI inference loop",
+        "quote": "how we’re using AI to build inference in an RSI inference loop with Together Compiler"
+      }
+    ]
+  },
+  {
+    "label": "Scalable AI methods",
+    "sectors": [
+      "foundation"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2119201339020648849-2",
+        "url": "https://x.com/fchollet/status/2119201339020648849",
+        "surface": "methods that *can* scale",
+        "quote": "You should work on methods that *can* scale, because if you don't benefit from this multiplier you simply can't compete."
+      }
+    ]
+  },
+  {
+    "label": "Transformer + gradient descent + token-space reasoning chain generation",
+    "sectors": [
+      "foundation"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2124212823563845839-0",
+        "url": "https://x.com/fchollet/status/2124212823563845839",
+        "surface": "current stack (Transformer + gradient descent & token-space reasoning chain generation)",
+        "quote": "the current stack (Transformer + gradient descent & token-space reasoning chain generation) is not even in the top 50% most efficient."
+      }
+    ]
+  },
+  {
+    "label": "agent-driven decision acceleration",
+    "sectors": [
+      "agents"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2129685026321400168-0",
+        "url": "https://x.com/fchollet/status/2129685026321400168",
+        "surface": "agents accelerate productivity",
+        "quote": "The primary way in which agents accelerate productivity is that they let you make better decisions, much faster, by turning every decision into an empirical problem."
+      }
+    ]
+  },
+  {
+    "label": "answer-optimized AI tutoring",
+    "sectors": [
+      "other"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2120673529951813985-1",
+        "url": "https://x.com/fchollet/status/2120673529951813985",
+        "surface": "getting the answer",
+        "quote": "Most current AI tools in education optimize for the wrong thing: getting the answer."
+      }
+    ]
+  },
+  {
+    "label": "automation bottleneck shift",
+    "sectors": [
+      "coding"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2111507711653564543-1",
+        "url": "https://x.com/fchollet/status/2111507711653564543",
+        "surface": "moves the bottlenecks elsewhere",
+        "quote": "Automating one aspect of a system creates its own friction and moves the bottlenecks elsewhere."
+      }
+    ]
+  },
+  {
+    "label": "autonomous business operation",
+    "sectors": [
+      "agents"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2119843249980662241-0",
+        "url": "https://x.com/fchollet/status/2119843249980662241",
+        "surface": "autonomous businesses",
+        "quote": "Sam and his team are working on a super exciting idea: autonomous businesses."
+      }
+    ]
+  },
+  {
+    "label": "cheap replicable AI researchers",
+    "sectors": [
+      "reasoning"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2132893608328208740-1",
+        "url": "https://x.com/tensor_rotator/status/2132893608328208740",
+        "surface": "cheap replicable von Neumanns",
+        "quote": "But soon we'll have cheap replicable von Neumanns at our disposal"
+      }
+    ]
+  },
+  {
+    "label": "cognitive autonomy",
+    "sectors": [
+      "other"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2127878358855999952-0",
+        "url": "https://x.com/fchollet/status/2127878358855999952",
+        "surface": "cognitive autonomy",
+        "quote": "if the system in question lacks cognitive autonomy, and if the understanding of the problem setup lies substantially with the humans"
+      }
+    ]
+  },
+  {
+    "label": "compositional binding",
+    "sectors": [
+      "creative"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2131197906010935622-1",
+        "url": "https://x.com/weikaih04/status/2131197906010935622",
+        "surface": "compositional binding",
+        "quote": "BLIP-3D​ pairs Qwen3-VL + DINOv3 with native 3D flow matching for strong compositional binding (​90% single / 88% pair​, ​66.8%​ human preference)."
+      }
+    ]
+  },
+  {
+    "label": "data efficiency gap",
+    "sectors": [
+      "reasoning"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2108228872659681743-3",
+        "url": "https://x.com/fchollet/status/2108228872659681743",
+        "surface": "data efficiency gap",
+        "quote": "there's a 4-6 OOM data efficiency gap IMO."
+      }
+    ]
+  },
+  {
+    "label": "edge-cloud hybrid system",
+    "sectors": [
+      "infra"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2108098038757773607-1",
+        "url": "https://x.com/weikaih04/status/2108098038757773607",
+        "surface": "edge + cloud system",
+        "quote": "it could also be an edge + cloud system, which might require an even longer infrastructure shift"
+      }
+    ]
+  },
+  {
+    "label": "empirical decision testing",
+    "sectors": [
+      "agents"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2129685026321400168-1",
+        "url": "https://x.com/fchollet/status/2129685026321400168",
+        "surface": "turning every decision into an empirical problem",
+        "quote": "turning every decision into an empirical problem. Any test/experiment you can imagine is a prompt away."
+      }
+    ]
+  },
+  {
+    "label": "far transfer",
+    "sectors": [
+      "reasoning"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2108228872659681743-0",
+        "url": "https://x.com/fchollet/status/2108228872659681743",
+        "surface": "far transfer",
+        "quote": "But far transfer doesn't: getting good at chess doesn't make you good at RTSes."
+      }
+    ]
+  },
+  {
+    "label": "full-stack AI platform",
+    "sectors": [
+      "infra"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2130729152181645548-1",
+        "url": "https://x.com/robertnishihara/status/2130729152181645548",
+        "surface": "full-stack offering",
+        "quote": "We’re excited to build a full-stack offering."
+      }
+    ]
+  },
+  {
+    "label": "general intelligence as trainable skill",
+    "sectors": [
+      "reasoning"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2107997468671852922-2",
+        "url": "https://x.com/fchollet/status/2107997468671852922",
+        "surface": "General intelligence",
+        "quote": "General intelligence seems to be a fundamental property of the brain rather than a skill you can train."
+      }
+    ]
+  },
+  {
+    "label": "general-purpose agent scaling",
+    "sectors": [
+      "agents"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2105233364206924278-1",
+        "url": "https://x.com/kaiyinghou/status/2105233364206924278",
+        "surface": "scale across a wide range of tasks and not be math-specific",
+        "quote": "One change was that we designed the agent to scale across a wide range of tasks and not be math-specific."
+      }
+    ]
+  },
+  {
+    "label": "grounding",
+    "sectors": [
+      "reasoning"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2110377155079385477-0",
+        "url": "https://x.com/fchollet/status/2110377155079385477",
+        "surface": "Intelligence needs grounding.",
+        "quote": "Intelligence needs grounding."
+      }
+    ]
+  },
+  {
+    "label": "high-resolution stability",
+    "sectors": [
+      "foundation"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2130214314800029981-2",
+        "url": "https://x.com/weikaih04/status/2130214314800029981",
+        "surface": "high-resolution and more stable version",
+        "quote": "hope to release a high-resolution and more stable version soon!"
+      }
+    ]
+  },
+  {
+    "label": "iterated contact with reality",
+    "sectors": [
+      "reasoning"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2110377155079385477-1",
+        "url": "https://x.com/fchollet/status/2110377155079385477",
+        "surface": "iterated contact with reality",
+        "quote": "The bottleneck is iterated contact with reality."
+      }
+    ]
+  },
+  {
+    "label": "learning efficiency across pretraining and on-the-fly adaptation",
+    "sectors": [
+      "foundation"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2124212823563845839-1",
+        "url": "https://x.com/fchollet/status/2124212823563845839",
+        "surface": "learning (for both time scales: long-term plasticity / pretraining & on-the-fly adaptation / reasoning)",
+        "quote": "there is a vast, extremely diverse space of possible approaches to learning (for both time scales: long-term plasticity / pretraining & on-the-fly adaptation / reasoning)"
+      }
+    ]
+  },
+  {
+    "label": "lossless compression",
+    "sectors": [
+      "coding"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2131041712395211104-1",
+        "url": "https://x.com/klieret/status/2131041712395211104",
+        "surface": "lossless (!) compression of wikipedia, Qwen weights, Beethoven's symphonies",
+        "quote": "Try to create a lossless (!) compression of wikipedia, Qwen weights, Beethoven's symphonies etc."
+      }
+    ]
+  },
+  {
+    "label": "model capability expansion",
+    "sectors": [
+      "foundation"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2123191344822902818-2",
+        "url": "https://x.com/fchollet/status/2123191344822902818",
+        "surface": "New models keep increasing the RoI on existing use cases AND the scope of valid use cases",
+        "quote": "New models keep increasing the RoI on existing use cases AND the scope of valid use cases."
+      }
+    ]
+  },
+  {
+    "label": "model ergonomics",
+    "sectors": [
+      "foundation"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2131505248628027721-1",
+        "url": "https://x.com/BoyuanChen0/status/2131505248628027721",
+        "surface": "hard to work with",
+        "quote": "Traditionally GPT models are smart but hard to work with."
+      }
+    ]
+  },
+  {
+    "label": "near transfer",
+    "sectors": [
+      "reasoning"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2108228872659681743-1",
+        "url": "https://x.com/fchollet/status/2108228872659681743",
+        "surface": "near transfer",
+        "quote": "To be clear, near transfer does happen, getting good at one RTS makes you better at other RTSes."
+      }
+    ]
+  },
+  {
+    "label": "open datasets for research math",
+    "sectors": [
+      "math"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2109712071545737664-3",
+        "url": "https://x.com/swarat/status/2109712071545737664",
+        "surface": "open datasets",
+        "quote": "open datasets like Formal Conjectures in research math"
+      }
+    ]
+  },
+  {
+    "label": "personalized tutoring at scale",
+    "sectors": [
+      "other"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2120673529951813985-2",
+        "url": "https://x.com/fchollet/status/2120673529951813985",
+        "surface": "personalized tutoring at scale",
+        "quote": "Conversational AI is going to transform education and deliver personalized tutoring at scale."
+      }
+    ]
+  },
+  {
+    "label": "recursive self-improvement with human-in-the-loop",
+    "sectors": [
+      "reasoning"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2132903686578032832-0",
+        "url": "https://x.com/BoyuanChen0/status/2132903686578032832",
+        "surface": "recursive improvements with humans in the loop",
+        "quote": "All labs are building recursive improvements with humans in the loop right now."
+      }
+    ]
+  },
+  {
+    "label": "self-retrospection",
+    "sectors": [
+      "reasoning"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2105105126973182058-0",
+        "url": "https://x.com/kim__minseon/status/2105105126973182058",
+        "surface": "self-retrospection",
+        "quote": "Surprising finding: self-retrospection alone can teach a model about the task, with no direct reward or labels."
+      }
+    ]
+  },
+  {
+    "label": "skill transfer from programming training",
+    "sectors": [
+      "reasoning"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2107997468671852922-0",
+        "url": "https://x.com/fchollet/status/2107997468671852922",
+        "surface": "learning formal logic and algorithmic structures through computer programming",
+        "quote": "The prevailing hypothesis was that learning formal logic and algorithmic structures through computer programming would act as a form of mental gymnastics that could upgrade general reasoning, planning, and novel problem-solving abilities. But foundational research, followed by subsequent meta-analyses, demonstrated that this does not happen."
+      }
+    ]
+  },
+  {
+    "label": "sub-linear AI progress response to investment",
+    "sectors": [
+      "industry"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2108310747080208781-1",
+        "url": "https://x.com/fchollet/status/2108310747080208781",
+        "surface": "slightly sub-linear response",
+        "quote": "So if you model AI as a system that takes as input external investment and outputs AI progress, that system has a slightly sub-linear response."
+      }
+    ]
+  },
+  {
+    "label": "symbolic affinity",
+    "sectors": [
+      "reasoning"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2106130297150661063-3",
+        "url": "https://x.com/fchollet/status/2106130297150661063",
+        "surface": "symbolic affinity",
+        "quote": "Current AI systems have the highest degree of symbolic affinity of any AI approach from the past 20 years (aside from symbolic learning itself)"
+      }
+    ]
+  },
+  {
+    "label": "transductive-to-inductive paradigm shift",
+    "sectors": [
+      "foundation"
+    ],
+    "authors": 1,
+    "conversations": 1,
+    "examples": [
+      {
+        "event_id": "2106130297150661063-0",
+        "url": "https://x.com/fchollet/status/2106130297150661063",
+        "surface": "Switch from transductive paradigm to inductive paradigm",
+        "quote": "1. Switch from transductive paradigm to inductive paradigm (by far the biggest jump)"
+      }
+    ]
+  }
+]

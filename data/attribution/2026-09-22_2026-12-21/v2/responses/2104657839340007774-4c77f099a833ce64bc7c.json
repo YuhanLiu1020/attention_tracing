@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:41:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1298,
+    "completion_tokens": 207,
+    "total_tokens": 1505,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 146
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "K3-Node",
+        "name": "K3-Node",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "K3-Node achieves 100% public API parity with PyG and incorporates state-of-the-art foundation models and architectures from Spektral and StellarGraph",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GNN library built natively on Keras 3",
+        "name": "Keras 3 native GNN library",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "A GNN library built natively on Keras 3 -- with models running on JAX, torch, TF with full hardware acceleration (Apple Silicon, TPU, etc.).",
+        "ref": -1
+      }
+    ]
+  }
+}

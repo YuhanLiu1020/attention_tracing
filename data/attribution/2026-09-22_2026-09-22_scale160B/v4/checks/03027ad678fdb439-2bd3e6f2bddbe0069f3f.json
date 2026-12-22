@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:06:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 474,
+    "completion_tokens": 53,
+    "total_tokens": 527,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 218
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "whisper",
+        "It already uses whisper locally for transcription by default"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "qwen",
+        "but qwen doesn't have a realtime voice model afaik"
+      ]
+    ]
+  }
+}

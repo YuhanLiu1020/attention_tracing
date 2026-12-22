@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1467,
+    "completion_tokens": 120,
+    "total_tokens": 1587,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 315
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "measure precision",
+        "name": "bug-fixing precision",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I think we also need some way to measure precision. As a software-builder I want an agent that 1) fixes as many of the bugs as possible, but also 2) does *not* churn the code by proactively fixing a bunch of non-bugs.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:59:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1919,
+    "completion_tokens": 216,
+    "total_tokens": 2135,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 639
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vllm_project",
+        "name": "vllm_project",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "@vllm_project powered the RL inference of Muse.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Muse",
+        "name": "Muse",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "@vllm_project powered the RL inference of Muse.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open source",
+        "name": "Open Source",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Virtuous cycle of open source and open models.",
+        "ref": -1
+      }
+    ]
+  }
+}

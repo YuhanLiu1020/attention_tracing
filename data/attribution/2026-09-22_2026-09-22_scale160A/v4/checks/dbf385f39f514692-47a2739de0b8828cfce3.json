@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:21:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 469,
+    "completion_tokens": 43,
+    "total_tokens": 512,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 213
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LRU cache offloading",
+        "Yes LRU cache offloading is on by default in unsloth - it's also optimized in the new release!"
+      ]
+    ]
+  }
+}

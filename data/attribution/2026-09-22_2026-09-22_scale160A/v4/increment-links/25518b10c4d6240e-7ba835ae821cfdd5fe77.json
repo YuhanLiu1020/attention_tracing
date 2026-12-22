@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-21T16:04:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2203,
+    "completion_tokens": 192,
+    "total_tokens": 2395,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 283
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Evaluation",
+        "Trace Analytics",
+        "对智能体执行轨迹进行采集、分析与诊断的评测方法。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "Equal-Budget Compute Comparison",
+        "在相同计算预算下比较不同智能体配置表现的评测方法。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Majority Voting Baseline",
+        "通过并行独立智能体多数投票构造的评测基线。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Pass N Baseline",
+        "以多次尝试中至少一次成功构造的评测上界基线。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Serial Solo Baseline",
+        "以单智能体串行消耗同等预算构造的评测基线。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Select M Baseline",
+        "以并行智能体加最终选择器构造的评测基线。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "Trace Analytics",
+        "对智能体执行轨迹进行采集、分析与诊断的评测方法。"
+      ]
+    ]
+  }
+}

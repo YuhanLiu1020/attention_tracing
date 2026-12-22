@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:03:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2209,
+    "completion_tokens": 145,
+    "total_tokens": 2354,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 417
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Inference Efficiency",
+        "TPU Inference Megakernel",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Inference Efficiency",
+        "TPU GPU Decode Comparison",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Inference Efficiency",
+        "Reasoning Model Inference Latency",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Inference Efficiency",
+        "PD Disaggregation",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Inference Efficiency",
+        "Prefill Decode Batch Interruption",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Inference Efficiency",
+        "PD Disaggregation",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Inference Efficiency",
+        "Prefill Decode Parallelism Configuration",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Inference Efficiency",
+        "Few-Step Decoding",
+        ""
+      ]
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "unit_id": "2131289746278437139",
+  "at": "2026-12-21T06:49:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1243,
+    "completion_tokens": 177,
+    "total_tokens": 1420,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 219
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "Molmo3",
+        "name": "Molmo3",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "mention",
+        "stance": "mixed",
+        "relation": "external",
+        "evidence_quote": "Molmo3 Somehow 探索了怎么把3D直接train进VLM里 但还是和SOTA专用模型有差距",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "原生3d理解",
+        "name": "native 3D understanding in VLMs",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "原生3d理解感觉在目前学界有的3d数据量上还是没法和专有的encoder去对比",
+        "ref": -1
+      }
+    ]
+  }
+}

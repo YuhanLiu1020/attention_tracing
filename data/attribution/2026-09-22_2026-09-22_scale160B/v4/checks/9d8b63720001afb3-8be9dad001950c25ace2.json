@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-21T15:02:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 507,
+    "completion_tokens": 52,
+    "total_tokens": 559,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 251
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "single player video games",
+        "I want a model that is trained on the last 30 years on single player video games."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

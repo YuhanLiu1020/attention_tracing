@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:23:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 469,
+    "completion_tokens": 39,
+    "total_tokens": 508,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 213
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "superintelligence",
+        "If the US government bans the development of superintelligence, I would just move elsewhere to work on it."
+      ]
+    ]
+  }
+}

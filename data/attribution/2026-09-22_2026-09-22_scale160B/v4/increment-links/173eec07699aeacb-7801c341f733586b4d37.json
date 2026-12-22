@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:06:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2157,
+    "completion_tokens": 200,
+    "total_tokens": 2357,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 237
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Research Economics",
+        "Experimental Research Taste",
+        "实验设计效率与科研品味作为研发投入产出能力的评估。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "Evaluation Investment",
+        "为团队评测体系建设争取资源投入的论证与决策。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Economics",
+        "Economic Alignment",
+        "智能体市场中的经济激励与利益对齐问题。"
+      ],
+      [
+        3,
+        "NEST",
+        "Model Alignment",
+        "Model Alignment",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Decision Model Evaluation",
+        "用决策模型开展评测的方法。"
+      ],
+      [
+        5,
+        "NEST",
+        "Capability Evaluation",
+        "Public Benchmark Limitations",
+        "公开基准的适用边界与局限。"
+      ],
+      [
+        6,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Quality",
+        "基准数据与评测质量本身的问题。"
+      ],
+      [
+        7,
+        "NEST",
+        "Capability Evaluation",
+        "Public Benchmark Worship",
+        "对公开基准的过度依赖与崇拜。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Evaluation",
+        "Evaluation of Evaluations",
+        "对评测方法本身进行再评测。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-21T10:53:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 122,
+    "total_tokens": 557,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 435
+  },
+  "decision": {
+    "summary": "fchollet 关注代码数据集用于符号学习，swarat 讨论更多找 bug 结果，klieret 提到 SWE-sweep 挑战模型在大型仓库中找 bug，三者分别涉及代码数据集、bug 发现结果与仓库级找 bug 评测。",
+    "why": "可跟进 SWE-sweep 这类仓库级找 bug 评测与代码数据集、bug 发现结果之间是否存在可验证的评测口径差异。",
+    "risk": "这些发言只是零散讨论，不能据此推断作者们已采用相关方法或形成统一趋势。"
+  }
+}

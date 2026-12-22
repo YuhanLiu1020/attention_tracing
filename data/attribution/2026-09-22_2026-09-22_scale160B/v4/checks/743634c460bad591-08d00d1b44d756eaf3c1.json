@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:09:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 535,
+    "completion_tokens": 95,
+    "total_tokens": 630,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 151
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Inkling",
+        "Making visuals with Inkling from @thinkymachines  is seriously fun 🖼️ 📺"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Neuro-symbolic AI",
+        "Neuro-symbolic AI turn out to be the answer after all."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "code",
+        "Perhaps the future of image/video generation isn’t pixels, it’s code."
+      ]
+    ]
+  }
+}

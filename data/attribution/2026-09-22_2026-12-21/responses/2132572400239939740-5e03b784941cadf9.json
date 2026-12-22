@@ -1,0 +1,33 @@
+{
+  "unit_id": "2132572400239939740",
+  "at": "2026-12-21T06:50:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1250,
+    "completion_tokens": 107,
+    "total_tokens": 1357,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 226
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Robots and humans perceive the world with only 2 cameras",
+        "name": "2D projection for 3D perception",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Robots and humans perceive the world with only 2 cameras. The world is 3d but humans use 2D projection anyway",
+        "ref": -1
+      }
+    ]
+  }
+}

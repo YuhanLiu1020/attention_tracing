@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:23:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2142,
+    "completion_tokens": 354,
+    "total_tokens": 2496,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 862
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "leaked Anthropic 14T checkpoint",
+        "name": "Fake Model Checkpoint Detection",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The \"leaked Anthropic 14T checkpoint\" on the HF Hub (burner22/numbat) is fake!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "safetensors",
+        "name": "Safetensors Weight Format",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Weights are safetensors, a format that can't carry code, which is why the Hub made it the default.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "remote-code files",
+        "name": "Remote Code Execution Risk",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The two remote-code files are plain python you can read: torch and transformers imports only, no exec, no network.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "range requests",
+        "name": "Range Request Model Auditing",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "every file is inspectable, range requests let you audit 7.7 TB with a 90 KB download",
+        "ref": -1
+      }
+    ]
+  }
+}

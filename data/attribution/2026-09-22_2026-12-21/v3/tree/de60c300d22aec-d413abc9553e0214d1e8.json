@@ -1,0 +1,72 @@
+{
+  "at": "2026-12-21T11:33:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1220,
+    "completion_tokens": 142,
+    "total_tokens": 1362,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 836
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Machine Intelligence",
+        "Symbolic Affinity"
+      ],
+      [
+        1,
+        "NEST",
+        "Machine Intelligence",
+        "Cognitive Consequences Programming"
+      ],
+      [
+        2,
+        "MERGE",
+        "Reinforcement Learning",
+        "Reinforcement Learning"
+      ],
+      [
+        3,
+        "NEST",
+        "Reinforcement Learning",
+        "Capabilities-Focused Reinforcement Learning"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Symbolic Tool Use"
+      ],
+      [
+        5,
+        "NEST",
+        "Learning Generalization",
+        "Symbolic Learning"
+      ],
+      [
+        6,
+        "NEST",
+        "Reinforcement Learning",
+        "Reinforcement Learning Verification"
+      ],
+      [
+        7,
+        "NEST",
+        "Machine Intelligence",
+        "Cognitive Autonomy"
+      ],
+      [
+        8,
+        "NEST",
+        "Post-Training Methods",
+        "Dense Progress Rewards"
+      ]
+    ]
+  }
+}

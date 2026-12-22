@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:04:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1935,
+    "completion_tokens": 96,
+    "total_tokens": 2031,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 655
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "FLOPS",
+        "name": "Inference Efficiency",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Real-world performance is nonlinear to FLOPS, HBM bandwidth, and model size. With the right optimizations, we can make it superlinear",
+        "ref": -1
+      }
+    ]
+  }
+}

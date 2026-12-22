@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:25:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 577,
+    "completion_tokens": 146,
+    "total_tokens": 723,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 193
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "helium",
+        "- helium: fast everyday agentic & chat"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "neon",
+        "- neon: coding & complex work"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "carbon",
+        "- carbon: deepest long-horizon debugging"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "titanium",
+        "- titanium: frontier cyber (via Fairwind)"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "hydrogen",
+        "hydrogen and argon are last generation already. Use helium instead of hydrogen and carbon or neon for argon."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "argon",
+        "hydrogen and argon are last generation already. Use helium instead of hydrogen and carbon or neon for argon."
+      ]
+    ]
+  }
+}

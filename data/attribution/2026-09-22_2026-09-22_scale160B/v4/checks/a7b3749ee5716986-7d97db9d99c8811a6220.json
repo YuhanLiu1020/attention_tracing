@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:23:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 714,
+    "completion_tokens": 113,
+    "total_tokens": 827,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 330
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "safetensors",
+        "Weights are safetensors, a format that can't carry code, which is why the Hub made it the default."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "remote-code files",
+        "The two remote-code files are plain python you can read: torch and transformers imports only, no exec, no network."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "range requests",
+        "range requests let you audit 7.7 TB with a 90 KB download"
+      ]
+    ]
+  }
+}

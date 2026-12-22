@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1911,
+    "completion_tokens": 86,
+    "total_tokens": 1997,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 631
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "KV cache quantization",
+        "name": "KV Cache Quantization",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We finally have KV cache quantization that gets all 3: accuracy, speed, and low storage",
+        "ref": -1
+      }
+    ]
+  }
+}

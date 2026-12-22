@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T15:09:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 565,
+    "completion_tokens": 42,
+    "total_tokens": 607,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 181
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "vLLM",
+        "leaving us unable to develop @vllm_project for Blackwell."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "unclear"
+      ]
+    ]
+  }
+}

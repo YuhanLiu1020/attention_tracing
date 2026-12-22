@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T17:02:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 540,
+    "completion_tokens": 114,
+    "total_tokens": 654,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 156
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "gpt astra",
+        "Have you tried grokbot with gpt astra?"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "opus",
+        "Astra really works great for me in hermes replaced opus with it just this week entirely"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "hermes",
+        "Astra really works great for me in hermes replaced opus with it just this week entirely"
+      ],
+      [
+        3,
+        "question",
+        0,
+        "grokbot",
+        "Have you tried grokbot with gpt astra?"
+      ]
+    ]
+  }
+}

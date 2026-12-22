@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:22:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 449,
+    "completion_tokens": 27,
+    "total_tokens": 476,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 193
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "recurrence",
+        "We need to ablate the role of recurrence"
+      ]
+    ]
+  }
+}

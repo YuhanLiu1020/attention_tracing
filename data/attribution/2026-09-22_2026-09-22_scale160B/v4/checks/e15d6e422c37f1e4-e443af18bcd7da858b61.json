@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:06:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 641,
+    "completion_tokens": 150,
+    "total_tokens": 791,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 257
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "benchmarks",
+        "Don't make decisions based on benchmarks.  They have too many flaws."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "evals",
+        "Use your own evals"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "data",
+        "If you must use benchmarks, look at the data.  Looking at just one failed task is often enough to uncover major issues."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "memorized",
+        "The model has memorized the benchmark"
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "saturated",
+        "The benchmark is saturated b/c models are better now"
+      ],
+      [
+        5,
+        "discuss",
+        1,
+        "graders",
+        "The benchmark has tasks, graders, envs that have issues"
+      ]
+    ]
+  }
+}

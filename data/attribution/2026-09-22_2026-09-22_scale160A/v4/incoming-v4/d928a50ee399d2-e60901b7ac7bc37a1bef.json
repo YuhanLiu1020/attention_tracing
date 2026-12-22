@@ -1,0 +1,144 @@
+{
+  "at": "2026-12-21T15:22:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2986,
+    "completion_tokens": 848,
+    "total_tokens": 3834,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1706
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "co-designed training",
+        "name": "Co-Designed Training",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I want to propose a new paradigm for this, which I'm calling “co-designed training”.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "limited context during pretraining",
+        "name": "Pretraining Context Length Limits",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Part of it really is the limited context during pretraining, and I get that long sequences are expensive.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "SWE-bench",
+        "name": "SWE-bench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Something like SWE-bench is long-horizon, way more steps and tool calls than fit in a pretraining context that's something like 8k tokens for most of the run.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "reinforcement learning in pretraining",
+        "name": "Reinforcement Learning in Pretraining",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "One thing I didn't talk about was reinforcement learning in pretraining. That's what this post is about.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "paper",
+        "surface": "RLP: Reinforcement as a Pretraining Objective",
+        "name": "RLP: Reinforcement as a Pretraining Objective",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I co-authored a paper on exactly this which is RLP: Reinforcement as a Pretraining Objective (https://arxiv.org/abs/2510.01265).",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Qwen3-1.7B",
+        "name": "Qwen3-1.7B",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We tested it on Qwen3-1.7B and Nemotron-Nano-12B-v2 and saw big gains in reasoning.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Nemotron-Nano-12B-v2",
+        "name": "Nemotron-Nano-12B-v2",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We tested it on Qwen3-1.7B and Nemotron-Nano-12B-v2 and saw big gains in reasoning.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "generating rollouts during pretraining",
+        "name": "Pretraining Rollout Generation",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "First, generating rollouts during pretraining needs a lot of software support, and we didn't have it.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "RLP didn't belong to any of the established stages of training",
+        "name": "Training Stage Ownership",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "Simply put, RLP didn't belong to any of the established stages of training. And it's very hard to get resources for a project that doesn't have a clear place.",
+        "ref": -1
+      }
+    ]
+  }
+}

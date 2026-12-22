@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:10:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1974,
+    "completion_tokens": 185,
+    "total_tokens": 2159,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 694
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "auto-research factory",
+        "name": "Auto-Research Factory",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "But this is with an auto-research factory /goal'ing for 6 days straigh, me using 50 subagents on average at a time over 10-20sessions at a time + 80 cronjobs running weekly",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "API credits",
+        "name": "API Credit Costs",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Compared to what I was spending with API credits, I'm in heaven",
+        "ref": -1
+      }
+    ]
+  }
+}

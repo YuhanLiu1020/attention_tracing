@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:40:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1647,
+    "completion_tokens": 91,
+    "total_tokens": 1738,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 495
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "Harness Leaderboard",
+        "name": "Harness Leaderboard",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Amazing comparison of harnesses across tasks (and I'm super happy to see mini-swe-agent on the top)",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "unit_id": "2110377155079385477",
+  "at": "2026-12-21T06:49:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1177,
+    "completion_tokens": 139,
+    "total_tokens": 1316,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 153
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Intelligence needs grounding.",
+        "name": "grounding",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Intelligence needs grounding.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "iterated contact with reality",
+        "name": "iterated contact with reality",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The bottleneck is iterated contact with reality.",
+        "ref": -1
+      }
+    ]
+  }
+}

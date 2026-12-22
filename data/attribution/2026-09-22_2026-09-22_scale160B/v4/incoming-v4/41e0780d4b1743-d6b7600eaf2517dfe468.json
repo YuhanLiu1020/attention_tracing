@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1942,
+    "completion_tokens": 97,
+    "total_tokens": 2039,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 662
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "gemma-3-1b",
+        "name": "gemma-3-1b",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "that's why we picked gemma-3-1b: 262k vocab makes it the clearest case.",
+        "ref": -1
+      }
+    ]
+  }
+}

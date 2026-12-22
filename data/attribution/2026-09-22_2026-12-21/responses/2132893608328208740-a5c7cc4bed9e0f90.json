@@ -1,0 +1,61 @@
+{
+  "unit_id": "2132893608328208740",
+  "at": "2026-12-21T06:49:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1490,
+    "completion_tokens": 239,
+    "total_tokens": 1729,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1490
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "automate the drudgery",
+        "name": "AI automation of knowledge work",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "First automate the drudgery, and next develop novel insights?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "cheap replicable von Neumanns",
+        "name": "cheap replicable AI researchers",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "But soon we'll have cheap replicable von Neumanns at our disposal",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "value of R&D over time",
+        "name": "R&D share of the economy",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "question",
+        "stance": "unknown",
+        "relation": "unknown",
+        "evidence_quote": "What is the value of R&D over time in the last century?",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2047,
+    "completion_tokens": 250,
+    "total_tokens": 2297,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 767
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "Toolformer",
+        "name": "Toolformer",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "The paper that popularized tool calls by LLMs, Toolformer, was published by my former colleagues at FAIR in January 2023.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "auto-regressive LLMs",
+        "name": "Auto-Regressive LLM Flaw",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "***auto-regressive*** LLMs have a basic flaw.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inference/reasoning by ***search***",
+        "name": "Search-Based Inference",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "advocate for inference/reasoning by ***search***, as opposed to auto-regressive prediction.",
+        "ref": -1
+      }
+    ]
+  }
+}

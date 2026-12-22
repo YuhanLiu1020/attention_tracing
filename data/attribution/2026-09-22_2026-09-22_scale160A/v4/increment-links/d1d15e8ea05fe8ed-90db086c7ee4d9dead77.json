@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1966,
+    "completion_tokens": 30,
+    "total_tokens": 1996,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 174
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Economics",
+        "GPU Spot Pricing",
+        "云 GPU 现货市场的价格波动与容量获取成本。"
+      ]
+    ]
+  }
+}

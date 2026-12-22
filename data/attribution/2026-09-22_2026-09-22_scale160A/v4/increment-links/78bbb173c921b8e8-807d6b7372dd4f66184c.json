@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:05:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1985,
+    "completion_tokens": 35,
+    "total_tokens": 2020,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 193
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Co-Designed Training",
+        "按课程安排动态决定训练数据出现时机的训练设计。"
+      ]
+    ]
+  }
+}

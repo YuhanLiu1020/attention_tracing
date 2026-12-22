@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-21T14:54:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2334,
+    "completion_tokens": 749,
+    "total_tokens": 3083,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1054
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "test-time compute",
+        "name": "Test-Time Compute",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "What they call \"test-time compute\" which I've called \"inference by search and optimization\" (a feature of \"energy-based models\" which I've been advocating for over 20 years) is one of the things I've been advocating for.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Auto-regressive prediction",
+        "name": "Auto-regressive Prediction",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "1. Auto-regressive prediction. This can be fixed by search at inference time, which most modern LLM-based AI assistants do, thankfully. No good math and coding without it.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Search/reasoning in discrete token space",
+        "name": "Discrete Token Space Reasoning",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "2. Search/reasoning in discrete token space. This works well for math and coding, because the mere manipulation of symbol sequences constitutes a form a reasoning. But for most other domains, reasoning/planning most take place in abstract representation space (preferably continuous).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Generative prediction",
+        "name": "Generative Prediction",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "3. Generative prediction: GPT-style generative production works well with sequences of discrete tokens. It simply does not work well for high-dimensional, continuous, noisy signals from the real world.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "No world models, no planning",
+        "name": "World Models",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "4. No world models, no planning: to be reliable, and to handle new situations, an agentic system must be able to predict the consequences of its actions. That's a world model. With it, an agentic system can plan (by search/optimization) a sequence of actions that accomplish a task. LLM-based systems don't have world models.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "tree search",
+        "name": "Tree Search",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Naturally, tree search is the basis of most board game players, AlphaZero, AlphaGo, DeepBlue, Belle, all the way back to Samuel's 1964 checkers player.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Search/optimization",
+        "name": "Search and Optimization",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Search/optimization is also the basis of inference in graphical models, and the basis of planning in \"classical\" AI, robotics, and optimal control.",
+        "ref": -1
+      }
+    ]
+  }
+}

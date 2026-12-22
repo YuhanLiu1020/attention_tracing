@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:01:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1932,
+    "completion_tokens": 159,
+    "total_tokens": 2091,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 652
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "proactive bug finding agents",
+        "name": "Proactive Bug Detection",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Very interesting study about proactive bug finding agents.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Recall and precision",
+        "name": "Bug Detection Evaluation",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Recall and precision are with respect to a holdout set of bugs that humans found, findings is the total number of bugs found",
+        "ref": -1
+      }
+    ]
+  }
+}

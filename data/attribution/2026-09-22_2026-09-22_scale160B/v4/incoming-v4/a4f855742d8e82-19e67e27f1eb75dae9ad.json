@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:05:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1982,
+    "completion_tokens": 235,
+    "total_tokens": 2217,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 190
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Neon",
+        "name": "Neon",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Neon = Daily driver for coding and agents ($3/$15). I mostly use Neon now.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Hydrogen",
+        "name": "Hydrogen",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Hydrogen = fastest, cheapest ($1.50/$7.50). Use for basic tasks/chat or subagents.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Carbon",
+        "name": "Carbon",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Carbon = Opened tasks that are ok to be slower. Testing, Simulations for complex long-horizon runs",
+        "ref": -1
+      }
+    ]
+  }
+}

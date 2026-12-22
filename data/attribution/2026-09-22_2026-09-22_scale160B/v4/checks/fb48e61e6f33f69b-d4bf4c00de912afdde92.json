@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:05:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 557,
+    "completion_tokens": 124,
+    "total_tokens": 681,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 173
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "abstractions",
+        "you need to be careful about the signal that you are losing when you are adding abstractions. The information that is lost by creating a simplified control center can negatively affect throughput."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "simplified control center",
+        "The information that is lost by creating a simplified control center can negatively affect throughput."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "raw data vs abstractions",
+        "There isn't a fixed answer about viewing the raw data vs abstractions. Both have benefits and there is a trade-off between the two"
+      ]
+    ]
+  }
+}

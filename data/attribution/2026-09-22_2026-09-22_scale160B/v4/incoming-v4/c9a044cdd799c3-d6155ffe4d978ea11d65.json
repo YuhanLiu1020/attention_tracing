@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:05:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1999,
+    "completion_tokens": 110,
+    "total_tokens": 2109,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 719
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini Omni 1.2 Flash",
+        "name": "Gemini Omni 1.2 Flash",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini Omni 1.2 Flash just launched in Gemini API and @GoogleAIStudio, with 15s clips, improved conversational video editing, better consistency.",
+        "ref": -1
+      }
+    ]
+  }
+}

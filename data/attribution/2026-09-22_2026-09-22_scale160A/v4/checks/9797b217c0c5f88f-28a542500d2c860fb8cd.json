@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T14:53:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 519,
+    "completion_tokens": 142,
+    "total_tokens": 661,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 135
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "memory scales with the # of recurrences from the KV cache",
+        "Looped models are cool - you can scale training FLOPs independently from model size - but memory scales with the # of recurrences from the KV cache."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Looped models",
+        "Looped models are cool - you can scale training FLOPs independently from model size - but memory scales with the # of recurrences from the KV cache."
+      ],
+      [
+        2,
+        "build",
+        0,
+        "Our method BeNice!",
+        "Our method BeNice! fixes this by making it possible to share KV caches across the recurrences (sharing is caring)."
+      ]
+    ]
+  }
+}

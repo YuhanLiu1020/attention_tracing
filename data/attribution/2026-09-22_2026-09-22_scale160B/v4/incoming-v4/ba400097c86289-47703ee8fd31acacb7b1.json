@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:55:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2021,
+    "completion_tokens": 180,
+    "total_tokens": 2201,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 741
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Aletheia",
+        "name": "Aletheia",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "It feels surreal to have co-captained the training of this internal model that helped solve these problems he cared about.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scale across a wide range of tasks and not be math-specific",
+        "name": "General-Purpose Agent Scaling",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "One change was that we designed the agent to scale across a wide range of tasks and not be math-specific.",
+        "ref": -1
+      }
+    ]
+  }
+}

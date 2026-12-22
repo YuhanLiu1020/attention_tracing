@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:06:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 474,
+    "completion_tokens": 52,
+    "total_tokens": 526,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 218
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Connect a device",
+        "We are working on a \"Connect a device\" thing that is a lightweight install on other machines you want the agent to have access to, if that's what you mean?"
+      ]
+    ]
+  }
+}

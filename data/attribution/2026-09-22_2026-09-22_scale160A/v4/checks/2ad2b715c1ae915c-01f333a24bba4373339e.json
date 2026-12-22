@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T16:03:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 500,
+    "completion_tokens": 46,
+    "total_tokens": 546,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 244
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "token inefficient",
+        "The Chinese models are great, but horribly token inefficient (try running an eval with max reasoning to feel the pain)."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

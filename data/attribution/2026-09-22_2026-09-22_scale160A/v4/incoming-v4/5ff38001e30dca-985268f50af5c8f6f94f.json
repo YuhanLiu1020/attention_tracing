@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1909,
+    "completion_tokens": 149,
+    "total_tokens": 2058,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 629
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "simulation cost",
+        "name": "Simulation Cost Reduction",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "A 10x reduction in simulation cost is essentially a hardware leap achieved through software.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Agentic research",
+        "name": "Agentic Research",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Agentic research will accelerate anything software can reach.",
+        "ref": -1
+      }
+    ]
+  }
+}

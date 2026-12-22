@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:04:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2227,
+    "completion_tokens": 251,
+    "total_tokens": 2478,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048
+    },
+    "prompt_cache_hit_tokens": 2048,
+    "prompt_cache_miss_tokens": 179
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Governance",
+        "AI Transparency",
+        "AI 系统决策、数据与使用方式的公开可核查性，区别于研究成果开放共享。"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Economics",
+        "AI Inference Economics",
+        "AI 推理服务的收入、成本与利润率等经济性分析。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Economics",
+        "AI Deployment Friction",
+        "AI 部署与落地过程中的阻力及其对基础设施投资节奏的影响。"
+      ],
+      [
+        3,
+        "NEST",
+        "AI Economics",
+        "AI Infrastructure Economics",
+        "AI 数据中心与算力基础设施的投入、定价和商业回报。"
+      ],
+      [
+        4,
+        "NEST",
+        "Open Research",
+        "Autoresearch Idea Basins",
+        "自动化研究探索中围绕想法分布与多样性形成的探索区域。"
+      ],
+      [
+        5,
+        "NEST",
+        "AI Safety",
+        "AI Bioweapon Risk",
+        "AI 被用于生物武器相关风险的可能性与影响评估。"
+      ],
+      [
+        6,
+        "NEST",
+        "Information Security",
+        "AI Information Access",
+        "AI 系统对信息获取与访问效率的影响。"
+      ],
+      [
+        7,
+        "NEST",
+        "Training Data",
+        "Human Genome Information Capacity",
+        "人类基因组数据规模与信息容量的度量。"
+      ],
+      [
+        8,
+        "NEST",
+        "Open Research",
+        "Idea Basin Diversity Measurement",
+        "对研究想法分布多样性进行度量以促进探索广度。"
+      ]
+    ]
+  }
+}

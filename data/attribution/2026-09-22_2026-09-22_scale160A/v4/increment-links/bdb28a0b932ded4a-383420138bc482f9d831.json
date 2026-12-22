@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2279,
+    "completion_tokens": 181,
+    "total_tokens": 2460,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 359
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Post-Training Stage Coordination",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Post-Training Methods",
+        "Explicit Training Curriculum",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Post-Training Methods",
+        "Co-Designed Training",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Post-Training Methods",
+        "Post-Training Methods",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Post-Training Methods",
+        "Staged Curriculum Training",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Post-Training Methods",
+        "Product-Specific Post-Training",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Post-Training Methods",
+        "Co-Designed Training",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Post-Training Methods",
+        "SFT RLVR Recipe",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Post-Training Methods",
+        "Post-Training Methods",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Post-Training Methods",
+        "Post-Training Methods",
+        ""
+      ]
+    ]
+  }
+}

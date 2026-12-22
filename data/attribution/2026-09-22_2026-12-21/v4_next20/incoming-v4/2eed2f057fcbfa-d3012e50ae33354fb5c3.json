@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1910,
+    "completion_tokens": 97,
+    "total_tokens": 2007,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 630
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "score loss on each other's internal codebases",
+        "name": "Cross-Organization Codebase Evaluation",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Alright now for Open AI and Anthropic to score loss on each other's internal codebases to normalize the scores",
+        "ref": -1
+      }
+    ]
+  }
+}

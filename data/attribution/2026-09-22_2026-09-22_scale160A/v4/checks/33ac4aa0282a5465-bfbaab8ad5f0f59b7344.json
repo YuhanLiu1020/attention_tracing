@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T15:09:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 518,
+    "completion_tokens": 92,
+    "total_tokens": 610,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Mojo",
+        "A huge update with Mojo and MAX making substantial steps in terms of capability and features, all in just 6 weeks from 26.7."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "MAX",
+        "A huge update with Mojo and MAX making substantial steps in terms of capability and features, all in just 6 weeks from 26.7."
+      ],
+      [
+        2,
+        "unclear"
+      ]
+    ]
+  }
+}

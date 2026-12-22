@@ -1,0 +1,47 @@
+{
+  "unit_id": "2129685026321400168",
+  "at": "2026-12-21T06:49:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1237,
+    "completion_tokens": 176,
+    "total_tokens": 1413,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 213
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agents accelerate productivity",
+        "name": "agent-driven decision acceleration",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The primary way in which agents accelerate productivity is that they let you make better decisions, much faster, by turning every decision into an empirical problem.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "turning every decision into an empirical problem",
+        "name": "empirical decision testing",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "turning every decision into an empirical problem. Any test/experiment you can imagine is a prompt away.",
+        "ref": -1
+      }
+    ]
+  }
+}

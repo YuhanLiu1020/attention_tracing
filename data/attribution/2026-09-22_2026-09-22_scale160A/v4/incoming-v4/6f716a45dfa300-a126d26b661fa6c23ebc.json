@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:03:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1946,
+    "completion_tokens": 99,
+    "total_tokens": 2045,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 666
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "carbon",
+        "name": "carbon",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "We use it a lot for custom evals and I quite like the API https://github.com/huggingface/carbon/blob/main/carbon-x/evaluation/tasks/vepqa.py",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "day": "2026-12-21",
+  "preview": false,
+  "watch_gate": {
+    "min_active": 4,
+    "min_breadth": 3,
+    "min_momentum": 2.0,
+    "min_delta": 0.1,
+    "cooldown": 5,
+    "repeat_multiple": 2.0
+  },
+  "members": 160,
+  "posting": 130,
+  "contributing": 95,
+  "posts": 7508,
+  "events": 2045,
+  "topics": 44,
+  "signals": {
+    "pit3": [
+      23,
+      0
+    ],
+    "pit7": [
+      5,
+      0
+    ],
+    "3": [
+      30,
+      0
+    ],
+    "7": [
+      8,
+      1
+    ],
+    "observed": [
+      0,
+      0
+    ]
+  },
+  "simulation": {
+    "events": 1658,
+    "topics": 38,
+    "contributing": 88,
+    "batch_events": 30
+  },
+  "batch_posts": 128,
+  "batch_authors": 27,
+  "batch_events": 38,
+  "observed": "2026-12-22T03:25:00Z",
+  "pages": 367,
+  "outcomes": {
+    "crossed_start": 157,
+    "timeline_end": 3
+  }
+}

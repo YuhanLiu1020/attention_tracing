@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T10:42:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 566,
+    "completion_tokens": 203,
+    "total_tokens": 769,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 182
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "computer-use agents",
+        "Impressive talk at KubeCon on how @hark_labs builds computer-use agents and multi-modal models."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "multi-modal models",
+        "Impressive talk at KubeCon on how @hark_labs builds computer-use agents and multi-modal models."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "@raydistributed",
+        "@kaihsunchen and Hao Jiang explain how they use @raydistributed  & @kubernetesio together for\n- data processing\n- training\n- evals\n- inference"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "@kubernetesio",
+        "@kaihsunchen and Hao Jiang explain how they use @raydistributed  & @kubernetesio together for\n- data processing\n- training\n- evals\n- inference"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "autoscaling, heterogeneous clusters",
+        "All across autoscaling, heterogeneous clusters."
+      ]
+    ]
+  }
+}

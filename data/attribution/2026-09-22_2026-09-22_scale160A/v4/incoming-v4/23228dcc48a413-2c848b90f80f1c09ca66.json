@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1976,
+    "completion_tokens": 134,
+    "total_tokens": 2110,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 696
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT-6.3 ASTRA",
+        "name": "GPT-6.3 ASTRA",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I gave GPT-6.3 ASTRA the original clip of Sachin’s controversial 1999 LBW against McGrath.🏏\n\nUsing its native video and audio capabilities, it analyzed the footage frame by frame, reconstructed the ball’s trajectory to predict a decision and added commentary.",
+        "ref": -1
+      }
+    ]
+  }
+}

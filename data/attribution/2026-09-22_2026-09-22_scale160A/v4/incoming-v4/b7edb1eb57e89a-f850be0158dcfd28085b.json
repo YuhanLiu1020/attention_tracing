@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T16:02:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1988,
+    "completion_tokens": 501,
+    "total_tokens": 2489,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 708
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "lab",
+        "surface": "Perplexity Frontier Research",
+        "name": "Perplexity Frontier Research",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We’re excited to announce Perplexity Frontier Research!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "multi-agent collaboration",
+        "name": "Multi-Agent Collaboration",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Join us in re-imagining multi-agent collaboration, architecture design, continual learning, frontier evals, and beyond.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "continual learning",
+        "name": "Continual Learning",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Join us in re-imagining multi-agent collaboration, architecture design, continual learning, frontier evals, and beyond.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "frontier evals",
+        "name": "Frontier Model Evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Join us in re-imagining multi-agent collaboration, architecture design, continual learning, frontier evals, and beyond.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "automated research scientist",
+        "name": "Automated Research Scientist",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We aim to create an automated research scientist.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "Research is a loop that involves asking the right questions, hypothesizing, navigating ambiguity, designing experiments, and updating beliefs.",
+        "name": "Automated Research Loop",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Research is a loop that involves asking the right questions, hypothesizing, navigating ambiguity, designing experiments, and updating beliefs.",
+        "ref": -1
+      }
+    ]
+  }
+}

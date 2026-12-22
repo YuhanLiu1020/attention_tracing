@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 455,
+    "completion_tokens": 38,
+    "total_tokens": 493,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 199
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "scale the recipe",
+        "And this is just a 14B model. Should we scale the recipe to 100B+ parameters?"
+      ]
+    ]
+  }
+}

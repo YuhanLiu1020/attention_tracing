@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1979,
+    "completion_tokens": 95,
+    "total_tokens": 2074,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 699
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "synthetic data",
+        "name": "Synthetic Data Generation",
+        "sector": "foundation",
+        "leaf": "synthetic_data",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Define the kinds of requests you need to test. Generate combinations of those details first, then turn them into queries and run them through your application.",
+        "ref": -1
+      }
+    ]
+  }
+}

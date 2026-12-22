@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 447,
+    "completion_tokens": 25,
+    "total_tokens": 472,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 191
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "scaling laws",
+        "First we need scaling laws 😂"
+      ]
+    ]
+  }
+}

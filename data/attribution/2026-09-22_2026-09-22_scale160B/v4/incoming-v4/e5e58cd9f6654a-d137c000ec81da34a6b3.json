@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:22:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1995,
+    "completion_tokens": 264,
+    "total_tokens": 2259,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 715
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "interpretability",
+        "name": "Mechanistic Interpretability",
+        "sector": "safety",
+        "leaf": "interpretability",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I think interpretability, like maths prior, is benefitting from a \"science overhang\" where suddenly there is a vast increase in useful labour that can be pointed at areas where there was previously comparatively little labour.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "mech interp",
+        "name": "Mechanistic Interpretability Reliability",
+        "sector": "safety",
+        "leaf": "interpretability",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "It seems really possible for mech interp to be net negative for the world; alignment is very hard, and a key way things could get worse is via misplaced confidence in unreliable evidence",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "alignment",
+        "name": "Model Alignment",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "alignment is very hard",
+        "ref": -1
+      }
+    ]
+  }
+}

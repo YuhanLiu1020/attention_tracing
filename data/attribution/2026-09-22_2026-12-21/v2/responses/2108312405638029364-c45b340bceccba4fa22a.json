@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:41:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1347,
+    "completion_tokens": 166,
+    "total_tokens": 1513,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 195
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "benchmark",
+        "name": "SWEeper-Bench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Cool benchmark about finding bugs in open-source web applications, using an agentic verifier to score bug fixes.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Finding bugs before users report them",
+        "name": "proactive bug detection before user reports",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Finding bugs before users report them is absolutely underexplored",
+        "ref": -1
+      }
+    ]
+  }
+}

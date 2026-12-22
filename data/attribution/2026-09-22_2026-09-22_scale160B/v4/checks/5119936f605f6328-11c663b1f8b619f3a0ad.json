@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 519,
+    "completion_tokens": 130,
+    "total_tokens": 649,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 135
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Score Centering Stabilizes Off-policy Reinforcement Learning",
+        "maybe you've missed this super important paper from last week: \"Score Centering Stabilizes Off-policy Reinforcement Learning\"  https://hf.co/papers/2609.20807\n\nResults are impressive; it's now integrated, and enabled *by default* in trl's Async GRPO Trainer from today."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "trl's Async GRPO Trainer",
+        "Results are impressive; it's now integrated, and enabled *by default* in trl's Async GRPO Trainer from today."
+      ]
+    ]
+  }
+}

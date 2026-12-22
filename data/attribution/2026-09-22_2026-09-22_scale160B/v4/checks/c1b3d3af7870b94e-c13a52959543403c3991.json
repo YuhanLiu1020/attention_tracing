@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:01:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 513,
+    "completion_tokens": 60,
+    "total_tokens": 573,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 257
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "public benchmarks should be ignored",
+        "The post isn’t there to shill any vendor or benchmark their general capabilities, it’s a blog post about how to measure models for your specific use case and why public benchmarks should be ignored."
+      ]
+    ]
+  }
+}

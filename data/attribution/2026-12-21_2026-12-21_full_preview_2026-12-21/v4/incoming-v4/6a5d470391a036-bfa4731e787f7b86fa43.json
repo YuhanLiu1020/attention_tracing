@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T17:02:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1945,
+    "completion_tokens": 100,
+    "total_tokens": 2045,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 665
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "speedup",
+        "name": "Inference Efficiency",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "it actually compounds with our changes that added an average of 25% speedup and cost reduction and in some cases, 3x speedups and 50% savings.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:06:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1922,
+    "completion_tokens": 84,
+    "total_tokens": 2006,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 642
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vllm",
+        "name": "vllm",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "2026 was such a huge year for vllm and 2027 will be greater!",
+        "ref": -1
+      }
+    ]
+  }
+}

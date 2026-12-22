@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:22:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 487,
+    "completion_tokens": 68,
+    "total_tokens": 555,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 231
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "optimising model training on clusters",
+        "They are complementary: the ultra scale book is about optimising model training on clusters, while the smol book is more focused on the full recipe, especially data and evals, which tend to be left out in most technical content :)"
+      ]
+    ]
+  }
+}

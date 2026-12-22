@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:24:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2071,
+    "completion_tokens": 334,
+    "total_tokens": 2405,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 791
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini Decision 2",
+        "name": "Gemini Decision 2",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Today we are rolling out Gemini Decision 2 🚀 Big improvement on speed, accuracy, and multimodality!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "AA Decision Index",
+        "name": "AA Decision Index",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "AA Decision Index (79, +13 over Decision 1)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Native support for text, images, audio, video, and PDFs",
+        "name": "Native Multimodal Input",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Native support for text, images, audio, video, and PDFs",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "lowers e2e latency ~120-170 ms",
+        "name": "End-to-End Inference Latency",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "lowers e2e latency ~120-170 ms",
+        "ref": -1
+      }
+    ]
+  }
+}

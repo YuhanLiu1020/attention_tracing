@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 512,
+    "completion_tokens": 68,
+    "total_tokens": 580,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 256
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        1,
+        "Velcro neuron",
+        "More details: find a place where the Velcro neuron is high, ablate that instance, and look at KL later in the document."
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "load bearing",
+        "I feel like this neuron is actually not....load bearing."
+      ]
+    ]
+  }
+}

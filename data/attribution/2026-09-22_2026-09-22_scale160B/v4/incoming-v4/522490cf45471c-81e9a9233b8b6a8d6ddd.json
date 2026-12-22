@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1959,
+    "completion_tokens": 102,
+    "total_tokens": 2061,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 679
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Mine gives up after like 5 minutes of high reasoning",
+        "name": "Reasoning Budget Exhaustion",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "Mine gives up after like 5 minutes of high reasoning -- I'd at least like it to try for a little longer!",
+        "ref": -1
+      }
+    ]
+  }
+}

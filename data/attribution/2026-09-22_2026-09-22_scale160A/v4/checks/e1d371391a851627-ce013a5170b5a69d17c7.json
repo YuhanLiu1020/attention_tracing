@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 510,
+    "completion_tokens": 58,
+    "total_tokens": 568,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 254
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "agent harnesses",
+        "agent harnesses can accumulate structural debt that limits the performance of stronger models."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "structural debt",
+        "agent harnesses can accumulate structural debt that limits the performance of stronger models."
+      ]
+    ]
+  }
+}

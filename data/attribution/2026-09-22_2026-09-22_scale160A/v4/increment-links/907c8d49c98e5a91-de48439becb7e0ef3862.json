@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2367,
+    "completion_tokens": 281,
+    "total_tokens": 2648,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 447
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Embodied Intelligence",
+        "Simulation Fidelity Limits",
+        "仿真环境对真实物理交互的保真度不足及其对具身系统可靠性的限制。"
+      ],
+      [
+        1,
+        "NEST",
+        "Embodied Intelligence",
+        "World Models",
+        "智能体用于预测动作后果并支持规划的环境内部模型。"
+      ],
+      [
+        2,
+        "NEST",
+        "Generative Media",
+        "3D World Models",
+        "生成或重建三维场景与世界的模型。"
+      ],
+      [
+        3,
+        "NEST",
+        "Embodied Intelligence",
+        "Household Robot Manipulation",
+        "机器人在家庭环境中完成清洁、烹饪和维修等操作任务。"
+      ],
+      [
+        4,
+        "NEST",
+        "Embodied Intelligence",
+        "World Models",
+        "智能体用于预测动作后果并支持规划的环境内部模型。"
+      ],
+      [
+        5,
+        "NEST",
+        "Embodied Intelligence",
+        "Non-Generative World Models",
+        "在表示空间中预测而非生成像素或三维内容的世界模型。"
+      ],
+      [
+        6,
+        "NEST",
+        "Embodied Intelligence",
+        "World Models",
+        "智能体用于预测动作后果并支持规划的环境内部模型。"
+      ],
+      [
+        7,
+        "NEST",
+        "Embodied Intelligence",
+        "Hierarchical World Models",
+        "以分层结构组织预测与规划的世界模型。"
+      ],
+      [
+        8,
+        "NEST",
+        "Embodied Intelligence",
+        "World Models",
+        "智能体用于预测动作后果并支持规划的环境内部模型。"
+      ],
+      [
+        9,
+        "NEST",
+        "Spatial Perception",
+        "Geometric Scene Modeling",
+        "从图像估计几何参数并构建场景几何模型。"
+      ]
+    ]
+  }
+}

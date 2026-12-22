@@ -1,0 +1,61 @@
+{
+  "unit_id": "2122143382369960244",
+  "at": "2026-12-21T06:49:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1222,
+    "completion_tokens": 273,
+    "total_tokens": 1495,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 198
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "preserving language capabilities",
+        "name": "language capability preservation in VLM/VLA training",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Making sure general QA/VQA pairs are included in every VLM/VLA training stage is key to preserving language capabilities.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "general QA/VQA pairs",
+        "name": "general QA/VQA data in VLM/VLA training",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Making sure general QA/VQA pairs are included in every VLM/VLA training stage is key to preserving language capabilities.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "hidden capabilities",
+        "name": "emergent safety capabilities from language preservation",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "question",
+        "stance": "unknown",
+        "relation": "unknown",
+        "evidence_quote": "could preserving language capabilities also give a VLA some hidden capabilities, like stopping the model from stabbing a baby?",
+        "ref": -1
+      }
+    ]
+  }
+}

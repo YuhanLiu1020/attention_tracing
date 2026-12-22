@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:53:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 822,
+    "completion_tokens": 276,
+    "total_tokens": 1098,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 310
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "far transfer",
+        "Intuitively, I'd think far transfer should happen. In practice, it doesn't, there's no evidence of that."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "near transfer",
+        "To be clear, near transfer does happen, getting good at one RTS makes you better at other RTSes."
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "LRMs",
+        "This might or might not also be the case for LRMs. Anecdotally the evidence so far seems to point toward it being true, but I wouldn't draw any hard conclusion at this time."
+      ],
+      [
+        3,
+        "discuss",
+        2,
+        "ARC-AGI",
+        "Performance on ARC-AGI does show strong correlation with model abilities in other domains, like math and code."
+      ],
+      [
+        4,
+        "discuss",
+        3,
+        "fluid intelligence",
+        "As for LRMs being intelligent, clearly they can generalize in-domain, so they have substantial levels of fluid intelligence now."
+      ],
+      [
+        5,
+        "discuss",
+        3,
+        "data efficiency gap",
+        "If you take a model that starts from the same knowledge/skills you have (very difficult to control of course), and let it experience the same things you experience when learning about a brand new domain, it won't learn as fast as you, there's a 4-6 OOM data efficiency gap IMO."
+      ]
+    ]
+  }
+}

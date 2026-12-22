@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:40:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1482,
+    "completion_tokens": 181,
+    "total_tokens": 1663,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 330
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "underlying capabilities of models",
+        "name": "underlying model capabilities",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "whether you're more interested in underlying capabilities of models and want to push those to the frontier (which is more the scientific angle)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "product/application standpoint",
+        "name": "product application evaluation",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "if you look at it more from a product/application standpoint (then it makes sense to look at specific products that are popular among users)",
+        "ref": -1
+      }
+    ]
+  }
+}

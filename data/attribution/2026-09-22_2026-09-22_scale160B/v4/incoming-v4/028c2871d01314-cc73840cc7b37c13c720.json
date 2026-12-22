@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:23:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1987,
+    "completion_tokens": 402,
+    "total_tokens": 2389,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 707
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agent scaffolding",
+        "name": "Agent Harnesses",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "small models don't always need complex agent scaffolding",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "IPython harness",
+        "name": "Agent Harnesses",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "A simple IPython harness can compete with production-grade agents",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Harness choice",
+        "name": "Harness Performance Consistency",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Harness choice significantly affects performance and consistency",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Qwen3.5-0.8B",
+        "name": "Qwen3.5-0.8B",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Targeted RL improved Qwen3.5-0.8B from 10% → 36% pass@1 for under $20!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Targeted RL",
+        "name": "Reinforcement Learning",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Targeted RL improved Qwen3.5-0.8B from 10% → 36% pass@1 for under $20!",
+        "ref": -1
+      }
+    ]
+  }
+}

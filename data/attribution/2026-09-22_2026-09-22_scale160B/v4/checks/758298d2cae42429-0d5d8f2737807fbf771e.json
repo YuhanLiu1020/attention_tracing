@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T15:10:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 532,
+    "completion_tokens": 76,
+    "total_tokens": 608,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 148
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Kling",
+        "Kling is really unbelievably good, and now super easy to use in Hermes Agent."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Hermes Agent",
+        "Kling is really unbelievably good, and now super easy to use in Hermes Agent."
+      ],
+      [
+        2,
+        "unclear"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:02:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 484,
+    "completion_tokens": 38,
+    "total_tokens": 522,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 228
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Prime Agent",
+        "Prime Agent was born from trying to uncurse evals and understand what the real maximum agent performance is"
+      ]
+    ]
+  }
+}

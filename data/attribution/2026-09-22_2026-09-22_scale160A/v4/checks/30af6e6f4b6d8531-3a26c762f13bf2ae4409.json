@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T14:55:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 534,
+    "completion_tokens": 112,
+    "total_tokens": 646,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 150
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "human-level AI",
+        "But they are *not* a path towards human-level AI."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "non-generative architectures",
+        "For that, you would need (in my opinion) new non-generative architectures like JEPA, world models, and the ability to plan."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "world models",
+        "For that, you would need (in my opinion) new non-generative architectures like JEPA, world models, and the ability to plan."
+      ]
+    ]
+  }
+}

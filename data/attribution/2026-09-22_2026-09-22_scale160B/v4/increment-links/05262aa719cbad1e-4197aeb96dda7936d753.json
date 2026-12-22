@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1976,
+    "completion_tokens": 39,
+    "total_tokens": 2015,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 184
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Learning Generalization",
+        "Continual Learning",
+        "跨时间持续学习新任务并保留已有能力，区别于对新任务新领域的泛化迁移。"
+      ]
+    ]
+  }
+}

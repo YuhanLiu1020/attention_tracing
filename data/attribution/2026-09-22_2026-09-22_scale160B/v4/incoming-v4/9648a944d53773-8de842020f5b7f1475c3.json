@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1946,
+    "completion_tokens": 83,
+    "total_tokens": 2029,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 666
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "factoring algorithms",
+        "name": "Factoring Algorithm Complexity Bounds",
+        "sector": "math",
+        "leaf": "theory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "It's crazy how even *existing* factoring algorithms don't even have proven complexity bounds.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "unit_id": "2127878358855999952",
+  "at": "2026-12-21T06:50:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1292,
+    "completion_tokens": 82,
+    "total_tokens": 1374,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 268
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "cognitive autonomy",
+        "name": "cognitive autonomy",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "if the system in question lacks cognitive autonomy, and if the understanding of the problem setup lies substantially with the humans",
+        "ref": -1
+      }
+    ]
+  }
+}

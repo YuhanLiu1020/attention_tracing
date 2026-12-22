@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:32:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 423,
+    "completion_tokens": 12,
+    "total_tokens": 435,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 167
+  },
+  "decision": {
+    "term": "Autoregressive Decoding Cascading Errors"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1973,
+    "completion_tokens": 38,
+    "total_tokens": 2011,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 181
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Software Engineering",
+        "Pull Request Value",
+        "Pull Request 在需求或问题发现与验证中的价值，而非其附带代码的贡献。"
+      ]
+    ]
+  }
+}

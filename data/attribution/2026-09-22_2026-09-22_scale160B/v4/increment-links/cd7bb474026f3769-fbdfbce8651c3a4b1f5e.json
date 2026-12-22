@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2201,
+    "completion_tokens": 220,
+    "total_tokens": 2421,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 281
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Evaluation",
+        "Real Agentic Workloads",
+        "以真实智能体任务负载而非随机输入作为评测对象的评测范围。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Harness Evaluation",
+        "对智能体运行框架在任务中的表现进行评测。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Harness Realism",
+        "评测中智能体运行框架与检索配置的真实性条件。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Eval-Driven Harness Design",
+        "依据评测反馈迭代设计智能体运行框架。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Long-Horizon Agent Harnesses",
+        "面向长时程任务的智能体运行框架评测。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1975,
+    "completion_tokens": 78,
+    "total_tokens": 2053,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 695
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "continued pre-training",
+        "name": "Continued Pre-Training",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "we released a Colab notebook to add Turkish via continued pre-training",
+        "ref": -1
+      }
+    ]
+  }
+}

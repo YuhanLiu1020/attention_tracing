@@ -1,0 +1,71 @@
+{
+  "at": "2026-12-21T15:22:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1130,
+    "completion_tokens": 386,
+    "total_tokens": 1516,
+    "prompt_tokens_details": {
+      "cached_tokens": 896
+    },
+    "prompt_cache_hit_tokens": 896,
+    "prompt_cache_miss_tokens": 234
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "co-designed training",
+        "I want to propose a new paradigm for this, which I'm calling “co-designed training”."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "pretraining and posttraining are two separate stages run by two separate teams",
+        "then I don't really get why pretraining and posttraining are two separate stages run by two separate teams."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "SFT is the same loss again on prompt/response pairs, and usually you only count the loss on the response tokens.",
+        "SFT is the same loss again on prompt/response pairs, and usually you only count the loss on the response tokens."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Part of it really is the limited context during pretraining, and I get that long sequences are expensive.",
+        "Part of it really is the limited context during pretraining, and I get that long sequences are expensive."
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "This matters most for agentic tasks.",
+        "This matters most for agentic tasks."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "Then a good chunk of posttraining goes into teaching chat formats and tool calling, stuff the model could have picked up almost for free earlier.",
+        "Then a good chunk of posttraining goes into teaching chat formats and tool calling, stuff the model could have picked up almost for free earlier."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "The difference is that the whole data schedule gets planned as one thing, from the first pretraining token to the last RL episode, and both teams get judged on the final model, since that's the one people actually use.",
+        "The difference is that the whole data schedule gets planned as one thing, from the first pretraining token to the last RL episode, and both teams get judged on the final model, since that's the one people actually use."
+      ]
+    ]
+  }
+}

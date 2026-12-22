@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:24:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 478,
+    "completion_tokens": 39,
+    "total_tokens": 517,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 222
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "Fil-C",
+        "At this point why isn't it commonplace to build an entire server stack with Fil-C?"
+      ],
+      [
+        1,
+        "unclear"
+      ]
+    ]
+  }
+}

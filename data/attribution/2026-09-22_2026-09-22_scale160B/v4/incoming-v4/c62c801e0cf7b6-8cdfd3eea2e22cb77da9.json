@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:05:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1928,
+    "completion_tokens": 93,
+    "total_tokens": 2021,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 648
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "connectors",
+        "name": "Tool Connectors",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Don't forget we also have full on connectors for Gmail, GDocs, GSheets, Gwhatever, calendar, and drive now too!",
+        "ref": -1
+      }
+    ]
+  }
+}

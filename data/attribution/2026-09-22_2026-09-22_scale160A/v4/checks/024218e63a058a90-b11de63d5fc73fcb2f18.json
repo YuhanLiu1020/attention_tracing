@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-21T14:55:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 646,
+    "completion_tokens": 161,
+    "total_tokens": 807,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "robot evaluations",
+        "Anybody who has run robot evaluations knows the pain of running lots of evals & keeping things reproducible."
+      ],
+      [
+        1,
+        "build",
+        0,
+        "eval infrastructure",
+        "we had to revamp our eval infrastructure and operations."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "pi1",
+        "this was one of my personal highlights when developing pi1."
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "pi1",
+        "The blog and paper have lots more results, including ablations and videos of cool tasks pi1 can complete."
+      ],
+      [
+        5,
+        "discuss",
+        1,
+        "wire harness task",
+        "My personal favorite is the wire harness task: the first time our robots can do a task I don’t know how to do myself :D"
+      ]
+    ]
+  }
+}

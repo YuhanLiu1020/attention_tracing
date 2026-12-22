@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:21:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 649,
+    "completion_tokens": 172,
+    "total_tokens": 821,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 265
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        1,
+        "state-tracking",
+        "My main concern with state-tracking is that it may spend compute on the wrong axis."
+      ],
+      [
+        1,
+        "experiment",
+        1,
+        "GDP",
+        "In my own experiments, GDP consistently underperforms GDN-2 under iso-compute settings."
+      ],
+      [
+        2,
+        "experiment",
+        1,
+        "GDN-2",
+        "In my own experiments, GDP consistently underperforms GDN-2 under iso-compute settings."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "iso-compute",
+        "In my own experiments, GDP consistently underperforms GDN-2 under iso-compute settings."
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "iso-parameter",
+        "Under iso-parameter settings the two are roughly on par, with GDN-2 slightly ahead, even though GDP uses significantly more FLOPs."
+      ]
+    ]
+  }
+}

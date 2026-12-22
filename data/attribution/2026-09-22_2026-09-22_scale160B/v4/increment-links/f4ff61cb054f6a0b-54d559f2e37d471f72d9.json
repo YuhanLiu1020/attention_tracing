@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T16:06:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2020,
+    "completion_tokens": 97,
+    "total_tokens": 2117,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 228
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Trajectory Rewriting",
+        "将专家轨迹改写为基座模型风格以用于后训练数据构造的方法。"
+      ],
+      [
+        1,
+        "NEST",
+        "Continual Learning",
+        "Catastrophic Forgetting",
+        "模型学习新任务时保持既有能力、减少遗忘的机制与度量。"
+      ],
+      [
+        2,
+        "NEST",
+        "Model Architectures",
+        "Activation Gradient Optimization",
+        "通过梯度下降直接优化模型内部激活表示的方法。"
+      ]
+    ]
+  }
+}

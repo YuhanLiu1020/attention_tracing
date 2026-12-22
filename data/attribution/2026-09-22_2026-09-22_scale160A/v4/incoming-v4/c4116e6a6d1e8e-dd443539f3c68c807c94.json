@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:54:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2102,
+    "completion_tokens": 357,
+    "total_tokens": 2459,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 822
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "auto-regressive token predictor",
+        "name": "Autoregressive Token Prediction",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "An auto-regressive token predictor produces one token after another and terminates the string with an <end-of-sentence> token.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Once the <eos> token is produced, there is no going back.",
+        "name": "Irreversible EOS Termination",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Once the <eos> token is produced, there is no going back.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inference-by-search",
+        "name": "Inference by Search",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "But then, that's no-longer auto-regressive prediction but ibference-by-search, which one thing I've advocated for.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "abstract representation space",
+        "name": "Abstract Representation Search",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Of course, I have also said that, for many problems, this search should take place in abstract representation space, not discrete token space.",
+        "ref": -1
+      }
+    ]
+  }
+}

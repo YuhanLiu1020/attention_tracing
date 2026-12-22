@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T14:54:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 477,
+    "completion_tokens": 32,
+    "total_tokens": 509,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 221
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Atlas",
+        "I’m very excited by Atlas’ strong results!"
+      ]
+    ]
+  }
+}

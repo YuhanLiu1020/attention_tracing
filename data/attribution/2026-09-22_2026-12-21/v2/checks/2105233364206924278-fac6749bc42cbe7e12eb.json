@@ -1,0 +1,55 @@
+{
+  "at": "2026-12-21T10:42:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 648,
+    "completion_tokens": 152,
+    "total_tokens": 800,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 264
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "unclear"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Aletheia",
+        "Technical note: this version of Aletheia differed substantially from the original formulation in https://arxiv.org/abs/2602.10177."
+      ],
+      [
+        3,
+        "unclear"
+      ],
+      [
+        4,
+        "unclear"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "Aletheia",
+        "Technical note: this version of Aletheia differed substantially from the original formulation in https://arxiv.org/abs/2602.10177."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "general-purpose agent scaling beyond math",
+        "One change was that we designed the agent to scale across a wide range of tasks and not be math-specific."
+      ]
+    ]
+  }
+}

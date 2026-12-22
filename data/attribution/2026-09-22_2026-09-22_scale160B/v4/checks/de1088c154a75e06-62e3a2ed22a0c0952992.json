@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-21T15:02:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 755,
+    "completion_tokens": 308,
+    "total_tokens": 1063,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 371
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Test is too narrow: Grader fails model, even though model did the right thing.",
+        "Test is too narrow: Grader fails model, even though model did the right thing."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Test is too broad: Grader fails model for something that is completely open to interpretation and not clearly specified.",
+        "Test is too broad: Grader fails model for something that is completely open to interpretation and not clearly specified."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Harness sucks:  needs no explanation LOL",
+        "Harness sucks:  needs no explanation LOL"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Ground truth was clearly written by another model, introducing bias",
+        "Ground truth was clearly written by another model, introducing bias"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Tests the format, not the right answer content (despite not requiring a specific format).",
+        "Tests the format, not the right answer content (despite not requiring a specific format)."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "the only reasonable way to hill climb is to memorize the answer",
+        "Pretty soon you understand that the only reasonable way to hill climb is to memorize the answer."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "combine them together with an arbitrary weight and combine them into a \"single score\"",
+        "Other vendors will take many of these poor quality benchmark, and combine them together with an arbitrary weight and combine them into a \"single score\", and people eat it up."
+      ]
+    ]
+  }
+}

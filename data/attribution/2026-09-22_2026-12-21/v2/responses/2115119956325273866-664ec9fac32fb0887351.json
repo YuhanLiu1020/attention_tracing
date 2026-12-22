@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1310,
+    "completion_tokens": 89,
+    "total_tokens": 1399,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 158
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "adaptive attacker",
+        "name": "adaptive attacker",
+        "sector": "safety",
+        "leaf": "red_teaming",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "What signal can the adaptive attacker iterate on? Do you assume full access to the user intent, rollouts, context, etc.?",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-21T15:21:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 517,
+    "completion_tokens": 78,
+    "total_tokens": 595,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 261
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Harness cascade",
+        "Harness cascade opens a new Pareto frontier."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "switching harnesses mid-run",
+        "Surprisingly, switching harnesses mid-run (e.g. Codex → Pi) can dramatically reduce cost/tokens while improving performance!"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

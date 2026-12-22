@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2214,
+    "completion_tokens": 75,
+    "total_tokens": 2289,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 934
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "serious benchmark",
+        "name": "serious benchmark",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Probably not a good idea to include this as a serious benchmark",
+        "ref": -1
+      }
+    ]
+  }
+}

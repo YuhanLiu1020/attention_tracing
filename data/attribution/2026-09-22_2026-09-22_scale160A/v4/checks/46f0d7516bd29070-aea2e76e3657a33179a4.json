@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T15:22:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 730,
+    "completion_tokens": 440,
+    "total_tokens": 1170,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 346
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "Unsloth",
+        "We made GGUF training work in Unsloth with SSD, RAM aync offloading via CUDAStreams & multiple inflight layer prefetching!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "GGUF training",
+        "We made GGUF training work in Unsloth with SSD, RAM aync offloading via CUDAStreams & multiple inflight layer prefetching!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "CUDAStreams",
+        "We made GGUF training work in Unsloth with SSD, RAM aync offloading via CUDAStreams & multiple inflight layer prefetching!"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "multiple inflight layer prefetching",
+        "We made GGUF training work in Unsloth with SSD, RAM aync offloading via CUDAStreams & multiple inflight layer prefetching!"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Triton kernels",
+        "We also support all GGUF types via Triton kernels, and support fullgraph torch.compile, Flex Attention for Qwen4 QSA, DeepSeek's DSA, packing and more!"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "fullgraph torch.compile",
+        "We also support all GGUF types via Triton kernels, and support fullgraph torch.compile, Flex Attention for Qwen4 QSA, DeepSeek's DSA, packing and more!"
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "Flex Attention",
+        "We also support all GGUF types via Triton kernels, and support fullgraph torch.compile, Flex Attention for Qwen4 QSA, DeepSeek's DSA, packing and more!"
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "AI models can write up Triton kernels",
+        "We're extremely impressed that AI models can write up Triton kernels that work well - some are now too complex to understand ourselves haha."
+      ],
+      [
+        8,
+        "discuss",
+        0,
+        "auto derived Triton kernels",
+        "We used to hand write and derive Triton and maths (we didn't trust AI to do it haha), but the amount of auto derived Triton kernels in Unsloth is approaching 90%!"
+      ]
+    ]
+  }
+}

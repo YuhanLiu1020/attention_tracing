@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T13:21:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 535,
+    "completion_tokens": 89,
+    "total_tokens": 624,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 151
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Prime Agent v0.10.7",
+        "We just shipped Prime Agent v0.10.7 (> 150 commits)"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Full agent /refine",
+        "Full agent /refine (foundation for wake-sleep)"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Durable inboxes",
+        "Durable inboxes for large scale multi-agent communication"
+      ]
+    ]
+  }
+}

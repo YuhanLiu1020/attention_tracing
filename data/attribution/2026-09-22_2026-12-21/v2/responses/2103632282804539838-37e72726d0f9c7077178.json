@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:40:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1323,
+    "completion_tokens": 96,
+    "total_tokens": 1419,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 171
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "3D / Spatial / Physical agentic tasks",
+        "name": "3D spatial physical agentic tasks",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "3D / Spatial / Physical agentic tasks will be the next chapter in coding agents and multimodal learning",
+        "ref": -1
+      }
+    ]
+  }
+}

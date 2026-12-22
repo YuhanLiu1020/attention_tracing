@@ -1,0 +1,172 @@
+{
+  "at": "2026-12-21T10:41:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1913,
+    "completion_tokens": 905,
+    "total_tokens": 2818,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 761
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "AlphaProof Code",
+        "name": "AlphaProof Code",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "This proof was done using AlphaProof Code, our new AI framework for formal specification and verification.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "formally verifying a real-world implementation of the #Signal cryptographic protocol at the machine-code level",
+        "name": "machine-code-level formal verification of cryptographic protocol implementations",
+        "sector": "safety",
+        "leaf": "cryptography",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "formally verifying a real-world implementation of the #Signal cryptographic protocol at the machine-code level",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "formal software verification",
+        "name": "formal software verification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I started working on formal software verification 20+ years ago as a grad student.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI for mathematical reasoning",
+        "name": "AI for mathematical reasoning",
+        "sector": "math",
+        "leaf": "math_reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Thanks to progress in AI for mathematical reasoning, we don’t have to make that choice any more.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "human-AI collaboration",
+        "name": "human-AI collaboration in formal verification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "AlphaProof Code offers an early glimpse of what such human-AI collaboration could look like, but many other proposals of this nature will emerge.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "preventable code bugs",
+        "name": "preventable code bugs as cyberattack cause",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Most cyberattacks, including the AI-powered ones recently in the news, happen because of preventable code bugs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agents for formal code analysis",
+        "name": "agents for formal code analysis",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I expect that agents for formal code analysis will eliminate these bugs one category at a time.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "project",
+        "surface": "ProofLib",
+        "name": "ProofLib",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "More details on ProofLib, our learned proof-automation library",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "paper",
+        "surface": "AlphaProof Code paper",
+        "name": "AlphaProof Code paper",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "A (somewhat improved) version of the AlphaProof Code paper is now on arXiv: https://arxiv.org/abs/2612.26424.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "Concrete-security forms of our computational security definitions",
+        "name": "concrete-security computational security definitions",
+        "sector": "safety",
+        "leaf": "cryptography",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Concrete-security forms of our computational security definitions",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "bug-finding results",
+        "name": "bug-finding results",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Many more bug-finding results",
+        "ref": -1
+      }
+    ]
+  }
+}

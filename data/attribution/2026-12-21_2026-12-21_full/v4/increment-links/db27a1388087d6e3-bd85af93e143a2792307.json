@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-22T03:25:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2318,
+    "completion_tokens": 145,
+    "total_tokens": 2463,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 526
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Workflow Preservation",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Delegation Plugins",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Context Engineering",
+        "Prompt Audit",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Harnesses",
+        "Harness Audit",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Applications",
+        "Generalist Gaming Agents",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Harnesses",
+        "Self-Healing Agents",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Long-Running Agent Environment Maintenance",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Applications",
+        "Agent-Driven Query Optimization",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Applications",
+        "Query Optimization Amortization",
+        ""
+      ]
+    ]
+  }
+}

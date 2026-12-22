@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:08:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1978,
+    "completion_tokens": 179,
+    "total_tokens": 2157,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 698
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "MiniMax_AI M3.1 Flash",
+        "name": "MiniMax M3.1 Flash",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Amazing @MiniMax_AI M3.1 Flash now gets amazing support on @vllm_project !",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vllm_project",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Amazing @MiniMax_AI M3.1 Flash now gets amazing support on @vllm_project !",
+        "ref": -1
+      }
+    ]
+  }
+}

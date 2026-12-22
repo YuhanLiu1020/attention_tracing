@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 514,
+    "completion_tokens": 116,
+    "total_tokens": 630,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 258
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "vLLM",
+        "🚀🚀🚀 vLLM Rubin support is here! The 7.8x speed up number speak for itself,the locality-aware kernels are refreshing, and the blog covers them all https://vllm.ai/blog/2026-10-09-vera-rubin-preview"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "locality-aware kernels",
+        "The 7.8x speed up number speak for itself,the locality-aware kernels are refreshing, and the blog covers them all"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2011,
+    "completion_tokens": 87,
+    "total_tokens": 2098,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 731
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI",
+        "name": "AI Economics",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "SWE employment at SaaS companies has been flat, and revenue has been 100% tracking long-term trends that predate AI.",
+        "ref": -1
+      }
+    ]
+  }
+}

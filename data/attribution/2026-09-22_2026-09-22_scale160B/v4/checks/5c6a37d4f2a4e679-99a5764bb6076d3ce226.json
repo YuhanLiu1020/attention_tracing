@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:02:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 536,
+    "completion_tokens": 51,
+    "total_tokens": 587,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 152
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "more nuanced evals",
+        "We need to educate people that more nuanced evals are needed (hopefully more product-specific evals, but domain specific evals are a step in that direction)"
+      ]
+    ]
+  }
+}

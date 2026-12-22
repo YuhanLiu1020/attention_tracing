@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2350,
+    "completion_tokens": 166,
+    "total_tokens": 2516,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 430
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "MERGE",
+        "Model Architectures",
+        "Transformer Architecture",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "Tokenizer Design",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Model Architectures",
+        "Joint Embedding Predictive Architecture",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Model Architectures",
+        "Probabilistic Prediction",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Model Architectures",
+        "Auto-Regressive Prediction",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Model Architectures",
+        "Stochastic Autoregressive Prediction",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Model Architectures",
+        "Fixed-Size Recurrent State",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Model Architectures",
+        "Sliding-Window Attention",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Model Architectures",
+        "Linear Attention",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Model Architectures",
+        "Cross-Layer Value Residual",
+        ""
+      ]
+    ]
+  }
+}

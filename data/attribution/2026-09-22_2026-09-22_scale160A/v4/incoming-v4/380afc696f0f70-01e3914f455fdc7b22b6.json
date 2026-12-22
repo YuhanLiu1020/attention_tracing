@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:22:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1970,
+    "completion_tokens": 257,
+    "total_tokens": 2227,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 690
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "The state size is constant so there is just so much you can store.",
+        "name": "Constant State Size Memory Limit",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The state size is constant so there is just so much you can store.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "GDN itself does not have the most optimal recurrence",
+        "name": "GDN Recurrence Optimality",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But GDN itself does not have the most optimal recurrence.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GDN-2",
+        "name": "GDN-2 Memory Management",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "That’s why we proposed GDN-2 which allows for better memory management among other things",
+        "ref": -1
+      }
+    ]
+  }
+}

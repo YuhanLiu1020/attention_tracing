@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1944,
+    "completion_tokens": 77,
+    "total_tokens": 2021,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 664
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude Code",
+        "name": "Claude Code",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Claude Code can help with eval design + hillclimbing.",
+        "ref": -1
+      }
+    ]
+  }
+}

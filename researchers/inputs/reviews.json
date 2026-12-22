@@ -1,0 +1,1302 @@
+{
+  "marrisluke": {
+    "user_id": "1203260148145369089",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "845c72d893f6fea9b9477dd328a54e5faa068660f47276e847a4d6c7e53b6514",
+    "name_on_x": "Luke Marris",
+    "affiliation": "Google DeepMind",
+    "track": "agents",
+    "expertise": [
+      "游戏智能体",
+      "博弈 AI"
+    ],
+    "contribution": "多玩家博弈中的智能体训练",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://crawlora.net/ai-researchers-index/lab/deepmind/page/2"
+    ]
+  },
+  "fakhourysm": {
+    "user_id": "962754707369242624",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "99500f7b80c552211c044af97cf8e1b579f64e76b482e4d7c86eaf5bd725b662",
+    "name_on_x": "Sarah Fakhoury",
+    "affiliation": "Microsoft Research",
+    "track": "agents",
+    "expertise": [
+      "智能体系统",
+      "软件验证",
+      "人机协作"
+    ],
+    "contribution": "智能体与软件验证研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://crawlora.net/ai-researchers-index/lab/msr"
+    ]
+  },
+  "andreamadotto": {
+    "user_id": "414324523",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "700922cfc58bec2df4a8d8a48858d671f93f20f25d5330b66f9cc46886d98a96",
+    "name_on_x": "Andrea Madotto",
+    "affiliation": "Thinking Machines Lab",
+    "track": "agents",
+    "expertise": [
+      "GUI 智能体"
+    ],
+    "contribution": "界面操作智能体研究",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://andreamad8.github.io/"
+    ]
+  },
+  "danielrjiang": {
+    "user_id": "23724401",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "b516cdc2b7e69b74f7c3ce512e6b3d872d4bb60dea3d601c264db4b3c7004d8d",
+    "name_on_x": "Daniel Jiang",
+    "affiliation": "Google DeepMind",
+    "track": "agents",
+    "expertise": [
+      "编程智能体",
+      "强化学习",
+      "后训练"
+    ],
+    "contribution": "编程智能体与强化学习研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://danielrjiang.github.io/"
+    ]
+  },
+  "bansalg_": {
+    "user_id": "981050629",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "97847445c55b17b449144e6581c0a4a577aa2a8d26ba97fbc35da8033cb6251a",
+    "name_on_x": "Gagan Bansal",
+    "affiliation": "Meta Superintelligence Labs",
+    "track": "agents",
+    "expertise": [
+      "多智能体"
+    ],
+    "contribution": "AutoGen 联合创建者",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://bansal.sh/"
+    ]
+  },
+  "jihoontack": {
+    "user_id": "1283994523853418496",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "3e2e821da24d7312174d9830eecf3d72700b1d59a90d8e7e920f23a87ae04456",
+    "name_on_x": "Jihoon Tack",
+    "affiliation": "Microsoft Research",
+    "track": "agents",
+    "expertise": [
+      "人机协作",
+      "长程规划"
+    ],
+    "contribution": "协作式长任务智能体",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://jihoontack.github.io"
+    ]
+  },
+  "klieret": {
+    "user_id": "1388792248100442112",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "c53333c72937a09eb18014722d07a40eb86371719a7927bab034c0685a93fb88",
+    "name_on_x": "Kilian Lieret",
+    "affiliation": "Meta Superintelligence Labs",
+    "track": "agents",
+    "expertise": [
+      "编程智能体",
+      "模型评测"
+    ],
+    "contribution": "SWE-agent 与 SWE-bench 多模态评测",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://www.lieret.net/"
+    ]
+  },
+  "sethkarten": {
+    "user_id": "855688826",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "c48a65135526dacf50503c2dfb080ff8fe2167e1fe7c0f5ce02fa1a740c99a92",
+    "name_on_x": "Seth Karten",
+    "affiliation": "Prime Intellect / Princeton",
+    "track": "agents",
+    "expertise": [
+      "游戏智能体",
+      "模型评测"
+    ],
+    "contribution": "游戏智能体研究和评测",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://sethkarten.ai/"
+    ]
+  },
+  "weiliu99": {
+    "user_id": "967770969279352837",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "652b0d4249aa03e576bc21f0409176f73242404a020dfa31cc7c49dd5da27ce1",
+    "name_on_x": "Wei Liu",
+    "affiliation": "DeepSeek / HKUST",
+    "track": "agents",
+    "expertise": [
+      "编程智能体"
+    ],
+    "contribution": "代码任务智能体研发",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://vpeterv.github.io/"
+    ]
+  },
+  "kim__minseon": {
+    "user_id": "1284351286129815553",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "f8f784fe46cf70f0bf4e0207cdf0ed0a03e7763a147ba75703de4b14bbaa3242",
+    "name_on_x": "Minseon Kim",
+    "affiliation": "Microsoft Research",
+    "track": "agents",
+    "expertise": [
+      "编程智能体",
+      "AI 安全"
+    ],
+    "contribution": "编程智能体与安全研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://kim-minseon.github.io"
+    ]
+  },
+  "frederickxzhang": {
+    "user_id": "1280323298203709442",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "4e32ccde692b4bd4b57c2051240b64ad92c9e98892086af82cf7bd3d2b138424",
+    "name_on_x": "Xinliang (Frederick) Zhang",
+    "affiliation": "Google DeepMind",
+    "track": "agents",
+    "expertise": [
+      "个性化智能体",
+      "NLP"
+    ],
+    "contribution": "Gemini 研究与个性化",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://web.eecs.umich.edu/~xlfzhang/"
+    ]
+  },
+  "thu_yushengsu": {
+    "user_id": "1646489888",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "40af6c090fb18f84e878074dd539b29bb4d8fff2380ecbed2669d3143a996fad",
+    "name_on_x": "Ethan (Yusheng) Su",
+    "affiliation": "RadixArk",
+    "track": "agents",
+    "expertise": [
+      "自主智能体"
+    ],
+    "contribution": "自主智能体研究",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://yushengsu-thu.github.io/"
+    ]
+  },
+  "rlancemartin": {
+    "user_id": "39202644",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "5be1321310cdb63be70f5982da78c33980c1f1c436c919777fe282543718f0a2",
+    "name_on_x": "Lance Martin",
+    "affiliation": "Anthropic",
+    "track": "agents",
+    "expertise": [
+      "上下文工程"
+    ],
+    "contribution": "智能体设计与上下文工程",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://rlancemartin.github.io/"
+    ]
+  },
+  "_philschmid": {
+    "user_id": "1141052916570214400",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "2642d763b4217e7b1fc5b721223b61afe96fb64b9f37a6d4fd8d35094f45bc4a",
+    "name_on_x": "Philipp Schmid",
+    "affiliation": "Google DeepMind",
+    "track": "agents",
+    "expertise": [
+      "智能体系统"
+    ],
+    "contribution": "Agents 与 Gemini API 技术研发",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://www.philschmid.de"
+    ]
+  },
+  "kaiyinghou": {
+    "user_id": "1644250154990542848",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "ce46f4759f9221008a7980dec3b8eda414a78f4956a4c2b209f4fa03dc5dd12b",
+    "name_on_x": "Kaiying Hou",
+    "affiliation": "Google DeepMind",
+    "track": "training",
+    "expertise": [
+      "推理模型"
+    ],
+    "contribution": "Gemini 推理研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://crawlora.net/ai-researchers-index/lab/deepmind/page/2"
+    ]
+  },
+  "_jainyash": {
+    "user_id": "1416766666059313162",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "9ae37442454f69b3225df26eaf45899ff1614c9deb43246ffe20c92b906980a3",
+    "name_on_x": "Yash Jain",
+    "affiliation": "NVIDIA",
+    "track": "training",
+    "expertise": [
+      "预训练"
+    ],
+    "contribution": "Nemotron 预训练",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://crawlora.net/ai-researchers-index/lab/nvidianemotron"
+    ]
+  },
+  "johnschulman2": {
+    "user_id": "1388977636618080256",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "8a170dac349edcdfadea470ddd090372c44e600381688c5b4ccc54f4d9cd9804",
+    "name_on_x": "John Schulman",
+    "affiliation": "Thinking Machines Lab",
+    "track": "training",
+    "expertise": [
+      "强化学习",
+      "模型对齐"
+    ],
+    "contribution": "强化学习与对齐研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://crawlora.net/ai-researchers-index/lab/thinkingmachines"
+    ]
+  },
+  "mgalle": {
+    "user_id": "88273207",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "a177e8040d7c99f8681454455fa8642bb52e005e72008ae0e39f0b07d558f15b",
+    "name_on_x": "Matthias Gallé",
+    "affiliation": "Poolside",
+    "track": "training",
+    "expertise": [
+      "后训练"
+    ],
+    "contribution": "模型后训练负责人",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://crawlora.net/ai-researchers-index/lab/poolside"
+    ]
+  },
+  "guillaumelample": {
+    "user_id": "806058672619212800",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "a378fcd3b0a3c28bc0c859380ec61b156ce3955c66e4e818ab5c7430be6150cd",
+    "name_on_x": "Guillaume Lample @ NeurIPS 2024",
+    "affiliation": "Mistral AI",
+    "track": "training",
+    "expertise": [
+      "基础模型"
+    ],
+    "contribution": "语言模型研究与开发",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://crawlora.net/ai-researchers-index/lab/mistral"
+    ]
+  },
+  "ashehper": {
+    "user_id": "1821398711429382144",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "a17c030eeb3a04aefc2646d3fd2c9ac1e9d0bdc347d8fd68a27a7957fefbb1f0",
+    "name_on_x": "Ali Shehper",
+    "affiliation": "NVIDIA",
+    "track": "training",
+    "expertise": [
+      "预训练",
+      "强化学习"
+    ],
+    "contribution": "Nemotron 预训练与强化学习",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://shehper.github.io/"
+    ]
+  },
+  "qingfeng_lan": {
+    "user_id": "945022495417094146",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "7a35ed1e6e3ffce37bb524cfdc53f57b19b812d3dd4f5f033076e45485c2445a",
+    "name_on_x": "Qingfeng Lan",
+    "affiliation": "Alibaba Qwen",
+    "track": "training",
+    "expertise": [
+      "强化学习",
+      "持续学习"
+    ],
+    "contribution": "强化学习与持续学习研究",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://lancelqf.github.io/about/"
+    ]
+  },
+  "qingyangwu1": {
+    "user_id": "1096156150062493696",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "d0a482c521f816b5fc603bffbeeb1e12b31a53221aee6c908ad4b061fe3dfedd",
+    "name_on_x": "Qingyang Wu",
+    "affiliation": "Together AI",
+    "track": "training",
+    "expertise": [
+      "后训练",
+      "强化学习",
+      "高效推理"
+    ],
+    "contribution": "语言模型后训练和推理研究",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://qywu.github.io/"
+    ]
+  },
+  "ychennlp": {
+    "user_id": "1043344251780833280",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "f44f7309c12c6fe6e430f6b0f3aa6a0260c633c863be2035c17a7613e317fac3",
+    "name_on_x": "Yang Chen",
+    "affiliation": "NVIDIA",
+    "track": "training",
+    "expertise": [
+      "后训练"
+    ],
+    "contribution": "语言模型后训练研究",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://edchengg.github.io/"
+    ]
+  },
+  "yanndubs": {
+    "user_id": "902085689495261185",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "a439adeabe960008e1872d7c24122194005fff2d7b5b1d687840080def741182",
+    "name_on_x": "Yann Dubois",
+    "affiliation": "OpenAI",
+    "track": "training",
+    "expertise": [
+      "后训练"
+    ],
+    "contribution": "模型后训练",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://yanndubs.github.io/"
+    ]
+  },
+  "zexuanzhong": {
+    "user_id": "1318352046685290498",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "3354c382d0b987a20dfa743c976e584009faa3da79b5c1f1dd49f9e8eeed27da",
+    "name_on_x": "Zexuan Zhong",
+    "affiliation": "Meta Superintelligence Labs",
+    "track": "training",
+    "expertise": [
+      "后训练",
+      "强化学习"
+    ],
+    "contribution": "后训练与强化学习",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://zexuan.me"
+    ]
+  },
+  "zebgou": {
+    "user_id": "1129383533057724416",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "ae52cd862d20d734bad11d341844d3685d0f226b674b9a2038637845a8b7af2d",
+    "name_on_x": "Zhibin Gou",
+    "affiliation": "DeepSeek",
+    "track": "training",
+    "expertise": [
+      "推理模型",
+      "基础模型"
+    ],
+    "contribution": "参与 DeepSeek R1 和 V3 系列",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://zubingou.github.io/"
+    ]
+  },
+  "mycharmspace": {
+    "user_id": "367068995",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "581bb35f1fcd793b3f93766e9ae2de80ee1f8c64330023b6af65d3881b4c4055",
+    "name_on_x": "Tianyi Zhang",
+    "affiliation": "Google DeepMind",
+    "track": "training",
+    "expertise": [
+      "模型训练"
+    ],
+    "contribution": "训练系统及模型训练经验",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://pttzty.github.io/"
+    ]
+  },
+  "real_hdong": {
+    "user_id": "1765376533206556672",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "fe4293850f055ab7b2b1edfecfb5eedaad179cff4562f7f66cc2d387f14cafbd",
+    "name_on_x": "Harry Dong",
+    "affiliation": "Microsoft AI",
+    "track": "training",
+    "expertise": [
+      "强化学习"
+    ],
+    "contribution": "强化学习研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://hdong920.github.io/"
+    ]
+  },
+  "polynoamial": {
+    "user_id": "825088493764407298",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "82e7c57952a2d76546c9fb1cd1230cee8dbfc0a65de9349ef7950c957097bd30",
+    "name_on_x": "Noam Brown",
+    "affiliation": "OpenAI",
+    "track": "training",
+    "expertise": [
+      "推理模型",
+      "博弈 AI"
+    ],
+    "contribution": "推理模型研究及 Libratus、Pluribus",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://noambrown.com/"
+    ]
+  },
+  "joao_gante": {
+    "user_id": "1176448085288988672",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "f1d0f0dc5032fab9c57231025f34fbde45e79685a2982261dd6df46bf20e856a",
+    "name_on_x": "João Gante",
+    "affiliation": "Google DeepMind",
+    "track": "training",
+    "expertise": [
+      "扩散模型"
+    ],
+    "contribution": "DiffusionGemma 研究工程",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://github.com/gante"
+    ]
+  },
+  "pcmonk": {
+    "user_id": "462390561",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "15f55e5b73b35e9da80dcb4a00734386baddf906250840bda79c14b80be641e1",
+    "name_on_x": "Philip Monk",
+    "affiliation": "NVIDIA",
+    "track": "training",
+    "expertise": [
+      "基础模型"
+    ],
+    "contribution": "Nemotron 模型研发",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://pcmonk.me/"
+    ]
+  },
+  "tensor_rotator": {
+    "user_id": "727974502404083712",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "3ad38dccef2c4d118cc5f8d79f0728d06d892ebb4f2b813b78e07da608f411b0",
+    "name_on_x": "Alek Dimitriev",
+    "affiliation": "Anthropic",
+    "track": "infra",
+    "expertise": [
+      "推理系统"
+    ],
+    "contribution": "推理系统开发",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://alekdimi.github.io/"
+    ]
+  },
+  "aurickq": {
+    "user_id": "798664593056862208",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "954e492fc892cec606f37dfb046630ea0cf9ed854031dcb440059be5d7b62e8c",
+    "name_on_x": "Aurick Qiao",
+    "affiliation": "Thinking Machines Lab",
+    "track": "infra",
+    "expertise": [
+      "机器学习系统"
+    ],
+    "contribution": "机器学习系统研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://aurick.net/"
+    ]
+  },
+  "baizhou_zh83925": {
+    "user_id": "1817259885756878848",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "a5b9f3c54d089643994cdbe0a775e58d50d47b854705ac451a47bc486d99c732",
+    "name_on_x": "Baizhou Zhang",
+    "affiliation": "RadixArk",
+    "track": "infra",
+    "expertise": [
+      "推理系统"
+    ],
+    "contribution": "SGLang 核心贡献者",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://fridge003.github.io/"
+    ]
+  },
+  "realdanfu": {
+    "user_id": "1173687463790829568",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "1174a026e287898bc84d8d11e1b4c6c231dda8056ab3808b1335e4588cc98a20",
+    "name_on_x": "Dan Fu",
+    "affiliation": "Together AI / UC San Diego",
+    "track": "infra",
+    "expertise": [
+      "GPU 内核",
+      "推理系统"
+    ],
+    "contribution": "GPU 内核及推理优化研究",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://danfu.org/"
+    ]
+  },
+  "woosuk_k": {
+    "user_id": "1650625424198881280",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "420aecc81a3369bd3e7af1823f497a34960593d7e86efe5acca171bc8ac0a2ad",
+    "name_on_x": "Woosuk Kwon",
+    "affiliation": "Inferact",
+    "track": "infra",
+    "expertise": [
+      "推理系统"
+    ],
+    "contribution": "vLLM 引擎研发",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://woosuk.me/"
+    ]
+  },
+  "banghuaz": {
+    "user_id": "1028112376162205696",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "c7fbd1ca2cc4d4da800bba0d3e9cfc481679fa343202a62aba9d8a927bfad0b5",
+    "name_on_x": "Banghua Zhu",
+    "affiliation": "RadixArk",
+    "track": "infra",
+    "expertise": [
+      "推理系统"
+    ],
+    "contribution": "SGLang 和开源 AI 基础设施",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://banghua.me/"
+    ]
+  },
+  "lm_zheng": {
+    "user_id": "952696452173594625",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "07bd486ad80d81b873b0e16563f45ceba836c138ce0fd2e8a3469eb71db48cc3",
+    "name_on_x": "Lianmin Zheng",
+    "affiliation": "Meta",
+    "track": "infra",
+    "expertise": [
+      "推理系统"
+    ],
+    "contribution": "推理系统研发",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://lmzheng.net"
+    ]
+  },
+  "robertnishihara": {
+    "user_id": "25191683",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "85da5ac18910e03938d937df300403691bc6026b924b903ee392093be2305987",
+    "name_on_x": "Robert Nishihara",
+    "affiliation": "Anyscale",
+    "track": "infra",
+    "expertise": [
+      "分布式系统"
+    ],
+    "contribution": "Ray 联合创建者",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://github.com/robertnishihara"
+    ]
+  },
+  "rogerw0108": {
+    "user_id": "2754699030",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "d855cd76169039bfee37d19ac3b1c571e893e1eb0a9db6c2983a787e7953f416",
+    "name_on_x": "Roger Wang",
+    "affiliation": "Inferact",
+    "track": "infra",
+    "expertise": [
+      "推理系统"
+    ],
+    "contribution": "vLLM 研发",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://www.rogerw.io/index.html"
+    ]
+  },
+  "tri_dao": {
+    "user_id": "568879807",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "0ebae47a58d009ebceef3f8ba8fb3fd23021f80bf0d8166bffa44969d1934b2c",
+    "name_on_x": "Tri Dao",
+    "affiliation": "Princeton / Together AI",
+    "track": "infra",
+    "expertise": [
+      "机器学习系统"
+    ],
+    "contribution": "机器学习系统研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://tridao.me/"
+    ]
+  },
+  "seiji_________": {
+    "user_id": "1938312144824766469",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "033f107f899e2bf89c9c27ed12b7b3c2ca4196ab0888bf459097f707934713ec",
+    "name_on_x": "Seiji Eicher",
+    "affiliation": "Anyscale",
+    "track": "infra",
+    "expertise": [
+      "分布式系统",
+      "推理系统"
+    ],
+    "contribution": "Ray 和 vLLM",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://eicher.sh/"
+    ]
+  },
+  "xuting_liu_": {
+    "user_id": "1917242082839695360",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "af0d8ce80a0b6838a8230a6a660c3fd6d4902d37d3884ac019f5bce3dbc1c8aa",
+    "name_on_x": "Xuting Liu",
+    "affiliation": "Inferact / Penn",
+    "track": "infra",
+    "expertise": [
+      "推理系统"
+    ],
+    "contribution": "vLLM 研发",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://xutingl.github.io/"
+    ]
+  },
+  "dylan__lim": {
+    "user_id": "1783625427090829313",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "a2920ac51b57dee2fbc16f49a9e392c5616c44a75f35fe73c81cbb04bd6e94a2",
+    "name_on_x": "Dylan Lim",
+    "affiliation": "Together AI / Stanford",
+    "track": "infra",
+    "expertise": [
+      "GPU 内核",
+      "推理系统"
+    ],
+    "contribution": "编译器优化与内核融合",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://dylan-lim.com/"
+    ]
+  },
+  "ben_athi": {
+    "user_id": "2613894511",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "07b60197a3fe94a6fac43c0cd95ea07a7576f5b14480767a3a6592ce43f0d807",
+    "name_on_x": "Ben Athiwaratkun",
+    "affiliation": "Discovery Loop",
+    "track": "infra",
+    "expertise": [
+      "推测解码",
+      "量化"
+    ],
+    "contribution": "推测解码和量化研究",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://benathi.github.io/"
+    ]
+  },
+  "boyuanchen0": {
+    "user_id": "1355227492655587328",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "2857bdf06c77a2c71c1a16f88c7a5ab85ed1fba5caa132ef08f993121cef8292",
+    "name_on_x": "Boyuan Chen",
+    "affiliation": "OpenAI",
+    "track": "physical",
+    "expertise": [
+      "图像生成",
+      "机器人"
+    ],
+    "contribution": "GPT Image 系列和机器人研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://www.boyuan.space/"
+    ]
+  },
+  "karlpertsch": {
+    "user_id": "3377714115",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "d478696704ba9ab08eab1fef7a01064478b25a8f92390112c5aec15f3835a647",
+    "name_on_x": "Karl Pertsch",
+    "affiliation": "Physical Intelligence",
+    "track": "physical",
+    "expertise": [
+      "机器人",
+      "基础模型"
+    ],
+    "contribution": "机器人基础模型研发",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://kpertsch.github.io/"
+    ]
+  },
+  "surajnair_1": {
+    "user_id": "1172321171670360064",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "de81bca5075daf8c1e8e7338c8d642871bcd502c699b18095c2c412adb3b5bb3",
+    "name_on_x": "Suraj Nair",
+    "affiliation": "Physical Intelligence",
+    "track": "physical",
+    "expertise": [
+      "机器人",
+      "基础模型"
+    ],
+    "contribution": "面向机器人的基础模型研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://crawlora.net/ai-researchers-index/lab/physicalintelligence"
+    ]
+  },
+  "koustuvsinha": {
+    "user_id": "42234513",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "beeca94a07508163dc35cba7c014e5f3b81b14af1c452f630461a175efbfbd9d",
+    "name_on_x": "Koustuv Sinha",
+    "affiliation": "Meta AI",
+    "track": "physical",
+    "expertise": [
+      "多模态",
+      "世界模型"
+    ],
+    "contribution": "多模态世界模型研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://crawlora.net/ai-researchers-index/lab/meta"
+    ]
+  },
+  "xkelym": {
+    "user_id": "1163178056",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "246003455e3762c6fdac2e7e7424f1feb7d1d02248ceae2818d2e2baca8f08ae",
+    "name_on_x": "Kay - Liyiming Ke @ CoRL2026",
+    "affiliation": "Physical Intelligence",
+    "track": "physical",
+    "expertise": [
+      "机器人"
+    ],
+    "contribution": "机器人研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://crawlora.net/ai-researchers-index/lab/physicalintelligence"
+    ]
+  },
+  "cdjkim_ai": {
+    "user_id": "1969858983780585472",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "0b281fb14aacc6771c9b1ce7d599fbe3e59ebf6187960c05682a0de3ea334d6e",
+    "name_on_x": "Chris Dongjoo Kim",
+    "affiliation": "Allen Institute for AI",
+    "track": "physical",
+    "expertise": [
+      "多模态",
+      "视频理解"
+    ],
+    "contribution": "多模态理解和长视频推理",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://cdjkim.github.io/"
+    ]
+  },
+  "dillonlaird": {
+    "user_id": "33439528",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "64aff641aff60654d8f7f4a4b78c80622f94b6b06c72ed23b82906f6961c7584",
+    "name_on_x": "Dillon Laird",
+    "affiliation": "Anthropic",
+    "track": "physical",
+    "expertise": [
+      "计算机视觉",
+      "多模态"
+    ],
+    "contribution": "视觉与多模态模型研究",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://dillonl.ai/"
+    ]
+  },
+  "sirrahchan": {
+    "user_id": "1103951136",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "33f728617ccfc1fd12da68ba611ed273f20681c0aa96ea53b2c50205821e7c58",
+    "name_on_x": "Harris Chan",
+    "affiliation": "Google DeepMind",
+    "track": "physical",
+    "expertise": [
+      "世界模型",
+      "通用智能体"
+    ],
+    "contribution": "环境模拟与通用智能体",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://harrischan.com/"
+    ]
+  },
+  "tao__li": {
+    "user_id": "1135286288204959744",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "ce0dc3cf294d12ecb4bab3cb152e2ba60991ed188b2c37d5617940b3269fc9e2",
+    "name_on_x": "Tao Li",
+    "affiliation": "Google DeepMind",
+    "track": "physical",
+    "expertise": [
+      "图像生成",
+      "推理模型"
+    ],
+    "contribution": "Nano Banana 与 Gemini Thinking",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://users.cs.utah.edu/~tli/"
+    ]
+  },
+  "weikaih04": {
+    "user_id": "1697425833445715968",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "6468d06f28ca01854e84f61f192b2dab7a70ec5f01b614d74dcfa1303557a1e9",
+    "name_on_x": "Weikai Huang",
+    "affiliation": "University of Washington / Ai2",
+    "track": "physical",
+    "expertise": [
+      "计算机视觉",
+      "机器人"
+    ],
+    "contribution": "视觉和机器人研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://weikaih04.github.io/"
+    ]
+  },
+  "soumithchintala": {
+    "user_id": "70831441",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "7f1e012015187064c05c852a7bf9e38ff7f0404a3e15c1d58ba8b7a38d829513",
+    "name_on_x": "Soumith Chintala",
+    "affiliation": "Thinking Machines Lab / NYU",
+    "track": "physical",
+    "expertise": [
+      "机器人",
+      "机器学习系统"
+    ],
+    "contribution": "机器人工作及 PyTorch 联合创办",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://autoxy.ai/x-lists/ai-researchers-builders",
+      "https://ai-tldr.dev/influencers/"
+    ]
+  },
+  "drfeifei": {
+    "user_id": "130745589",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "00e440ac2c793618c3ad4ed464c040d6505a2f74b06a51ecc4a5a768125e9ff3",
+    "name_on_x": "Fei-Fei Li",
+    "affiliation": "AMD / Stanford",
+    "track": "physical",
+    "expertise": [
+      "机器人",
+      "空间智能",
+      "计算机视觉"
+    ],
+    "contribution": "Bio 明示机器人方向，Stanford 资料补充空间智能和视觉",
+    "expertise_source": "mixed",
+    "evidence": [
+      "https://profiles.stanford.edu/fei-fei-li",
+      "https://www.amd.com/en/corporate/leadership/fei-fei-li.html"
+    ]
+  },
+  "drjimfan": {
+    "user_id": "1007413134",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "cf44220881ac3f801b341992e379a057358d72aa0e8be5b9c1f3272a012e69e2",
+    "name_on_x": "Jim Fan",
+    "affiliation": "NVIDIA",
+    "track": "physical",
+    "expertise": [
+      "机器人",
+      "具身智能"
+    ],
+    "contribution": "机器人研究与 GEAR 实验室",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://jimfan.me"
+    ]
+  },
+  "joeaortiz": {
+    "user_id": "1069608017841262593",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "dddb102d266255470759d83e0580565d04f0934bc16544ffb97501526c49988b",
+    "name_on_x": "Joe Ortiz",
+    "affiliation": "Google DeepMind",
+    "track": "physical",
+    "expertise": [
+      "世界模型"
+    ],
+    "contribution": "生成式世界模型研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://joeaortiz.github.io/"
+    ]
+  },
+  "ylecun": {
+    "user_id": "48008938",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "75f5c5c733ec8cc90058566db009ad817181be1d9f5a27fb145262729be6585c",
+    "name_on_x": "Yann LeCun",
+    "affiliation": "AMI Labs / NYU / 224 Ventures",
+    "track": "physical",
+    "expertise": [
+      "机器人",
+      "世界模型",
+      "JEPA"
+    ],
+    "contribution": "Bio 明示机器人方向，NYU 研究记录补充世界模型与 JEPA",
+    "expertise_source": "mixed",
+    "evidence": [
+      "https://aiinstitute.nyu.edu/research/foundation-models",
+      "https://courant.nyu.edu/ai/events/919/"
+    ]
+  },
+  "shuai_bai_": {
+    "user_id": "1751549013734899712",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "5dfcd4ff6be3a7a63b437c250c506bf80aa8581775f73f968a67b68f0bfb6a3c",
+    "name_on_x": "Shuai Bai",
+    "affiliation": null,
+    "track": "physical",
+    "expertise": [
+      "多模态",
+      "计算机视觉"
+    ],
+    "contribution": "Bio 明示曾负责 Qwen-VL，现职未确认",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://shuaibai623.github.io/"
+    ]
+  },
+  "laroyo": {
+    "user_id": "14757518",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "216d48323abfa4a03e5ca48c1048df1d74571c0f46094c637c72d19d8e9b806d",
+    "name_on_x": "Lora Aroyo",
+    "affiliation": "Google DeepMind",
+    "track": "evaluation",
+    "expertise": [
+      "AI 安全",
+      "模型评测"
+    ],
+    "contribution": "生成式 AI 评测与安全研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://crawlora.net/ai-researchers-index/lab/deepmind/page/2"
+    ]
+  },
+  "ethanjperez": {
+    "user_id": "908728623988953089",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "a2bc05dc8dd6141a85e816ab4074afe20af7db6115dda6d52bcd88818d9e5164",
+    "name_on_x": "Ethan Perez",
+    "affiliation": "Anthropic",
+    "track": "evaluation",
+    "expertise": [
+      "模型对齐"
+    ],
+    "contribution": "负责对齐研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://crawlora.net/ai-researchers-index/lab/anthropic/page/2"
+    ]
+  },
+  "jessedodge": {
+    "user_id": "24480294",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "6275c546661a54f017b30cd0236f13f60b0f9a9b3ff94c4debc37264bec0f55e",
+    "name_on_x": "Jesse Dodge",
+    "affiliation": "Meta",
+    "track": "evaluation",
+    "expertise": [
+      "模型评测",
+      "预训练"
+    ],
+    "contribution": "预训练评测负责人",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://crawlora.net/ai-researchers-index/lab/meta"
+    ]
+  },
+  "javirandor": {
+    "user_id": "1052831027662589952",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "e37d623383ed54a319905c01621b47dc302cb2f1c02e8d50fbbd4f036389478f",
+    "name_on_x": "Javier Rando",
+    "affiliation": "Anthropic",
+    "track": "evaluation",
+    "expertise": [
+      "AI 安全"
+    ],
+    "contribution": "模型安全研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://crawlora.net/ai-researchers-index/lab/anthropic/page/2"
+    ]
+  },
+  "jay4w": {
+    "user_id": "1071515035581734912",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "c0867a828f99f979e528294b6af49bd63f215d1d5d457f25213700e9734fff7c",
+    "name_on_x": "Jay Wang",
+    "affiliation": "OpenAI",
+    "track": "evaluation",
+    "expertise": [
+      "AI 安全",
+      "人机协作"
+    ],
+    "contribution": "安全与人机交互研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://zijie.wang/",
+      "https://crawlora.net/ai-researchers-index/lab/openai/page/4"
+    ]
+  },
+  "junshernchan": {
+    "user_id": "973385310242508800",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "b773783dce7c1ad379473de2f09a5819d7e9b8ce746a7df4a624fc1dce25d924",
+    "name_on_x": "JunShern",
+    "affiliation": "Anthropic",
+    "track": "evaluation",
+    "expertise": [
+      "AI 安全"
+    ],
+    "contribution": "AI 安全研究",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://junshern.github.io/"
+    ]
+  },
+  "arthurconmy": {
+    "user_id": "1422331230620639233",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "6a31c7b6cb806fd391c0e87c12b67189751b18e4253b0bfef9c4a98ced0d8b6d",
+    "name_on_x": "Arthur Conmy",
+    "affiliation": "Anthropic",
+    "track": "evaluation",
+    "expertise": [
+      "可解释性",
+      "模型对齐"
+    ],
+    "contribution": "机制可解释性与模型对齐",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://arthurconmy.github.io/"
+    ]
+  },
+  "eric_wallace_": {
+    "user_id": "332600142",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "8d92701f27e0950dc102f1b884d3c05bf41f250de60cee413384f177522cff77",
+    "name_on_x": "Eric Wallace",
+    "affiliation": "OpenAI",
+    "track": "evaluation",
+    "expertise": [
+      "模型对齐",
+      "AI 安全"
+    ],
+    "contribution": "对齐训练、鲁棒性与隐私研究",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://www.ericswallace.com/"
+    ]
+  },
+  "hamelhusain": {
+    "user_id": "825766640",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "4b3f563d73e854bef50041a101dd8fe8bef632071cc5423ebec1f48d0b192a6e",
+    "name_on_x": "Hamel Husain",
+    "affiliation": "OpenAI",
+    "track": "evaluation",
+    "expertise": [
+      "模型评测"
+    ],
+    "contribution": "模型评测方法与实践",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://hamel.dev"
+    ]
+  },
+  "james_y_zou": {
+    "user_id": "762359343656361984",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "5ec844e824f05e7ebf17a33a144832644c48581326cde166c5cca78152c94d27",
+    "name_on_x": "James Zou",
+    "affiliation": "Stanford / Biohub",
+    "track": "evaluation",
+    "expertise": [
+      "AI for Science",
+      "医疗 AI"
+    ],
+    "contribution": "面向科学和健康的 AI 研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://www.james-zou.com/"
+    ]
+  },
+  "lilianweng": {
+    "user_id": "96999384",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "92a200e1c9e9ca7a572296821be16e7f9db6ead69f05ecb8a074301367e9d1f8",
+    "name_on_x": "Lilian Weng",
+    "affiliation": "OpenAI",
+    "track": "evaluation",
+    "expertise": [
+      "模型可靠性",
+      "AI 安全"
+    ],
+    "contribution": "语言模型幻觉与安全技术研究综述",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://lilianweng.github.io"
+    ]
+  },
+  "ptshaw2": {
+    "user_id": "1075460972",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "b296546a00f1342e574119eb1915df7b35c67f109a983fc33ef29a9f51e3482d",
+    "name_on_x": "Peter Shaw",
+    "affiliation": "Google DeepMind",
+    "track": "evaluation",
+    "expertise": [
+      "模型评测",
+      "后训练"
+    ],
+    "contribution": "Gemini 后训练中的评测与数据工作",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://www.ptshaw.com/"
+    ]
+  },
+  "swarat": {
+    "user_id": "45724845",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "0a138ba352506f36a49815e818e8b4a1df5555a45b300bc278b97ebf4bde0e44",
+    "name_on_x": "Swarat Chaudhuri",
+    "affiliation": "Google DeepMind / UT Austin",
+    "track": "evaluation",
+    "expertise": [
+      "形式化方法"
+    ],
+    "contribution": "AI 与形式化方法研究",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://www.cs.utexas.edu/~swarat/"
+    ]
+  },
+  "ch402": {
+    "user_id": "153196789",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "5d552c9c7b0c9d1ce2506d166e094d82b3d6d6fa57e448cea042ac3a02522a6c",
+    "name_on_x": "Chris Olah",
+    "affiliation": "Anthropic",
+    "track": "evaluation",
+    "expertise": [
+      "可解释性"
+    ],
+    "contribution": "神经网络逆向工程",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://colah.github.io/"
+    ]
+  },
+  "fchollet": {
+    "user_id": "68746721",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "3b252868e30d763282a6f286239092f01cd7227a418f9fc7200e08f8cc85c1dd",
+    "name_on_x": "François Chollet",
+    "affiliation": "Ndea / ARC Prize",
+    "track": "evaluation",
+    "expertise": [
+      "模型评测",
+      "基础模型"
+    ],
+    "contribution": "Keras 和 ARC-AGI 创建者",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://fchollet.com/"
+    ]
+  },
+  "cqzou": {
+    "user_id": "2528805546",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "d2beca0ffd41b4ae12d9d3f63a7ea3e1e99f9d62180d2507682f3816796bfb75",
+    "name_on_x": "carolyn zou",
+    "affiliation": null,
+    "track": "evaluation",
+    "expertise": [
+      "多智能体",
+      "AI 安全"
+    ],
+    "contribution": "多智能体安全研究，未据目录推定现职",
+    "expertise_source": "secondary",
+    "evidence": [
+      "https://www.carolynzou.com/"
+    ]
+  },
+  "sh_reya": {
+    "user_id": "2286218053",
+    "reviewed_on": "2026-12-21",
+    "bio_sha256": "686dc8803d240e7226cdc66cd7ff9751daa00ad907a42925d5dd90bc9392b16e",
+    "name_on_x": "Shreya Shankar",
+    "affiliation": null,
+    "track": "evaluation",
+    "expertise": [
+      "数据系统"
+    ],
+    "contribution": "数据分析和知识工作研究，CMU 为未来任职",
+    "expertise_source": "x_bio",
+    "evidence": [
+      "https://www.sh-reya.com"
+    ]
+  }
+}

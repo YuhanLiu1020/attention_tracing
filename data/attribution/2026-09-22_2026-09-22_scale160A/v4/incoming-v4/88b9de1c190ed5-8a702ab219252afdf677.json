@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:21:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1975,
+    "completion_tokens": 255,
+    "total_tokens": 2230,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 695
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "downstream evals",
+        "name": "Downstream Evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I wonder if you have any downstream evals of the looped vs plain variants.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "AIME",
+        "name": "AIME",
+        "sector": "math",
+        "leaf": "math_reasoning",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "it would be nice to examine short token knowledge-based tasks like AIME vs agentic long-horizon tasks like SWE-bench.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "SWE-bench",
+        "name": "SWE-bench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "it would be nice to examine short token knowledge-based tasks like AIME vs agentic long-horizon tasks like SWE-bench.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T10:40:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1743,
+    "completion_tokens": 413,
+    "total_tokens": 2156,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 591
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "far transfer",
+        "name": "far transfer",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Intuitively, I'd think far transfer should happen. In practice, it doesn't, there's no evidence of that.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "near transfer",
+        "name": "near transfer",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "To be clear, near transfer does happen, getting good at one RTS makes you better at other RTSes.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "ARC-AGI",
+        "name": "ARC-AGI",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Performance on ARC-AGI does show strong correlation with model abilities in other domains, like math and code.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LRMs",
+        "name": "LRMs",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "As for LRMs being intelligent, clearly they can generalize in-domain, so they have substantial levels of fluid intelligence now.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "data efficiency gap",
+        "name": "data efficiency gap",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "it won't learn as fast as you, there's a 4-6 OOM data efficiency gap IMO.",
+        "ref": -1
+      }
+    ]
+  }
+}

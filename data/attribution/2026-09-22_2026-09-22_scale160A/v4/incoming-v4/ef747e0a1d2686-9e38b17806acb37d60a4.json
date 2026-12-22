@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:22:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1950,
+    "completion_tokens": 166,
+    "total_tokens": 2116,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 670
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "NL to SQL",
+        "name": "NL to SQL",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "NL to SQL via…decision models! Clever approach.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "answer questions that need > 1 SQL query to answer",
+        "name": "Multi-Query SQL Question Answering",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "question",
+        "stance": "unknown",
+        "relation": "unknown",
+        "evidence_quote": "Wonder if this approach can be extended to answer questions that need > 1 SQL query to answer",
+        "ref": -1
+      }
+    ]
+  }
+}

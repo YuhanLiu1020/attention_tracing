@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:53:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1983,
+    "completion_tokens": 177,
+    "total_tokens": 2160,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 703
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Neural nets",
+        "name": "Neural Network Applications",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Neural nets *will* pour chemicals in breakers (some already do), they do predict the conformation of proteins, they predict the properties of new materials, they also provide driving assistance and help analyze medical images.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LLMs",
+        "name": "Large Language Models",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "None of these things are based on LLMs.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:24:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2004,
+    "completion_tokens": 461,
+    "total_tokens": 2465,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 724
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "They activate on plenty of tokens the whole time they're dying.",
+        "name": "Activation Function Dead Neurons",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "They activate on plenty of tokens the whole time they're dying.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "SwiGLU",
+        "name": "SwiGLU Activation",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Also the same thing happened in tests with SwiGLU.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "SITU-GLU",
+        "name": "SITU-GLU Activation",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "unknown",
+        "relation": "unknown",
+        "evidence_quote": "I didn't try SITU-GLU but it should be the same.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "activation function that's linear near the origin",
+        "name": "Linear Near Origin Activation",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "You need a an activation function that's linear near the origin to avoid it",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "square experts",
+        "name": "Square Experts",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "or else square experts, NorMuon, etc.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "NorMuon",
+        "name": "NorMuon",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "or else square experts, NorMuon, etc.",
+        "ref": -1
+      }
+    ]
+  }
+}

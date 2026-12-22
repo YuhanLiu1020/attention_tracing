@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:07:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2227,
+    "completion_tokens": 272,
+    "total_tokens": 2499,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048
+    },
+    "prompt_cache_hit_tokens": 2048,
+    "prompt_cache_miss_tokens": 179
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Context Engineering",
+        "Shared KV",
+        "共享键值缓存作为上下文存储与复用机制，排除模型内部注意力结构。"
+      ],
+      [
+        1,
+        "NEST",
+        "Context Engineering",
+        "Non-Blocking Indexer",
+        "非阻塞索引器用于上下文检索与组织，排除模型内部架构。"
+      ],
+      [
+        2,
+        "NEST",
+        "Inference Efficiency",
+        "Attention FFN Disaggregation",
+        "注意力与前馈网络分离执行以优化推理资源，排除模型架构设计。"
+      ],
+      [
+        3,
+        "NEST",
+        "Context Engineering",
+        "Lookahead KV Block Indexing",
+        "前瞻式键值块索引用于上下文组织与检索，排除模型内部架构。"
+      ],
+      [
+        4,
+        "NEST",
+        "Context Engineering",
+        "8-Bit KV Cache",
+        "8位键值缓存压缩上下文存储，排除模型权重压缩。"
+      ],
+      [
+        5,
+        "NEST",
+        "Context Engineering",
+        "KV Cache Quantization",
+        "键值缓存量化以压缩上下文存储，排除模型权重压缩。"
+      ],
+      [
+        6,
+        "NEST",
+        "ML Systems",
+        "Autograd Graph",
+        "自动微分计算图的运行时表示与作用域，排除模型内部架构。"
+      ],
+      [
+        7,
+        "NEST",
+        "ML Systems",
+        "Context Managers",
+        "运行时上下文管理器用于资源与状态管理，排除模型上下文工程。"
+      ],
+      [
+        8,
+        "NEST",
+        "Context Engineering",
+        "KV Cache Reuse",
+        "跨查询复用键值缓存以提升上下文效率，排除模型内部架构。"
+      ]
+    ]
+  }
+}

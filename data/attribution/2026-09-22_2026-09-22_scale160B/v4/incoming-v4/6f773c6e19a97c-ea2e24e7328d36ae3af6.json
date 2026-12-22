@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:05:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1958,
+    "completion_tokens": 83,
+    "total_tokens": 2041,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 678
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "d1-ultra",
+        "name": "d1-ultra",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "The result is d1-ultra, the world's best decision model!",
+        "ref": -1
+      }
+    ]
+  }
+}

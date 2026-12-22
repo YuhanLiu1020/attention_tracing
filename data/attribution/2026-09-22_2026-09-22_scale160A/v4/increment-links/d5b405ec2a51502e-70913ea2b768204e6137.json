@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:03:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 154,
+    "total_tokens": 2377,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 431
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Theorem Proving",
+        "Mathematical Theorem Proving",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Formal Verification",
+        "Automatic Solution Verification",
+        "自动检查生成解答是否正确的验证机制。"
+      ],
+      [
+        2,
+        "NEST",
+        "Machine Intelligence",
+        "Church Thesis",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Capability Evaluation",
+        "Coding Visual Reasoning",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Machine Intelligence",
+        "Human-Level Generality",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Coding Agents",
+        "Agentic Coding",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "Encrypted Reasoning Evaluation",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Capability Evaluation",
+        "Non-Verifiable Task Performance",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Theorem Proving",
+        "Formal Proof Automation",
+        ""
+      ]
+    ]
+  }
+}

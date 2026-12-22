@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1958,
+    "completion_tokens": 86,
+    "total_tokens": 2044,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 678
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "codex remote feature",
+        "name": "Codex remote feature",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "ssh into a computer for god sakes, or use codex remote feature w/ mac mini.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T14:54:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2012,
+    "completion_tokens": 457,
+    "total_tokens": 2469,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 732
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Llama",
+        "name": "Llama",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I wasn't involved in the technical side of Llama.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Llama-2",
+        "name": "Llama-2",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I was merely involved in arguing for opening Llama-2.\nThe opening of Llama-2 jump-started the AI industry.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Llama-3",
+        "name": "Llama-3",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Llama-3 was good.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Llama-4",
+        "name": "Llama-4",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Llama-4 was a disappointment because the team was under huge time pressure and had to be conservative.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open model policy",
+        "name": "Open Model Policy",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Then Mark rebooted the whole AI organization and the open model policy was temporarily put on hold.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "lab",
+        "surface": "AMI Labs",
+        "name": "AMI Labs",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "After that (but not entirely because of that), I left to start AMI Labs.",
+        "ref": -1
+      }
+    ]
+  }
+}

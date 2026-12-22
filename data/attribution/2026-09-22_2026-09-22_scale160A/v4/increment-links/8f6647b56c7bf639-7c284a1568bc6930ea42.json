@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1978,
+    "completion_tokens": 22,
+    "total_tokens": 2000,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 186
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Joint Embedding Architectures",
+        ""
+      ]
+    ]
+  }
+}

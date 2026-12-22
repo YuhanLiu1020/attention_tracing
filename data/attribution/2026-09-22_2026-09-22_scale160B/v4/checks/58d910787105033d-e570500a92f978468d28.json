@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:06:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 452,
+    "completion_tokens": 36,
+    "total_tokens": 488,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 196
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 3.8 Flash",
+        "Gemini 3.8 Flash. Just use Gemini for multimodal understanding."
+      ]
+    ]
+  }
+}

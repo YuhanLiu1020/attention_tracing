@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 619,
+    "completion_tokens": 49,
+    "total_tokens": 668,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 235
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AI systems",
+        "AI systems merely make access to this information more efficient."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "AI systems",
+        "AI systems merely make access to this information more efficient."
+      ]
+    ]
+  }
+}

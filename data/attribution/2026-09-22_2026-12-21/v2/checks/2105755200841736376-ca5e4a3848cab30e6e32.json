@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:42:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 525,
+    "completion_tokens": 68,
+    "total_tokens": 593,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 141
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "training and inference",
+        "It's the training and inference that differ (and the weights, as a result of training), which is what matters."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "model architecture",
+        "The architecture is only a compute substrate (a universal one, at that)."
+      ]
+    ]
+  }
+}

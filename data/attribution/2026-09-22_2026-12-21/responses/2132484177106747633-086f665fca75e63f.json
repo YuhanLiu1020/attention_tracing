@@ -1,0 +1,75 @@
+{
+  "unit_id": "2132484177106747633",
+  "at": "2026-12-21T06:49:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1255,
+    "completion_tokens": 319,
+    "total_tokens": 1574,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1255
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "mini-swe-agent",
+        "name": "mini-swe-agent",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "mini-swe-agent is still extremely relevant as baseline and still often beats Claude Code on new benchmarks out of the box.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude Code",
+        "name": "Claude Code",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "still often beats Claude Code on new benchmarks out of the box",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "swe-agent",
+        "name": "SWE-agent",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "swe-agent and mini-swe-agent have now >30k stars together!",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "project",
+        "surface": "SWE-agent",
+        "name": "SWE-agent",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "SWE-agent was started by @closji and @jyangballin at Princeton, almost 3 years ago now! Way ahead of its time",
+        "ref": -1
+      }
+    ]
+  }
+}

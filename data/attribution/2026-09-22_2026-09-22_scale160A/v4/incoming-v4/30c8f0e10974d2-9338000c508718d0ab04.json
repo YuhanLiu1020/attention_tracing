@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1937,
+    "completion_tokens": 77,
+    "total_tokens": 2014,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 657
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "auto-regressive",
+        "name": "Autoregressive Generation",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Yes. That's no-longer auto-regressive.",
+        "ref": -1
+      }
+    ]
+  }
+}

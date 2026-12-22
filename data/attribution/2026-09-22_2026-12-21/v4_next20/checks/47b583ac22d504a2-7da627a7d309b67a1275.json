@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T13:21:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 544,
+    "completion_tokens": 127,
+    "total_tokens": 671,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 160
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "benchmark",
+        "If your benchmark is open source, it is in the training set."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "roguelike",
+        "All benchmarks moving forward must be roguelike and at least semi privatized (if not fully)"
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "open source the benchmark",
+        "If you want a model to learn a capability —> open source the benchmark"
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "eval an agent’s OOD capability",
+        "If you want to eval an agent’s OOD capability —> keep it closed"
+      ]
+    ]
+  }
+}

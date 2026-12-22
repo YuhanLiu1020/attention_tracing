@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:05:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2257,
+    "completion_tokens": 447,
+    "total_tokens": 2704,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 977
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "matmul",
+        "name": "Matrix Multiplication Optimization",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "last year when i published my matmul blog, i spent 25 consecutive days in \"monk mode\" (~9 hours/day of deep work, zero social media) researching and writing it (~6 days, stats attached)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vLLM",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "day 1 of writing my matmul blog came right after the last day of working on my vLLM blog",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "project",
+        "surface": "vLLM",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "to understand how vLLM works it was just me and the debugger (<3) going through the codebase line by line for many hours (+ scribbling down notes in Notion)",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "product",
+        "surface": "codex/cc",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "i don't think i'll ever do this again now that i have codex/cc :)",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "AI",
+        "name": "AI-Assisted Writing",
+        "sector": "creative",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "i only used AI to help me with editing out grammar errors / syntax in my blogs, i've never used it for actual content",
+        "ref": -1
+      }
+    ]
+  }
+}

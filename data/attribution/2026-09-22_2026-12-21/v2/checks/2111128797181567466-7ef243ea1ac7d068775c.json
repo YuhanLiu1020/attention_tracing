@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T10:42:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 739,
+    "completion_tokens": 184,
+    "total_tokens": 923,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 355
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "ASPIRE",
+        "We are open-sourcing V1.0 of our agentic robotics framework, ASPIRE, with full real robot skill discovery and self improvement capabilities!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Astra",
+        "On the day Astra arrived, our lab switched the backend model and saturated all the benchmarks to ~99% over night."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Opus 5.5",
+        "Opus 5.5 slightly edges out Astra on our robot simulation bench."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Sonnet 5.5",
+        "Sonnet 5.5 hits the Pareto frontier of cost vs. robot capability, $12/task."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "robot skill library",
+        "We first introduced ASPIRE and /robot skill library in June, way before the big models could reliably do robotics."
+      ]
+    ]
+  }
+}

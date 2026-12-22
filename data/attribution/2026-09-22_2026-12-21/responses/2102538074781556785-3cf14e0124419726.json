@@ -1,0 +1,117 @@
+{
+  "unit_id": "2102538074781556785",
+  "at": "2026-12-21T06:49:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1390,
+    "completion_tokens": 547,
+    "total_tokens": 1937,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 366
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Grounding Action Model",
+        "name": "Grounding Action Model",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Introducing Grounding Action Model—a brand new and SOTA policy train from a small 3D box detector WildDet3D",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "WildDet3D",
+        "name": "WildDet3D",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "a small 3D box detector WildDet3D",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scaling spatial and 3D understanding",
+        "name": "scaling spatial and 3D understanding",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "scaling spatial and 3D understanding rather than scaling action leads to better robotic manipulation",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "scaling action",
+        "name": "scaling action",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "scaling spatial and 3D understanding rather than scaling action leads to better robotic manipulation",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "3D grounding model",
+        "name": "3D grounding model",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "what if we train a policy directly from a 3D understading model, not a VLM?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "VLAs",
+        "name": "VLA",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "context",
+        "action": "mention",
+        "stance": "mixed",
+        "relation": "external",
+        "evidence_quote": "it outperforms most larger VLAs and WAMs",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "WAMs",
+        "name": "WAM",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "context",
+        "action": "mention",
+        "stance": "mixed",
+        "relation": "external",
+        "evidence_quote": "it outperforms most larger VLAs and WAMs",
+        "ref": -1
+      }
+    ]
+  }
+}

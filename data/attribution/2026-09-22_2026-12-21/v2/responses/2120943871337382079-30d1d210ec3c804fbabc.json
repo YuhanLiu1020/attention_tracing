@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:41:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1325,
+    "completion_tokens": 171,
+    "total_tokens": 1496,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 173
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "SWE-sweep",
+        "name": "SWE-sweep",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Congrats to the Gemini team for killing it with their SWE-sweep scores: 13.5% (next best model is Astra with 9.5%)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Astra",
+        "name": "Astra",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "(next best model is Astra with 9.5%)",
+        "ref": -1
+      }
+    ]
+  }
+}

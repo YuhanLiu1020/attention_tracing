@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T13:21:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 476,
+    "completion_tokens": 42,
+    "total_tokens": 518,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 220
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "agent loop",
+        "Distilling most of our expertise in kernel and inference engine optimization into an agent loop that powers our production."
+      ]
+    ]
+  }
+}

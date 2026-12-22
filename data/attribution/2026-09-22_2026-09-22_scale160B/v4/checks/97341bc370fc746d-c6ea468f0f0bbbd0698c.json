@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:09:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 478,
+    "completion_tokens": 62,
+    "total_tokens": 540,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 222
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "codex",
+        "以前周限额度到 0% 之后能继续白嫖直到执行结束为止， 但是送了这个额度之后 0% 继续执行会继续消耗？ \n#codex #gpt #tibo"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:09:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1972,
+    "completion_tokens": 475,
+    "total_tokens": 2447,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 692
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Dots",
+        "name": "Dots",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We’re bringing Dots to ChatGPT Plus, a step toward personal AGI for everyone.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "ChatGPT Plus",
+        "name": "ChatGPT Plus",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We’re bringing Dots to ChatGPT Plus, a step toward personal AGI for everyone.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "sandboxing",
+        "name": "Sandboxing",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We worked across the stack to make it happen: sandboxing, filesystems, cloud storage, and routing.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "filesystems",
+        "name": "Filesystems",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We worked across the stack to make it happen: sandboxing, filesystems, cloud storage, and routing.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "cloud storage",
+        "name": "Cloud Storage",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We worked across the stack to make it happen: sandboxing, filesystems, cloud storage, and routing.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "routing",
+        "name": "Request Routing",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We worked across the stack to make it happen: sandboxing, filesystems, cloud storage, and routing.",
+        "ref": -1
+      }
+    ]
+  }
+}

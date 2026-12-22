@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1923,
+    "completion_tokens": 112,
+    "total_tokens": 2035,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 643
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "FrogNano-4B-2609",
+        "name": "FrogNano-4B-2609",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "It is here now ! Enjoy our 4B model 🐸\nhttps://huggingface.co/microsoft/FrogNano-4B-2609",
+        "ref": -1
+      }
+    ]
+  }
+}

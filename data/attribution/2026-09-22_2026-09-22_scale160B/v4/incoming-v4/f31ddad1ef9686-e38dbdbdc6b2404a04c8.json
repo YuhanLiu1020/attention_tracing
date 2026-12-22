@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1964,
+    "completion_tokens": 103,
+    "total_tokens": 2067,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 684
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "formally specify a goal",
+        "name": "Formal Goal Specification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I think it *will* be useful though when/if I want to formally specify a goal and actually force an LLM not to stop until it has actually solved it.",
+        "ref": -1
+      }
+    ]
+  }
+}

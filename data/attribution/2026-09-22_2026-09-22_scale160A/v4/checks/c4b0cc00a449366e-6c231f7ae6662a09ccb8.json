@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T14:54:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 702,
+    "completion_tokens": 139,
+    "total_tokens": 841,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 318
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "driving training data",
+        "I bet you that the amount of driving training data used by FSD is way more than 20 hours.\nIn fact, it's way more than 100,000 hours."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "FSD",
+        "I bet you that the amount of driving training data used by FSD is way more than 20 hours.\nIn fact, it's way more than 100,000 hours."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "genome",
+        "The entire human genome is 3B base pairs, Or about 800MB uncompressed."
+      ]
+    ]
+  }
+}

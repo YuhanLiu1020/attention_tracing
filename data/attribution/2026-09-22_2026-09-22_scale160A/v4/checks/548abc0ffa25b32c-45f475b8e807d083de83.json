@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:22:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 675,
+    "completion_tokens": 176,
+    "total_tokens": 851,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 291
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "RL",
+        "In RL, misalignment typically start with the model learning to hack the reward."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "hack the reward",
+        "In RL, misalignment typically start with the model learning to hack the reward."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "outcome-based RL",
+        "there's evidence that outcome-based RL can make reasoning less legible over time."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "reasoning less legible",
+        "there's evidence that outcome-based RL can make reasoning less legible over time."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "posttraining",
+        "If alignment only gets looked at in posttraining, you find out too late."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "alignment evals",
+        "We should do alignment evals just like we run any other evals for every stage."
+      ]
+    ]
+  }
+}

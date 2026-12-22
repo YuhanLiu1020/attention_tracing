@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1380,
+    "completion_tokens": 72,
+    "total_tokens": 1452,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 228
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Polymorphic inference",
+        "name": "polymorphic inference",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Polymorphic inference!",
+        "ref": -1
+      }
+    ]
+  }
+}

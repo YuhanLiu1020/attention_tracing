@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1966,
+    "completion_tokens": 38,
+    "total_tokens": 2004,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 174
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Inference Efficiency",
+        "Peak VRAM Reduction",
+        "推理阶段降低峰值显存占用的资源优化，区别于延时与吞吐优化。"
+      ]
+    ]
+  }
+}

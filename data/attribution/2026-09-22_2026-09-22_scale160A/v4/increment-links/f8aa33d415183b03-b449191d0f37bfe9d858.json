@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:04:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2190,
+    "completion_tokens": 217,
+    "total_tokens": 2407,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 270
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Compression",
+        "Distillation Ceiling",
+        "模型蒸馏中教师能力上限对可迁移性能的约束。"
+      ],
+      [
+        1,
+        "NEST",
+        "Information Security",
+        "Distillation Attacks",
+        "通过查询或输出窃取模型能力与参数的攻击。"
+      ],
+      [
+        2,
+        "NEST",
+        "Context Engineering",
+        "Context Window Expansion",
+        "扩大模型或智能体可用上下文长度与容量的工程。"
+      ],
+      [
+        3,
+        "MERGE",
+        "Context Engineering",
+        "Context Compaction",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Context Engineering",
+        "Context Window Expansion",
+        "扩大模型或智能体可用上下文长度与容量的工程。"
+      ],
+      [
+        5,
+        "NEST",
+        "Model Compression",
+        "Diffusion Model Distillation",
+        "将扩散模型压缩为少步生成器的蒸馏方法。"
+      ],
+      [
+        6,
+        "NEST",
+        "Context Engineering",
+        "Context Window Expansion",
+        "扩大模型或智能体可用上下文长度与容量的工程。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Role-Scoped Agent Context",
+        "按智能体角色隔离和维护上下文的机制。"
+      ],
+      [
+        8,
+        "MERGE",
+        "Context Engineering",
+        "Context Compaction",
+        ""
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-22T03:25:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1992,
+    "completion_tokens": 340,
+    "total_tokens": 2332,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 712
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT-6.2 Cyber",
+        "name": "GPT-6.2 Cyber",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Today we are launching GPT-6.2 Cyber.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT-6 Astra",
+        "name": "GPT-6 Astra",
+        "sector": "other",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We are also substantially expanding access to GPT-6 Astra and GPT-6.1 Sol for Daybreak Blue users.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT-6.1 Sol",
+        "name": "GPT-6.1 Sol",
+        "sector": "other",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We are also substantially expanding access to GPT-6 Astra and GPT-6.1 Sol for Daybreak Blue users.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "over refusals",
+        "name": "Over Refusals",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Please DM me directly if you are running into issues with model access, over refusals, or anything that is hampering you from accelerating your defensive cyber work.",
+        "ref": -1
+      }
+    ]
+  }
+}

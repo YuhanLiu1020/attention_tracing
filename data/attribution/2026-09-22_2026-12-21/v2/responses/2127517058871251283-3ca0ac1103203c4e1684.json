@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1250,
+    "completion_tokens": 88,
+    "total_tokens": 1338,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 226
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "propaganda techniques",
+        "name": "propaganda techniques",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Over decades, propaganda techniques have perfected the exploitation of the exact same bugs. They never get patched.",
+        "ref": -1
+      }
+    ]
+  }
+}

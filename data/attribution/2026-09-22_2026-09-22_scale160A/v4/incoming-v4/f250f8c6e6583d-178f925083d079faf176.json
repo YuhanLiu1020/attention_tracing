@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1951,
+    "completion_tokens": 167,
+    "total_tokens": 2118,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 671
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "auto-regressive LLMs",
+        "name": "Auto-Regressive LLMs",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "modern AI systems are no-longer auto-regressive LLMs, particularly when they are used for coding and mathematics (they perform searches)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "searches",
+        "name": "Search-Based Reasoning",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "particularly when they are used for coding and mathematics (they perform searches)",
+        "ref": -1
+      }
+    ]
+  }
+}

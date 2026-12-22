@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:03:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2324,
+    "completion_tokens": 229,
+    "total_tokens": 2553,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 532
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Recursive Self-Improvement",
+        "Self Retrospection",
+        "模型通过自我回顾从自身输出中学习任务知识，无需直接奖励或标签。"
+      ],
+      [
+        1,
+        "MERGE",
+        "Machine Intelligence",
+        "Fluid Intelligence",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Machine Intelligence",
+        "Intrinsic Motivation",
+        "由内在动机或结果预期驱动行为的情感与动机机制。"
+      ],
+      [
+        3,
+        "NEST",
+        "Machine Intelligence",
+        "Intelligent Behavior",
+        "智能体在环境中表现出的适应性行为，而非单一认知能力。"
+      ],
+      [
+        4,
+        "MERGE",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Machine Intelligence",
+        "General Intelligence",
+        "跨任务的一般智能性质，区别于可训练的具体技能。"
+      ],
+      [
+        6,
+        "MERGE",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement",
+        ""
+      ],
+      [
+        7,
+        "MERGE",
+        "Machine Intelligence",
+        "Fluid Intelligence",
+        ""
+      ],
+      [
+        8,
+        "MERGE",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement",
+        ""
+      ],
+      [
+        9,
+        "MERGE",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement",
+        ""
+      ]
+    ]
+  }
+}

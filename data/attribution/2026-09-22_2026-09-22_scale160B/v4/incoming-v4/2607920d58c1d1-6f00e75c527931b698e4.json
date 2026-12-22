@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:22:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1994,
+    "completion_tokens": 242,
+    "total_tokens": 2236,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 714
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "length",
+        "name": "Sequence Length Scaling",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Length just had no workaround before, while you could always shrink the scoring batch to cap the peak.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "attention",
+        "name": "Attention Quadratic Complexity",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "After that, attention takes over: quadratic in length, linear in batch. So length hits a wall faster.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "RL",
+        "name": "RL Group Generation Cost",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Although for RL, larger groups means more generation time, which is already most of the step",
+        "ref": -1
+      }
+    ]
+  }
+}

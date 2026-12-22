@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:21:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2138,
+    "completion_tokens": 513,
+    "total_tokens": 2651,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 858
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "perplexity",
+        "name": "Perplexity Evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "There are two main issues with using perplexity on agentic trajectories as a measure of intelligence.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "post-training pushes the model away from what ppl rewards",
+        "name": "Post-Training Perplexity Mismatch",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "First, post-training pushes the model away from what ppl rewards.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL/RLHF",
+        "name": "RLHF",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "context",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "In post-training though, things like RL/RLHF optimize something different.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "ppl is not tokenizer-agnostic",
+        "name": "Tokenizer-Dependent Perplexity",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Second, ppl is not tokenizer-agnostic. So this comparison is apple to oranges.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "bpb",
+        "name": "Bits Per Byte",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "A better metric could have been measuring bpb.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Agent trajectories have to be rendered in each model's own chat template and tool-call format",
+        "name": "Chat Template Format Mismatch",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Agent trajectories have to be rendered in each model's own chat template and tool-call format or you penalize models that don't know the format so the text isn't the same.",
+        "ref": -1
+      }
+    ]
+  }
+}

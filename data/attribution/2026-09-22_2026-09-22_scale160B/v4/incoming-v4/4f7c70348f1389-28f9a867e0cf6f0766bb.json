@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:03:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1906,
+    "completion_tokens": 161,
+    "total_tokens": 2067,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 242
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Software factories",
+        "name": "Software Factories",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Software factories are just a stepping stone to long-running agent institutions (years to decades scale)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "long-running agent institutions",
+        "name": "Long-Running Agent Institutions",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Software factories are just a stepping stone to long-running agent institutions (years to decades scale)",
+        "ref": -1
+      }
+    ]
+  }
+}

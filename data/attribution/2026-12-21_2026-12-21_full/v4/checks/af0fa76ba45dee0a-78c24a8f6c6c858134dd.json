@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-22T03:25:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 599,
+    "completion_tokens": 149,
+    "total_tokens": 748,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 215
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Voxtral 3.1",
+        "Voxtral 3.1 is out ! Minor update, but major improvements :"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Voxtral Mini TTS 3.1",
+        "Voxtral Mini TTS 3.1 ties for #2 on the @ArtificialAnlys Voice Arena alongside Eleven v4 (at about 1/6 of the price), just behind Qwen Audio"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "ASR",
+        "Voxtral 3.1 also closes in on SOTA in ASR, with major multilingual gains"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:06:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2000,
+    "completion_tokens": 64,
+    "total_tokens": 2064,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 208
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Theorem Proving",
+        "Euler Totient Function",
+        "数论中欧拉函数相关命题的证明与构造。"
+      ],
+      [
+        1,
+        "NEST",
+        "Theorem Proving",
+        "Montgomery Conjecture",
+        "数论中蒙哥马利猜想相关命题的证明与构造。"
+      ]
+    ]
+  }
+}

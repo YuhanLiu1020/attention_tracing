@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:05:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1991,
+    "completion_tokens": 339,
+    "total_tokens": 2330,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 711
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "mini model",
+        "name": "mini model",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "mini model is out.\n27B looping MoE, 3B active.\nfits on a 32GB memory machine.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Qwen 3.8 27B",
+        "name": "Qwen 3.8 27B",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Evals are roughly as good as Qwen 3.8 27B.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "looping MoE",
+        "name": "Looping MoE",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "27B looping MoE, 3B active.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "decode",
+        "name": "Decode Throughput",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "On my DGX Spark, got it to run roughly at 75 tok/s decode so far (my agents are actively trying to make it go faster).",
+        "ref": -1
+      }
+    ]
+  }
+}

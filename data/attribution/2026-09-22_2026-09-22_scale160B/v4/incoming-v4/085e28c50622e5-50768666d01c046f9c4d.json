@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:06:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1995,
+    "completion_tokens": 80,
+    "total_tokens": 2075,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 715
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 1,
+        "kind": "benchmark",
+        "surface": "ProgramBench",
+        "name": "ProgramBench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "ProgramBench is a joint effort across Meta FAIR, Meta TBD, Stanford, Harvard",
+        "ref": -1
+      }
+    ]
+  }
+}

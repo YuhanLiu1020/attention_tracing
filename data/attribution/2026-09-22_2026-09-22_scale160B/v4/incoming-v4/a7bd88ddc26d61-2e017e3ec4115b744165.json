@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T16:05:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2003,
+    "completion_tokens": 453,
+    "total_tokens": 2456,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 723
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "v2 small model",
+        "name": "v2 small model",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our v2 small model is here.\nI've been using it daily for a variety of things.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "NVFP4",
+        "name": "NVFP4 Training",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Entirely pre-mid-post trained in NVFP4.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Post-training",
+        "name": "Post-Training Methods",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Post-training was 17 million rollouts over 9 days.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Tinker",
+        "name": "Tinker",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Available to train and fine-tune on Tinker right now.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Open weights",
+        "name": "Open Weights",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Open weights next week after external safety testing is fully complete (cant skimp on that).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "external safety testing",
+        "name": "AI Safety",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Open weights next week after external safety testing is fully complete (cant skimp on that).",
+        "ref": -1
+      }
+    ]
+  }
+}

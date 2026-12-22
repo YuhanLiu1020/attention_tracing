@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 515,
+    "completion_tokens": 85,
+    "total_tokens": 600,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 259
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Claude Code",
+        "run “/claude-api prompt-audit” in Claude Code."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "prompt-audit",
+        "run “/claude-api prompt-audit” in Claude Code. this checks you skills, agent.md, Claude.md, prompts and removes anti-patterns that hobble frontier models."
+      ]
+    ]
+  }
+}

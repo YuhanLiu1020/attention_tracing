@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:09:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1949,
+    "completion_tokens": 159,
+    "total_tokens": 2108,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 669
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "qwen-code",
+        "name": "qwen-code",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "https://github.com/QwenLM/qwen-code 可以了解一下 qwen code 的 daemon， 开箱即用的。",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "daemon",
+        "name": "Daemon Resource Efficiency",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "daemon 最大的一个优势反而是节省资源。",
+        "ref": -1
+      }
+    ]
+  }
+}

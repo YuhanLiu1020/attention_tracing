@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1992,
+    "completion_tokens": 111,
+    "total_tokens": 2103,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 712
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "no theory, no experiment to speak of, and certainly no code",
+        "name": "Unsubstantiated Technical Claims",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The 1991 version is an obscure tech report with a vague idea, no theory, no experiment to speak of, and certainly no code, that the author never revisited or pushed.",
+        "ref": -1
+      }
+    ]
+  }
+}

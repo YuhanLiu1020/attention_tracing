@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:08:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2132,
+    "completion_tokens": 243,
+    "total_tokens": 2375,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 852
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agent swarms",
+        "name": "Agent Swarms",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Copilot for half of 2025; and now agent swarms. The craft has changed.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Copilot",
+        "name": "Copilot",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Copilot for half of 2025; and now agent swarms.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "parallel workstreams",
+        "name": "Parallel Workstreams",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "when I am running 6-9 workstreams in parallel, we get a quarter’s worth of learnings in a day.",
+        "ref": -1
+      }
+    ]
+  }
+}

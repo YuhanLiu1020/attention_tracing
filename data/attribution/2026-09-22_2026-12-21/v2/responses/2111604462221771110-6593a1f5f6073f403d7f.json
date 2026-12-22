@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:40:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1384,
+    "completion_tokens": 88,
+    "total_tokens": 1472,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 232
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "AI adoption",
+        "name": "AI adoption",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "SWE employment at SaaS companies has been flat, and revenue has been 100% tracking long-term trends that predate AI.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2193,
+    "completion_tokens": 289,
+    "total_tokens": 2482,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 401
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Self-Improving Agent Harness",
+        "单智能体运行框架通过自评与反馈持续改进自身运行机制。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Swarms",
+        "多智能体以依赖图和状态机组织协作完成软件任务。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Harnesses",
+        "Self-Healing Agent Systems",
+        "智能体系统在运行中自我监测、调节并修复故障。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Exploration Ability",
+        "智能体在任务中探索未知状态与选项的能力评测。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Interfaces",
+        "智能体与工具及执行环境交互的接口机制。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Refine",
+        "智能体对自身产出进行迭代精炼的运行机制。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Orchestration",
+        "Durable Agent Inboxes",
+        "大规模多智能体通信中的持久化消息收件机制。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Checkpoint Branching",
+        "智能体保存恢复检查点并自主选择分支以平衡探索与利用。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Self-Governance",
+        "多智能体通过同伴审计与投票实现自我治理。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Orchestration",
+        "Decentralized Agent Voting",
+        "多智能体去中心化投票协调集体决策。"
+      ]
+    ]
+  }
+}

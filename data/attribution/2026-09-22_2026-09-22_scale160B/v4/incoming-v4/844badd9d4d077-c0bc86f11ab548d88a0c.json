@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:06:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2600,
+    "completion_tokens": 385,
+    "total_tokens": 2985,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1320
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "AlphaProof Code paper",
+        "name": "AlphaProof Code paper",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "A (somewhat improved) version of the AlphaProof Code paper is now on arXiv: https://arxiv.org/abs/2612.26424.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "ProofLib",
+        "name": "ProofLib",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "More details on ProofLib, our learned proof-automation library",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "bug-finding results",
+        "name": "Bug Finding Results",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Many more bug-finding results",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "computational security definitions",
+        "name": "Computational Security Definitions",
+        "sector": "safety",
+        "leaf": "cryptography",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Concrete-security forms of our computational security definitions",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "code-verification",
+        "name": "code-verification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Code and proofs are open: http://github.com/google-deepmind/code-verification.",
+        "ref": -1
+      }
+    ]
+  }
+}

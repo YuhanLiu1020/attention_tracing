@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:42:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 540,
+    "completion_tokens": 116,
+    "total_tokens": 656,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 156
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "lossless 12-bit quant from BF16",
+        "Introducing NyoomFloat12, a hardware-friendly lossless 12-bit quant from BF16 (accepted to #neurips2026)!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "four of the bits that are the same for 99.7% of the weights",
+        "In BF16 LLMs four of the bits that are the same for 99.7% of the weights. So you can compress BF16 -> 12-bit with minimal overhead."
+      ]
+    ]
+  }
+}

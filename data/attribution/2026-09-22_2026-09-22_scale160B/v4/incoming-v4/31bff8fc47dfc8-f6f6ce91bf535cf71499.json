@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:10:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1929,
+    "completion_tokens": 85,
+    "total_tokens": 2014,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 649
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open model",
+        "name": "Open Model Release",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "name me one open model that has been released  without its modelling code on the hub or without being integrated into transformers.",
+        "ref": -1
+      }
+    ]
+  }
+}

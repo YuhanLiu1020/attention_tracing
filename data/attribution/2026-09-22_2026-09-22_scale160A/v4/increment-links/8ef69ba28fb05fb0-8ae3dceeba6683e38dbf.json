@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2284,
+    "completion_tokens": 267,
+    "total_tokens": 2551,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 364
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Trace Analytics",
+        "面向智能体运行轨迹的分析与评测，区别于任务级表现评测。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "Team M Evaluation",
+        "对多个并行智能体输出进行匹配与一致性评测的方法。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Derived Latency Evaluation",
+        "基于任务派生指标评估智能体延迟表现的方法。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Verifier-Free Task Evaluation",
+        "在缺少验证器时对智能体任务输出进行评测的方法。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Wall-Clock Latency Measurement",
+        "以实际耗时衡量智能体任务执行延迟的评测方法。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Trace Atomic Unit Ambiguity",
+        "智能体轨迹分析中原子分析单元界定不清的问题。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "Heterogeneous Trace Workloads",
+        "不同用户与场景下智能体轨迹负载差异显著的评测问题。"
+      ],
+      [
+        7,
+        "MERGE",
+        "Agent Evaluation",
+        "Agent Evaluation",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Capability Evaluation",
+        "Everyday Task Capability",
+        "评估模型完成日常基础任务的能力边界。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Evaluation",
+        "Multi-Session Agent Environments",
+        "跨多个会话持续运行与评测智能体的环境构建。"
+      ]
+    ]
+  }
+}

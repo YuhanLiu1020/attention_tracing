@@ -1,0 +1,82 @@
+{
+  "at": "2026-12-21T16:04:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2232,
+    "completion_tokens": 155,
+    "total_tokens": 2387,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 440
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Reasoning Models",
+        "Auto-Regressive LLMs",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Machine Intelligence",
+        "Cellular Dynamics Modeling",
+        "以抽象表示预测细胞动态过程，而非直接模拟底层状态。"
+      ],
+      [
+        2,
+        "NEST",
+        "Spatial Perception",
+        "2D Projection",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Model Alignment",
+        "Alignment Evaluation",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "AI Safety",
+        "Alignment Implications",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Machine Intelligence",
+        "Abstract State Representations",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Machine Intelligence",
+        "Phenomenological Models",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Machine Intelligence",
+        "Computational Fluid Dynamics",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Machine Intelligence",
+        "Renormalization Group Theory",
+        ""
+      ]
+    ]
+  },
+  "format_retry": "7e6e8fe52929241c1702220be7c472bf7cabfacbea98b48b7833582afacbf250.json"
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:09:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 497,
+    "completion_tokens": 65,
+    "total_tokens": 562,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 241
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "geometric scene model",
+        "It looks at the photo, fits lines and vanishing points to get the focal length, and then writes a small geometric scene model in code, with planes for walls, floor and ceilingplus simple solids for objects like mugs and bottles."
+      ]
+    ]
+  }
+}

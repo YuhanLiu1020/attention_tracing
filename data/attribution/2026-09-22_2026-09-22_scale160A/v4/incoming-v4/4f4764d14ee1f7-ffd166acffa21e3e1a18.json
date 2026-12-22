@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:09:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2030,
+    "completion_tokens": 180,
+    "total_tokens": 2210,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 750
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "AGY harness",
+        "name": "AGY harness",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "we’ve updated them to be more clear about what’s acceptable use, including allowing developers to call the AGY harness from other harnesses.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "acceptable use",
+        "name": "Acceptable Use Policy",
+        "sector": "industry",
+        "leaf": "policy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "we’ve updated them to be more clear about what’s acceptable use, including allowing developers to call the AGY harness from other harnesses.",
+        "ref": -1
+      }
+    ]
+  }
+}

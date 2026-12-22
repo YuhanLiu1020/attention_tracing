@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1941,
+    "completion_tokens": 73,
+    "total_tokens": 2014,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 661
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "text interface",
+        "name": "LLM Text Interface",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "LLMs are good as a text interface.",
+        "ref": -1
+      }
+    ]
+  }
+}

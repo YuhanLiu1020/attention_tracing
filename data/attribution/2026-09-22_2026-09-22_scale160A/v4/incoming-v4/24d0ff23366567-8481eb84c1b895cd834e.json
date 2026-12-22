@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1938,
+    "completion_tokens": 89,
+    "total_tokens": 2027,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 658
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "kv cache",
+        "name": "KV Cache Eviction",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "None of this matters in the case of an eviction. And remember the kv cache gets piled up pretty quickly.",
+        "ref": -1
+      }
+    ]
+  }
+}

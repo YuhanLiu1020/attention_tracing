@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1964,
+    "completion_tokens": 35,
+    "total_tokens": 1999,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 172
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "ML Systems",
+        "In-Flight Weight Updates",
+        "在分布式训练运行过程中通过通信库在线更新模型权重的机制。"
+      ]
+    ]
+  }
+}

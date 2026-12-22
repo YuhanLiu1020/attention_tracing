@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1903,
+    "completion_tokens": 71,
+    "total_tokens": 1974,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 239
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "H3",
+        "name": "H3",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Amazing release with post-trained H3.",
+        "ref": -1
+      }
+    ]
+  }
+}

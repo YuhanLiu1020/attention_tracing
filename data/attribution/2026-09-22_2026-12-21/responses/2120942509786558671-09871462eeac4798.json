@@ -1,0 +1,33 @@
+{
+  "unit_id": "2120942509786558671",
+  "at": "2026-12-21T06:49:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1236,
+    "completion_tokens": 87,
+    "total_tokens": 1323,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 212
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Atlas",
+        "name": "Atlas",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Atlas is now available to everyone!! I’m very excited to see what users can build with our newest world model!",
+        "ref": -1
+      }
+    ]
+  }
+}

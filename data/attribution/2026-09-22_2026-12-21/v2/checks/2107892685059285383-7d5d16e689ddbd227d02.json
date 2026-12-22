@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T10:42:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 604,
+    "completion_tokens": 76,
+    "total_tokens": 680,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 220
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Anyscale on Azure",
+        "After a year of close collaboration with the Azure team, we're excited to announce the general availability of Anyscale on Azure! Anyscale on Azure is managed Ray on AKS, for the whole loop from data processing to training to inference."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

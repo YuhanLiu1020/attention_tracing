@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1917,
+    "completion_tokens": 69,
+    "total_tokens": 1986,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 637
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agents",
+        "name": "Coding Agents",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "agents can directly write nki!",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "handle": "danielrjiang",
+    "user_id": "23724401",
+    "stratum": "agents",
+    "split": "development"
+  },
+  {
+    "handle": "andreamadotto",
+    "user_id": "414324523",
+    "stratum": "agents",
+    "split": "development"
+  },
+  {
+    "handle": "jihoontack",
+    "user_id": "1283994523853418496",
+    "stratum": "agents",
+    "split": "development"
+  },
+  {
+    "handle": "klieret",
+    "user_id": "1388792248100442112",
+    "stratum": "agents",
+    "split": "development"
+  },
+  {
+    "handle": "weiliu99",
+    "user_id": "967770969279352837",
+    "stratum": "agents",
+    "split": "development"
+  },
+  {
+    "handle": "kim__minseon",
+    "user_id": "1284351286129815553",
+    "stratum": "agents",
+    "split": "development"
+  },
+  {
+    "handle": "bansalg_",
+    "user_id": "981050629",
+    "stratum": "agents",
+    "split": "validation"
+  },
+  {
+    "handle": "sethkarten",
+    "user_id": "855688826",
+    "stratum": "agents",
+    "split": "validation"
+  },
+  {
+    "handle": "fakhourysm",
+    "user_id": "962754707369242624",
+    "stratum": "agents",
+    "split": "test"
+  },
+  {
+    "handle": "marrisluke",
+    "user_id": "1203260148145369089",
+    "stratum": "agents",
+    "split": "test"
+  },
+  {
+    "handle": "johnschulman2",
+    "user_id": "1388977636618080256",
+    "stratum": "training",
+    "split": "development"
+  },
+  {
+    "handle": "zexuanzhong",
+    "user_id": "1318352046685290498",
+    "stratum": "training",
+    "split": "development"
+  },
+  {
+    "handle": "yanndubs",
+    "user_id": "902085689495261185",
+    "stratum": "training",
+    "split": "development"
+  },
+  {
+    "handle": "zebgou",
+    "user_id": "1129383533057724416",
+    "stratum": "training",
+    "split": "development"
+  },
+  {
+    "handle": "_jainyash",
+    "user_id": "1416766666059313162",
+    "stratum": "training",
+    "split": "development"
+  },
+  {
+    "handle": "kaiyinghou",
+    "user_id": "1644250154990542848",
+    "stratum": "training",
+    "split": "development"
+  },
+  {
+    "handle": "real_hdong",
+    "user_id": "1765376533206556672",
+    "stratum": "training",
+    "split": "validation"
+  },
+  {
+    "handle": "polynoamial",
+    "user_id": "825088493764407298",
+    "stratum": "training",
+    "split": "validation"
+  },
+  {
+    "handle": "guillaumelample",
+    "user_id": "806058672619212800",
+    "stratum": "training",
+    "split": "test"
+  },
+  {
+    "handle": "mgalle",
+    "user_id": "88273207",
+    "stratum": "training",
+    "split": "test"
+  },
+  {
+    "handle": "robertnishihara",
+    "user_id": "25191683",
+    "stratum": "infra",
+    "split": "development"
+  },
+  {
+    "handle": "tri_dao",
+    "user_id": "568879807",
+    "stratum": "infra",
+    "split": "development"
+  },
+  {
+    "handle": "lm_zheng",
+    "user_id": "952696452173594625",
+    "stratum": "infra",
+    "split": "development"
+  },
+  {
+    "handle": "realdanfu",
+    "user_id": "1173687463790829568",
+    "stratum": "infra",
+    "split": "development"
+  },
+  {
+    "handle": "aurickq",
+    "user_id": "798664593056862208",
+    "stratum": "infra",
+    "split": "development"
+  },
+  {
+    "handle": "tensor_rotator",
+    "user_id": "727974502404083712",
+    "stratum": "infra",
+    "split": "development"
+  },
+  {
+    "handle": "banghuaz",
+    "user_id": "1028112376162205696",
+    "stratum": "infra",
+    "split": "validation"
+  },
+  {
+    "handle": "baizhou_zh83925",
+    "user_id": "1817259885756878848",
+    "stratum": "infra",
+    "split": "validation"
+  },
+  {
+    "handle": "woosuk_k",
+    "user_id": "1650625424198881280",
+    "stratum": "infra",
+    "split": "test"
+  },
+  {
+    "handle": "rogerw0108",
+    "user_id": "2754699030",
+    "stratum": "infra",
+    "split": "test"
+  },
+  {
+    "handle": "drfeifei",
+    "user_id": "130745589",
+    "stratum": "physical",
+    "split": "development"
+  },
+  {
+    "handle": "drjimfan",
+    "user_id": "1007413134",
+    "stratum": "physical",
+    "split": "development"
+  },
+  {
+    "handle": "ylecun",
+    "user_id": "48008938",
+    "stratum": "physical",
+    "split": "development"
+  },
+  {
+    "handle": "boyuanchen0",
+    "user_id": "1355227492655587328",
+    "stratum": "physical",
+    "split": "development"
+  },
+  {
+    "handle": "karlpertsch",
+    "user_id": "3377714115",
+    "stratum": "physical",
+    "split": "development"
+  },
+  {
+    "handle": "weikaih04",
+    "user_id": "1697425833445715968",
+    "stratum": "physical",
+    "split": "development"
+  },
+  {
+    "handle": "sirrahchan",
+    "user_id": "1103951136",
+    "stratum": "physical",
+    "split": "validation"
+  },
+  {
+    "handle": "koustuvsinha",
+    "user_id": "42234513",
+    "stratum": "physical",
+    "split": "validation"
+  },
+  {
+    "handle": "surajnair_1",
+    "user_id": "1172321171670360064",
+    "stratum": "physical",
+    "split": "test"
+  },
+  {
+    "handle": "joeaortiz",
+    "user_id": "1069608017841262593",
+    "stratum": "physical",
+    "split": "test"
+  },
+  {
+    "handle": "laroyo",
+    "user_id": "14757518",
+    "stratum": "evaluation",
+    "split": "development"
+  },
+  {
+    "handle": "javirandor",
+    "user_id": "1052831027662589952",
+    "stratum": "evaluation",
+    "split": "development"
+  },
+  {
+    "handle": "fchollet",
+    "user_id": "68746721",
+    "stratum": "evaluation",
+    "split": "development"
+  },
+  {
+    "handle": "hamelhusain",
+    "user_id": "825766640",
+    "stratum": "evaluation",
+    "split": "development"
+  },
+  {
+    "handle": "ch402",
+    "user_id": "153196789",
+    "stratum": "evaluation",
+    "split": "development"
+  },
+  {
+    "handle": "swarat",
+    "user_id": "45724845",
+    "stratum": "evaluation",
+    "split": "development"
+  },
+  {
+    "handle": "eric_wallace_",
+    "user_id": "332600142",
+    "stratum": "evaluation",
+    "split": "validation"
+  },
+  {
+    "handle": "ethanjperez",
+    "user_id": "908728623988953089",
+    "stratum": "evaluation",
+    "split": "validation"
+  },
+  {
+    "handle": "jessedodge",
+    "user_id": "24480294",
+    "stratum": "evaluation",
+    "split": "test"
+  },
+  {
+    "handle": "jay4w",
+    "user_id": "1071515035581734912",
+    "stratum": "evaluation",
+    "split": "test"
+  }
+]

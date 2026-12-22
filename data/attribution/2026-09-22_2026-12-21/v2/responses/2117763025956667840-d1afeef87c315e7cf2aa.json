@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T10:41:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1321,
+    "completion_tokens": 396,
+    "total_tokens": 1717,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 169
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "SkyRL",
+        "name": "SkyRL",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "- SkyRL at Mercor\n- What’s new in SkyRL",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "1M-context training",
+        "name": "1M-context training",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "- 1M-context training",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Token-in token-out",
+        "name": "token-in token-out",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "- Token-in token-out",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Ray Sandboxes",
+        "name": "Ray Sandboxes",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "- Ray Sandboxes",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Harbor",
+        "name": "Harbor",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "- Harbor",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "Terminal-Bench",
+        "name": "Terminal-Bench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "- Terminal-Bench",
+        "ref": -1
+      }
+    ]
+  }
+}

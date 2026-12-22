@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1942,
+    "completion_tokens": 90,
+    "total_tokens": 2032,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 662
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "DSQA",
+        "name": "DSQA",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "DSQA is literally testing whose page parser is better and can make model not needing to write code parsing the 1985 fisher stats PDF",
+        "ref": -1
+      }
+    ]
+  }
+}

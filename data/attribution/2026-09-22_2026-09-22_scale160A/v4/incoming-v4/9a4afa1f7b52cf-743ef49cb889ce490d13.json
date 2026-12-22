@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:22:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2032,
+    "completion_tokens": 246,
+    "total_tokens": 2278,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 752
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pre-training",
+        "name": "LLM Pre-Training",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The book covers the full pipeline behind training modern LLMs: pre-training, post-training and infra.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "post-training",
+        "name": "Post-Training Methods",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The book covers the full pipeline behind training modern LLMs: pre-training, post-training and infra.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GPU clusters",
+        "name": "GPU Cluster Training",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "450+ pages of what worked, what didn’t, and how to make it run reliably on GPU clusters.",
+        "ref": -1
+      }
+    ]
+  }
+}

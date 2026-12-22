@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:40:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1384,
+    "completion_tokens": 163,
+    "total_tokens": 1547,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 232
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ECI",
+        "name": "ECI",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Isn't ECI basically on a log scale already?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI capabilities",
+        "name": "AI capability scaling",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "AI capabilities seem exponential in the sense that error rate on ~all benchmarks gets halved in a fixed time increment (exact interval depends on the benchmark)",
+        "ref": -1
+      }
+    ]
+  }
+}

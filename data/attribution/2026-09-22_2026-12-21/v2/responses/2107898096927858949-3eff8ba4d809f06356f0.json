@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:40:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1430,
+    "completion_tokens": 253,
+    "total_tokens": 1683,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 278
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Mathematical reasoning tactics",
+        "name": "mathematical reasoning transfer",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Mathematical reasoning tactics are necessarily general and transfer to other domains. This might or might not be true.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "learn to do math in a non generalizing way",
+        "name": "non-generalizing math skill acquisition",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "perhaps you can learn to do math in a non generalizing way (much like for chess)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "performance bottleneck",
+        "name": "reasoning as a performance bottleneck in other domains",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "question",
+        "stance": "unknown",
+        "relation": "unknown",
+        "evidence_quote": "There are other domains where this type of reasoning is currently a performance bottleneck. Maybe physics?",
+        "ref": -1
+      }
+    ]
+  }
+}

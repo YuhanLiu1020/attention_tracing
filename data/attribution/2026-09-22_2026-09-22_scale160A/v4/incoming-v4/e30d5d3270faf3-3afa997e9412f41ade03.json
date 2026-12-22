@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:02:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2006,
+    "completion_tokens": 282,
+    "total_tokens": 2288,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 726
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "specialised models",
+        "name": "Specialised Science Models",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "great to see more specialised models for the natural sciences!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "frontier models will need to be orders of magnitude cheaper",
+        "name": "Frontier Model Cost",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "it's pretty clear that frontier models will need to be orders of magnitude cheaper in order to be effective at the large scales needed for science.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "specialised models are far better used as tools by the generalist models",
+        "name": "Specialist Models as Tools",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "results like these show how specialised models are far better used as tools by the generalist models, rather than trying to cover every single domain of inquiry with \"big blobs of compute\"",
+        "ref": -1
+      }
+    ]
+  }
+}

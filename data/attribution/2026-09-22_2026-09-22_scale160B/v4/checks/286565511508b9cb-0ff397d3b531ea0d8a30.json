@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:01:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 504,
+    "completion_tokens": 87,
+    "total_tokens": 591,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 248
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Inference-time compute",
+        "Inference-time compute is most useful for OOD or other tail end distribution scenarios."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "hard to eval",
+        "And hard to eval because once you identify them they are no longer OOD."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "An agent's exploration ability",
+        "An agent's exploration ability is still unsolved"
+      ]
+    ]
+  }
+}

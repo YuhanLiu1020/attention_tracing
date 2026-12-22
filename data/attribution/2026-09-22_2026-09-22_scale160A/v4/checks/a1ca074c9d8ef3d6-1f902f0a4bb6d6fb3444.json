@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:53:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 485,
+    "completion_tokens": 62,
+    "total_tokens": 547,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 229
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "training vs inference",
+        "No because the share of training vs inference is roughly constant (at ~60% vs ~40%, it fluctuates a bit), so removing inference from the calculation doesn't change the fit, it's only a multiplicative constant"
+      ]
+    ]
+  }
+}

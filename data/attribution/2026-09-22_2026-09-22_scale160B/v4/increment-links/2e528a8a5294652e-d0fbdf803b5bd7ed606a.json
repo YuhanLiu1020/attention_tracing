@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:06:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1978,
+    "completion_tokens": 35,
+    "total_tokens": 2013,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 186
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Information Security",
+        "OAuth Sign-in",
+        "用户通过第三方账号授权登录应用并复用其订阅凭证的身份认证机制。"
+      ]
+    ]
+  }
+}

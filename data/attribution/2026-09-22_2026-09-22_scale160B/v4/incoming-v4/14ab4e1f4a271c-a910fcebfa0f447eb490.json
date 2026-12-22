@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1931,
+    "completion_tokens": 75,
+    "total_tokens": 2006,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 651
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "fp32 accumulation",
+        "name": "FP32 Accumulation",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I doubt fp32 accumulation is useful for Bitcoin mining?",
+        "ref": -1
+      }
+    ]
+  }
+}

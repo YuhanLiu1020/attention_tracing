@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:24:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 569,
+    "completion_tokens": 65,
+    "total_tokens": 634,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 185
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini Decision 1",
+        "Did you know Gemini Decision 1 is truly multimodal? A month in, devs use it to spot video errors, inspect defected product in images, score PDFs, and route request via audio."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

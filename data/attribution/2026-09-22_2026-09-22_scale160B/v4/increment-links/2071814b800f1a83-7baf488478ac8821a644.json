@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:07:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2315,
+    "completion_tokens": 172,
+    "total_tokens": 2487,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 395
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Review Routing",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Generative Media",
+        "Full-Duplex Audio-Visual Interaction",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Generative Media",
+        "Turn-Based Streaming Overlap Failure",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Generative Media",
+        "Echo Cancellation",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Generative Media",
+        "Zero-Pcm Silence Streaming",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Generative Media",
+        "Manual Vad",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Generative Media",
+        "Speech to-Speech",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Agentic Text Backend Delegation",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Orchestration",
+        "Auto-Research Factory",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Orchestration",
+        "Subagent Delegation",
+        ""
+      ]
+    ]
+  }
+}

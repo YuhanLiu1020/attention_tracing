@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 500,
+    "completion_tokens": 113,
+    "total_tokens": 613,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 244
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Meta",
+        "Meta and Google had the technology and the resources, but we're not particularly aggressive in pushing them to products because of the risks for their brand and reputation, given the scrutiny they are subjected to from the media and governments."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Google",
+        "Meta and Google had the technology and the resources, but we're not particularly aggressive in pushing them to products because of the risks for their brand and reputation, given the scrutiny they are subjected to from the media and governments."
+      ]
+    ]
+  }
+}

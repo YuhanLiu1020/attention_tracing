@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1930,
+    "completion_tokens": 82,
+    "total_tokens": 2012,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 650
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "long horizon tasks",
+        "name": "Long-Horizon Reasoning Tasks",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Ive yet to see better long horizon tasks especially ones OOD for reasoning",
+        "ref": -1
+      }
+    ]
+  }
+}

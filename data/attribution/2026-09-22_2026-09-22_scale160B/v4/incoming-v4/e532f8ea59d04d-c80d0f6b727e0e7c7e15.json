@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:01:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2129,
+    "completion_tokens": 421,
+    "total_tokens": 2550,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 849
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "AutomationBench",
+        "name": "AutomationBench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "AutomationBench: \"[forces the models to] describe their request bodies in prose rather than in JSON Schema\" 😅",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "OfficeQA Pro v2",
+        "name": "OfficeQA Pro v2",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "OfficeQA Pro v2:  the grader uses a regex and Python-based extraction, which results in rejecting many valid answers.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "grader",
+        "name": "Benchmark Grader Reliability",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "He also fixed a number issues with the grader, which when combined with the above result in a near saturation of the benchmark!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "web access",
+        "name": "Benchmark Answer Key Leakage",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Additionally, there is evidence of models using web access to retrieve the answer key from HuggingFace (receipts are in the post).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "private evals",
+        "name": "Private Evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Better yet, you should rely on your own private evals.",
+        "ref": -1
+      }
+    ]
+  }
+}

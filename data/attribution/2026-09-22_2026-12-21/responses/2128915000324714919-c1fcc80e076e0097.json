@@ -1,0 +1,75 @@
+{
+  "unit_id": "2128915000324714919",
+  "at": "2026-12-21T06:50:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1218,
+    "completion_tokens": 275,
+    "total_tokens": 1493,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 194
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "JAX",
+        "name": "JAX",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "context",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "now JAX has 64 bit support and complex support",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Keras",
+        "name": "Keras",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "so Keras will support it as well",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "64 bit support and complex support",
+        "name": "64-bit and complex number support",
+        "sector": "infra",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "now JAX has 64 bit support and complex support",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "project",
+        "surface": "KerasHub",
+        "name": "KerasHub",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Lots of new models landed in KerasHub.",
+        "ref": -1
+      }
+    ]
+  }
+}

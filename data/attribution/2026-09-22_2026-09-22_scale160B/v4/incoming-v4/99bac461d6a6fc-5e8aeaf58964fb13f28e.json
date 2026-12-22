@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:25:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2019,
+    "completion_tokens": 216,
+    "total_tokens": 2235,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 739
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open weight research",
+        "name": "Open Weight Research",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "i feel it is my holy duty to accelerate open weight research at this point",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "Our own research models don’t have these limits.",
+        "name": "Released Model Risk Control",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.",
+        "ref": -1
+      }
+    ]
+  }
+}

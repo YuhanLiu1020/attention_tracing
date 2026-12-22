@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:58:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1965,
+    "completion_tokens": 352,
+    "total_tokens": 2317,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 685
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agentic, gigantic Claude or GPT Astra",
+        "name": "Agentic LLM Humanoid Control",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Pretty sure no agentic, gigantic Claude or GPT Astra is controlling a humanoid catch a thrown box anytime soon lol",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Reflex",
+        "name": "Reflex",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Introducing Reflex: whole-body humanoid catching in ~1s from egocentric RGB-D only. No mocap, no teleop.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "whole-body humanoid catching",
+        "name": "Whole-Body Humanoid Catching",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Introducing Reflex: whole-body humanoid catching in ~1s from egocentric RGB-D only.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "egocentric RGB-D only",
+        "name": "Egocentric RGB-D Perception",
+        "sector": "robotics",
+        "leaf": "robot_data",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "whole-body humanoid catching in ~1s from egocentric RGB-D only. No mocap, no teleop.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:23:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 571,
+    "completion_tokens": 244,
+    "total_tokens": 815,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 187
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Beam",
+        "Beam, the new open model from @reflection_ai (501B parameters, 23B active), fine-tunes with LoRA and TRL's SFTTrainer on a single node of 8 B300s 🤯."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "TRL's SFTTrainer",
+        "Beam, the new open model from @reflection_ai (501B parameters, 23B active), fine-tunes with LoRA and TRL's SFTTrainer on a single node of 8 B300s 🤯."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "LoRA",
+        "Beam, the new open model from @reflection_ai (501B parameters, 23B active), fine-tunes with LoRA and TRL's SFTTrainer on a single node of 8 B300s 🤯."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "DistributedConfig(fsdp_size=8, ep_size=8)",
+        "The whole parallelism setup is one line 👇\n\nDistributedConfig(fsdp_size=8, ep_size=8)"
+      ]
+    ]
+  }
+}

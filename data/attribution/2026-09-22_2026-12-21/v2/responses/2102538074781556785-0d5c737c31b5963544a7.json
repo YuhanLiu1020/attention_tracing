@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T10:41:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1473,
+    "completion_tokens": 409,
+    "total_tokens": 1882,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 321
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Grounding Action Model",
+        "name": "Grounding Action Model",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Introducing Grounding Action Model—a brand new and SOTA policy train from a small 3D box detector WildDet3D",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scaling spatial and 3D understanding",
+        "name": "scaling spatial and 3D understanding",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "What GPT6-Astra tells us is that scaling spatial and 3D understanding rather than scaling action leads to better robotic manipulation.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "WildDet3D",
+        "name": "WildDet3D",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "a small 3D box detector WildDet3D",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "VLAs",
+        "name": "vision-language-action models",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "context",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Surprisingly, it outperforms most larger VLAs and WAMs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "WAMs",
+        "name": "world-action models",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "context",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Surprisingly, it outperforms most larger VLAs and WAMs.",
+        "ref": -1
+      }
+    ]
+  }
+}

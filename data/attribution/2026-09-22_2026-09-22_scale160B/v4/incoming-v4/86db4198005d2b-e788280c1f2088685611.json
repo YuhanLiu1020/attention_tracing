@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:05:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2016,
+    "completion_tokens": 377,
+    "total_tokens": 2393,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 224
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "post trained",
+        "name": "Post-Training Methods",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The best agents will be post trained to use these tools and the previous version of models will be able to be prompt tuned for the behavior.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "the training itself is tricky",
+        "name": "Agent Tool-Use Training",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But the training itself is tricky.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "different types of memory",
+        "name": "Agent Memory",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The tasks themselves need to push for the optimal behavior to require different types of memory.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "compaction",
+        "name": "Context Compaction",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Otherwise you may just conclude that compaction is all you need",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "vector lookup",
+        "name": "Vector Retrieval",
+        "sector": "agents",
+        "leaf": "retrieval",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "~Once you have to grep, it is probably best to have a vector lookup",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:04:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2245,
+    "completion_tokens": 262,
+    "total_tokens": 2507,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 325
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Reinforcement Learning",
+        "Pass K Diversity Collapse",
+        "强化学习训练中策略过度集中导致多样性与 pass@k 下降的现象。"
+      ],
+      [
+        1,
+        "NEST",
+        "Reinforcement Learning",
+        "Reward Hacking",
+        "策略利用奖励模型或奖励信号缺陷获取高分而非完成目标的行为。"
+      ],
+      [
+        2,
+        "NEST",
+        "Reinforcement Learning",
+        "EMA Policy Reference",
+        "使用策略权重的指数移动平均作为参考或约束的强化学习机制。"
+      ],
+      [
+        3,
+        "NEST",
+        "Inference Efficiency",
+        "SQL Query Latency",
+        "数据库查询执行延时及其查询形状与数量影响。"
+      ],
+      [
+        4,
+        "NEST",
+        "Reinforcement Learning",
+        "Positive-Only Training Ceiling",
+        "仅使用正样本训练时性能达到上限的现象。"
+      ],
+      [
+        5,
+        "NEST",
+        "Reinforcement Learning",
+        "GRPO Step Size",
+        "GRPO 优化中步长对训练稳定性和效果的影响。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Applications",
+        "NL to SQL",
+        "将自然语言问题转换为 SQL 查询的任务。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Applications",
+        "Multi-Query SQL Question Answering",
+        "需要执行多条 SQL 查询才能回答问题的任务。"
+      ],
+      [
+        8,
+        "NEST",
+        "Context Engineering",
+        "Fixed State Size",
+        "上下文状态容量固定时存储与淘汰内容的选择问题。"
+      ]
+    ]
+  }
+}

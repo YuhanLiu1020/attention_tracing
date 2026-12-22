@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:06:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2080,
+    "completion_tokens": 541,
+    "total_tokens": 2621,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 160
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "AI Agents Can Self-Govern",
+        "name": "AI Agents Can Self-Govern",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "Cool new Google DeepMind paper (\"AI Agents Can Self-Govern\", @PaglieriDavide et al.) showing 100 agents can self-govern by auditing their peers and voting to sanction cheaters",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "self-govern",
+        "name": "Agent Self-Governance",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "showing 100 agents can self-govern by auditing their peers and voting to sanction cheaters",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "LLM Economist",
+        "name": "LLM Economist",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We saw a closely related version of this almost 2 years ago in the LLM Economist (http://arxiv.org/abs/2507.15815) where up to 100 persona-driven agents set tax policy and voted on leaders every year",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Decentralized voting",
+        "name": "Decentralized Agent Voting",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Decentralized voting actually boosted social welfare above static optimal taxation (and the setting where intrinsically motivated agents reached on their own).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "nonstationarity",
+        "name": "Agent Behavior Nonstationarity",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Because the agent behavior can shift the optimization landscape over time, voting smoothed out the nonstationarity, allowing for easy objective hillclimbing",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Swarm behavior",
+        "name": "Swarm Behavior",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Swarm behavior is just a result of their mechanisms and affordances",
+        "ref": -1
+      }
+    ]
+  }
+}

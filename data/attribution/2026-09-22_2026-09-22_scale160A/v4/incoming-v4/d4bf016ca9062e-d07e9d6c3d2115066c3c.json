@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:53:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2015,
+    "completion_tokens": 251,
+    "total_tokens": 2266,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 735
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "imitation learning",
+        "name": "Imitation Learning",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The networks in those car demos were trained by imitation learning. The same method is used to train those humanoid robots, which is why they need insane amounts of human demonstration data.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "human demonstration data",
+        "name": "Human Demonstration Data",
+        "sector": "robotics",
+        "leaf": "robot_data",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "which is why they need insane amounts of human demonstration data.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "L5 autonomous vehicles",
+        "name": "L5 Autonomous Vehicles",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "We are 10 years later and we still don't have L5 autonomous vehicles.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1960,
+    "completion_tokens": 90,
+    "total_tokens": 2050,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 168
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI safety",
+        "name": "AI Safety",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "as someone who was there once and believed in Ant to actually solve AI safety, I am disappointed that Anthropic is highlighting sth like this",
+        "ref": -1
+      }
+    ]
+  }
+}

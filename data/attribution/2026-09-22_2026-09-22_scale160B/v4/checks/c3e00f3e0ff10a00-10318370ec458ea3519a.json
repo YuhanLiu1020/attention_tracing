@@ -1,0 +1,71 @@
+{
+  "at": "2026-12-21T14:58:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 972,
+    "completion_tokens": 219,
+    "total_tokens": 1191,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 588
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "workflow",
+        "The workflow creates evals before looking at data, and has you correct its mistakes."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "looking at data first",
+        "I believe you should be looking at data first to inform your understanding and to prioritize what to work on before trying to write evals."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "annotation app",
+        "You should create your own annotation app instead."
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "issue discovery",
+        "I was impressed by out of the box ability for issue discovery that other auto-eval approaches haven't been able to find!"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "one-shot",
+        "this was the strongest performance I've seen with a more \"one-shot\" issue discovery approach."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "eval plugin thing",
+        "This is a big improvement in terms of UX from their prior eval plugin thing"
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "looking at data",
+        "It's still better to look at your data iteratively with an agent"
+      ]
+    ]
+  }
+}

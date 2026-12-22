@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:09:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 540,
+    "completion_tokens": 116,
+    "total_tokens": 656,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 156
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "shared resource",
+        "Our cache storage is actually a shared resource so the more in demand a model is, the more it will affect global eviction rates."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "caching storage increase",
+        "The caching storage increase is actually a pretty material datacenter change which takes time."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Neon",
+        "We did not just decide to do this a week ago but it was long time in the making and most critical for Neon, which is our fastest growing model!"
+      ]
+    ]
+  }
+}

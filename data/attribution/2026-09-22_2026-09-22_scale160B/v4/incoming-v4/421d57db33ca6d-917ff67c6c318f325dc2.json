@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1922,
+    "completion_tokens": 77,
+    "total_tokens": 1999,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 642
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "fp16",
+        "name": "FP16 Numerical Precision",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "So to preserve fp16 results you do change the asymptotic result...",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:08:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1972,
+    "completion_tokens": 159,
+    "total_tokens": 2131,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 692
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "codex",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "我觉得 codex 至少能做到 ssh+cli / remote / app ssh 三种方式创建的 remote thread 都能统一在 app 里显示并用任何别的方式 follow-up",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "claude",
+        "name": "Claude",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "claude 更是灾难 🤡",
+        "ref": -1
+      }
+    ]
+  }
+}

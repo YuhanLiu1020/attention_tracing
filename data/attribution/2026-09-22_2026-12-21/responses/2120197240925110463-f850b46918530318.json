@@ -1,0 +1,47 @@
+{
+  "unit_id": "2120197240925110463",
+  "at": "2026-12-21T06:50:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1251,
+    "completion_tokens": 144,
+    "total_tokens": 1395,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 227
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "runtime",
+        "name": "Lean runtime trustworthiness",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "We don't trust the runtime, only the kernel.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "kernel",
+        "name": "Lean kernel trustworthiness",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We don't trust the runtime, only the kernel.",
+        "ref": -1
+      }
+    ]
+  }
+}

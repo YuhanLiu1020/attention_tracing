@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-21T15:01:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2130,
+    "completion_tokens": 578,
+    "total_tokens": 2708,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 850
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Test is too narrow",
+        "name": "Benchmark Grader Narrowness",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Test is too narrow: Grader fails model, even though model did the right thing.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Test is too broad",
+        "name": "Benchmark Grader Ambiguity",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Test is too broad: Grader fails model for something that is completely open to interpretation and not clearly specified.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Harness sucks",
+        "name": "Benchmark Harness Quality",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Harness sucks:  needs no explanation LOL",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Ground truth was clearly written by another model",
+        "name": "Model-Generated Ground Truth Bias",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Ground truth was clearly written by another model, introducing bias",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Tests the format, not the right answer content",
+        "name": "Benchmark Format Overfitting",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Tests the format, not the right answer content (despite not requiring a specific format).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "memorize the answer",
+        "name": "Benchmark Answer Memorization",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Pretty soon you understand that the only reasonable way to hill climb is to memorize the answer.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "arbitrary weight",
+        "name": "Arbitrary Benchmark Score Weighting",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Other vendors will take many of these poor quality benchmark, and combine them together with an arbitrary weight and combine them into a \"single score\", and people eat it up.",
+        "ref": -1
+      }
+    ]
+  }
+}

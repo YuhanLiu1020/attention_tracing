@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2077,
+    "completion_tokens": 89,
+    "total_tokens": 2166,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 157
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Qwen Code",
+        "name": "Qwen Code",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "Hi @moraes_c_, our Qwen Code maintenance account, qwen-code-ci-bot, was unexpectedly suspended.",
+        "ref": -1
+      }
+    ]
+  }
+}

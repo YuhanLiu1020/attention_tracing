@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:04:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1950,
+    "completion_tokens": 80,
+    "total_tokens": 2030,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 670
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "making exponentially more money with AI",
+        "name": "AI Economics",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I want to hear about how you are making exponentially more money with AI",
+        "ref": -1
+      }
+    ]
+  }
+}

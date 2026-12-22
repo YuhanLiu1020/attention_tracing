@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:41:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1350,
+    "completion_tokens": 250,
+    "total_tokens": 1600,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 198
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "total\" automation of software engineering",
+        "name": "software engineering automation",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Some observations about the \"total\" automation of software engineering:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agents write ~100% of the code",
+        "name": "coding agents",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "They largely don't write code anymore, agents write ~100% of the code.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Automating one aspect of a system creates its own friction and moves the bottlenecks elsewhere.",
+        "name": "automation bottleneck displacement",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Automating one aspect of a system creates its own friction and moves the bottlenecks elsewhere.",
+        "ref": -1
+      }
+    ]
+  }
+}

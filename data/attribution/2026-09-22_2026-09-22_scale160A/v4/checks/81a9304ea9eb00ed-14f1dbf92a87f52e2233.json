@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:21:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 719,
+    "completion_tokens": 156,
+    "total_tokens": 875,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 335
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "perplexity",
+        "There are two main issues with using perplexity on agentic trajectories as a measure of intelligence."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "post-training",
+        "First, post-training pushes the model away from what ppl rewards."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "tokenizer-agnostic",
+        "Second, ppl is not tokenizer-agnostic."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "bpb",
+        "A better metric could have been measuring bpb."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "chat template",
+        "Agent trajectories have to be rendered in each model's own chat template and tool-call format or you penalize models that don't know the format so the text isn't the same."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "unit_id": "2117296771332542700",
+  "at": "2026-12-21T06:50:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1268,
+    "completion_tokens": 232,
+    "total_tokens": 1500,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 244
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "mini",
+        "name": "mini-swe-agent",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "mini was created to be the most minimal and unopinionated agent.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Multiagent, compaction",
+        "name": "agent harness complexity",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Multiagent, compaction etc., all make harnesses much more brittle & specific.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "train on mini",
+        "name": "shell skill transfer",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "If you train on mini, you only train to use the shell well, so this should transfer very well",
+        "ref": -1
+      }
+    ]
+  }
+}

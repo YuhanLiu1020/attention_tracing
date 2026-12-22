@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:09:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 589,
+    "completion_tokens": 164,
+    "total_tokens": 753,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 205
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AI researchers",
+        "\"speeding up\" individual AI researchers is not a particularly meaningful metric, because marginal utility of  labor is getting lower."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "aligning within themselves",
+        "When team is larger, AI researchers need more time aligning within themselves, and fighting for compute to validate their ideas"
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "labor/reseaercher-bound",
+        "my guess is that most LLM frontier companies are not labor/reseaercher-bound, especially a big organization like Anthropic."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "larger LLM orgs lose to much smaller ones",
+        "There are also many precedences where larger LLM orgs lose to much smaller ones, before the AI R&D become popular"
+      ]
+    ]
+  }
+}

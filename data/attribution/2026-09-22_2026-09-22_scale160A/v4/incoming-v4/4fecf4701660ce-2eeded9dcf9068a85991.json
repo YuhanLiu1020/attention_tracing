@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:21:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1984,
+    "completion_tokens": 262,
+    "total_tokens": 2246,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 704
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "task tree",
+        "name": "Agent Orchestration",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "the team set up a task tree to coordinate across ~750 agents: tree grew whenever a piece proved too hard for a single agent, ultimately reaching 2,418 tasks up to 10 levels deep.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "scaling multi-agent teams safely",
+        "name": "Multi-Agent Team Scaling",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "we share this as a case study in scaling multi-agent teams safely",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Fable 5.2",
+        "name": "Fable 5.2",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "models like Fable 5.2 can solve challenging, long-horizon problems.",
+        "ref": -1
+      }
+    ]
+  }
+}

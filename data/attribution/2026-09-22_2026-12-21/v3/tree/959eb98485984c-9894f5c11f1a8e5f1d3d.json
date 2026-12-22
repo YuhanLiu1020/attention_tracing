@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-21T11:33:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1307,
+    "completion_tokens": 152,
+    "total_tokens": 1459,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 923
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Pre-Training Post-Training"
+      ],
+      [
+        1,
+        "NEST",
+        "Inference Efficiency",
+        "KV Cache Memory Growth"
+      ],
+      [
+        2,
+        "NEST",
+        "Context Engineering",
+        "KV Cache Streaming"
+      ],
+      [
+        3,
+        "NEST",
+        "Continual Learning",
+        "Long-Term Plasticity"
+      ],
+      [
+        4,
+        "MERGE",
+        "Post-Training Methods",
+        "Post-Training Methods"
+      ],
+      [
+        5,
+        "NEST",
+        "Post-Training Methods",
+        "Code Execution Training"
+      ],
+      [
+        6,
+        "NEST",
+        "Continual Learning",
+        "Offline Experience Mining"
+      ],
+      [
+        7,
+        "NEST",
+        "ML Systems",
+        "Instruction Cache"
+      ],
+      [
+        8,
+        "MERGE",
+        "Continual Learning",
+        "Continual Learning"
+      ],
+      [
+        9,
+        "NEST",
+        "Post-Training Methods",
+        "Custom Training"
+      ]
+    ]
+  }
+}

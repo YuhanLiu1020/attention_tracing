@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 474,
+    "completion_tokens": 43,
+    "total_tokens": 517,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 218
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Instruct-GPT paper",
+        "Instead we fed the Instruct-GPT paper to the swarm as a general guide of what a good chatbot might look like"
+      ]
+    ]
+  }
+}

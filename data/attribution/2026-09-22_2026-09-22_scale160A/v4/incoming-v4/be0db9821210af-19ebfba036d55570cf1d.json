@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:02:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1984,
+    "completion_tokens": 238,
+    "total_tokens": 2222,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 704
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Carbon 3B",
+        "name": "Carbon 3B",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Carbon 3B is pretty competitive and would save you some FLOPs",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Evo 2",
+        "name": "Evo 2",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I'd expect similar perf to Evo 2",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pretraining corpus",
+        "name": "Pretraining Corpus Composition",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Carbon's pretraining corpus puts more weight on annotated eukaryotic genes and transcripts, so coding tasks are perhaps one place where you'd see a difference",
+        "ref": -1
+      }
+    ]
+  }
+}

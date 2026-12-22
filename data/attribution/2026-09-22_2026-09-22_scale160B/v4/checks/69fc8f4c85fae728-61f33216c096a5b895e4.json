@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:24:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 543,
+    "completion_tokens": 60,
+    "total_tokens": 603,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 159
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "agent harness",
+        "Learn what happened when I deleted 90% of my agent harness."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "scaffolding",
+        "Every time we get a more intelligent model, half the scaffolding we built becomes not needed."
+      ]
+    ]
+  }
+}

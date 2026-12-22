@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:58:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1949,
+    "completion_tokens": 207,
+    "total_tokens": 2156,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 157
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scripting language",
+        "name": "REPL Scripting Languages",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Id rather just have the best scripting language here to the repl.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Bun",
+        "name": "Bun",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Bun is slightly better but people like python",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "python",
+        "name": "Python",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Bun is slightly better but people like python",
+        "ref": -1
+      }
+    ]
+  }
+}

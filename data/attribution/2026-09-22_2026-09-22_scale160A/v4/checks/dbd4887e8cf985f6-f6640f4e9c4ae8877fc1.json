@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 569,
+    "completion_tokens": 102,
+    "total_tokens": 671,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 185
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "open foundation models",
+        "Same with open foundation models : it takes money, data, compute, and expertise to train it, which governments + industry + academia can collaborate on through a confederation like Tapestry."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "find-tune it for their own applications",
+        "But then, anyone can find-tune it for their own applications, languages, value systems, cultural biases, political opinions, and centers of interest."
+      ]
+    ]
+  }
+}

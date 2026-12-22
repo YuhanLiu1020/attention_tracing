@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:21:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1982,
+    "completion_tokens": 238,
+    "total_tokens": 2220,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 702
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agent deployments",
+        "name": "Agent Deployments",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "it covers a few topics for agent deployments like credential vaults, guardrails, & memory.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude Managed Agents",
+        "name": "Claude Managed Agents",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "i wrote a short guide on building automations with Claude Managed Agents.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude Code",
+        "name": "Claude Code",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "@cjav_dev + i  share a quickstart repo & a simple Claude Code command to set it up.",
+        "ref": -1
+      }
+    ]
+  }
+}

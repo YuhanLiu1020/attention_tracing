@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:54:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 476,
+    "completion_tokens": 51,
+    "total_tokens": 527,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 220
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "open foundation model",
+        "With an open foundation model, anyone can build AI assistants on top of it, enabling a high diversity of languages, value systems, political biases, and centers of interest."
+      ]
+    ]
+  }
+}

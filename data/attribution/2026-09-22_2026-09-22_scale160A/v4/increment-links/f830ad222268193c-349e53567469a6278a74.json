@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:04:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2211,
+    "completion_tokens": 139,
+    "total_tokens": 2350,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 291
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "MERGE",
+        "Open Research",
+        "Open Research",
+        ""
+      ],
+      [
+        1,
+        "MERGE",
+        "Open Research",
+        "Open Research",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Open Research",
+        "Open Training Recipes",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Robot Evaluation Reproducibility",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Applications",
+        "Wire Harness Manipulation",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Open Research",
+        "Open-Ended Research",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Harness Regression Filtering",
+        ""
+      ],
+      [
+        7,
+        "MERGE",
+        "Open Research",
+        "Open Research",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "Harness Forcing",
+        ""
+      ]
+    ]
+  }
+}

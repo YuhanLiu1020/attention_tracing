@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:21:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 474,
+    "completion_tokens": 102,
+    "total_tokens": 576,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 218
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Claude Code",
+        "Super simple way to use open models in Claude Code, CODEX and other harnesses! Very useful!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "CODEX",
+        "Super simple way to use open models in Claude Code, CODEX and other harnesses! Very useful!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "open models",
+        "Super simple way to use open models in Claude Code, CODEX and other harnesses! Very useful!"
+      ]
+    ]
+  }
+}

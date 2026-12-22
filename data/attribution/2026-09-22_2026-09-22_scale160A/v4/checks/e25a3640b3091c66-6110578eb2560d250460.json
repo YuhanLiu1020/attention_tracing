@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 473,
+    "completion_tokens": 36,
+    "total_tokens": 509,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 217
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SWA",
+        "SWA is natively in PyTorch and often part of efficiency libraries like Mosaic composer."
+      ]
+    ]
+  }
+}

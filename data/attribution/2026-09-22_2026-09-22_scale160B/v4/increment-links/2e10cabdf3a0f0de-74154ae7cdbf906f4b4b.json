@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2222,
+    "completion_tokens": 371,
+    "total_tokens": 2593,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 302
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Overfitting",
+        "基准测试过拟合指模型针对评测基准而非真实能力进行优化，导致基准分数与泛化表现脱节。"
+      ],
+      [
+        1,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Overfitting",
+        "基准测试过拟合指模型针对评测基准而非真实能力进行优化，导致基准分数与泛化表现脱节。"
+      ],
+      [
+        2,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Overfitting",
+        "基准测试过拟合指模型针对评测基准而非真实能力进行优化，导致基准分数与泛化表现脱节。"
+      ],
+      [
+        3,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Data Inspection",
+        "基准数据检查指直接审查评测任务与样本以发现基准缺陷或异常。"
+      ],
+      [
+        4,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Memorization",
+        "基准记忆指模型记住评测基准的样本或答案而非真正具备相应能力。"
+      ],
+      [
+        5,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Saturation",
+        "基准饱和指模型表现已接近或达到基准上限，使该基准失去区分度。"
+      ],
+      [
+        6,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Task Grader Defects",
+        "基准任务与评分器缺陷指评测任务、评分规则或环境本身存在错误。"
+      ],
+      [
+        7,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Data Moral Hazard",
+        "基准数据道德风险指基准相关方出售数据或环境以帮助他人在同一基准上刷分。"
+      ],
+      [
+        8,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Overfitting",
+        "基准测试过拟合指模型针对评测基准而非真实能力进行优化，导致基准分数与泛化表现脱节。"
+      ],
+      [
+        9,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Conflict Disclosure",
+        "基准利益冲突披露指公开基准相关方在数据、环境或咨询等方面的利益关系。"
+      ]
+    ]
+  }
+}

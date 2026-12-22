@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:07:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 501,
+    "completion_tokens": 74,
+    "total_tokens": 575,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 245
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "explaining the proofs",
+        "LLMs can prove insane mathematical results but are bad at explaining the proofs to people. Fixing this is a priority for us."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "expand our cognition",
+        "Models should be trained to help us develop the concepts and reasoning tools to expand our cognition."
+      ]
+    ]
+  }
+}

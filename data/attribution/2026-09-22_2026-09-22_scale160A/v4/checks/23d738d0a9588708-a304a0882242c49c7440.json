@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 66,
+    "total_tokens": 575,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Argon",
+        "Gemini 4 Argon is live in Antigravity for paid Pro subscribers."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Antigravity",
+        "Gemini 4 Argon is live in Antigravity for paid Pro subscribers."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1984,
+    "completion_tokens": 97,
+    "total_tokens": 2081,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 704
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "superintelligence development",
+        "name": "Superintelligence Regulation",
+        "sector": "industry",
+        "leaf": "policy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "the proposed Sanders bill only bans superintelligence development in the US; it says *nothing* that would make it illegal for US citizens to work on it overseas.",
+        "ref": -1
+      }
+    ]
+  }
+}

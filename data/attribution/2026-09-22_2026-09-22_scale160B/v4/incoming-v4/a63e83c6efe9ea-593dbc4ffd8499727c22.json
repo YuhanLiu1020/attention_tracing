@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:05:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2173,
+    "completion_tokens": 333,
+    "total_tokens": 2506,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 893
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Google Workspace MCP servers",
+        "name": "Google Workspace MCP servers",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Google Workspace MCP servers and gwscli are GA today. No Enterprise plan or billing card needed with the new 1-click Personal mode setup.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "gwscli",
+        "name": "gwscli",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Google Workspace MCP servers and gwscli are GA today.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "HITL",
+        "name": "Human-in-the-Loop Approval",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Built-in HITL for send & share",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Google Cloud",
+        "name": "Google Cloud OAuth Setup",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "external",
+        "evidence_quote": "You still have to go through Google Cloud, which is not optimal, but it is much better than the old OAuth consent screen and app review flow.",
+        "ref": -1
+      }
+    ]
+  }
+}

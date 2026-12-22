@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2216,
+    "completion_tokens": 160,
+    "total_tokens": 2376,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 2216
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Capability Evaluation",
+        "Small Model Evaluation",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "Harness Benchmark Evaluation",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Rts Gaming Evaluation",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Open Research",
+        "Paper Vibes Summarization",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Ood Evaluation Difficulty",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Harness Evaluation",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Eval-Driven Harness Design",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Ood Evaluation",
+        ""
+      ],
+      [
+        8,
+        "MERGE",
+        "Agent Evaluation",
+        "Agent Evaluation",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Harnesses",
+        "Continual Harness Refinement",
+        ""
+      ]
+    ]
+  }
+}

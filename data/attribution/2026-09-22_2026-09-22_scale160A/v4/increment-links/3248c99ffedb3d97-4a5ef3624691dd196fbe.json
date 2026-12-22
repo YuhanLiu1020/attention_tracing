@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1982,
+    "completion_tokens": 46,
+    "total_tokens": 2028,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 190
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Transformer Gradient Descent Stack",
+        "将 Transformer 架构与梯度下降训练及词元空间推理链生成组合为整体技术栈的模型设计路径。"
+      ]
+    ]
+  }
+}

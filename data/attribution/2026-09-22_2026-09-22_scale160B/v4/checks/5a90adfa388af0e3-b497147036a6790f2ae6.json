@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:23:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 451,
+    "completion_tokens": 33,
+    "total_tokens": 484,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 195
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "watts",
+        "Why did every CEO start quantifying compute in terms of watts instead of FLOPs?"
+      ]
+    ]
+  }
+}

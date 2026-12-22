@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:05:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2013,
+    "completion_tokens": 440,
+    "total_tokens": 2453,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 733
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Erroneous graders",
+        "name": "Benchmark Grader Errors",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "1. Erroneous graders",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Misconfigured harnesses",
+        "name": "Benchmark Harness Misconfiguration",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "2. Misconfigured harnesses",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Unrealistic specifications that don’t resemble how people use AI",
+        "name": "Unrealistic Benchmark Specifications",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "3. Unrealistic specifications that don’t resemble how people use AI",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Problems with environments",
+        "name": "Benchmark Environment Problems",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "4. Problems with environments",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "cost per task",
+        "name": "Cost Per Task",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "He also makes a good arguments about cost per task",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "metrics that have been Goodhart-nerfed",
+        "name": "Goodharted Benchmark Metrics",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "metrics that have been Goodhart-nerfed",
+        "ref": -1
+      }
+    ]
+  }
+}

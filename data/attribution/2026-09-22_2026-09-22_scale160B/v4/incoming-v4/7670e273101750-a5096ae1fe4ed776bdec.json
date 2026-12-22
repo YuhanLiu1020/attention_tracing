@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-21T15:23:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2260,
+    "completion_tokens": 674,
+    "total_tokens": 2934,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 980
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pretraining",
+        "name": "Pretraining Scaling",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "my read is that sharing these data points costs OpenAI less now because other labs are likely to catch up on pretraining soon (so you might as well signal you're ahead at this very moment)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "safety / alignment",
+        "name": "Alignment Bottleneck",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "OpenAI’s pretraining team is now squarely bottlenecked by safety / alignment",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "alignment and safety practices",
+        "name": "Safety Practice Sharing",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "OpenAI now stands to benefit from other labs (and academia) sharing their alignment and safety practices, since that could unblock its capabilities research:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "shared norms for how to evaluate such models and red-team safety cases",
+        "name": "Frontier Model Evaluation Norms",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "\"I believe frontier model developers should jointly endeavour to establish shared norms for how to evaluate such models and red-team safety cases for them by the time they are first used, including shared transparency standards.\"",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "the incentives here feel purely competitive to me",
+        "name": "Safety Coordination Incentives",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "if Anthropic or another lab solves this internally, why would they coordinate with OpenAI? they can proceed, win the market, and do so in a responsible way. the incentives here feel purely competitive to me:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "common limits, based on perplexity and other measurements",
+        "name": "Perplexity-Based Safety Limits",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "\"I further propose common limits, based on perplexity and other measurements, that developers are committed to not crossing until our ability to understand and monitor AI behavior achieves a certain concrete milestone (such as the development of a successor to CoT monitors).\"",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "CoT monitors",
+        "name": "CoT Monitors",
+        "sector": "safety",
+        "leaf": "interpretability",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "(such as the development of a successor to CoT monitors)",
+        "ref": -1
+      }
+    ]
+  }
+}

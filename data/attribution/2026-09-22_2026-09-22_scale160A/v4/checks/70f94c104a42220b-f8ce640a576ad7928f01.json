@@ -1,0 +1,64 @@
+{
+  "at": "2026-12-21T15:22:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 671,
+    "completion_tokens": 240,
+    "total_tokens": 911,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 287
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "self-distillation",
+        "Despite training exclusively in teams of 4, the benefits of self-distillation persist when scaling to 8 and 16 agents."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "SmolSwarm",
+        "On the hardest AoPS problems, the gap between SmolSwarm and the base model grows from 4 to 14 percentage points as we add more agents."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "scaling to 8 and 16 agents",
+        "Despite training exclusively in teams of 4, the benefits of self-distillation persist when scaling to 8 and 16 agents."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "open-sourcing",
+        "We're open-sourcing everything you need to train a swarm of your own:"
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "discuss",
+        1,
+        "smol-swarm",
+        "🛠️ Training and evaluation code: https://github.com/huggingface/smol-swarm"
+      ],
+      [
+        6,
+        "discuss",
+        1,
+        "pi-swarm",
+        "🐝 A @pidotdev extension for running swarms locally: https://github.com/huggingface/pi-swarm"
+      ]
+    ]
+  }
+}

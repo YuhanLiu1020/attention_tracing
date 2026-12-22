@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:02:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1949,
+    "completion_tokens": 87,
+    "total_tokens": 2036,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 669
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "LLMs are identifiably terrible at writing",
+        "name": "LLM Writing Quality",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I kind of appreciate that LLMs are identifiably terrible at writing.",
+        "ref": -1
+      }
+    ]
+  }
+}

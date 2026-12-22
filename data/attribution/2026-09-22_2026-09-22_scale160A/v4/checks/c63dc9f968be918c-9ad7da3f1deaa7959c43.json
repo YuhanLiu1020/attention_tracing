@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 464,
+    "completion_tokens": 31,
+    "total_tokens": 495,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 208
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LLMs",
+        "I kind of appreciate that LLMs are identifiably terrible at writing."
+      ]
+    ]
+  }
+}

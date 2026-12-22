@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:21:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2149,
+    "completion_tokens": 518,
+    "total_tokens": 2667,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 869
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Agent Manager",
+        "name": "Agent Manager",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We had a similar issue at Hugging Face and built two tools for \"always-on\" agents which can also interact with anyone in the team:\n\n- Agent Manager (https://github.com/huggingface/agent-manager): harness-agnostic way to spawn and manage 100s of agents.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Msgboard",
+        "name": "Msgboard",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "- Msgboard (https://github.com/huggingface/msgboard): a bit like Slack/Zulip but with several features we built specifically for human x agent collaboration.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agent <> agent coordination",
+        "name": "Agent Orchestration",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It means you don't really spend any time \"optimising a harness\" (just use the defaults from each company), but instead focus on agent <> agent coordination.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "human x agent collaboration",
+        "name": "Human-Agent Collaboration",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "a bit like Slack/Zulip but with several features we built specifically for human x agent collaboration.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "when one sub (e.g. Claude) starts maxing out usage, the agent can handoff it's work to another (Neon)",
+        "name": "Agent Usage Limit Handoff",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "A nice side effect of these tools is that when one sub (e.g. Claude) starts maxing out usage, the agent can handoff it's work to another (Neon) and everything keeps running smoothly :)",
+        "ref": -1
+      }
+    ]
+  }
+}

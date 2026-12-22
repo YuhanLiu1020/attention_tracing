@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:31:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 268,
+    "completion_tokens": 9,
+    "total_tokens": 277,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 140
+  },
+  "decision": {
+    "term": "Pluggable Backend"
+  }
+}

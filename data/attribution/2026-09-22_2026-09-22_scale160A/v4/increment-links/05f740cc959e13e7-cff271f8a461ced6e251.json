@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:04:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2247,
+    "completion_tokens": 282,
+    "total_tokens": 2529,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 327
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Energy-Based Models",
+        "以能量函数统一刻画分类、回归、结构化预测及生成等学习任务的模型框架。"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "Energy-Based Models",
+        "以能量函数统一刻画分类、回归、结构化预测及生成等学习任务的模型框架。"
+      ],
+      [
+        2,
+        "NEST",
+        "Model Architectures",
+        "Partition Function Computation",
+        "能量模型中配分函数的可计算性与收敛性计算问题。"
+      ],
+      [
+        3,
+        "NEST",
+        "Model Architectures",
+        "Probabilistic Models",
+        "作为能量模型特例、以归一化概率分布描述数据的模型。"
+      ],
+      [
+        4,
+        "NEST",
+        "Model Architectures",
+        "GPT Architecture",
+        "以自回归 Transformer 解码器为核心的生成式语言模型架构。"
+      ],
+      [
+        5,
+        "NEST",
+        "Model Architectures",
+        "Joint Embedding Predictive Architectures",
+        "在表示空间进行联合嵌入预测、而非直接生成像素或词元的预测架构。"
+      ],
+      [
+        6,
+        "NEST",
+        "Model Architectures",
+        "Generative Models",
+        "直接建模并采样数据分布的生成式模型。"
+      ],
+      [
+        7,
+        "NEST",
+        "Model Architectures",
+        "KL ELBO Few-Step Decoding",
+        "少步解码中以 KL/ELBO 为目标导致嵌入坍缩的优化问题。"
+      ],
+      [
+        8,
+        "NEST",
+        "Model Architectures",
+        "Cross-Entropy Embedding Geometry",
+        "交叉熵训练形成的嵌入几何分布及其对解码质量的影响。"
+      ]
+    ]
+  }
+}

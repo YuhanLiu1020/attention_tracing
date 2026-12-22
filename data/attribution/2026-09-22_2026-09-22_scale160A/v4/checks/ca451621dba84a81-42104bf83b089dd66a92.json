@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T14:54:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 549,
+    "completion_tokens": 117,
+    "total_tokens": 666,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 165
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LLMs still can't do arithmetics",
+        "Also, LLMs still can't do arithmetics. They use tools for that (and for many other things)."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "search/trial and error",
+        "AI systems that do math produce outputs by search/trial and error, which is precisely what I was advocating"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "auto-regressive token prediction",
+        "rather than auto-regressive token prediction, which is what garden-variety LLMs do"
+      ]
+    ]
+  }
+}

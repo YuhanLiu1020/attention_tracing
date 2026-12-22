@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2202,
+    "completion_tokens": 256,
+    "total_tokens": 2458,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 282
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Evaluation",
+        "Task-Specific Product Evals",
+        "针对具体产品任务自行构建的评测，区别于通用基准。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "Top-Line Benchmark Decision Making",
+        "依据顶层基准分数进行决策的做法，区别于任务级评测。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmark Harness Misconfiguration",
+        "评测运行框架配置错误导致的基准失真。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Unrealistic Benchmark Specifications",
+        "基准任务规格脱离真实使用方式的评测问题。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Goodharted Benchmark Metrics",
+        "指标被针对性优化而失去有效性的基准问题。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Custom Evaluation",
+        "用户自行设计并执行评测，区别于现成基准。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "LLM Judge Evaluation",
+        "对作为评判者的 LLM 或决策模型进行评测。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Evaluation",
+        "AI Benchmark Reliability",
+        "AI 基准结果可信度与利益冲突问题。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Evaluation",
+        "Evaluation Design",
+        "评测与基准的设计原则及有效性。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmark Error Bars",
+        "基准结果应报告误差范围的问题。"
+      ]
+    ]
+  }
+}

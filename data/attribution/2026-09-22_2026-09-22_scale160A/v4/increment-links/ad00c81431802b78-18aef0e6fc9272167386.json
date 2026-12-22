@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2300,
+    "completion_tokens": 254,
+    "total_tokens": 2554,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048
+    },
+    "prompt_cache_hit_tokens": 2048,
+    "prompt_cache_miss_tokens": 252
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Applications",
+        "Conversational AI Tutoring",
+        "面向教育场景的一对一对话式智能体辅导应用。"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Economics",
+        "Proprietary AI Model Companies",
+        "专有模型公司的商业模式、市场地位与竞争经济。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Applications",
+        "AI for Science",
+        "智能体在科学研究发现与实验流程中的任务应用。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Applications",
+        "AI for Science",
+        "智能体在科学研究发现与实验流程中的任务应用。"
+      ],
+      [
+        4,
+        "NEST",
+        "AI Safety",
+        "AI Demo Limitations",
+        "公开演示中能力夸大与表面效果局限的风险识别。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Applications",
+        "AI for Math",
+        "智能体在数学问题求解与研究中的任务应用。"
+      ],
+      [
+        6,
+        "NEST",
+        "Capability Evaluation",
+        "Scalar Intelligence Measure",
+        "以单一标量度量智能水平及其表述有效性的评估。"
+      ],
+      [
+        7,
+        "NEST",
+        "Model Alignment",
+        "AI Subservience",
+        "通过训练使模型行为服从人类目标与指令。"
+      ],
+      [
+        8,
+        "NEST",
+        "Machine Intelligence",
+        "AI Autonomy Motivation",
+        "智能体自主性与支配动机是否属于智能的讨论。"
+      ],
+      [
+        9,
+        "MERGE",
+        "Capability Evaluation",
+        "Capability Evaluation",
+        ""
+      ]
+    ]
+  }
+}

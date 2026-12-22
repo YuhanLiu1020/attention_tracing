@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 473,
+    "completion_tokens": 54,
+    "total_tokens": 527,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 217
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "context layers",
+        "Fully agreed that we should be automating the creation of context layers. I think context layers will stick around, but, as you say, humans won’t be creating all of it"
+      ]
+    ]
+  }
+}

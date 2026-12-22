@@ -1,0 +1,15 @@
+{
+ "causality":"Causal Reasoning",
+ "TernaryDense":"Ternary Dense Layers",
+ "grounding":"Symbol Grounding",
+ "on-the-fly situation modeling":"Online Situation Modeling",
+ "R&D cost":"Research Costs",
+ "Keras 3 native GNN library":"Graph Neural Libraries",
+ "robotics":"Robotic Systems",
+ "self-verification":"Model Self-Verification",
+ "secp256k1":"Secp256k1 Curve",
+ "self-retrospection":"Model Self-Retrospection",
+ "absence of on-the-fly adaptation in AI":"Online Model Adaptation",
+ "X-Adapt":"Cross-Domain Robot Adaptation",
+ "visually grounded reactive humanoid control":"Reactive Visuomotor Control"
+}

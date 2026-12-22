@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:41:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1346,
+    "completion_tokens": 171,
+    "total_tokens": 1517,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 194
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "software engineering",
+        "name": "software engineering",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I think the \"difficulty\" of software engineering is essentially constant no matter what abstraction level you move to, because human cognition adapts to new tools until it can fully utilize itself.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Tools",
+        "name": "software engineering tools",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Tools are only affordances, not a magic wand that makes work disappear.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "unit_id": "2121746130409238633",
+  "at": "2026-12-21T06:49:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1238,
+    "completion_tokens": 183,
+    "total_tokens": 1421,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 214
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "interpolate",
+        "name": "interpolation vs search",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Obviously a differentiable curve fitted via SGD can only interpolate. That's true by construction. But if you use this curve as a sampling guide in a search process, then you're doing search, you're no longer interpolating at all.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Theorem proving is search",
+        "name": "search-based reasoning",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Theorem proving is search. Reasoning chain generation is search.",
+        "ref": -1
+      }
+    ]
+  }
+}

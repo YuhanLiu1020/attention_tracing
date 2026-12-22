@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:09:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 565,
+    "completion_tokens": 112,
+    "total_tokens": 677,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 181
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Antigravity",
+        "Lots of work we've done to make Antigravity the best harness for complex tasks using Gemini."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "AA Coding agent Index",
+        "Neon using AGY CLI is now #1 on AA Coding agent Index"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "SWE-sweep",
+        "a massive jump over mini-swe on SWE-sweep, a bug finding and fixing eval on large codebases."
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

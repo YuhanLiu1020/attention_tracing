@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:09:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 508,
+    "completion_tokens": 77,
+    "total_tokens": 585,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 252
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Antigravity",
+        "New Antigravity release the day after Thanksgiving with many improvements!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Auto mode",
+        "We’ve further reduced unnecessary approvals in Auto mode by 15%"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "GitHub integrations",
+        "closed the loop for developers with native GitHub integrations."
+      ]
+    ]
+  }
+}

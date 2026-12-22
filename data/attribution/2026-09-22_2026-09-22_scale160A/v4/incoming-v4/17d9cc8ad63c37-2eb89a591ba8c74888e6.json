@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T14:53:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2245,
+    "completion_tokens": 475,
+    "total_tokens": 2720,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 965
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "far transfer",
+        "name": "Far Transfer",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But far transfer doesn't: getting good at chess doesn't make you good at RTSes.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "near transfer",
+        "name": "Near Transfer",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "To be clear, near transfer does happen, getting good at one RTS makes you better at other RTSes.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LRMs",
+        "name": "Large Reasoning Models",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "This might or might not also be the case for LRMs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "ARC-AGI",
+        "name": "ARC-AGI",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Performance on ARC-AGI does show strong correlation with model abilities in other domains, like math and code.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "fluid intelligence",
+        "name": "Fluid Intelligence",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "clearly they can generalize in-domain, so they have substantial levels of fluid intelligence now.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "data efficiency gap",
+        "name": "Data Efficiency Gap",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "it won't learn as fast as you, there's a 4-6 OOM data efficiency gap IMO.",
+        "ref": -1
+      }
+    ]
+  }
+}

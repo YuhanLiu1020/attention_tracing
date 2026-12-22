@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:02:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1968,
+    "completion_tokens": 245,
+    "total_tokens": 2213,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 688
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "New paper on compute-optimal scaling prescriptions for data constrained pre-training",
+        "name": "compute-optimal scaling prescriptions for data constrained pre-training",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "New paper on compute-optimal scaling prescriptions for data constrained pre-training.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ensembling",
+        "name": "Ensembling",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Our prescriptions include a return of ensembling in compute-optimal training",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "surprising pathologies of past approaches",
+        "name": "Past Scaling Prescription Pathologies",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "uncover surprising pathologies of past approaches!",
+        "ref": -1
+      }
+    ]
+  }
+}

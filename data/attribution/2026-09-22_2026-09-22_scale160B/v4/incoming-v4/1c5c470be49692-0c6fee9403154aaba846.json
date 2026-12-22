@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:06:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1927,
+    "completion_tokens": 79,
+    "total_tokens": 2006,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 135
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "continual harness",
+        "name": "Continual Agent Harness",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "This is what they did during training in continual harness in pokemon",
+        "ref": -1
+      }
+    ]
+  }
+}

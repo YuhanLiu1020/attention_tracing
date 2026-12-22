@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2233,
+    "completion_tokens": 301,
+    "total_tokens": 2534,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 313
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Applications",
+        "Agent Query Interfaces",
+        "智能体以低成本快速发起大量查询的接口，区别于通用智能体运行框架。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Coding Agent Harnesses",
+        "面向代码理解、生成和修改任务的单智能体运行框架，区别于通用智能体运行框架。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Swarm Communication",
+        "多智能体群体中用于协调、引导和训练群体行为的通信机制。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harness Optimization",
+        "对单智能体运行框架进行性能与效率优化的工程改进。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harness Optimization",
+        "对单智能体运行框架进行性能与效率优化的工程改进。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Orchestration",
+        "Large-Scale Agent Swarms",
+        "大规模多智能体群体的实际运行、扩展与协调。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Steering",
+        "对多智能体行为进行观察并在偏离目标时施加引导。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harness Optimization",
+        "对单智能体运行框架进行性能与效率优化的工程改进。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Scaling",
+        "将多智能体系统扩展到大规模数量并保持协调。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Memory",
+        "智能体在运行中构建、组织和修正自身记忆的机制。"
+      ]
+    ]
+  }
+}

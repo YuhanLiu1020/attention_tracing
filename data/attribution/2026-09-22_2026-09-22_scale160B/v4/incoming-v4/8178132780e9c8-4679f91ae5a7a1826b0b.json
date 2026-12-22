@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:06:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2170,
+    "completion_tokens": 372,
+    "total_tokens": 2542,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 890
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Quail",
+        "name": "Quail",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "@sh_reya  and colleagues are building Quail, an open-source SQL engine designed from the ground up to be AI-native. Quail jointly plans SQL queries and model inference to maximize KV cache hits and throughput, resulting in dramatically faster, cost-efficient queries (see graphs below).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI functions",
+        "name": "AI Functions in SQL",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "DBs like Snowflake and BigQuery already have AI functions, but these tend to be slow and prohibitively expensive.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "agent traces",
+        "name": "Agent Trace Analysis",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Also, naively asking your coding agent to look at traces becomes expensive and slow at scale.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "KV cache hits",
+        "name": "KV Cache Reuse",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Quail jointly plans SQL queries and model inference to maximize KV cache hits and throughput, resulting in dramatically faster, cost-efficient queries (see graphs below).",
+        "ref": -1
+      }
+    ]
+  }
+}

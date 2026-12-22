@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T11:33:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1078,
+    "completion_tokens": 111,
+    "total_tokens": 1189,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 694
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "ML Systems",
+        "MLX Backend"
+      ],
+      [
+        1,
+        "NEST",
+        "Compute Infrastructure",
+        "Heterogeneous Cluster Autoscaling"
+      ],
+      [
+        2,
+        "NEST",
+        "ML Systems",
+        "Pluggable Backend"
+      ],
+      [
+        3,
+        "NEST",
+        "Compute Infrastructure",
+        "Capacity Spike Glut"
+      ],
+      [
+        4,
+        "NEST",
+        "Compute Infrastructure",
+        "Deployment Friction"
+      ],
+      [
+        5,
+        "NEST",
+        "ML Systems",
+        "Backend-Agnostic Implementations"
+      ],
+      [
+        6,
+        "NEST",
+        "AI Economics",
+        "Datacenter Capex"
+      ]
+    ]
+  }
+}

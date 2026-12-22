@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:10:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2023,
+    "completion_tokens": 76,
+    "total_tokens": 2099,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 743
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "CI guards",
+        "name": "CI Guards",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I can add CI guards that block changing those systems without multiple reviewers",
+        "ref": -1
+      }
+    ]
+  }
+}

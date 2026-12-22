@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 452,
+    "completion_tokens": 28,
+    "total_tokens": 480,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 196
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Luna",
+        "Luna is on the pareto frontier for intelligence/$"
+      ]
+    ]
+  }
+}

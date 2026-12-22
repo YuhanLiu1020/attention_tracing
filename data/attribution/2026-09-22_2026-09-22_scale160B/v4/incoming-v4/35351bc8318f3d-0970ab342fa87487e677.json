@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:00:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2110,
+    "completion_tokens": 532,
+    "total_tokens": 2642,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 830
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "benchmark quality is abysmal",
+        "name": "Benchmark Quality",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I’ve been looking at public benchmark traces for 48 hours straight and I can tell you that benchmark quality is abysmal.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "Graders not setup correctly",
+        "name": "Grader Configuration Errors",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "- Graders not setup correctly",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "Harnesses and environments that are slop coded and not really testing what you think they are",
+        "name": "Agent Harness Validity",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "- Harnesses and environments that are slop coded and not really testing what you think they are, meaning the agent is doing the right thing but still getting dinged",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "half specified environment that doesn’t return feedback or errors if a tool call is made incorrectly",
+        "name": "Tool Call Feedback",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "- Dumb tests like running in a half specified environment that doesn’t return feedback or errors if a tool call is made incorrectly so agent can’t even correct itself",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "Straight up incorrect assertions",
+        "name": "Incorrect Test Assertions",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "- Straight up incorrect assertions",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "Not giving agents sensible tools in the first place or not using the APIs properly",
+        "name": "Agent Tool Provisioning",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "- Not giving agents sensible tools in the first place or not using the APIs properly",
+        "ref": -1
+      }
+    ]
+  }
+}

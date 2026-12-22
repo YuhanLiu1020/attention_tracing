@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:22:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 518,
+    "completion_tokens": 106,
+    "total_tokens": 624,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "NoPE attention",
+        "NoPE attention still dilutes once there are more keys than the logit scale was trained for"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "beyond 32k",
+        "beyond 32k you'd want Llama 4-style temperature scaling on the 12 attention layers"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "temperature scaling",
+        "beyond 32k you'd want Llama 4-style temperature scaling on the 12 attention layers"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1924,
+    "completion_tokens": 93,
+    "total_tokens": 2017,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 644
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "deterministic layers of the harness",
+        "name": "Agent Harness Deterministic Layers",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "There could be a bug in the deterministic layers of the harness making it possible to use user blacklisted tools.",
+        "ref": -1
+      }
+    ]
+  }
+}

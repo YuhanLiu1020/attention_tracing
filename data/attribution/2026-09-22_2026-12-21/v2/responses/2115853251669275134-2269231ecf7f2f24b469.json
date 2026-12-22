@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1414,
+    "completion_tokens": 92,
+    "total_tokens": 1506,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 262
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "NyoomFloat12",
+        "name": "NyoomFloat12",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "NyoomFloat12 was accepted to NeurIPS, and @__sylvie_l__ will be presenting it in Sydney!",
+        "ref": -1
+      }
+    ]
+  }
+}

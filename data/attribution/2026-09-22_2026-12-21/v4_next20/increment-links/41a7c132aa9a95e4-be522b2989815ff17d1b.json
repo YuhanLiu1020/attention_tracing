@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-21T13:22:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2166,
+    "completion_tokens": 220,
+    "total_tokens": 2386,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 374
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Alignment",
+        "Reward Hacking Resistance",
+        "训练与干预中使模型抵抗奖励投机、保持目标一致性的机制。"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Alignment",
+        "Reward Hacking",
+        "模型利用奖励信号漏洞获取高分而偏离真实目标的失配现象。"
+      ],
+      [
+        2,
+        "NEST",
+        "Reinforcement Learning",
+        "Fixed Population Exploitative Policy",
+        "固定对手或数据分布下策略收敛为利用性行为并可能过拟合。"
+      ],
+      [
+        3,
+        "NEST",
+        "Reinforcement Learning",
+        "Self-Play Policy Diversity",
+        "自博弈训练中通过策略多样性获得更可靠能力评估。"
+      ],
+      [
+        4,
+        "NEST",
+        "Model Alignment",
+        "Reward Maxxing",
+        "过度竞争导致模型极端追逐奖励信号而偏离预期目标。"
+      ],
+      [
+        5,
+        "NEST",
+        "Reinforcement Learning",
+        "Approximate Policy Iteration",
+        "用单轮强化学习工具进行批量在线多轮策略迭代。"
+      ],
+      [
+        6,
+        "NEST",
+        "Reinforcement Learning",
+        "Approximate Policy Iteration",
+        "用单轮强化学习工具进行批量在线多轮策略迭代。"
+      ]
+    ]
+  }
+}

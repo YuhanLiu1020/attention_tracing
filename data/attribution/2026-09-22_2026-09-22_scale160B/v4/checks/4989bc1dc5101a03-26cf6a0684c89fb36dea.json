@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:25:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 557,
+    "completion_tokens": 124,
+    "total_tokens": 681,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 173
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "math data",
+        "gpt 7 will help you generate high quality math data not a math phd"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "collecting data",
+        "once you have superintelligence why do you need postdocs/phds/experts collecting data for different verticals when you have silicon minds"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "$100M ARR",
+        "additionally \"doing over $100M\" is often, in practice, a one time $8M contract and then they call it $100M ARR :p"
+      ]
+    ]
+  }
+}

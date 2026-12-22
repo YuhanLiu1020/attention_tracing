@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T16:04:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2022,
+    "completion_tokens": 101,
+    "total_tokens": 2123,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 230
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Reasoning Models",
+        "Autoregressive Sampling Limits",
+        "仅指自回归采样在真实物理任务中的能力边界，不涉及推理时额外搜索策略。"
+      ],
+      [
+        1,
+        "NEST",
+        "Generative Media",
+        "MD Emulation",
+        "指用生成模型模拟分子动力学轨迹，区别于一般三维内容生成。"
+      ],
+      [
+        2,
+        "NEST",
+        "Generative Media",
+        "Time Conditional Sampling",
+        "指按时间条件生成分子动力学状态，区别于通用视频或时序生成。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T10:42:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 468,
+    "completion_tokens": 42,
+    "total_tokens": 510,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 212
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "adaptive attacker",
+        "What signal can the adaptive attacker iterate on? Do you assume full access to the user intent, rollouts, context, etc.?"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T16:06:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 567,
+    "completion_tokens": 70,
+    "total_tokens": 637,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 183
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "d1-3B",
+        "d1-3B has impeccable performance in text and vision"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "d1-omni-600M",
+        "d1-omni-600M supports text, vision, and audio!"
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

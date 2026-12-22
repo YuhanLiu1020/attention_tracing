@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:41:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1299,
+    "completion_tokens": 238,
+    "total_tokens": 1537,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 147
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "wilddet3d",
+        "name": "wilddet3d",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Actually our wilddet3d detector is initiated from SAM3 and training with 3d grounding tasks",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "SAM3",
+        "name": "SAM3",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "our wilddet3d detector is initiated from SAM3",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "sam2act",
+        "name": "sam2act",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "for SAM + Policy you might refer to a prev work from our group: https://sam2act.github.io/",
+        "ref": -1
+      }
+    ]
+  }
+}

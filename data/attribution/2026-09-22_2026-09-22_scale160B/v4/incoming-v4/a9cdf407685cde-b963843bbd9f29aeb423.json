@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:04:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1940,
+    "completion_tokens": 172,
+    "total_tokens": 2112,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 148
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "cheating in real-time game evals",
+        "name": "Real-Time Game Eval Cheating",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "From my game eval experiments this is behavior we have to actively block to prevent cheating in real-time game evals.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "extra thinking",
+        "name": "Test-Time Compute",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Ideally I would prefer if the agent first got somewhere safe if it needed to do extra thinking",
+        "ref": -1
+      }
+    ]
+  }
+}

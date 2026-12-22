@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:06:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 488,
+    "completion_tokens": 60,
+    "total_tokens": 548,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 232
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "fp4",
+        "kind of a silly assumption that we did fp4 only for inkling small pretraining. it is for all of our training and sampling across all of our model program. That's a really big time and $ savings."
+      ]
+    ]
+  }
+}

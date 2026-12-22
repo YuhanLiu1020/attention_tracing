@@ -1,0 +1,47 @@
+{
+  "unit_id": "2104993851903815978",
+  "at": "2026-12-21T06:49:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1224,
+    "completion_tokens": 175,
+    "total_tokens": 1399,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 200
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "human-level generality in artificial intelligence",
+        "name": "human-level generality evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "What is a way to test human-level generality in artificial intelligence?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ARC-AGI-(n+1)",
+        "name": "ARC-AGI-(n+1)",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "\"The meta-benchmark of being able to pass ARC-AGI-(n+1) immediately upon release\"",
+        "ref": -1
+      }
+    ]
+  }
+}

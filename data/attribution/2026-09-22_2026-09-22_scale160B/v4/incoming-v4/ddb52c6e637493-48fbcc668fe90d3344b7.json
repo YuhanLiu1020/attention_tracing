@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:02:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2026,
+    "completion_tokens": 237,
+    "total_tokens": 2263,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 234
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "CVEs",
+        "name": "CVE Vulnerability Discovery",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You should hopefully know from the flood of CVEs that we and also Anthropic are being assigned.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Anthropic",
+        "name": "Anthropic",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "we and also Anthropic are being assigned",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "security release pages",
+        "name": "Security Release Advisories",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "There is actually a true \"race to the top\" happening deep in like the security release pages of software like Firefox and Chrome right now",
+        "ref": -1
+      }
+    ]
+  }
+}

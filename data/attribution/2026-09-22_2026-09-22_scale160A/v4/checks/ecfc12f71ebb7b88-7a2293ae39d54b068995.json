@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-21T15:22:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 582,
+    "completion_tokens": 120,
+    "total_tokens": 702,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 198
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Qwen4 35B MTP",
+        "Official Qwen4 35B MTP update!\nWe found it 15% - 20% faster for all draft tokens >= 2!"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "build",
+        0,
+        "grafting script",
+        "We made a grafting script with a SHA verfication part to confirm only the last MTP module in shard 0 gets updated for Unsloth quants - so no need to re-download GGUFs!"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

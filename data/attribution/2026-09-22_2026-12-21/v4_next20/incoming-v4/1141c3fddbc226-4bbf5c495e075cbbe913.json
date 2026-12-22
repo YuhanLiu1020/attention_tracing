@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T13:17:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1980,
+    "completion_tokens": 263,
+    "total_tokens": 2243,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 700
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "jagged frontier metaphor",
+        "name": "Jagged Capability Frontier",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Tbh the jagged frontier metaphor is a bit lost on me since current methods involve adding new areas to the dataset rather than instantly generalizing.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "current methods involve adding new areas to the dataset rather than instantly generalizing",
+        "name": "Dataset Coverage Generalization Gap",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "current methods involve adding new areas to the dataset rather than instantly generalizing",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "compositional build skills from their training data/environments",
+        "name": "Compositional Skill Building",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Rather models compositional build skills from their training data/environments",
+        "ref": -1
+      }
+    ]
+  }
+}

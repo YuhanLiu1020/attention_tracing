@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:24:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2048,
+    "completion_tokens": 380,
+    "total_tokens": 2428,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 768
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Astra xhigh@codex",
+        "name": "Astra xhigh@codex",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "6.3 Astra xhigh@codex: Got everything right except the first 2 characters, and finished in 15 mins (the fastest).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Opus 5.5 Max@claude code",
+        "name": "Opus 5.5 Max@claude code",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Opus 5.5 Max@claude code: Gave up after 40 mins, claiming it couldn't read it.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Carbon High@antigravity",
+        "name": "Carbon High@antigravity",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Carbon High@antigravity: Only got 4 characters right.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Neon xhigh@antigravity",
+        "name": "Neon xhigh@antigravity",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Neon xhigh@antigravity: The only model to get it 100% right, after nearly 2 hours of work. Super persistent.",
+        "ref": -1
+      }
+    ]
+  }
+}

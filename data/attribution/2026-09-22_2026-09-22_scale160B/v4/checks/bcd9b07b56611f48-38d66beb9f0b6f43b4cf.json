@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T16:06:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 508,
+    "completion_tokens": 62,
+    "total_tokens": 570,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 252
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Neon",
+        "After weeks of running evals and building daily with Gemini 4 Neon, I realized that many of the guardrails, skills, and rules I wrote for older models were slowing it down."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

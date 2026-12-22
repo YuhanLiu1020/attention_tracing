@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:21:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 543,
+    "completion_tokens": 105,
+    "total_tokens": 648,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 159
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "human performance is not the ceiling",
+        "There's a widespread perception that because LLMs are trained on human data, they can only imitate or interpolate human performance. In truth, human performance is not the ceiling, and we're seeing that clearly in math."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "LLMs are trained on human data",
+        "There's a widespread perception that because LLMs are trained on human data, they can only imitate or interpolate human performance."
+      ]
+    ]
+  }
+}

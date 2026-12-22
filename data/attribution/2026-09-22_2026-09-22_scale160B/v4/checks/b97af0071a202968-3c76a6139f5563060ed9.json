@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:10:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 469,
+    "completion_tokens": 41,
+    "total_tokens": 510,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 213
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "qwen4",
+        "It works as good as I can make it on qwen4 all the way to fable 5.2"
+      ]
+    ]
+  }
+}

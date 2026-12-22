@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:23:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1934,
+    "completion_tokens": 150,
+    "total_tokens": 2084,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 654
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GPU \"unlocks\"",
+        "name": "GPU Unlocking",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Are all these GPU \"unlocks\" legit?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "numerics aren't broken",
+        "name": "GPU Unlock Numerical Correctness",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Are people making sure the numerics aren't broken?",
+        "ref": -1
+      }
+    ]
+  }
+}

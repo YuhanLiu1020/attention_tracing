@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:06:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2102,
+    "completion_tokens": 149,
+    "total_tokens": 2251,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408
+    },
+    "prompt_cache_hit_tokens": 1408,
+    "prompt_cache_miss_tokens": 694
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "AI benchmarks should report error bars",
+        "name": "Benchmark Error Bars",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "AI benchmarks should report error bars.  Very few do.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "data literacy in AI",
+        "name": "AI Data Literacy",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "we are still lacking data literacy in AI",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T16:06:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 504,
+    "completion_tokens": 34,
+    "total_tokens": 538,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 248
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "mention"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "experimental checkpoint",
+        "This is an experimental checkpoint you can test for free today."
+      ]
+    ]
+  }
+}

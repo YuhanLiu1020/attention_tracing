@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:41:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1637,
+    "completion_tokens": 198,
+    "total_tokens": 1835,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 485
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "sandbagging behavior",
+        "name": "sandbagging behavior",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "If the latter, it's easy to imagine how this would cause sandbagging behavior, even if that wasn't the intention.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "research capabilities were limited",
+        "name": "capability limitation in LLM research",
+        "sector": "foundation",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Anthropic didn't share anything about how the research capabilities were limited -- was it \"we trained on less of that data\" or \"we did a training step at the end to damage those capabilities\"?",
+        "ref": -1
+      }
+    ]
+  }
+}

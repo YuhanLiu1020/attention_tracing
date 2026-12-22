@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1970,
+    "completion_tokens": 91,
+    "total_tokens": 2061,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 690
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "self-retrospection",
+        "name": "Self-Retrospection",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Surprising finding: self-retrospection alone can teach a model about the task, with no direct reward or labels.",
+        "ref": -1
+      }
+    ]
+  }
+}

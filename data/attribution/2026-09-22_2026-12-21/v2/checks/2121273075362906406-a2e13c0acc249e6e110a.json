@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T10:42:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 545,
+    "completion_tokens": 65,
+    "total_tokens": 610,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 161
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "experiment",
+        0,
+        "DeepSeek 4.1 flash max",
+        "DeepSeek 4.1 flash max is the first open-weight model we tested that gets over 1% in our extremely challenging bug-finding benchmark!"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

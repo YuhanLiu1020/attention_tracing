@@ -1,0 +1,61 @@
+{
+  "unit_id": "2106217086892835304",
+  "at": "2026-12-21T06:49:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1257,
+    "completion_tokens": 230,
+    "total_tokens": 1487,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 233
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gem 4",
+        "name": "Gemini 4 Argon",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "build",
+        "stance": "mixed",
+        "relation": "own",
+        "evidence_quote": "First public release that I directly worked on, and honored to have contributed to this model's reasoning recipe.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "reasoning recipe",
+        "name": "reasoning recipe",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "honored to have contributed to this model's reasoning recipe",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "output limit beyond 64k",
+        "name": "output length limit",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "One visible thing I pushed for was extending our output limit beyond 64k.",
+        "ref": -1
+      }
+    ]
+  }
+}

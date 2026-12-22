@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T16:02:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2087,
+    "completion_tokens": 505,
+    "total_tokens": 2592,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 807
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Mechanistic interpretability",
+        "name": "Mechanistic Interpretability",
+        "sector": "safety",
+        "leaf": "interpretability",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Mechanistic interpretability was a huge missed opportunity.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "understanding the roles of individual neurons",
+        "name": "Neuron-Level Interpretability",
+        "sector": "safety",
+        "leaf": "interpretability",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Instead, it was a bait and switch into an extremely niche, esoteric, and largely ill-conceived effort around understanding the roles of individual neurons.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "interpretability",
+        "name": "Interpretability Scope Narrowing",
+        "sector": "safety",
+        "leaf": "interpretability",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "if someone says they work on “interpretability” it does not mean what one would naively assume, e.g., interpretable methods, algorithms, representations, or model deconstruction, understanding the data, etc., but rather sparse autoencoders, influence functions, saliency maps.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "sparse autoencoders",
+        "name": "Sparse Autoencoders",
+        "sector": "safety",
+        "leaf": "interpretability",
+        "role": "context",
+        "action": "mention",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "but rather sparse autoencoders, influence functions, saliency maps.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "influence functions",
+        "name": "Influence Functions",
+        "sector": "safety",
+        "leaf": "interpretability",
+        "role": "context",
+        "action": "mention",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "but rather sparse autoencoders, influence functions, saliency maps.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "saliency maps",
+        "name": "Saliency Maps",
+        "sector": "safety",
+        "leaf": "interpretability",
+        "role": "context",
+        "action": "mention",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "but rather sparse autoencoders, influence functions, saliency maps.",
+        "ref": -1
+      }
+    ]
+  }
+}

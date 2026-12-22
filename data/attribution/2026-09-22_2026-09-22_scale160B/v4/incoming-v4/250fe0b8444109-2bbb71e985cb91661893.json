@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1953,
+    "completion_tokens": 71,
+    "total_tokens": 2024,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 673
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "codex",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "远程 macmini上基本只有 codex在工作",
+        "ref": -1
+      }
+    ]
+  }
+}

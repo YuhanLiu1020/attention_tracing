@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:53:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1993,
+    "completion_tokens": 353,
+    "total_tokens": 2346,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 713
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "safety of each conversation in context",
+        "name": "In-Context Safety Assessment",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Turns out you can just ask Claude to assess the safety of each conversation in context. It catches most of what a prompted classifier does, generalizes to unseen harms, and improves as models do.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Claude",
+        "name": "Claude",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Turns out you can just ask Claude to assess the safety of each conversation in context.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "prompted classifier",
+        "name": "Prompted Classifier",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "context",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "It catches most of what a prompted classifier does, generalizes to unseen harms, and improves as models do.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "safeguards blog",
+        "name": "Safeguards Blog",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "This is also the first post in the new safeguards blog where we hope to share more of our work in the future!",
+        "ref": -1
+      }
+    ]
+  }
+}

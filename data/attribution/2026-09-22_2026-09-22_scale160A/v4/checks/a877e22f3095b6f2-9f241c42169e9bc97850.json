@@ -1,0 +1,71 @@
+{
+  "at": "2026-12-21T16:03:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 713,
+    "completion_tokens": 228,
+    "total_tokens": 941,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 329
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "FineDNA",
+        "Happy to share 🧬 FineDNA, a multi-stage dataset to teach LLMs the meaning of life:"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "multi-stage dataset",
+        "Happy to share 🧬 FineDNA, a multi-stage dataset to teach LLMs the meaning of life:"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Mid-training",
+        "Mid-training: 300B+ tokens of genomic sequences, papers and web pages mixing DNA and text."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "SFT",
+        "SFT: 200k samples spanning DNA computation, sequence analysis, and variant effect prediction."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "deterministic verifiers",
+        "Grounded in real DNA sequences with deterministic verifiers to prevent hallucinations."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "hallucinations",
+        "Grounded in real DNA sequences with deterministic verifiers to prevent hallucinations."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "DNA understanding tasks",
+        "Models trained on FineDNA can \"chat with DNA\" and match the performance of frontier models on DNA understanding tasks."
+      ],
+      [
+        7,
+        "context"
+      ]
+    ]
+  }
+}

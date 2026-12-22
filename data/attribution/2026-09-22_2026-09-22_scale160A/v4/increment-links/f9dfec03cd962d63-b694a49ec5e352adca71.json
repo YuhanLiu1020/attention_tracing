@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2277,
+    "completion_tokens": 277,
+    "total_tokens": 2554,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 357
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Continuous Representation Prediction",
+        "预测连续抽象表示而非离散符号的模型生成路径。"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "Autoregressive Token Prediction",
+        "逐 token 自回归生成并以结束符终止的模型计算路径。"
+      ],
+      [
+        2,
+        "NEST",
+        "Machine Intelligence",
+        "LLM Human-Level Intelligence",
+        "以大语言模型作为通向人类水平智能路径的能力判断。"
+      ],
+      [
+        3,
+        "NEST",
+        "Model Architectures",
+        "Continuous Diffusion Distillation",
+        "通过连续扩散蒸馏实现并行 token 生成的模型机制。"
+      ],
+      [
+        4,
+        "NEST",
+        "Model Architectures",
+        "Auto-Regressive Prediction",
+        "自回归预测离散序列并依赖推理时搜索的生成路径。"
+      ],
+      [
+        5,
+        "NEST",
+        "Model Architectures",
+        "Generative Prediction",
+        "面向离散 token 序列的生成式预测路径。"
+      ],
+      [
+        6,
+        "NEST",
+        "Machine Intelligence",
+        "Novel Concept Generation",
+        "超越 token 序列搜索而生成全新概念的能力。"
+      ],
+      [
+        7,
+        "NEST",
+        "Model Architectures",
+        "Joint Embedding Architectures",
+        "以联合嵌入而非重建进行表示学习的模型架构。"
+      ],
+      [
+        8,
+        "NEST",
+        "Model Architectures",
+        "Delta-Rule Linear Attention",
+        "采用 delta 规则更新的线性注意力层结构。"
+      ],
+      [
+        9,
+        "NEST",
+        "Learning Generalization",
+        "Frozen Model Learning Limits",
+        "冻结模型下提示改进无法改变学习器本身的能力边界。"
+      ]
+    ]
+  }
+}

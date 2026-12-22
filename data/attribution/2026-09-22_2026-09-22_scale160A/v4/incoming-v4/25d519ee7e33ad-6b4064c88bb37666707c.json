@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:53:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2023,
+    "completion_tokens": 281,
+    "total_tokens": 2304,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 743
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "SEARCH",
+        "name": "Discrete Token Search",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "It's absolutely NOT auto-regressive token prediction in the sense that multiple hypothesized sequence of tokens/actions can be evaluated without being produced on the output. \nThat's what I mean by SEARCH.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "generation-selection of discrete token sequences",
+        "name": "Generation Selection Search Efficiency",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Though there are way more efficient ways to perform search than generation-selection of discrete token sequences.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "auto-regressive token prediction",
+        "name": "Autoregressive Token Prediction",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "It's absolutely NOT auto-regressive token prediction in the sense that multiple hypothesized sequence of tokens/actions can be evaluated without being produced on the output.",
+        "ref": -1
+      }
+    ]
+  }
+}

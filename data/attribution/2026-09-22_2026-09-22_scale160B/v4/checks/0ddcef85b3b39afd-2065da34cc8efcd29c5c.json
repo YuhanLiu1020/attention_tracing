@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:07:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 549,
+    "completion_tokens": 190,
+    "total_tokens": 739,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 165
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Iterative Policy Optimization (IterPO)",
+        "Sharing our NeurIPS paper on Iterative Policy Optimization (IterPO): batch-online multi-turn RL via approximate policy iteration, using only single-turn RL tools (reward modeling + GRPO) and importantly, no simulator!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "batch-online multi-turn RL",
+        "Sharing our NeurIPS paper on Iterative Policy Optimization (IterPO): batch-online multi-turn RL via approximate policy iteration, using only single-turn RL tools (reward modeling + GRPO) and importantly, no simulator!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "approximate policy iteration",
+        "Sharing our NeurIPS paper on Iterative Policy Optimization (IterPO): batch-online multi-turn RL via approximate policy iteration, using only single-turn RL tools (reward modeling + GRPO) and importantly, no simulator!"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

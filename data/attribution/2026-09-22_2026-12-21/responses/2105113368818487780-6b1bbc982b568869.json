@@ -1,0 +1,89 @@
+{
+  "unit_id": "2105113368818487780",
+  "at": "2026-12-21T06:50:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1388,
+    "completion_tokens": 421,
+    "total_tokens": 1809,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 364
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "MolmoAct2",
+        "name": "MolmoAct2",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "In MolmoAct2, we try to answer these 3 questions:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Which kinds of VLM training benefit VLAs?",
+        "name": "VLM training for VLAs",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "1. Which kinds of VLM training benefit VLAs?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Which VLA architecture choices make a difference?",
+        "name": "VLA architecture choices",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "2. Which VLA architecture choices make a difference?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "how do we train a policy that works out of the box on real robots?",
+        "name": "real-robot policy training",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "3. Most importantly, how do we train a policy that works out of the box on real robots?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Scaling is important for robotics",
+        "name": "scaling for robotics",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Scaling is important for robotics, but \"what we scale\" matters just as much as \"how much we scale\"",
+        "ref": -1
+      }
+    ]
+  }
+}

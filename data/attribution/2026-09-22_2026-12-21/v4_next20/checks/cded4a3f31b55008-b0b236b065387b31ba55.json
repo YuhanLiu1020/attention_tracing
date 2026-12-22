@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T13:21:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 495,
+    "completion_tokens": 78,
+    "total_tokens": 573,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 239
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Agent swarms",
+        "Agent swarms turn software work into dependency graphs and state machines."
+      ],
+      [
+        1,
+        "experiment",
+        0,
+        "Prime Agent",
+        "We limit-tested this by having Prime Agent automate its own Rust rewrite."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "CLI agents",
+        "Now enjoy one of the fastest CLI agents :)"
+      ]
+    ]
+  }
+}

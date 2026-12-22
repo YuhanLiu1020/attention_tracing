@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2030,
+    "completion_tokens": 189,
+    "total_tokens": 2219,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 750
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "level-5 autonomous driving",
+        "name": "Level-5 Autonomous Driving",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "We have superintelligence  but we still don't have level-5 autonomous driving.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "robots that can come close to doing what an 8 year old can do with no prior training",
+        "name": "Robot Generalization Gap",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "We don't have robots that can come close to doing what an 8 year old can do with no prior training.",
+        "ref": -1
+      }
+    ]
+  }
+}

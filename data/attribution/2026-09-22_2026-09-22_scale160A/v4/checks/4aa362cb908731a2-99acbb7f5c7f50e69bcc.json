@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 550,
+    "completion_tokens": 134,
+    "total_tokens": 684,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 166
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "fine-tune an LLM",
+        "Naturally, you can always fine-tune an LLM to correctly answer any particular question, which is exactly why the following version of GPT could respond correctly (thousands of folks listening to me immediately entered the question in ChatGPT, which made it part of the training set)."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "understand the physical world",
+        "But that doesn't make LLM understand the physical world. \nThey still suck at it. \n\nWe do have systems that are starting to understand the physical world. \nThey are just not LLMs."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:21:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1912,
+    "completion_tokens": 236,
+    "total_tokens": 2148,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 632
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude Code",
+        "name": "Claude Code",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Super simple way to use open models in Claude Code, CODEX and other harnesses! Very useful!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "CODEX",
+        "name": "CODEX",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Super simple way to use open models in Claude Code, CODEX and other harnesses! Very useful!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open models",
+        "name": "Open Models",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Super simple way to use open models in Claude Code, CODEX and other harnesses! Very useful!",
+        "ref": -1
+      }
+    ]
+  }
+}

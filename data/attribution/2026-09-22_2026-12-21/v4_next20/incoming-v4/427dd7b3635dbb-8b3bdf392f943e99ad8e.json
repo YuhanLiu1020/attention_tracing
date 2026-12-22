@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:16:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1925,
+    "completion_tokens": 90,
+    "total_tokens": 2015,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 645
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agentic commerce",
+        "name": "Agentic Commerce",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "good real world example of why not all agentic commerce in not computer use and requires interaction with other agents (people or ai)",
+        "ref": -1
+      }
+    ]
+  }
+}

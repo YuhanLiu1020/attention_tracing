@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1890,
+    "completion_tokens": 82,
+    "total_tokens": 1972,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 610
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vllm_project",
+        "name": "vllm_project",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Let’s keep bringing @vllm_project to more chips!",
+        "ref": -1
+      }
+    ]
+  }
+}

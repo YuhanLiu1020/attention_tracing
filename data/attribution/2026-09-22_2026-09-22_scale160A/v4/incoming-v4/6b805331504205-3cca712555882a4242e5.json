@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1922,
+    "completion_tokens": 203,
+    "total_tokens": 2125,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 642
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open source AI",
+        "name": "Open Source AI",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Not make open source AI illegal because of some imaginary risk.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Nvidia",
+        "name": "Nvidia",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Nvidia and Meta are pro open source.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Meta",
+        "name": "Meta",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Nvidia and Meta are pro open source.",
+        "ref": -1
+      }
+    ]
+  }
+}

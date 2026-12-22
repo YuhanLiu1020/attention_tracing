@@ -1,0 +1,172 @@
+{
+  "at": "2026-12-21T15:21:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 3281,
+    "completion_tokens": 1231,
+    "total_tokens": 4512,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 2001
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GDN-2",
+        "name": "GDN-2",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "So I trained and added Stable GDN-2 models to our Muon scaling ladder(trained at 8k context length). As you can see, GDN-2 has lower lm loss than Stable GDN-2 at every rung of the ladder from 2B to 4B to 7B.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Stable GDN-2",
+        "name": "Stable GDN-2",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "As you can see, GDN-2 has lower lm loss than Stable GDN-2 at every rung of the ladder from 2B to 4B to 7B.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "Stable Gated DeltaNet-2",
+        "name": "Stable Gated DeltaNet-2",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "Last week, a paper titled \"Stable Gated DeltaNet-2\" (https://arxiv.org/abs/2611.34051v2) was making rounds around X.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "RULER",
+        "name": "RULER",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We also did 128K context extension for both variants following standard recipes and GDN-2 scores 81.6 vs 79.3 for Stable GDN-2 averaged over 13 tasks on RULER.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "dataset",
+        "surface": "ProLong",
+        "name": "ProLong",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "Every model is trained from random init directly at 64K, for 82.78B tokens of ProLong (a corpus built for continued training of already-pretrained models, used here as the pretraining set), at a constant 3e-4 that is never decayed, on one seed.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "beta guard",
+        "name": "Beta Guard",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "But 6.8 shrinks to 0.8 if they compare to GDN-2 with beta guard (which I will explain later in this writing).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "non-normal",
+        "name": "Non-Normal Erase Matrix",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "When b varies across the channels a key uses, that matrix is non-normal and its spectral norm exceeds 1 (by at most ~1.15 per step), so a long run of such transitions can keep amplifying the state even after writes stop.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "symmetric erase",
+        "name": "Symmetric Erase",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "First, the symmetric erase is from FG²-GDN+. Basically one folds √b into both key factors, erase along u = √b⊙k, write along u, which is Eq. 13 of (https://arxiv.org/abs/2604.19021) verbatim.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "decay-gated residual",
+        "name": "Decay-Gated Residual",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "Second, The decay-gated residual added on top does not undo the coupling. It somehow restates it.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GDN-2 3B Nemotron 3 Nano style latent MoE",
+        "name": "GDN-2 3B Nemotron 3 Nano style latent MoE",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "GDN-2, we have trained a large scale GDN-2 3B Nemotron 3 Nano style latent MoE. The model is trained for 1T tokens and also has a 1M context length.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "GatedDeltaNet-2",
+        "name": "GatedDeltaNet-2",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "In the meantime, feel free to checkout GDN-2 paper and code (https://github.com/NVlabs/GatedDeltaNet-2) and also come to our poster in NeurIPS, Atlanta next Wednesday Dec 9 (Hall C1, Poster Session 1, 10:00 EST).",
+        "ref": -1
+      }
+    ]
+  }
+}

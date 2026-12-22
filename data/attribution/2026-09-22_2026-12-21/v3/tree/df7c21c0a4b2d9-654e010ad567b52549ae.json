@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-21T11:33:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1327,
+    "completion_tokens": 151,
+    "total_tokens": 1478,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1327
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Safety",
+        "Pivotal Act"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Safety",
+        "Propaganda Techniques"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Safety",
+        "Sandbagging Behavior"
+      ],
+      [
+        3,
+        "NEST",
+        "AI Safety",
+        "In-Context Safety Assessment"
+      ],
+      [
+        4,
+        "NEST",
+        "Test-Time Compute",
+        "Gumbel Sampling"
+      ],
+      [
+        5,
+        "NEST",
+        "AI Safety",
+        "Offline Monitoring"
+      ],
+      [
+        6,
+        "NEST",
+        "Model Architectures",
+        "Autoregressive Sampling"
+      ],
+      [
+        7,
+        "NEST",
+        "Test-Time Compute",
+        "Search-Guided Sampling"
+      ],
+      [
+        8,
+        "NEST",
+        "AI Safety",
+        "Gradual Disempowerment"
+      ],
+      [
+        9,
+        "NEST",
+        "AI Safety",
+        "Guardrail Circumvention"
+      ]
+    ]
+  }
+}

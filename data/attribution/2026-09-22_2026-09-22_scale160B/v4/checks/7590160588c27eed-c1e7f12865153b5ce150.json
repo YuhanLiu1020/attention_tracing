@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:24:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 566,
+    "completion_tokens": 121,
+    "total_tokens": 687,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 182
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "typed outputs",
+        "1. Code Mode + typed outputs"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Native Skills with versioning",
+        "2. Native Skills with versioning"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Always-on Events (webhook, stream, poll)",
+        "3. Always-on Events (webhook, stream, poll)"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "MCP Apps",
+        "4. MCP Apps"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "MCP client",
+        "The best harnesses will have the best MCP client"
+      ]
+    ]
+  }
+}

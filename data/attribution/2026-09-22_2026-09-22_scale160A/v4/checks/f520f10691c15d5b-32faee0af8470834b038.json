@@ -1,0 +1,63 @@
+{
+  "at": "2026-12-21T16:03:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 745,
+    "completion_tokens": 143,
+    "total_tokens": 888,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 361
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Carbon-X",
+        "Today we're releasing Carbon-X, a 14B model that brings DNA and natural language together for the first time 🧬"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "hybrid tokenizer",
+        "A new hybrid tokenizer encodes DNA using ~3× fewer tokens than BPE."
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "context"
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "Kimi K3",
+        "Gives other models a DNA specialist subagent: Kimi K3 gains 11.1 points when it consults Carbon-X."
+      ],
+      [
+        7,
+        "context"
+      ],
+      [
+        8,
+        "context"
+      ]
+    ]
+  }
+}

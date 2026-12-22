@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1906,
+    "completion_tokens": 75,
+    "total_tokens": 1981,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 626
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "competitor distillation",
+        "name": "Competitor Distillation",
+        "sector": "reasoning",
+        "leaf": "distillation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "every foundation model bolsters their revenue with competitor distillation",
+        "ref": -1
+      }
+    ]
+  }
+}

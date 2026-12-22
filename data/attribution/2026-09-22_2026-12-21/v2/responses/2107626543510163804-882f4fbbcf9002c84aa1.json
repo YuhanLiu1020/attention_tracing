@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1277,
+    "completion_tokens": 83,
+    "total_tokens": 1360,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "RSI bottleneck",
+        "name": "RSI bottleneck",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Yes, but the fact that this needs to be done is a potential RSI bottleneck",
+        "ref": -1
+      }
+    ]
+  }
+}

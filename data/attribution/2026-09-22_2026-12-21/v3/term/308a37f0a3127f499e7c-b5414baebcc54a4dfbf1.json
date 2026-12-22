@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:32:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 403,
+    "completion_tokens": 7,
+    "total_tokens": 410,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 275
+  },
+  "decision": {
+    "term": "Cognitive Consequences Programming"
+  }
+}

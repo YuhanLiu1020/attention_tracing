@@ -1,0 +1,75 @@
+{
+  "at": "2026-12-21T15:22:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1086,
+    "completion_tokens": 479,
+    "total_tokens": 1565,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 702
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "co-designed training",
+        "In my last post I laid out a plan for \"co-designed training\". If you didn't read it, the tl;dr is plan pretraining, midtraining and posttraining as one curriculum and judge all of it on the final model."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "unclear"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "reinforcement learning in pretraining",
+        "One thing I didn't talk about was reinforcement learning in pretraining. That's what this post is about."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "RLP: Reinforcement as a Pretraining Objective",
+        "I co-authored a paper on exactly this which is RLP: Reinforcement as a Pretraining Objective (https://arxiv.org/abs/2510.01265). The idea is very intuitive. Instead of just predicting the next token, we ask the model to reason about what the next token should be, and reward it by how much that reasoning helped."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "Qwen3-1.7B",
+        "We tested it on Qwen3-1.7B and Nemotron-Nano-12B-v2 and saw big gains in reasoning."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "Nemotron-Nano-12B-v2",
+        "We tested it on Qwen3-1.7B and Nemotron-Nano-12B-v2 and saw big gains in reasoning. On the 12B model the average across our benchmarks went from 42.81% to 61.32%."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "generating rollouts during pretraining",
+        "First, generating rollouts during pretraining needs a lot of software support, and we didn't have it. We had it for established models, obviously, but not for a new base model we had just started pretraining. So RLP was missing the one thing it can't work without which is the ability to generate reasoning traces."
+      ],
+      [
+        8,
+        "discuss",
+        0,
+        "RLP didn't belong to any of the established stages of training",
+        "The other reason has more to do with how the LLM stack is organized. Simply put, RLP didn't belong to any of the established stages of training. And it's very hard to get resources for a project that doesn't have a clear place."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:31:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 281,
+    "completion_tokens": 8,
+    "total_tokens": 289,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 153
+  },
+  "decision": {
+    "term": "Reinforcement Learning"
+  }
+}

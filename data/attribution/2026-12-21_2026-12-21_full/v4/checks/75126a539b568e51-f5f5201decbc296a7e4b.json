@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-22T03:25:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 693,
+    "completion_tokens": 221,
+    "total_tokens": 914,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 309
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Opus 5.6",
+        "Opus 5.6 beats Opus 5.5 across effort levels."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Sonnet 5.6",
+        "Sonnet 5.6 matches or beats Opus 5.5 at ~25% of the cost."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Artificial Analysis Index",
+        "On the Artificial Analysis Index: Opus 5.6 beats Opus 5.5 across effort levels."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "Claude Code",
+        "I've updated a few commands in Claude Code:"
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "prompt-audit",
+        "\"/doctor prompt-audit\" -- find instructions that Opus 5.6 and Sonnet 5.6 don't need anymore."
+      ],
+      [
+        5,
+        "discuss",
+        1,
+        "harness-audit",
+        "\"/claude-api prompt-audit\"  or \"harness-audit\" -- do the same for agents built w/ the API"
+      ]
+    ]
+  }
+}

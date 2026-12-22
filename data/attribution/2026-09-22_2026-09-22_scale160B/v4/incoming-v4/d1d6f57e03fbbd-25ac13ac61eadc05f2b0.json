@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:59:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1933,
+    "completion_tokens": 85,
+    "total_tokens": 2018,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 141
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "differentiate orchestration ability from swe ability",
+        "name": "Orchestration Ability Evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "im still looking for one that can differentiate orchestration ability from swe ability",
+        "ref": -1
+      }
+    ]
+  }
+}

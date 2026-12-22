@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:08:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 491,
+    "completion_tokens": 114,
+    "total_tokens": 605,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 235
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "BioEmu2",
+        "BioEmu2 is here: an all-atom biomolecular structure module with MD emulation and time conditional sampling."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "MD emulation",
+        "BioEmu2 is here: an all-atom biomolecular structure module with MD emulation and time conditional sampling."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "time conditional sampling",
+        "BioEmu2 is here: an all-atom biomolecular structure module with MD emulation and time conditional sampling."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:54:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1996,
+    "completion_tokens": 315,
+    "total_tokens": 2311,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 716
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "personalized tutoring",
+        "name": "Personalized Tutoring",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Conversational AI is going to transform education and deliver personalized tutoring at scale.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Most current AI tools in education optimize for the wrong thing: getting the answer.",
+        "name": "Answer-Optimized Educational AI",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Most current AI tools in education optimize for the wrong thing: getting the answer.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "learning to think by going through the process",
+        "name": "Process-Oriented Learning",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "But the point of homework is not the output, it's learning to think by going through the process.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Gakku",
+        "name": "Gakku",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Gakku is actually doing that.",
+        "ref": -1
+      }
+    ]
+  }
+}

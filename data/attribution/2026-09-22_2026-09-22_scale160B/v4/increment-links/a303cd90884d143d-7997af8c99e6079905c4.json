@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:06:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1975,
+    "completion_tokens": 42,
+    "total_tokens": 2017,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 183
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Inference Efficiency",
+        "NVMe Offload",
+        "将模型权重或KV缓存卸载到NVMe存储以扩展推理容量并控制性能开销的机制。"
+      ]
+    ]
+  }
+}

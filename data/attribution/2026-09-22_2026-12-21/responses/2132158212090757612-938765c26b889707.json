@@ -1,0 +1,103 @@
+{
+  "unit_id": "2132158212090757612",
+  "at": "2026-12-21T06:50:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1169,
+    "completion_tokens": 453,
+    "total_tokens": 1622,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 145
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Keras",
+        "name": "Keras",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Keras now supports ultra-low-bit quantization.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ultra-low-bit quantization",
+        "name": "ultra-low-bit quantization",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Keras now supports ultra-low-bit quantization.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "TernaryDense",
+        "name": "TernaryDense",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You can use TernaryDense, 2-bit packing, and GPTQ/AWQ quantization",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "2-bit packing",
+        "name": "2-bit packing",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You can use TernaryDense, 2-bit packing, and GPTQ/AWQ quantization",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GPTQ/AWQ quantization",
+        "name": "GPTQ/AWQ quantization",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You can use TernaryDense, 2-bit packing, and GPTQ/AWQ quantization",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "KerasHub",
+        "name": "KerasHub",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "accelerate inference for any KerasHub model",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:09:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1956,
+    "completion_tokens": 153,
+    "total_tokens": 2109,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 676
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "video analysis and augmentation",
+        "name": "Video Analysis Augmentation",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I wanted to show how good our latest model is at video analysis and augmentation.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "expensive camera setup",
+        "name": "Camera Setup Cost",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "There is no expensive camera setup needed for the analysis it did.",
+        "ref": -1
+      }
+    ]
+  }
+}

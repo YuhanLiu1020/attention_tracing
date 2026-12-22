@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:02:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1035,
+    "completion_tokens": 367,
+    "total_tokens": 1402,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 651
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "ParseBench",
+        "ParseBench:\n\n• A test expects 310 gigawatts of solar-panel capacity when the correct value is 303.  Additionally, 73% of its chart tests ask for values that aren't printed on the chart. (4:51)"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "olmOCR-bench",
+        "olmOCR-bench:\n\n• A model correctly preserves a line break in a document and gets penalized for it. (10:30)"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "OmniDocBench",
+        "OmniDocBench:\n\n• This benchmark uses edit distance, which penalizes a correct table written in HTML more heavily than a wrong number in Markdown. So the format matters more than the answer! (6:58)"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "dots.mocr",
+        "dots.mocr ranks last among six models even though it beats the first-ranked model on content and tables.  This is an example of how overall benchmark score can hide important differences in model capabilities. (14:48)"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "public benchmark scores",
+        "Should you rely on public benchmark scores when choosing a model? @VikParuchuri argues \"no\" in this talk."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "OCR benchmark scores",
+        "1:54 How OCR benchmark scores improve without better OCR"
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "edit distance",
+        "This benchmark uses edit distance, which penalizes a correct table written in HTML more heavily than a wrong number in Markdown."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "postprocessor",
+        "A 700-line postprocessor that rewrites model output adds 1 to 2 points, more than many gaps between models. (12:12)"
+      ]
+    ]
+  }
+}

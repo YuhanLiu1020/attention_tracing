@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:00:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1941,
+    "completion_tokens": 83,
+    "total_tokens": 2024,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 149
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "first principles approach to designing agents",
+        "name": "Agent Design Principles",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "One thing I don't usually see is a first principles approach to designing agents.",
+        "ref": -1
+      }
+    ]
+  }
+}

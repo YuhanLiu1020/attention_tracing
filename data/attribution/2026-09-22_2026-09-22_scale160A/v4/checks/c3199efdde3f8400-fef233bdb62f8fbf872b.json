@@ -1,0 +1,75 @@
+{
+  "at": "2026-12-21T15:21:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2342,
+    "completion_tokens": 278,
+    "total_tokens": 2620,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 1958
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Inkling 2 Mini",
+        "@thinkymachines just released the incredible Inkling 2 Mini based on looped Transformers. It's in my view the best model release of the year in its class."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "looped Transformers",
+        "@thinkymachines just released the incredible Inkling 2 Mini based on looped Transformers."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "MoE",
+        "One way to think about it is the connection with MoE. Well, it's basically MoE in reverse. MoE buys parameters without FLOPs. Looping buys FLOPs without parameters."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Dory",
+        "Some models like NVIDIA's Dory report drastic verbosity reductions up to 2.5 times less at 4 loops."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Weight sharing",
+        "(1) Weight sharing: every pass reuses the same weights."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "KV cache",
+        "1. KV Cache sharing: In a standard looped model, each loop keeps its own KV cache, so memory grows linearly with the loop count."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "thinking budget",
+        "Thinking spends it on length so the model write more tokens."
+      ],
+      [
+        7,
+        "context"
+      ],
+      [
+        8,
+        "context"
+      ]
+    ]
+  }
+}

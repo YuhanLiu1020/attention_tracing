@@ -1,0 +1,47 @@
+{
+  "unit_id": "2132246134001394155",
+  "at": "2026-12-21T06:50:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1186,
+    "completion_tokens": 136,
+    "total_tokens": 1322,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 162
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "symbolic learning",
+        "name": "symbolic learning",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "code is an excellent fit for symbolic learning",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "code datasets",
+        "name": "code datasets",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I'm been mainly working on code datasets",
+        "ref": -1
+      }
+    ]
+  }
+}

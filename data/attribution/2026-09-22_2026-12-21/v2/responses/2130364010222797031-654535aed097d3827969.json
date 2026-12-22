@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:41:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1372,
+    "completion_tokens": 230,
+    "total_tokens": 1602,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 220
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Atlas",
+        "name": "Atlas",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We have worked our butts off to build Atlas – @theworldlabs’ world model for generating and reconstructing 3D worlds.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "world model",
+        "name": "world model",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "@theworldlabs’ world model for generating and reconstructing 3D worlds",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open-sourcing",
+        "name": "open-sourcing",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "we will soon be open-sourcing Atlas!",
+        "ref": -1
+      }
+    ]
+  }
+}

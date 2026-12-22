@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2296,
+    "completion_tokens": 270,
+    "total_tokens": 2566,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 376
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Training Stage Ownership",
+        "训练阶段归属与团队组织边界，指预训练与后训练团队及阶段职责划分。"
+      ],
+      [
+        1,
+        "NEST",
+        "Training Data",
+        "Pretraining Data Mix",
+        "预训练数据配比选择，指决定预训练数据混合组成的实验与决策。"
+      ],
+      [
+        2,
+        "MERGE",
+        "Training Data",
+        "Training Data",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Training Data",
+        "Per-Source Loss Curves",
+        "按数据来源分别追踪训练损失曲线以监控数据质量。"
+      ],
+      [
+        4,
+        "NEST",
+        "Training Data",
+        "Pretraining Data Mixture",
+        "预训练数据混合组成及其对后续训练效果的影响。"
+      ],
+      [
+        5,
+        "NEST",
+        "Post-Training Methods",
+        "Pretraining Rollout Generation",
+        "预训练阶段生成 rollout 的软件支持与流程。"
+      ],
+      [
+        6,
+        "NEST",
+        "Post-Training Methods",
+        "Training Stage Ownership",
+        "训练阶段归属与资源组织，指新训练方法在既有阶段中的定位。"
+      ],
+      [
+        7,
+        "NEST",
+        "Training Data",
+        "Experimental Data Scarcity",
+        "实验数据稀缺对理论候选验证的限制。"
+      ],
+      [
+        8,
+        "NEST",
+        "Compute Infrastructure",
+        "GPU Cluster Training",
+        "GPU 集群上的模型训练运行与可靠性。"
+      ],
+      [
+        9,
+        "NEST",
+        "Compute Infrastructure",
+        "Cluster Training Optimization",
+        "集群规模下模型训练的系统优化。"
+      ]
+    ]
+  }
+}

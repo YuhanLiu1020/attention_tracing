@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:03:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 692,
+    "completion_tokens": 308,
+    "total_tokens": 1000,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 308
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "PyBot",
+        "The result is PyBot: 630k lines of Python, zero dependencies, and on par with SmolLM-360M at answering everday questions."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "DeepSeek-V4.1-Flash",
+        "Each agent was an instance of DeepSeek-V4.1-Flash that worked on different parts of the bot's conversational capabilities: understanding, answers, memory, routing, etc."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "SmolLM-360M",
+        "The result is PyBot: 630k lines of Python, zero dependencies, and on par with SmolLM-360M at answering everday questions."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "swarm of 1,000 agents",
+        "Over one week, we challenged a swarm of 1,000 agents to build one entirely in Python: no weights, no training, just a million rules :)"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Slack-like message board",
+        "They coordinated on a Slack-like message board we built for agents, wrote ~175k messages to each other, and merged ~8k PRs on a shared repo (which almost broke the Hub 🙈)"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "no weights, no training, just a million rules",
+        "Over one week, we challenged a swarm of 1,000 agents to build one entirely in Python: no weights, no training, just a million rules :)"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:06:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2276,
+    "completion_tokens": 250,
+    "total_tokens": 2526,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 356
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "ML Systems",
+        "Matrix Multiplication Optimization",
+        "针对矩阵乘法内核的底层实现与性能优化，区别于通用编译框架。"
+      ],
+      [
+        1,
+        "NEST",
+        "ML Systems",
+        "ML Compiler",
+        "面向机器学习工作负载的编译器，区别于通用编译器优化。"
+      ],
+      [
+        2,
+        "NEST",
+        "ML Systems",
+        "Torch Compile",
+        "PyTorch 编译栈的运行时与图编译机制，区别于通用 ML 编译器。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Applications",
+        "Agentic Optimization",
+        "智能体自主搜索和优化系统配置或代码的任务应用。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Applications",
+        "Manual Workload Tuning",
+        "人工调优工作负载配置，区别于智能体自动搜索。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Applications",
+        "Agentic Search Space Exploration",
+        "智能体在配置或优化空间中自主搜索候选方案。"
+      ],
+      [
+        6,
+        "NEST",
+        "ML Systems",
+        "Compiler Optimization",
+        "编译器对程序进行变换以提升性能的优化过程。"
+      ],
+      [
+        7,
+        "NEST",
+        "Training Data",
+        "Competitor Distillation",
+        "利用竞争对手模型输出进行蒸馏训练的数据获取方式。"
+      ],
+      [
+        8,
+        "NEST",
+        "Model Compression",
+        "Quantization-Aware Distillation",
+        "在量化约束下进行知识蒸馏以压缩模型的方法。"
+      ]
+    ]
+  }
+}

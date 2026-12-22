@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:01:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1918,
+    "completion_tokens": 88,
+    "total_tokens": 2006,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 638
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vllm_project",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Love to see Prime Inference taking off and serving open models at scale, powered by @vllm_project!!",
+        "ref": -1
+      }
+    ]
+  }
+}

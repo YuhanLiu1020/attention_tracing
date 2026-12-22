@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T13:17:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2011,
+    "completion_tokens": 342,
+    "total_tokens": 2353,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 731
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "monitors",
+        "name": "Training-Time Monitor Filtering",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We don't use monitors to directly reward / filter / etc. examples during training time.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "reward hack",
+        "name": "Reward Hacking",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "If we do notice some consistent misalignment issue, e.g., a type of reward hack, we try to fix things via more general interventions like making a RL reward model more robust to certain outputs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL reward model",
+        "name": "RL Reward Model Robustness",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "making a RL reward model more robust to certain outputs",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "CoT",
+        "name": "Chain-of-Thought Monitoring",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We try to have monitors as much as possible be action-only and not see CoT if we do not need them to be.",
+        "ref": -1
+      }
+    ]
+  }
+}

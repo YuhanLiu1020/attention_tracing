@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:09:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1935,
+    "completion_tokens": 180,
+    "total_tokens": 2115,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 655
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "ptxas 13.0 bug",
+        "name": "ptxas 13.0 bug",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "It's very annoying when you hit a ptxas 13.0 bug and realize it's just because FlashInfer changed the default ptxas",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "FlashInfer",
+        "name": "FlashInfer",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "realize it's just because FlashInfer changed the default ptxas",
+        "ref": -1
+      }
+    ]
+  }
+}

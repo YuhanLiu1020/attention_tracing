@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:01:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1928,
+    "completion_tokens": 89,
+    "total_tokens": 2017,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 648
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "the bench isn't good",
+        "name": "Benchmark Validity",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Yeah its when you run them yourself, and look at the data - you realize the bench isn't good",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "at": "2026-12-21T14:54:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1071,
+    "completion_tokens": 447,
+    "total_tokens": 1518,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 687
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "FAIR",
+        "j'ai bien créé FAIR en 2013, y compris la branche parisienne en 2015, et montréalaise en 2017."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Galactica",
+        "Mes seules contributions aux LLMs ont été de défendre Galactica (en octobre 2022) contre les attaques aux vitriol de la twittersphere"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Llama",
+        "de promouvoir le projet Llama en interne (développé par une douzaine de chercheurs à FAIR-Paris, dont @GuillaumeLample et Timothée Lacroix)"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Llama-2",
+        "et de convaincre la direction de distribuer Llama-2 en open source/open weight."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Llama-4",
+        "Si vous cherchez un responsable pour le déception qu'a été Llama-4, c'est plutôt la pression de sortir un produit (trop) rapidement, qui a conduit à un excès de conservatisme et un manque d'innovation de la part de l'équipe de GenAI."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "pression de sortir un produit (trop) rapidement",
+        "Si vous cherchez un responsable pour le déception qu'a été Llama-4, c'est plutôt la pression de sortir un produit (trop) rapidement, qui a conduit à un excès de conservatisme et un manque d'innovation de la part de l'équipe de GenAI."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "déplacer les décisions à Menlo Park",
+        "En particulier, conserver plus de pouvoir de décision quant aux choix techniques dans les mains des créateurs originaux de Llama à Paris, au lieu de déplacer les décisions à Menlo Park, aurait peut-être permis de conserver les meilleurs talents un peu plus longtemps et de produire de meilleurs résultats."
+      ],
+      [
+        7,
+        "context"
+      ],
+      [
+        8,
+        "context"
+      ]
+    ]
+  }
+}

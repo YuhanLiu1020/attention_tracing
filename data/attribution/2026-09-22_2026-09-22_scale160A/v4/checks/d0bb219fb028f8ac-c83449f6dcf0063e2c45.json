@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:22:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 634,
+    "completion_tokens": 200,
+    "total_tokens": 834,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 250
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Quail",
+        "You can now use Quail to query your data in your database, via ADBC or ODBC! E.g., query ClickHouse, Postgres, or SQLite directly with Quail."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "ADBC",
+        "You can now use Quail to query your data in your database, via ADBC or ODBC!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "ODBC",
+        "You can now use Quail to query your data in your database, via ADBC or ODBC!"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "trace spans",
+        "Here's an example — imagine you have trace spans stored in ClickHouse and want to know: \"Which agent runs got stuck in retry loops, why did they fail, and what broke?\""
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "ADBC driver for DuckDB",
+        "There is also an ADBC driver for DuckDB!! 🦆"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:07:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 488,
+    "completion_tokens": 50,
+    "total_tokens": 538,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 232
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Nscale",
+        "We decided to end the Nscale agreement."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "full-stack offering",
+        "We’re excited to build a full-stack offering."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:07:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 630,
+    "completion_tokens": 162,
+    "total_tokens": 792,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 246
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SWE-sweep",
+        "SWE-sweep challenges models to find bugs in large repositories."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Astra 6.2",
+        "Astra 6.2 takes first place and is the first to fully solve all bugs in a single repo (though a small one)!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Fable 5.2",
+        "Fable 5.2 gets close but also costs almost twice."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "Neon",
+        "One more update: Neon with xhigh reasoning is actually No 2, apologies, this should've been part of the update: https://x.com/KLieret/status/2133621725829202237"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2013,
+    "completion_tokens": 109,
+    "total_tokens": 2122,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 733
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "visible tests",
+        "name": "Visible Test Regression",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "these are visible tests (i.e., present in the repo at the beginning) and the model is explicitly told that it must never ever break one of them. So if it still does, that's 100% on the model",
+        "ref": -1
+      }
+    ]
+  }
+}

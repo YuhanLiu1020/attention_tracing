@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-21T10:42:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 528,
+    "completion_tokens": 135,
+    "total_tokens": 663,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 144
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "scaling curves",
+        "I frequently have to train small transformers from scratch to check their scaling curves against symbolic learning on a given dataset."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "adopt",
+        0,
+        "Keras",
+        "My agents were previously using Keras + JAX on Colab for this, but today I'm running Keras + MLX directly on my MacBook."
+      ],
+      [
+        3,
+        "adopt",
+        0,
+        "MLX",
+        "My agents were previously using Keras + JAX on Colab for this, but today I'm running Keras + MLX directly on my MacBook."
+      ],
+      [
+        4,
+        "context"
+      ]
+    ]
+  }
+}

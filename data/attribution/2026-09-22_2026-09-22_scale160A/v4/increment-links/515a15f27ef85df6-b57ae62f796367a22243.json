@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1964,
+    "completion_tokens": 33,
+    "total_tokens": 1997,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 172
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Pretraining Experiments",
+        "预训练阶段实验设计与训练配方，区别于后训练优化。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 542,
+    "completion_tokens": 106,
+    "total_tokens": 648,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 158
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "experimental research taste",
+        "Clever setup and big results measuring \"experimental research taste\", which isolates experimental design efficiency from coding capability."
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "conceptual or fuzzy research tasks",
+        "Imo this doesn't cover taste in the sense of conceptual or fuzzy research tasks, but depending on how much you think frontier AI development is just about optimizing a known setup, this may be more or less be the relevant indicator for AI R&D capability."
+      ]
+    ]
+  }
+}

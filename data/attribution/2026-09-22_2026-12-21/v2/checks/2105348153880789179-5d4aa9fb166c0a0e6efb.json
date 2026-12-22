@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:42:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 559,
+    "completion_tokens": 114,
+    "total_tokens": 673,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 175
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "ProgramBench",
+        "On ProgramBench, evaluating some models now takes >$10k."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "tasks per dollar",
+        "Here's a ranking that looks at tasks per dollar instead"
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "ProgramBench",
+        "ProgramBench tasks are extremely hard (even the best models solve < 10/200)"
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "almost resolved",
+        "so this plot shows \"almost resolved\", which requires >= 95% of unit tests to pass"
+      ]
+    ]
+  }
+}

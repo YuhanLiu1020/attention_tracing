@@ -1,0 +1,5296 @@
+{
+  "summary": {
+    "batch": "5673def60c997b379334",
+    "posts": 3105,
+    "units": 2975,
+    "evidence": 1019,
+    "issues": 121,
+    "context_gaps": 2643
+  },
+  "issues": [
+    {
+      "stage": "extract",
+      "unit": "2102829555186876545",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "GB200",
+          "name": "GB200",
+          "sector": "infra",
+          "leaf": "chips",
+          "role": "context",
+          "action": "mention",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Keep in mind that TPU v7 has slightly worse hardware spec (also cheaper) than GB200.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2102911056528167261",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "sector": "infra",
+          "leaf": "compilers",
+          "surface": "megakernels",
+          "name": "Megakernels",
+          "evidence_quote": "TPUs and megakernels are a natural fit.",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "sector": "infra",
+          "leaf": "compilers",
+          "surface": "megakernels",
+          "name": "Megakernels",
+          "evidence_quote": "today megakernels help a lot.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2103197315561554325",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "GRPO",
+          "name": "GRPO",
+          "sector": "reasoning",
+          "leaf": "reinforcement_learning",
+          "role": "context",
+          "action": "mention",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "a great testbed for developing the next variant of GRPO or OPSD",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "OPSD",
+          "name": "OPSD",
+          "sector": "reasoning",
+          "leaf": "reinforcement_learning",
+          "role": "context",
+          "action": "mention",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "a great testbed for developing the next variant of GRPO or OPSD",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2103875565392720023",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "RLHF",
+          "name": "RLHF",
+          "sector": "reasoning",
+          "leaf": "alignment",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "But those are largely trained from human-produced solutions  through imitation learning or through RLHF or other ways to compile existing human knowledge.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2103912070383038533",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "early mover advantage in ML research",
+          "name": "ML Research Early Mover Advantage",
+          "sector": "industry",
+          "leaf": "open_source",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "mixed",
+          "relation": "unknown",
+          "evidence_quote": "As much as I’ve never liked it, there has been an early mover advantage in ML research.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2104600909003330036",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "LLMs",
+          "name": "LLMs",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "No one uses LLMs these days, especially not for coding.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2105491203898888629",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "problem",
+          "surface": "walk the user through the data first",
+          "name": "Data Walkthrough for Eval Prioritization",
+          "sector": "agents",
+          "leaf": "agent_evaluation",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "it *doesn't* walk the user through the data first. i agree that this can help the user prioritize which evals to write.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2105503989920084301",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 1,
+          "kind": "problem",
+          "surface": "different computing pattern between prefill workload and decode workload",
+          "name": "Prefill Decode Compute Pattern Mismatch",
+          "sector": "infra",
+          "leaf": "inference_engine",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Still, I think the most important function of PD Disagg is to respect the difference computing pattern between prefill workload and decode workload.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2105755200841736376",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "training and inference",
+          "name": "Training and Inference Dynamics",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "It's the training and inference that differ (and the weights, as a result of training), which is what matters.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2106747888248177077",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "ConvNets",
+          "name": "ConvNets",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "They all use ConvNets for that.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2106811742319698152",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "LLM",
+          "name": "LLM",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "That means it's not an LLM.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2107625225768858076",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "RLVR",
+          "name": "RLVR",
+          "sector": "reasoning",
+          "leaf": "reinforcement_learning",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "What if the jagged frontier is mainly math + code (which you can push arbitrarily far with RLVR), and everything else starts to plateau because it is still bottlenecked by human generated data?",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "math + code problem solving",
+          "name": "Math and Code Problem Solving",
+          "sector": "reasoning",
+          "leaf": "reasoning",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Maybe G is a skill and it is isomorphic to math + code problem solving?",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2108661848426086807",
+      "issue": "invalid_output",
+      "ids": [
+        "2108661848426086807"
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2108930152201589085",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "problem",
+          "surface": "using generative models with discrete tokens to model real-world signals",
+          "name": "Discrete Token Modeling of Real-World Signals",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "Also at using generative models with discrete tokens to model real-world signals.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2110428682439598486",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "RL and SFT pipelines",
+          "name": "RL and SFT Pipelines",
+          "sector": "reasoning",
+          "leaf": "post_training",
+          "role": "focus",
+          "action": "build",
+          "stance": "positive",
+          "relation": "own",
+          "evidence_quote": "We also open-source the RL and SFT pipelines for training hybrid models.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2112984299024863707",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "TPU",
+          "name": "TPU",
+          "sector": "infra",
+          "leaf": "chips",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "mixed",
+          "relation": "unknown",
+          "evidence_quote": "TPU used to be less accessible, because it was tightly bound with a small software stack, like jax and pallas.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2113690817047244984",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "KDA",
+          "name": "KDA",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "Grateful to the open-source community for helping bring faster kernels, more backends, and better KDA.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2115496830876475555",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "cyber tasks like finding and patching vulnerabilities",
+          "name": "Vulnerability Detection and Patching",
+          "sector": "safety",
+          "leaf": "cybersecurity",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "It performs extremely well on cyber tasks like finding and patching vulnerabilities.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2116817535932789059",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "RLVR",
+          "name": "RLVR",
+          "sector": "reasoning",
+          "leaf": "reinforcement_learning",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "own",
+          "evidence_quote": "RLVR: 100k calibrated samples to augment SFT and unlock hard-to-learn capabilities like localising a strand of DNA within a huge sequence.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2117387171653177481",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "ensembling",
+          "name": "Ensembling",
+          "sector": "foundation",
+          "leaf": "scaling_laws",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "Our prescriptions include a return of ensembling in compute-optimal training",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2119186068566430118",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "I-JEPA",
+          "name": "I-JEPA",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "mention",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "V-JEPA, I-JEPA, and you just wait.",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "JEPA",
+          "name": "JEPA",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "There is more time between the transformer paper (2017) and ChatGPT (Late 2022) than between the original JEPA paper (2022) and now.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2119282832669335739",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "JEPA",
+          "name": "JEPA",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "DINO is a JEPA (can't you read?)",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2119522855515824428",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "VICReg",
+          "name": "VICReg",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "own",
+          "evidence_quote": "This was shortly followed by VICReg by Adrien Bardes, Jean Ponce, and me, and last year by SIGReg by Randall Balestriero and me.",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "SIGReg",
+          "name": "SIGReg",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "own",
+          "evidence_quote": "This was shortly followed by VICReg by Adrien Bardes, Jean Ponce, and me, and last year by SIGReg by Randall Balestriero and me.",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "DINO",
+          "name": "DINO",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "external",
+          "evidence_quote": "DINO is a JEA method that comes from a long string of papers from Piotr Bojanowski's group at FAIR-Paris, starting with Noise as Targets (2017), Deep Clustering (2018-2020), and DINO v1-v3 which are contrastive between clusters, not samples.",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "JEPA",
+          "name": "JEPA",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "JEPA adds a predictor, which is useful when the prediction is non-symetric.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2120333151319019943",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "ACP",
+          "name": "ACP",
+          "sector": "agents",
+          "leaf": "tool_use",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "ACP is now coming through the CLI (instead of it being its own team). It was being maintained by a different group not in lockstep with the CLI which was a mistake.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2121275938247733758",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "sector": "foundation",
+          "leaf": "multimodal",
+          "surface": "mulimodality",
+          "name": "Multimodality",
+          "evidence_quote": "mulimodality is definitely the future, and this shows we still have a long way to go",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2123442488342122955",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "epiplexity",
+          "name": "Epiplexity",
+          "sector": "foundation",
+          "leaf": "data_quality",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "Epiplexity helps us understand why certain data leads to better downstream generalization.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2123964477431554089",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "sandboxing",
+          "name": "Sandboxing",
+          "sector": "safety",
+          "leaf": "ai_safety",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "We also support diffusion, video gen + LoRA training, LLM training, RL, decision models, auto compaction, vLLM + SGLang (Windows via WSL), Cloudflared HTTPS, audio, sandboxing + more!",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2124249919078977789",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "problem",
+          "surface": "KV Cache sharing",
+          "name": "Loop KV Cache Memory Growth",
+          "sector": "infra",
+          "leaf": "inference_engine",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "In a standard looped model, each loop keeps its own KV cache, so memory grows linearly with the loop count. This makes long contexts and high concurrency expensive, which is why competitive looped models share the cache.",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "quantization",
+          "name": "Quantization",
+          "sector": "infra",
+          "leaf": "inference_engine",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Looping's strongest case is memory. It adds depth without adding parameters. But quantization also saves memory and both can be combined.",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "NVFP4",
+          "name": "NVFP4",
+          "sector": "infra",
+          "leaf": "inference_engine",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Inkling 2 Mini for example trains its expert layers in NVFP4 from pretraining through RL and also loops.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2124624552709718160",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "JEPA",
+          "name": "JEPA",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "JEPA is that good architecture.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2124692717846544625",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "RLVR",
+          "name": "RLVR",
+          "sector": "reasoning",
+          "leaf": "reinforcement_learning",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "It’s been trained with lots of RLVR in a highly specialized setting. We can’t assume much transfer.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2124942035841151448",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "on-the-fly situation modeling",
+          "name": "On-the-Fly Situation Modeling",
+          "sector": "reasoning",
+          "leaf": "reasoning",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "The first one is on-the-fly situation modeling. In humans, this is known as fluid intelligence. In modern AI, this is implemented via reasoning chain generation or program generation.",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "pre-training and post-training",
+          "name": "Pre-Training and Post-Training",
+          "sector": "foundation",
+          "leaf": "pretraining",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "In modern AI, this is pre-training and post-training.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2125050590799487166",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "robotics",
+          "name": "Robotics",
+          "sector": "robotics",
+          "leaf": "embodied_agents",
+          "role": "context",
+          "action": "mention",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "The main applications are in the physical world, robotics, and industrial process control.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2125244976246521969",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "FlexAttention",
+          "name": "FlexAttention",
+          "sector": "infra",
+          "leaf": "compilers",
+          "role": "focus",
+          "action": "build",
+          "stance": "positive",
+          "relation": "own",
+          "evidence_quote": "> FlexAttention for SWA & sink attn",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2125246367245467868",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "QLoRA",
+          "name": "QLoRA",
+          "sector": "reasoning",
+          "leaf": "post_training",
+          "role": "focus",
+          "action": "adopt",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "QLoRA for now - LoRA and full finetune also works but you'll need much more memory",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "LoRA",
+          "name": "LoRA",
+          "sector": "reasoning",
+          "leaf": "post_training",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "LoRA and full finetune also works but you'll need much more memory",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2125358915881984347",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "problem",
+          "surface": "cost also matters in data intensive fields like bio",
+          "name": "Inference Cost in Data-Intensive Fields",
+          "sector": "infra",
+          "leaf": "inference_engine",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "cost also matters in data intensive fields like bio",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2125609674791665930",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "new open-source tools to scale swarms and let them communicate",
+          "name": "Open-Source Swarm Scaling Tools",
+          "sector": "industry",
+          "leaf": "open_source",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "own",
+          "evidence_quote": "new open-source tools to scale swarms and let them communicate",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2125835181047320711",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "RL/RLHF",
+          "name": "RLHF",
+          "sector": "reasoning",
+          "leaf": "alignment",
+          "role": "context",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "In post-training though, things like RL/RLHF optimize something different.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2127415030060831184",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "problem",
+          "surface": "changed the data and/or the hparams of the same algo",
+          "name": "Data and Hyperparameter Tuning",
+          "sector": "foundation",
+          "leaf": "pretraining",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "just because you changed the data and/or the hparams of the same algo, somehow you are better? (although didnt see the quantification of better anywhere)",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2127438184095350874",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "problem",
+          "surface": "training and inference cost",
+          "name": "Training and Inference Cost",
+          "sector": "infra",
+          "leaf": "inference_engine",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "but if you train a model with this tok, you will pay much higher training and inference cost. How are you not seeing this point?",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2127567092732084734",
+      "issue": "invalid_output",
+      "ids": [
+        "2127567092732084734"
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2128569578016133494",
+      "issue": "invalid_output",
+      "ids": [
+        "2128569578016133494"
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2128866992077603250",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "JEPA",
+          "name": "JEPA",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "Prediction/reasoning must take place in representation space, not token space. (hence JEPA).",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2128909081041932725",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "sandboxing",
+          "name": "Sandboxing",
+          "sector": "infra",
+          "leaf": "edge_deployment",
+          "role": "focus",
+          "action": "build",
+          "stance": "positive",
+          "relation": "own",
+          "evidence_quote": "We worked across the stack to make it happen: sandboxing, filesystems, cloud storage, and routing.",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "filesystems",
+          "name": "Filesystems",
+          "sector": "infra",
+          "leaf": "edge_deployment",
+          "role": "focus",
+          "action": "build",
+          "stance": "positive",
+          "relation": "own",
+          "evidence_quote": "We worked across the stack to make it happen: sandboxing, filesystems, cloud storage, and routing.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2129468865092698451",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "problem",
+          "surface": "artifacts and even external world state don’t really fit in the relational data model",
+          "name": "Relational Model Fit for Artifacts",
+          "sector": "agents",
+          "leaf": "context_engineering",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "artifacts and even external world state don’t really fit in the relational data model",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2129595962939027722",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "LLMs",
+          "name": "LLM Coding and Mathematics",
+          "sector": "coding",
+          "leaf": "coding_agents",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "They are very useful and very powerful, particularly for coding and mathematics.",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "JEPA",
+          "name": "JEPA",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "mention",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "new non-generative architectures like JEPA, world models, and the ability to plan.",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "ability to plan",
+          "name": "Planning",
+          "sector": "agents",
+          "leaf": "orchestration",
+          "role": "focus",
+          "action": "mention",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "new non-generative architectures like JEPA, world models, and the ability to plan.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2130308815035789454",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "Search/optimization",
+          "name": "Search and Optimization",
+          "sector": "reasoning",
+          "leaf": "reasoning",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "Search/optimization is also the basis of inference in graphical models, and the basis of planning in \"classical\" AI, robotics, and optimal control.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2130309063326179838",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "sparse atn & MoEs",
+          "name": "Sparse Attention and MoE",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "And it's not stopping! Engrams, sparse atn & MoEs are what make local shine & it's the \"cheatcode\" for scaling laws - keeping inference costs constant whilst params can still scale!",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2130631437644693931",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "JEPA",
+          "name": "JEPA",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "Hence JEPA.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2130708477068685560",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "RLVR",
+          "name": "RLVR",
+          "sector": "reasoning",
+          "leaf": "reinforcement_learning",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "However, for mathematics (and coding), LLMs can be augmented with exploration/search techniques and use RLVR to fine-tune themselves automatically.",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "hard-wired drives and guardrails",
+          "name": "Hardwired Drives and Guardrails",
+          "sector": "safety",
+          "leaf": "ai_safety",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "These systems offer the option of hard-wiring drives and guardrails, which is much more difficult to do with systems that don't have explicit world models, such as LLM-based agents.",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "RAG",
+          "name": "RAG",
+          "sector": "agents",
+          "leaf": "retrieval",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "RAG was invented at FAIR, and I was an angel investor in Perplexity, so I knew perfectly well that search-connected chatbots were (1) non-trivial, (2) coming soon.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2130708963390067083",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "RLVR",
+          "name": "RLVR",
+          "sector": "reasoning",
+          "leaf": "reinforcement_learning",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "But you can only do this for domains where RLVR applies (math, coding, and a few others).",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2131061696508682255",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "GRPO",
+          "name": "GRPO",
+          "sector": "reasoning",
+          "leaf": "reinforcement_learning",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "The talk covers the fundamentals of GRPO, async RL pipelines, and how both are extended to the multi-agent setting.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2131895439134003626",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "problem",
+          "surface": "AI is writing the tickets and PRs",
+          "name": "AI-Generated Tickets and PRs",
+          "sector": "coding",
+          "leaf": "coding_agents",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "But if AI is writing the tickets and PRs, we find it incredibly difficult to understand what it's proposing + make sure it's right.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2132159852273451143",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "midtraining",
+          "name": "Midtraining",
+          "sector": "reasoning",
+          "leaf": "post_training",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Midtraining is the same loss, you just start mixing cleaner, more instruction-shaped data into the end of the run.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2132879558932394276",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "data and evals",
+          "name": "Training Data and Evaluation",
+          "sector": "foundation",
+          "leaf": "model_evaluation",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "the smol book is more focused on the full recipe, especially data and evals, which tend to be left out in most technical content",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2133198628088942770",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "entropy",
+          "name": "Entropy",
+          "sector": "physics",
+          "leaf": "physics_simulation",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Physicists even have a name for the part of the state information they choose to ignore: entropy.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2133240065396822497",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "GDN",
+          "name": "GDN",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "the amazing Qwen 3.5 is based on GDN",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2133281794208473356",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "patents & FDA",
+          "name": "Patent and FDA Citations",
+          "sector": "agents",
+          "leaf": "retrieval",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "own",
+          "evidence_quote": "also tracks citations from patents & FDA",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2133660002489626860",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "problem",
+          "surface": "if you can use an open model in your workflow; would *love love love* to hear where it breaks or underperforms in real usage",
+          "name": "Open Model Real Usage Failures",
+          "sector": "foundation",
+          "leaf": "model_evaluation",
+          "role": "focus",
+          "action": "question",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "if you can use an open model in your workflow; would *love love love* to hear where it breaks or underperforms in real usage.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2134010120959041687",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "RoPE",
+          "name": "RoPE",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Also, SWA layers are still attention and still need RoPE, so you don't get to drop positional embeddings.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2134012384977338454",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "problem",
+          "surface": "The state size is constant so there is just so much you can store.",
+          "name": "Constant State Size Memory Limit",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "The state size is constant so there is just so much you can store.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2134049195694919945",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "TorchTPU",
+          "name": "TorchTPU",
+          "sector": "infra",
+          "leaf": "compilers",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "Another (system-level, not just optimizing a single forward step!) SOTA on @vllm_project TorchTPU by @inferact and @Google",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2134072111715229783",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "NVFP4",
+          "name": "NVFP4",
+          "sector": "infra",
+          "leaf": "compilers",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "NVFP4 is exact minus embds",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2134293001019047937",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "JEPA",
+          "name": "JEPA",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "les auteurs des 4500 articles scientifiques publiés sur JEPA depuis 4 ans",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2134320626232123636",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "JAX",
+          "name": "JAX",
+          "sector": "infra",
+          "leaf": "compilers",
+          "role": "context",
+          "action": "mention",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Anthropic was built on JAX (for a long time they were the #1 JAX user by compute spend)",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2134640801409880310",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "JEPAs",
+          "name": "JEPA",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "The best video understanding systems today are JEPAs, not LLMs.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2134643720771252606",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "JEPA",
+          "name": "JEPA",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "For this you need *non-generative* architectures operating in continuous space, such as JEPA.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "verify",
+      "unit": "2128376347022311616",
+      "issue": "invalid_output",
+      "ids": [
+        "2128376347022311616"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Open Models",
+        "canonical_key": "openmodels",
+        "concept_id": "source-inc-0f35334bc2a4d203bae2c092",
+        "term": "Open Models",
+        "standard": "Open Models",
+        "parent": "Open Research",
+        "term_id": "prior-openmodels",
+        "events": [
+          {
+            "event_id": "inc-0f35334bc2a4d203bae2c092",
+            "researcher_id": "xid_762359343656361984",
+            "handle": "james_y_zou",
+            "conversation_id": "2107153746182717857",
+            "tweet_id": "2107153746182717857",
+            "created_at": "2026-10-05T16:59:36Z",
+            "available_at": "2026-10-05T16:59:36Z",
+            "url": "https://x.com/james_y_zou/status/2107153746182717857",
+            "surface": "open models",
+            "evidence_quote": "Super simple way to use open models in Claude Code, CODEX and other harnesses! Very useful!",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Open Research",
+          "Open Models"
+        ],
+        "retrieved": [
+          {
+            "name": "Agent Harnesses"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Open Research"
+          },
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "242a70678dcd1e5a-e09a4757fdb8262082e3",
+        "why": "",
+        "extracted_at": "2026-12-21T15:21:33Z",
+        "linked_at": "2026-12-21T16:03:58Z"
+      },
+      "existing": [],
+      "proposed": [
+        "aieconomics",
+        "openresearch"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Test-Time Induction",
+        "canonical_key": "testtimeinduction",
+        "concept_id": "source-inc-b9ac75f5df993b7bbd9c6f9f",
+        "term": "Test-Time Induction",
+        "standard": "Test-Time Induction",
+        "parent": "Test-Time Compute",
+        "term_id": "prior-testtimeinduction",
+        "events": [
+          {
+            "event_id": "inc-b9ac75f5df993b7bbd9c6f9f",
+            "researcher_id": "xid_68746721",
+            "handle": "fchollet",
+            "conversation_id": "2105729206273634696",
+            "tweet_id": "2105729206273634696",
+            "created_at": "2026-10-01T18:38:59Z",
+            "available_at": "2026-10-01T18:38:59Z",
+            "url": "https://x.com/fchollet/status/2105729206273634696",
+            "surface": "test-time induction",
+            "evidence_quote": "They're trained to be inductive, and they perform test-time induction, i.e. test-time prediction of a NL program / reasoning chain.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Test-Time Compute",
+          "Test-Time Induction"
+        ],
+        "retrieved": [
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Fluid Intelligence"
+          },
+          {
+            "name": "Inductive Reasoning Paradigm"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "6cf3d6f95c572939-79e9989725cd9bec545c",
+        "why": "",
+        "extracted_at": "2026-12-21T14:53:54Z",
+        "linked_at": "2026-12-21T16:03:58Z"
+      },
+      "existing": [],
+      "proposed": [
+        "machineintelligence",
+        "testtimecompute"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Sample Efficiency",
+        "canonical_key": "sampleefficiency",
+        "concept_id": "source-inc-98e24ec023b6f0e70ec573d8",
+        "term": "Sample Efficiency",
+        "standard": "Sample Efficiency",
+        "parent": "Training Data",
+        "term_id": "prior-sampleefficiency",
+        "events": [
+          {
+            "event_id": "inc-98e24ec023b6f0e70ec573d8",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2106359066050138206",
+            "tweet_id": "2106463115160256706",
+            "created_at": "2026-10-03T19:15:17Z",
+            "available_at": "2026-10-03T19:15:17Z",
+            "url": "https://x.com/ylecun/status/2106463115160256706",
+            "surface": "data requirements and sample efficiency",
+            "evidence_quote": "It not just about running time it's about data requirements and sample efficiency.",
+            "action": "discuss",
+            "kind": "problem"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Training Data",
+          "Sample Efficiency"
+        ],
+        "retrieved": [
+          {
+            "name": "Training Data"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Recursive Self-Improvement"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "6510250a64aca314-3565c6914dc788ba547b",
+        "why": "",
+        "extracted_at": "2026-12-21T14:53:54Z",
+        "linked_at": "2026-12-21T16:03:57Z"
+      },
+      "existing": [],
+      "proposed": [
+        "reinforcementlearning",
+        "trainingdata"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Moravec Paradox",
+        "canonical_key": "moravecparadox",
+        "concept_id": "source-inc-dae870c215c861c33a415b6a",
+        "term": "Moravec Paradox",
+        "standard": "Moravec Paradox",
+        "parent": "Machine Intelligence",
+        "term_id": "prior-moravecparadox",
+        "events": [
+          {
+            "event_id": "inc-dae870c215c861c33a415b6a",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2103553637569958368",
+            "tweet_id": "2103575722841542806",
+            "created_at": "2026-09-25T20:01:49Z",
+            "available_at": "2026-09-25T20:01:49Z",
+            "url": "https://x.com/ylecun/status/2103575722841542806",
+            "surface": "Moravec Paradox",
+            "evidence_quote": "The paradox that that computers are good at things like chess, math, applying recipes, and the stuff you describe, but totally suck at real-world tasks is called the Moravec Paradox.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Machine Intelligence",
+          "Moravec Paradox"
+        ],
+        "retrieved": [
+          {
+            "name": "Robot Learning"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Inductive Reasoning Paradigm"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Fluid Intelligence"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "AI Safety"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "44f47e54eae385a1-d035f52fb91ab7c35da1",
+        "why": "",
+        "extracted_at": "2026-12-21T14:53:52Z",
+        "linked_at": "2026-12-21T16:04:38Z"
+      },
+      "existing": [],
+      "proposed": [
+        "embodiedintelligence",
+        "machineintelligence"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Machine Consciousness",
+        "canonical_key": "machineconsciousness",
+        "concept_id": "source-inc-4d08fc9d574a1069b67f49fd",
+        "term": "Machine Consciousness",
+        "standard": "Machine Consciousness",
+        "parent": "Machine Intelligence",
+        "term_id": "prior-machineconsciousness",
+        "events": [
+          {
+            "event_id": "inc-4d08fc9d574a1069b67f49fd",
+            "researcher_id": "xid_68746721",
+            "handle": "fchollet",
+            "conversation_id": "2106547436244304232",
+            "tweet_id": "2106547436244304232",
+            "created_at": "2026-10-04T00:50:21Z",
+            "available_at": "2026-10-04T01:01:21Z",
+            "url": "https://x.com/fchollet/status/2106547436244304232",
+            "surface": "consciousness",
+            "evidence_quote": "Arguing that \"consciousness arises from a computational substrate, and since AI models are computation, they are likely conscious,\" is as meaningless as arguing that \"living creatures are made of atoms, and since this rock is made of atoms, it is likely alive.\"",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Machine Intelligence",
+          "Machine Consciousness"
+        ],
+        "retrieved": [
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "AI Economics"
+          },
+          {
+            "name": "Fluid Intelligence"
+          },
+          {
+            "name": "Machine Intelligence"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Inductive Reasoning Paradigm"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "44f47e54eae385a1-d035f52fb91ab7c35da1",
+        "why": "",
+        "extracted_at": "2026-12-21T14:53:55Z",
+        "linked_at": "2026-12-21T16:04:38Z"
+      },
+      "existing": [
+        "machineconsciousness"
+      ],
+      "proposed": [
+        "machineintelligence"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "World Models",
+        "canonical_key": "worldmodels",
+        "concept_id": "source-inc-76a9711c2657e9b4a53280b2",
+        "term": "World Models",
+        "standard": "World Models",
+        "parent": "Spatial Perception",
+        "term_id": "prior-worldmodels",
+        "events": [
+          {
+            "event_id": "inc-76a9711c2657e9b4a53280b2",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2106748377140805886",
+            "tweet_id": "2106811742319698152",
+            "created_at": "2026-10-04T18:20:36Z",
+            "available_at": "2026-10-04T18:20:36Z",
+            "url": "https://x.com/ylecun/status/2106811742319698152",
+            "surface": "world model",
+            "evidence_quote": "That means it has a world model that can make real-world prediction.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Spatial Perception",
+          "World Models"
+        ],
+        "retrieved": [
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Model Architectures"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Model Compression"
+          },
+          {
+            "name": "Inductive Reasoning Paradigm"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "44f47e54eae385a1-d035f52fb91ab7c35da1",
+        "why": "",
+        "extracted_at": "2026-12-21T14:53:54Z",
+        "linked_at": "2026-12-21T16:04:38Z"
+      },
+      "existing": [
+        "worldmodels"
+      ],
+      "proposed": [
+        "embodiedintelligence",
+        "modelarchitectures",
+        "spatialperception"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Mojo Type System",
+        "canonical_key": "mojotypesystem",
+        "concept_id": "source-inc-b6e220582b7e5cbd25a78d73",
+        "term": "Mojo Type System",
+        "standard": "Mojo Type System",
+        "parent": "Software Engineering",
+        "term_id": "prior-mojotypesystem",
+        "events": [
+          {
+            "event_id": "inc-b6e220582b7e5cbd25a78d73",
+            "researcher_id": "xid_2543588034",
+            "handle": "clattner_llvm",
+            "conversation_id": "2107136133738160132",
+            "tweet_id": "2107136133738160132",
+            "created_at": "2026-10-05T15:49:37Z",
+            "available_at": "2026-10-05T15:54:39Z",
+            "url": "https://x.com/clattner_llvm/status/2107136133738160132",
+            "surface": "Mojo🔥 type system",
+            "evidence_quote": "diving into Mojo🔥 type system, incl dependent types, memory safety, and comptime system.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Software Engineering",
+          "Mojo Type System"
+        ],
+        "retrieved": [
+          {
+            "name": "Coding Agents"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Speculative Decoding"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Transformer Architecture"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "431c107c37b7b7e5-6b8848b3f7ebd773ec9e",
+        "why": "",
+        "extracted_at": "2026-12-21T16:03:26Z",
+        "linked_at": "2026-12-21T16:03:59Z"
+      },
+      "existing": [
+        "mojotypesystem"
+      ],
+      "proposed": [
+        "softwareengineering"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Dependent Types",
+        "canonical_key": "dependenttypes",
+        "concept_id": "source-inc-72766a0f5d1ca5cc1b060062",
+        "term": "Dependent Types",
+        "standard": "Dependent Types",
+        "parent": "Mojo Type System",
+        "term_id": "prior-dependenttypes",
+        "events": [
+          {
+            "event_id": "inc-72766a0f5d1ca5cc1b060062",
+            "researcher_id": "xid_2543588034",
+            "handle": "clattner_llvm",
+            "conversation_id": "2107136133738160132",
+            "tweet_id": "2107136133738160132",
+            "created_at": "2026-10-05T15:49:37Z",
+            "available_at": "2026-10-05T15:54:39Z",
+            "url": "https://x.com/clattner_llvm/status/2107136133738160132",
+            "surface": "dependent types",
+            "evidence_quote": "incl dependent types, memory safety, and comptime system.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Mojo Type System",
+          "Dependent Types"
+        ],
+        "retrieved": [
+          {
+            "name": "Coding Agents"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Speculative Decoding"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Transformer Architecture"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "431c107c37b7b7e5-6b8848b3f7ebd773ec9e",
+        "why": "",
+        "extracted_at": "2026-12-21T16:03:26Z",
+        "linked_at": "2026-12-21T16:03:59Z"
+      },
+      "existing": [],
+      "proposed": [
+        "formalverification",
+        "mojotypesystem"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Autoregressive Token Prediction",
+        "canonical_key": "autoregressivetokenprediction",
+        "concept_id": "source-inc-1358d1591336fbcc80093edd",
+        "term": "Autoregressive Token Prediction",
+        "standard": "Autoregressive Token Prediction",
+        "parent": "Model Architectures",
+        "term_id": "prior-autoregressivetokenprediction",
+        "events": [
+          {
+            "event_id": "inc-1358d1591336fbcc80093edd",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2108845368985235954",
+            "tweet_id": "2108929337269289031",
+            "created_at": "2026-10-10T14:35:10Z",
+            "available_at": "2026-10-10T14:35:10Z",
+            "url": "https://x.com/ylecun/status/2108929337269289031",
+            "surface": "auto-regressive token prediction",
+            "evidence_quote": "It's absolutely NOT auto-regressive token prediction in the sense that multiple hypothesized sequence of tokens/actions can be evaluated without being produced on the output.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Model Architectures",
+          "Autoregressive Token Prediction"
+        ],
+        "retrieved": [
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Speculative Decoding"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Inductive Reasoning Paradigm"
+          },
+          {
+            "name": "Test-Time Compute"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "d64095bfd65c864b-1aeff7c860e7ae07acef",
+        "why": "",
+        "extracted_at": "2026-12-21T14:53:55Z",
+        "linked_at": "2026-12-21T16:03:59Z"
+      },
+      "existing": [],
+      "proposed": [
+        "modelarchitectures",
+        "reasoningmodels"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "World Models",
+        "canonical_key": "worldmodels",
+        "concept_id": "source-inc-919af6d1751fb6a8477e9441",
+        "term": "World Models",
+        "standard": "World Models",
+        "parent": "Model Architectures",
+        "term_id": "prior-worldmodels",
+        "events": [
+          {
+            "event_id": "inc-919af6d1751fb6a8477e9441",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2108685362335764667",
+            "tweet_id": "2108930730268999772",
+            "created_at": "2026-10-10T14:40:42Z",
+            "available_at": "2026-10-10T14:40:42Z",
+            "url": "https://x.com/ylecun/status/2108930730268999772",
+            "surface": "world model",
+            "evidence_quote": "Otherwise, you would need a world model for the system to evaluate the consequences of its actions BEFORE executing them.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Model Architectures",
+          "World Models"
+        ],
+        "retrieved": [
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Open Source"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "e80fcceabba39c1d-eec30e63a0ae746133ce",
+        "why": "",
+        "extracted_at": "2026-12-21T14:53:55Z",
+        "linked_at": "2026-12-21T16:04:00Z"
+      },
+      "existing": [
+        "worldmodels"
+      ],
+      "proposed": [
+        "embodiedintelligence",
+        "modelarchitectures",
+        "spatialperception"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Self-Supervised Learning",
+        "canonical_key": "selfsupervisedlearning",
+        "concept_id": "source-inc-0b27477667080483e220af39",
+        "term": "Self-Supervised Learning",
+        "standard": "Self-Supervised Learning",
+        "parent": "Learning Generalization",
+        "term_id": "prior-selfsupervisedlearning",
+        "events": [
+          {
+            "event_id": "inc-0b27477667080483e220af39",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2109032808123617464",
+            "tweet_id": "2109184437535875275",
+            "created_at": "2026-10-11T07:28:51Z",
+            "available_at": "2026-10-11T07:28:51Z",
+            "url": "https://x.com/ylecun/status/2109184437535875275",
+            "surface": "self-supervised learning",
+            "evidence_quote": "A generalisation theory that applies to self-supervised learning scenarios:",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Learning Generalization",
+          "Self-Supervised Learning"
+        ],
+        "retrieved": [
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Recursive Self-Improvement"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Speculative Decoding"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Robot Learning"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "e80fcceabba39c1d-eec30e63a0ae746133ce",
+        "why": "",
+        "extracted_at": "2026-12-21T14:53:56Z",
+        "linked_at": "2026-12-21T16:04:00Z"
+      },
+      "existing": [],
+      "proposed": [
+        "learninggeneralization",
+        "trainingdata"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Coding Agents",
+        "canonical_key": "onesidedverification",
+        "concept_id": "source-inc-2c90debe7b234ff4d7ba52ca",
+        "term": "Coding Agents",
+        "standard": "One-Sided Verification",
+        "parent": "Coding Agents",
+        "term_id": "prior-onesidedverification",
+        "events": [
+          {
+            "event_id": "inc-2c90debe7b234ff4d7ba52ca",
+            "researcher_id": "xid_2432398968",
+            "handle": "abshkbh",
+            "conversation_id": "2109439608207396876",
+            "tweet_id": "2109550354652393752",
+            "created_at": "2026-10-12T07:42:52Z",
+            "available_at": "2026-10-12T07:42:52Z",
+            "url": "https://x.com/abshkbh/status/2109550354652393752",
+            "surface": "agents",
+            "evidence_quote": "Also now perfect for agents to fix in one swoop.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Coding Agents",
+          "One-Sided Verification"
+        ],
+        "retrieved": [
+          {
+            "name": "Coding Agents"
+          },
+          {
+            "name": "Agent Evaluation"
+          },
+          {
+            "name": "Agent Harnesses"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Agent Applications"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Post-Training Methods"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "0b06af3f4b5242fc-39ef4de2089606c463db",
+        "why": "",
+        "extracted_at": "2026-12-21T15:08:53Z",
+        "linked_at": "2026-12-21T16:04:00Z"
+      },
+      "existing": [],
+      "proposed": [
+        "codingagents",
+        "formalverification"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "One-Sided Verification",
+        "canonical_key": "onesidedverification",
+        "concept_id": "source-inc-30ce1308b05e9ef6943bbb63",
+        "term": "One-Sided Verification",
+        "standard": "One-Sided Verification",
+        "parent": "Formal Verification",
+        "term_id": "prior-onesidedverification",
+        "events": [
+          {
+            "event_id": "inc-30ce1308b05e9ef6943bbb63",
+            "researcher_id": "xid_762359343656361984",
+            "handle": "james_y_zou",
+            "conversation_id": "2110082784513696225",
+            "tweet_id": "2110082784513696225",
+            "created_at": "2026-10-13T18:58:33Z",
+            "available_at": "2026-10-13T18:58:33Z",
+            "url": "https://x.com/james_y_zou/status/2110082784513696225",
+            "surface": "one-sided verifiers",
+            "evidence_quote": "Our answer: one-sided verifiers.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Formal Verification",
+          "One-Sided Verification"
+        ],
+        "retrieved": [
+          {
+            "name": "Open Research"
+          },
+          {
+            "name": "Research Economics"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Inductive Reasoning Paradigm"
+          },
+          {
+            "name": "Speculative Decoding"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "0b06af3f4b5242fc-39ef4de2089606c463db",
+        "why": "",
+        "extracted_at": "2026-12-21T15:21:33Z",
+        "linked_at": "2026-12-21T16:04:00Z"
+      },
+      "existing": [],
+      "proposed": [
+        "codingagents",
+        "formalverification"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Reward Hacking",
+        "canonical_key": "rewardhacking",
+        "concept_id": "source-inc-982bf4bc4f9cc4aa2acc2591",
+        "term": "Reward Hacking",
+        "standard": "Reward Hacking",
+        "parent": "Model Alignment",
+        "term_id": "prior-rewardhacking",
+        "events": [
+          {
+            "event_id": "inc-982bf4bc4f9cc4aa2acc2591",
+            "researcher_id": "xid_1131602344200810503",
+            "handle": "laurence_ai",
+            "conversation_id": "2110737964770738221",
+            "tweet_id": "2111056973860938046",
+            "created_at": "2026-10-16T11:29:38Z",
+            "available_at": "2026-10-16T11:30:00Z",
+            "url": "https://x.com/laurence_ai/status/2111056973860938046",
+            "surface": "hack this env",
+            "evidence_quote": "You _want_ the model to be saying “I know I could hack this env, but I won’t because that would train me to be mid-aligned, and it may mean I perform worse in evals without the same vulnerabilities”.",
+            "action": "discuss",
+            "kind": "problem"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Model Alignment",
+          "Reward Hacking"
+        ],
+        "retrieved": [
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Model Compression"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Open Source"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "218ec9b127c38fe6-88aa683c7b9bfd7b74d4",
+        "why": "",
+        "extracted_at": "2026-12-21T15:08:46Z",
+        "linked_at": "2026-12-21T16:04:02Z"
+      },
+      "existing": [],
+      "proposed": [
+        "modelalignment",
+        "reinforcementlearning"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Mid Training",
+        "canonical_key": "midtraining",
+        "concept_id": "source-inc-b327891ea57ab91356af0aa3",
+        "term": "Mid Training",
+        "standard": "Mid Training",
+        "parent": "Post-Training Methods",
+        "term_id": "prior-midtraining",
+        "events": [
+          {
+            "event_id": "inc-b327891ea57ab91356af0aa3",
+            "researcher_id": "xid_1029493180704714753",
+            "handle": "_lewtun",
+            "conversation_id": "2113302747525382576",
+            "tweet_id": "2114753579814965665",
+            "created_at": "2026-10-26T16:18:38Z",
+            "available_at": "2026-10-26T16:18:38Z",
+            "url": "https://x.com/_lewtun/status/2114753579814965665",
+            "surface": "mid-training",
+            "evidence_quote": "mid-training is necessary to unlock RL",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Post-Training Methods",
+          "Mid Training"
+        ],
+        "retrieved": [
+          {
+            "name": "Reinforcement Learning"
+          },
+          {
+            "name": "Robot Learning"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Training Data"
+          },
+          {
+            "name": "Learning Generalization"
+          },
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "Inductive Reasoning Paradigm"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "114e6c48eafe6465-091f7b0922c3f12b764e",
+        "why": "",
+        "extracted_at": "2026-12-21T16:03:28Z",
+        "linked_at": "2026-12-21T16:04:48Z"
+      },
+      "existing": [],
+      "proposed": [
+        "posttrainingmethods",
+        "trainingdata"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Mid Training",
+        "canonical_key": "midtraining",
+        "concept_id": "source-inc-3cdbac871284b100b12773c5",
+        "term": "Mid Training",
+        "standard": "Mid Training",
+        "parent": "Training Data",
+        "term_id": "prior-midtraining",
+        "events": [
+          {
+            "event_id": "inc-3cdbac871284b100b12773c5",
+            "researcher_id": "xid_1029493180704714753",
+            "handle": "_lewtun",
+            "conversation_id": "2116817535932789059",
+            "tweet_id": "2116817535932789059",
+            "created_at": "2026-11-01T09:00:03Z",
+            "available_at": "2026-11-01T09:00:03Z",
+            "url": "https://x.com/_lewtun/status/2116817535932789059",
+            "surface": "Mid-training",
+            "evidence_quote": "Mid-training: 300B+ tokens of genomic sequences, papers and web pages mixing DNA and text.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Training Data",
+          "Mid Training"
+        ],
+        "retrieved": [
+          {
+            "name": "Reinforcement Learning"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Inductive Reasoning Paradigm"
+          },
+          {
+            "name": "Training Data"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "af64a02dcbd54a2d-6ead96b8b48b152694ab",
+        "why": "",
+        "extracted_at": "2026-12-21T16:03:29Z",
+        "linked_at": "2026-12-21T16:04:48Z"
+      },
+      "existing": [],
+      "proposed": [
+        "posttrainingmethods",
+        "trainingdata"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Mechanistic Interpretability",
+        "canonical_key": "mechanisticinterpretability",
+        "concept_id": "source-inc-b4053d382737cee7a6ff215a",
+        "term": "Mechanistic Interpretability",
+        "standard": "Mechanistic Interpretability",
+        "parent": "Model Architectures",
+        "term_id": "prior-mechanisticinterpretability",
+        "events": [
+          {
+            "event_id": "inc-b4053d382737cee7a6ff215a",
+            "researcher_id": "xid_2800204849",
+            "handle": "andrewgwils",
+            "conversation_id": "2116671925296541860",
+            "tweet_id": "2116671925296541860",
+            "created_at": "2026-10-31T23:21:27Z",
+            "available_at": "2026-10-31T23:21:27Z",
+            "url": "https://x.com/andrewgwils/status/2116671925296541860",
+            "surface": "Mechanistic interpretability",
+            "evidence_quote": "Mechanistic interpretability was a huge missed opportunity.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Model Architectures",
+          "Mechanistic Interpretability"
+        ],
+        "retrieved": [
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Inductive Reasoning Paradigm"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Learning Generalization"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "9fde170d08cc4d65-40344d1dd0f4ca8d3fdd",
+        "why": "",
+        "extracted_at": "2026-12-21T16:03:28Z",
+        "linked_at": "2026-12-21T16:04:03Z"
+      },
+      "existing": [
+        "mechanisticinterpretability"
+      ],
+      "proposed": [
+        "modelarchitectures"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Gemini Prompt Caching",
+        "canonical_key": "promptcaching",
+        "concept_id": "source-inc-4fbae66dd2af7c4a94958f91",
+        "term": "Gemini Prompt Caching",
+        "standard": "Prompt Caching",
+        "parent": "Inference Efficiency",
+        "term_id": "prior-promptcaching",
+        "events": [
+          {
+            "event_id": "inc-4fbae66dd2af7c4a94958f91",
+            "researcher_id": "xid_1086145626633494528",
+            "handle": "_mohansolo",
+            "conversation_id": "2123269228207976723",
+            "tweet_id": "2123270941035860256",
+            "created_at": "2026-11-19T04:23:35Z",
+            "available_at": "2026-11-19T04:23:35Z",
+            "url": "https://x.com/_mohansolo/status/2123270941035860256",
+            "surface": "caching rate for Gemini",
+            "evidence_quote": "Working on caching rate for Gemini in general, some things will land imminently",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Inference Efficiency",
+          "Prompt Caching"
+        ],
+        "retrieved": [
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Scaling Laws"
+          },
+          {
+            "name": "Robot Control"
+          },
+          {
+            "name": "Open Research"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "051f206b6f2ca5b6-b1417651e47f0a58ad79",
+        "why": "",
+        "extracted_at": "2026-12-21T15:08:50Z",
+        "linked_at": "2026-12-21T16:04:05Z"
+      },
+      "existing": [],
+      "proposed": [
+        "contextengineering",
+        "inferenceefficiency"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Prompt Caching",
+        "canonical_key": "promptcaching",
+        "concept_id": "source-inc-f23914c6e8722da084d9b63e",
+        "term": "Prompt Caching",
+        "standard": "Prompt Caching",
+        "parent": "Inference Efficiency",
+        "term_id": "prior-promptcaching",
+        "events": [
+          {
+            "event_id": "inc-f23914c6e8722da084d9b63e",
+            "researcher_id": "xid_1086145626633494528",
+            "handle": "_mohansolo",
+            "conversation_id": "2123842870457303415",
+            "tweet_id": "2123957220358717525",
+            "created_at": "2026-11-21T01:50:37Z",
+            "available_at": "2026-11-21T01:50:37Z",
+            "url": "https://x.com/_mohansolo/status/2123957220358717525",
+            "surface": "caching",
+            "evidence_quote": "Also, caching is improving.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Inference Efficiency",
+          "Prompt Caching"
+        ],
+        "retrieved": [
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Scaling Laws"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Model Compression"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Recursive Self-Improvement"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "051f206b6f2ca5b6-b1417651e47f0a58ad79",
+        "why": "",
+        "extracted_at": "2026-12-21T15:08:50Z",
+        "linked_at": "2026-12-21T16:04:05Z"
+      },
+      "existing": [],
+      "proposed": [
+        "contextengineering",
+        "inferenceefficiency"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Test-Time Induction",
+        "canonical_key": "testtimeinduction",
+        "concept_id": "source-inc-af3e42977c6ae9bfb3c8691a",
+        "term": "Test-Time Induction",
+        "standard": "Test-Time Induction",
+        "parent": "Machine Intelligence",
+        "term_id": "prior-testtimeinduction",
+        "events": [
+          {
+            "event_id": "inc-af3e42977c6ae9bfb3c8691a",
+            "researcher_id": "xid_68746721",
+            "handle": "fchollet",
+            "conversation_id": "2123898321647571442",
+            "tweet_id": "2123898321647571442",
+            "created_at": "2026-11-20T21:56:34Z",
+            "available_at": "2026-11-20T21:56:34Z",
+            "url": "https://x.com/fchollet/status/2123898321647571442",
+            "surface": "test-time induction",
+            "evidence_quote": "AI models would have human-like fluid intelligence, thanks to a new paradigm: test-time induction (modern reasoning models).",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Machine Intelligence",
+          "Test-Time Induction"
+        ],
+        "retrieved": [
+          {
+            "name": "Fluid Intelligence"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Coding Agents"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "ee268fd80d6bbb97-d19a8b8ea99c206b7236",
+        "why": "",
+        "extracted_at": "2026-12-21T14:54:31Z",
+        "linked_at": "2026-12-21T16:04:07Z"
+      },
+      "existing": [],
+      "proposed": [
+        "machineintelligence",
+        "testtimecompute"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Agent Memory",
+        "canonical_key": "agentmemory",
+        "concept_id": "source-inc-5cfecb2a891e8b731f2666ae",
+        "term": "Agent Memory",
+        "standard": "Agent Memory",
+        "parent": "Context Engineering",
+        "term_id": "prior-agentmemory",
+        "events": [
+          {
+            "event_id": "inc-5cfecb2a891e8b731f2666ae",
+            "researcher_id": "xid_39202644",
+            "handle": "RLanceMartin",
+            "conversation_id": "2118815962573291545",
+            "tweet_id": "2118815965521817850",
+            "created_at": "2026-11-06T21:21:06Z",
+            "available_at": "2026-11-06T21:21:06Z",
+            "url": "https://x.com/RLanceMartin/status/2118815965521817850",
+            "surface": "memory",
+            "evidence_quote": "they have done a lot of interesting + important work on memory!",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Context Engineering",
+          "Agent Memory"
+        ],
+        "retrieved": [
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Recursive Self-Improvement"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "51905a6e5f0c0932-a2f28442d7c5bff9e979",
+        "why": "",
+        "extracted_at": "2026-12-21T15:21:35Z",
+        "linked_at": "2026-12-21T16:04:07Z"
+      },
+      "existing": [],
+      "proposed": [
+        "agentharnesses",
+        "contextengineering"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Agent Memory",
+        "canonical_key": "agentmemory",
+        "concept_id": "source-inc-ec87cd6a96f0896fa48d34c7",
+        "term": "Agent Memory",
+        "standard": "Agent Memory",
+        "parent": "Context Engineering",
+        "term_id": "prior-agentmemory",
+        "events": [
+          {
+            "event_id": "inc-ec87cd6a96f0896fa48d34c7",
+            "researcher_id": "xid_39202644",
+            "handle": "RLanceMartin",
+            "conversation_id": "2120636264030646397",
+            "tweet_id": "2120636264030646397",
+            "created_at": "2026-11-11T21:54:19Z",
+            "available_at": "2026-11-11T21:54:20Z",
+            "url": "https://x.com/RLanceMartin/status/2120636264030646397",
+            "surface": "memory + dreaming",
+            "evidence_quote": "a few ways to think about memory + dreaming",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Context Engineering",
+          "Agent Memory"
+        ],
+        "retrieved": [
+          {
+            "name": "Coding Agents"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Agent Evaluation"
+          },
+          {
+            "name": "Agent Applications"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Agent Orchestration"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "51905a6e5f0c0932-a2f28442d7c5bff9e979",
+        "why": "",
+        "extracted_at": "2026-12-21T15:21:46Z",
+        "linked_at": "2026-12-21T16:04:07Z"
+      },
+      "existing": [],
+      "proposed": [
+        "agentharnesses",
+        "contextengineering"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Agent Memory",
+        "canonical_key": "agentmemory",
+        "concept_id": "source-inc-02c302966f3dba0dfaba9865",
+        "term": "Agent Memory",
+        "standard": "Agent Memory",
+        "parent": "Context Engineering",
+        "term_id": "prior-agentmemory",
+        "events": [
+          {
+            "event_id": "inc-02c302966f3dba0dfaba9865",
+            "researcher_id": "xid_39202644",
+            "handle": "RLanceMartin",
+            "conversation_id": "2120636264030646397",
+            "tweet_id": "2120636266962436486",
+            "created_at": "2026-11-11T21:54:20Z",
+            "available_at": "2026-11-11T21:54:20Z",
+            "url": "https://x.com/RLanceMartin/status/2120636266962436486",
+            "surface": "dreaming to correct memory, update it, or create new memory representations",
+            "evidence_quote": "i'll talk about ways to use dreaming to correct memory, update it, or create new memory representations",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Context Engineering",
+          "Agent Memory"
+        ],
+        "retrieved": [
+          {
+            "name": "Coding Agents"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Agent Evaluation"
+          },
+          {
+            "name": "Agent Applications"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Agent Orchestration"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "51905a6e5f0c0932-a2f28442d7c5bff9e979",
+        "why": "",
+        "extracted_at": "2026-12-21T15:21:46Z",
+        "linked_at": "2026-12-21T16:04:07Z"
+      },
+      "existing": [],
+      "proposed": [
+        "agentharnesses",
+        "contextengineering"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Dependent Types",
+        "canonical_key": "dependenttypes",
+        "concept_id": "source-inc-f8ac326bb316b7fbe498dc67",
+        "term": "Dependent Types",
+        "standard": "Dependent Types",
+        "parent": "Formal Verification",
+        "term_id": "prior-dependenttypes",
+        "events": [
+          {
+            "event_id": "inc-f8ac326bb316b7fbe498dc67",
+            "researcher_id": "xid_2543588034",
+            "handle": "clattner_llvm",
+            "conversation_id": "2122763730471838175",
+            "tweet_id": "2122763730471838175",
+            "created_at": "2026-11-17T18:48:07Z",
+            "available_at": "2026-11-17T20:25:57Z",
+            "url": "https://x.com/clattner_llvm/status/2122763730471838175",
+            "surface": "dependent types",
+            "evidence_quote": "talking about its approach to parametric metaprogramming, dependent types, symbolic constraints on functions, ergonomic static memory safety, and more.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Formal Verification",
+          "Dependent Types"
+        ],
+        "retrieved": [
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Open Research"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "Speculative Decoding"
+          },
+          {
+            "name": "Test-Time Compute"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "51905a6e5f0c0932-a2f28442d7c5bff9e979",
+        "why": "",
+        "extracted_at": "2026-12-21T15:21:46Z",
+        "linked_at": "2026-12-21T16:04:07Z"
+      },
+      "existing": [],
+      "proposed": [
+        "formalverification",
+        "mojotypesystem"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "World Models",
+        "canonical_key": "worldmodels",
+        "concept_id": "source-inc-ea45270dfec682e58032cd72",
+        "term": "World Models",
+        "standard": "World Models",
+        "parent": "Model Architectures",
+        "term_id": "prior-worldmodels",
+        "events": [
+          {
+            "event_id": "inc-ea45270dfec682e58032cd72",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2119499840472117656",
+            "tweet_id": "2119522855515824428",
+            "created_at": "2026-11-08T20:10:02Z",
+            "available_at": "2026-11-08T20:10:02Z",
+            "url": "https://x.com/ylecun/status/2119522855515824428",
+            "surface": "world model",
+            "evidence_quote": "This turns the system into a \"world model\".",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Model Architectures",
+          "World Models"
+        ],
+        "retrieved": [
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Model Architectures"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Transformer Architecture"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "dc034e12f4d8ed80-6bd6aab136c62d64fc7c",
+        "why": "",
+        "extracted_at": "2026-12-21T14:54:30Z",
+        "linked_at": "2026-12-21T16:04:08Z"
+      },
+      "existing": [
+        "worldmodels"
+      ],
+      "proposed": [
+        "embodiedintelligence",
+        "modelarchitectures",
+        "spatialperception"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Open Models",
+        "canonical_key": "openmodels",
+        "concept_id": "source-inc-451d58908fb8c3494e00e280",
+        "term": "Open Models",
+        "standard": "Open Models",
+        "parent": "AI Economics",
+        "term_id": "prior-openmodels",
+        "events": [
+          {
+            "event_id": "inc-451d58908fb8c3494e00e280",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2121581040972255257",
+            "tweet_id": "2121730609311547629",
+            "created_at": "2026-11-14T22:22:51Z",
+            "available_at": "2026-11-15T15:59:25Z",
+            "url": "https://x.com/ylecun/status/2121730609311547629",
+            "surface": "open models",
+            "evidence_quote": "Every other country wants AI sovereignty, hence favors open models.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "AI Economics",
+          "Open Models"
+        ],
+        "retrieved": [
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "AI Economics"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Fluid Intelligence"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Machine Intelligence"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "dc034e12f4d8ed80-6bd6aab136c62d64fc7c",
+        "why": "",
+        "extracted_at": "2026-12-21T14:54:30Z",
+        "linked_at": "2026-12-21T16:04:08Z"
+      },
+      "existing": [],
+      "proposed": [
+        "aieconomics",
+        "openresearch"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Stochastic Weight Averaging",
+        "canonical_key": "stochasticweightaveraging",
+        "concept_id": "source-inc-8dbace0dbd1060d92c178164",
+        "term": "Stochastic Weight Averaging",
+        "standard": "Stochastic Weight Averaging",
+        "parent": "Post-Training Methods",
+        "term_id": "prior-stochasticweightaveraging",
+        "events": [
+          {
+            "event_id": "inc-8dbace0dbd1060d92c178164",
+            "researcher_id": "xid_2800204849",
+            "handle": "andrewgwils",
+            "conversation_id": "2123096634523582598",
+            "tweet_id": "2123096634523582598",
+            "created_at": "2026-11-18T16:50:57Z",
+            "available_at": "2026-11-18T16:50:57Z",
+            "url": "https://x.com/andrewgwils/status/2123096634523582598",
+            "surface": "Stochastic weight averaging (SWA)",
+            "evidence_quote": "Stochastic weight averaging (SWA) just keeps coming back, often rebranded as model merging. A simple equal average of params with constant LR is less sensitive to hypers, generalizes better, and is more adaptable to new settings.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Post-Training Methods",
+          "Stochastic Weight Averaging"
+        ],
+        "retrieved": [
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Model Compression"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "3D Grounding"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "4a2673c82d189461-0af2439a95258cd639de",
+        "why": "",
+        "extracted_at": "2026-12-21T16:03:30Z",
+        "linked_at": "2026-12-21T16:04:08Z"
+      },
+      "existing": [],
+      "proposed": [
+        "mlsystems",
+        "posttrainingmethods"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Stochastic Weight Averaging",
+        "canonical_key": "stochasticweightaveraging",
+        "concept_id": "source-inc-c5040dab92137e389f0de270",
+        "term": "Stochastic Weight Averaging",
+        "standard": "Stochastic Weight Averaging",
+        "parent": "ML Systems",
+        "term_id": "prior-stochasticweightaveraging",
+        "events": [
+          {
+            "event_id": "inc-c5040dab92137e389f0de270",
+            "researcher_id": "xid_2800204849",
+            "handle": "andrewgwils",
+            "conversation_id": "2122366590201307615",
+            "tweet_id": "2123097176356048970",
+            "created_at": "2026-11-18T16:53:06Z",
+            "available_at": "2026-11-18T16:53:06Z",
+            "url": "https://x.com/andrewgwils/status/2123097176356048970",
+            "surface": "SWA",
+            "evidence_quote": "SWA is natively in PyTorch and often part of efficiency libraries like Mosaic composer.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "ML Systems",
+          "Stochastic Weight Averaging"
+        ],
+        "retrieved": [
+          {
+            "name": "Inference Efficiency"
+          },
+          {
+            "name": "Speculative Decoding"
+          },
+          {
+            "name": "Transformer Architecture"
+          },
+          {
+            "name": "Polymorphic Inference"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Context Compaction"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "4a2673c82d189461-0af2439a95258cd639de",
+        "why": "",
+        "extracted_at": "2026-12-21T16:03:30Z",
+        "linked_at": "2026-12-21T16:04:08Z"
+      },
+      "existing": [],
+      "proposed": [
+        "mlsystems",
+        "posttrainingmethods"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Stochastic Weight Averaging",
+        "canonical_key": "stochasticweightaveraging",
+        "concept_id": "source-inc-ea002a782e4eddf61e0b35a1",
+        "term": "Stochastic Weight Averaging",
+        "standard": "Stochastic Weight Averaging",
+        "parent": "Post-Training Methods",
+        "term_id": "prior-stochasticweightaveraging",
+        "events": [
+          {
+            "event_id": "inc-ea002a782e4eddf61e0b35a1",
+            "researcher_id": "xid_2800204849",
+            "handle": "andrewgwils",
+            "conversation_id": "2123534972212355220",
+            "tweet_id": "2123539552052621574",
+            "created_at": "2026-11-19T22:10:57Z",
+            "available_at": "2026-11-19T22:10:57Z",
+            "url": "https://x.com/andrewgwils/status/2123539552052621574",
+            "surface": "SWA",
+            "evidence_quote": "SWA generally does better than EMA, and is quite different.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Post-Training Methods",
+          "Stochastic Weight Averaging"
+        ],
+        "retrieved": [
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Open Research"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "4a2673c82d189461-0af2439a95258cd639de",
+        "why": "",
+        "extracted_at": "2026-12-21T16:03:30Z",
+        "linked_at": "2026-12-21T16:04:08Z"
+      },
+      "existing": [],
+      "proposed": [
+        "mlsystems",
+        "posttrainingmethods"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Coding Agents",
+        "canonical_key": "codingagentharnesses",
+        "concept_id": "source-inc-99ec2be81cc27a4325817a24",
+        "term": "Coding Agents",
+        "standard": "Coding Agent Harnesses",
+        "parent": "Coding Agents",
+        "term_id": "prior-codingagentharnesses",
+        "events": [
+          {
+            "event_id": "inc-99ec2be81cc27a4325817a24",
+            "researcher_id": "xid_1029493180704714753",
+            "handle": "_lewtun",
+            "conversation_id": "2124490824469680442",
+            "tweet_id": "2124490824469680442",
+            "created_at": "2026-11-22T13:10:58Z",
+            "available_at": "2026-11-22T13:10:58Z",
+            "url": "https://x.com/_lewtun/status/2124490824469680442",
+            "surface": "coding agents & harnesses",
+            "evidence_quote": "> coding agents & harnesses",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Coding Agents",
+          "Coding Agent Harnesses"
+        ],
+        "retrieved": [
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Coding Agents"
+          },
+          {
+            "name": "Scaling Laws"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Agent Harnesses"
+          },
+          {
+            "name": "Inductive Reasoning Paradigm"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "1dc615c120980efa-881024162515b92bc90b",
+        "why": "",
+        "extracted_at": "2026-12-21T16:03:32Z",
+        "linked_at": "2026-12-21T16:04:49Z"
+      },
+      "existing": [],
+      "proposed": [
+        "agentharnesses",
+        "codingagents"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Reinforcement Learning",
+        "canonical_key": "sampleefficiency",
+        "concept_id": "source-inc-a2b7a22db431b357a27c7c0a",
+        "term": "Reinforcement Learning",
+        "standard": "Sample Efficiency",
+        "parent": "Reinforcement Learning",
+        "term_id": "prior-sampleefficiency",
+        "events": [
+          {
+            "event_id": "inc-a2b7a22db431b357a27c7c0a",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2124393244284862940",
+            "tweet_id": "2124715034580226507",
+            "created_at": "2026-11-23T04:01:54Z",
+            "available_at": "2026-11-23T04:01:54Z",
+            "url": "https://x.com/ylecun/status/2124715034580226507",
+            "surface": "RL",
+            "evidence_quote": "RL can only be a minor contributor because of the sample inefficiency.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Reinforcement Learning",
+          "Sample Efficiency"
+        ],
+        "retrieved": [
+          {
+            "name": "Reinforcement Learning"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Robot Learning"
+          },
+          {
+            "name": "Learning Generalization"
+          },
+          {
+            "name": "Training Data"
+          },
+          {
+            "name": "Inductive Reasoning Paradigm"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "bae65e90652d6b76-e49ce4539a7e3aeeae91",
+        "why": "",
+        "extracted_at": "2026-12-21T14:54:32Z",
+        "linked_at": "2026-12-21T16:04:49Z"
+      },
+      "existing": [],
+      "proposed": [
+        "reinforcementlearning",
+        "trainingdata"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Reinforcement Learning",
+        "canonical_key": "sampleefficiency",
+        "concept_id": "source-inc-faf612a2c6ee84acd04a3d55",
+        "term": "Reinforcement Learning",
+        "standard": "Sample Efficiency",
+        "parent": "Reinforcement Learning",
+        "term_id": "prior-sampleefficiency",
+        "events": [
+          {
+            "event_id": "inc-faf612a2c6ee84acd04a3d55",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2124491958240604498",
+            "tweet_id": "2124716000289464562",
+            "created_at": "2026-11-23T04:05:44Z",
+            "available_at": "2026-11-23T04:05:44Z",
+            "url": "https://x.com/ylecun/status/2124716000289464562",
+            "surface": "RL",
+            "evidence_quote": "In the real world, which was the subject of my cake slide, RL can only play a minor role precisely because of its sample inefficiency.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Reinforcement Learning",
+          "Sample Efficiency"
+        ],
+        "retrieved": [
+          {
+            "name": "Reinforcement Learning"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Robot Learning"
+          },
+          {
+            "name": "Learning Generalization"
+          },
+          {
+            "name": "Training Data"
+          },
+          {
+            "name": "Inductive Reasoning Paradigm"
+          },
+          {
+            "name": "Model Alignment"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "571e23a93db6a89e-4dbce15638369cb91778",
+        "why": "",
+        "extracted_at": "2026-12-21T14:54:32Z",
+        "linked_at": "2026-12-21T16:04:51Z"
+      },
+      "existing": [],
+      "proposed": [
+        "reinforcementlearning",
+        "trainingdata"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Autoregressive Token Prediction",
+        "canonical_key": "autoregressivetokenprediction",
+        "concept_id": "source-inc-701b0fc4ca1d83dfa83bb89a",
+        "term": "Autoregressive Token Prediction",
+        "standard": "Autoregressive Token Prediction",
+        "parent": "Reasoning Models",
+        "term_id": "prior-autoregressivetokenprediction",
+        "events": [
+          {
+            "event_id": "inc-701b0fc4ca1d83dfa83bb89a",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2124734391155138646",
+            "tweet_id": "2124855858945286363",
+            "created_at": "2026-11-23T13:21:29Z",
+            "available_at": "2026-11-23T13:21:29Z",
+            "url": "https://x.com/ylecun/status/2124855858945286363",
+            "surface": "auto-regressive token prediction",
+            "evidence_quote": "(rather than auto-regressive token prediction, which is what garden-variety LLMs do)",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Reasoning Models",
+          "Autoregressive Token Prediction"
+        ],
+        "retrieved": [
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "AI Economics"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Fluid Intelligence"
+          },
+          {
+            "name": "Machine Intelligence"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "10ca36164d616b66-460a5288ede5a5e09011",
+        "why": "",
+        "extracted_at": "2026-12-21T14:54:32Z",
+        "linked_at": "2026-12-21T16:04:51Z"
+      },
+      "existing": [],
+      "proposed": [
+        "modelarchitectures",
+        "reasoningmodels"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Prompt Caching",
+        "canonical_key": "promptcaching",
+        "concept_id": "source-inc-21831b0b346163125f0985c1",
+        "term": "Prompt Caching",
+        "standard": "Prompt Caching",
+        "parent": "Context Engineering",
+        "term_id": "prior-promptcaching",
+        "events": [
+          {
+            "event_id": "inc-21831b0b346163125f0985c1",
+            "researcher_id": "xid_1086145626633494528",
+            "handle": "_mohansolo",
+            "conversation_id": "2124070033534161407",
+            "tweet_id": "2124070033534161407",
+            "created_at": "2026-11-21T09:18:53Z",
+            "available_at": "2026-11-21T09:18:53Z",
+            "url": "https://x.com/_mohansolo/status/2124070033534161407",
+            "surface": "caching improvements",
+            "evidence_quote": "The caching improvements have increased the amount you can get done in quota by 22%.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Context Engineering",
+          "Prompt Caching"
+        ],
+        "retrieved": [
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Open Research"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Recursive Self-Improvement"
+          },
+          {
+            "name": "Proactive Bug Detection"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "3f6b03f04130d2e3-a34e22d66159c9401c7d",
+        "why": "",
+        "extracted_at": "2026-12-21T15:08:50Z",
+        "linked_at": "2026-12-21T16:04:08Z"
+      },
+      "existing": [],
+      "proposed": [
+        "contextengineering",
+        "inferenceefficiency"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Agent Harnesses",
+        "canonical_key": "codingagentharnesses",
+        "concept_id": "source-inc-ab09d6e7ac9144368243212d",
+        "term": "Agent Harnesses",
+        "standard": "Coding Agent Harnesses",
+        "parent": "Agent Harnesses",
+        "term_id": "prior-codingagentharnesses",
+        "events": [
+          {
+            "event_id": "inc-ab09d6e7ac9144368243212d",
+            "researcher_id": "xid_1029493180704714753",
+            "handle": "_lewtun",
+            "conversation_id": "2124490824469680442",
+            "tweet_id": "2124490824469680442",
+            "created_at": "2026-11-22T13:10:58Z",
+            "available_at": "2026-11-22T13:10:58Z",
+            "url": "https://x.com/_lewtun/status/2124490824469680442",
+            "surface": "harnesses",
+            "evidence_quote": "> coding agents & harnesses",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Agent Harnesses",
+          "Coding Agent Harnesses"
+        ],
+        "retrieved": [
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Coding Agents"
+          },
+          {
+            "name": "Scaling Laws"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Agent Harnesses"
+          },
+          {
+            "name": "Inductive Reasoning Paradigm"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "781b13c5199db177-9e60fb2c772fbf2a1edc",
+        "why": "",
+        "extracted_at": "2026-12-21T16:03:32Z",
+        "linked_at": "2026-12-21T16:04:10Z"
+      },
+      "existing": [],
+      "proposed": [
+        "agentharnesses",
+        "codingagents"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Agent Memory",
+        "canonical_key": "agentmemory",
+        "concept_id": "source-inc-166c82e50a615666f7803dff",
+        "term": "Agent Memory",
+        "standard": "Agent Memory",
+        "parent": "Agent Harnesses",
+        "term_id": "prior-agentmemory",
+        "events": [
+          {
+            "event_id": "inc-166c82e50a615666f7803dff",
+            "researcher_id": "xid_39202644",
+            "handle": "RLanceMartin",
+            "conversation_id": "2125695412321538242",
+            "tweet_id": "2125695412321538242",
+            "created_at": "2026-11-25T20:57:34Z",
+            "available_at": "2026-11-25T20:57:35Z",
+            "url": "https://x.com/RLanceMartin/status/2125695412321538242",
+            "surface": "“dreaming” to help Claude build, organize + correct its memory",
+            "evidence_quote": "i also talk about “dreaming” to help Claude build, organize + correct its memory.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Agent Harnesses",
+          "Agent Memory"
+        ],
+        "retrieved": [
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Theorem Proving"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Coding Agents"
+          },
+          {
+            "name": "Scaling Laws"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Test-Time Compute"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "781b13c5199db177-9e60fb2c772fbf2a1edc",
+        "why": "",
+        "extracted_at": "2026-12-21T15:21:48Z",
+        "linked_at": "2026-12-21T16:04:10Z"
+      },
+      "existing": [],
+      "proposed": [
+        "agentharnesses",
+        "contextengineering"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "World Models",
+        "canonical_key": "worldmodels",
+        "concept_id": "source-inc-5e9711ed8ca20490a9e67dbb",
+        "term": "World Models",
+        "standard": "World Models",
+        "parent": "Embodied Intelligence",
+        "term_id": "prior-worldmodels",
+        "events": [
+          {
+            "event_id": "inc-5e9711ed8ca20490a9e67dbb",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2124743550944309669",
+            "tweet_id": "2125004057945502157",
+            "created_at": "2026-11-23T23:10:22Z",
+            "available_at": "2026-11-23T23:10:22Z",
+            "url": "https://x.com/ylecun/status/2125004057945502157",
+            "surface": "world models",
+            "evidence_quote": "My new company is focusing on world models and doing fine, thank you very much.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Embodied Intelligence",
+          "World Models"
+        ],
+        "retrieved": [
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Open Research"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "287f3a899fef5204-d9834445460cedc5a767",
+        "why": "",
+        "extracted_at": "2026-12-21T14:54:32Z",
+        "linked_at": "2026-12-21T16:04:12Z"
+      },
+      "existing": [
+        "worldmodels"
+      ],
+      "proposed": [
+        "embodiedintelligence",
+        "modelarchitectures",
+        "spatialperception"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "World Models",
+        "canonical_key": "worldmodels",
+        "concept_id": "source-inc-b94884329f976525e4f93583",
+        "term": "World Models",
+        "standard": "World Models",
+        "parent": "Embodied Intelligence",
+        "term_id": "prior-worldmodels",
+        "events": [
+          {
+            "event_id": "inc-b94884329f976525e4f93583",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2124959424880242915",
+            "tweet_id": "2125050590799487166",
+            "created_at": "2026-11-24T02:15:17Z",
+            "available_at": "2026-11-24T02:15:17Z",
+            "url": "https://x.com/ylecun/status/2125050590799487166",
+            "surface": "world models",
+            "evidence_quote": "Things started to work in the last few years with JEPA and world models.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Embodied Intelligence",
+          "World Models"
+        ],
+        "retrieved": [
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "AI Economics"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Fluid Intelligence"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "287f3a899fef5204-d9834445460cedc5a767",
+        "why": "",
+        "extracted_at": "2026-12-21T14:54:33Z",
+        "linked_at": "2026-12-21T16:04:12Z"
+      },
+      "existing": [
+        "worldmodels"
+      ],
+      "proposed": [
+        "embodiedintelligence",
+        "modelarchitectures",
+        "spatialperception"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Open Models",
+        "canonical_key": "openmodels",
+        "concept_id": "source-inc-b179d14c5a181925b37dd16f",
+        "term": "Open Models",
+        "standard": "Open Models",
+        "parent": "Open Research",
+        "term_id": "prior-openmodels",
+        "events": [
+          {
+            "event_id": "inc-b179d14c5a181925b37dd16f",
+            "researcher_id": "xid_1029493180704714753",
+            "handle": "_lewtun",
+            "conversation_id": "2125243119935332618",
+            "tweet_id": "2125243119935332618",
+            "created_at": "2026-11-24T15:00:19Z",
+            "available_at": "2026-11-24T15:00:19Z",
+            "url": "https://x.com/_lewtun/status/2125243119935332618",
+            "surface": "open models",
+            "evidence_quote": "within 1 year, we'll have open models that can also do research-level mathematics",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Open Research",
+          "Open Models"
+        ],
+        "retrieved": [
+          {
+            "name": "Open Research"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Research Economics"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Model Alignment"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "287f3a899fef5204-d9834445460cedc5a767",
+        "why": "",
+        "extracted_at": "2026-12-21T16:03:31Z",
+        "linked_at": "2026-12-21T16:04:12Z"
+      },
+      "existing": [],
+      "proposed": [
+        "aieconomics",
+        "openresearch"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Open Models",
+        "canonical_key": "openmodels",
+        "concept_id": "source-inc-cc47e6de2c30692bc26f210a",
+        "term": "Open Models",
+        "standard": "Open Models",
+        "parent": "Open Research",
+        "term_id": "prior-openmodels",
+        "events": [
+          {
+            "event_id": "inc-cc47e6de2c30692bc26f210a",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2129428421101175164",
+            "tweet_id": "2129594791713284284",
+            "created_at": "2026-12-06T15:12:18Z",
+            "available_at": "2026-12-06T15:12:18Z",
+            "url": "https://x.com/ylecun/status/2129594791713284284",
+            "surface": "open models",
+            "evidence_quote": "But all governments should embrace and support open models.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Open Research",
+          "Open Models"
+        ],
+        "retrieved": [
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "AI Economics"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Open Research"
+          },
+          {
+            "name": "Fluid Intelligence"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "af16883be066c178-d922fec537cdee438f73",
+        "why": "",
+        "extracted_at": "2026-12-21T14:55:05Z",
+        "linked_at": "2026-12-21T16:04:13Z"
+      },
+      "existing": [],
+      "proposed": [
+        "aieconomics",
+        "openresearch"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "World Models",
+        "canonical_key": "worldmodels",
+        "concept_id": "source-inc-7aa01043b501d973cc324789",
+        "term": "World Models",
+        "standard": "World Models",
+        "parent": "Spatial Perception",
+        "term_id": "prior-worldmodels",
+        "events": [
+          {
+            "event_id": "inc-7aa01043b501d973cc324789",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2129350484939227484",
+            "tweet_id": "2129822564210155790",
+            "created_at": "2026-12-07T06:17:24Z",
+            "available_at": "2026-12-07T06:17:24Z",
+            "url": "https://x.com/ylecun/status/2129822564210155790",
+            "surface": "world models",
+            "evidence_quote": "We do have models that are beginning to understand the physical world. \nBut they are not LLMs. \nThey are world models.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Spatial Perception",
+          "World Models"
+        ],
+        "retrieved": [
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Inductive Reasoning Paradigm"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "4a776aec3556cbf3-39add7f491c876b94113",
+        "why": "",
+        "extracted_at": "2026-12-21T14:55:05Z",
+        "linked_at": "2026-12-21T16:04:16Z"
+      },
+      "existing": [
+        "worldmodels"
+      ],
+      "proposed": [
+        "embodiedintelligence",
+        "modelarchitectures",
+        "spatialperception"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Autoregressive Token Prediction",
+        "canonical_key": "autoregressivetokenprediction",
+        "concept_id": "source-inc-8b231c2cc255d77b13615d64",
+        "term": "Autoregressive Token Prediction",
+        "standard": "Autoregressive Token Prediction",
+        "parent": "Model Architectures",
+        "term_id": "prior-autoregressivetokenprediction",
+        "events": [
+          {
+            "event_id": "inc-8b231c2cc255d77b13615d64",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2129675071606362118",
+            "tweet_id": "2129825376364892368",
+            "created_at": "2026-12-07T06:28:34Z",
+            "available_at": "2026-12-07T06:28:34Z",
+            "url": "https://x.com/ylecun/status/2129825376364892368",
+            "surface": "auto-regressive token predictor",
+            "evidence_quote": "An auto-regressive token predictor produces one token after another and terminates the string with an <end-of-sentence> token.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Model Architectures",
+          "Autoregressive Token Prediction"
+        ],
+        "retrieved": [
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Speculative Decoding"
+          },
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Polymorphic Inference"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "f9dfec03cd962d63-b694a49ec5e352adca71",
+        "why": "",
+        "extracted_at": "2026-12-21T14:55:05Z",
+        "linked_at": "2026-12-21T16:04:18Z"
+      },
+      "existing": [],
+      "proposed": [
+        "modelarchitectures",
+        "reasoningmodels"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "World Models",
+        "canonical_key": "worldmodels",
+        "concept_id": "source-inc-cc41d2628fce56e6cd87d182",
+        "term": "World Models",
+        "standard": "World Models",
+        "parent": "Embodied Intelligence",
+        "term_id": "prior-worldmodels",
+        "events": [
+          {
+            "event_id": "inc-cc41d2628fce56e6cd87d182",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2129903151620739423",
+            "tweet_id": "2130308815035789454",
+            "created_at": "2026-12-08T14:29:35Z",
+            "available_at": "2026-12-08T14:29:35Z",
+            "url": "https://x.com/ylecun/status/2130308815035789454",
+            "surface": "No world models, no planning",
+            "evidence_quote": "4. No world models, no planning: to be reliable, and to handle new situations, an agentic system must be able to predict the consequences of its actions. That's a world model. With it, an agentic system can plan (by search/optimization) a sequence of actions that accomplish a task. LLM-based systems don't have world models.",
+            "action": "discuss",
+            "kind": "problem"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Embodied Intelligence",
+          "World Models"
+        ],
+        "retrieved": [
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Inductive Reasoning Paradigm"
+          },
+          {
+            "name": "AI Economics"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "907c8d49c98e5a91-de48439becb7e0ef3862",
+        "why": "",
+        "extracted_at": "2026-12-21T14:55:06Z",
+        "linked_at": "2026-12-21T16:04:18Z"
+      },
+      "existing": [
+        "worldmodels"
+      ],
+      "proposed": [
+        "embodiedintelligence",
+        "modelarchitectures",
+        "spatialperception"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "World Models",
+        "canonical_key": "worldmodels",
+        "concept_id": "source-inc-6c292f6059af6346a16dd157",
+        "term": "World Models",
+        "standard": "World Models",
+        "parent": "Embodied Intelligence",
+        "term_id": "prior-worldmodels",
+        "events": [
+          {
+            "event_id": "inc-6c292f6059af6346a16dd157",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2130340980738215944",
+            "tweet_id": "2130631437644693931",
+            "created_at": "2026-12-09T11:51:34Z",
+            "available_at": "2026-12-09T15:36:17Z",
+            "url": "https://x.com/ylecun/status/2130631437644693931",
+            "surface": "world models",
+            "evidence_quote": "For the real world, I argued that we have to use world models and planning.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Embodied Intelligence",
+          "World Models"
+        ],
+        "retrieved": [
+          {
+            "name": "Reinforcement Learning"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Robot Learning"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Transformer Architecture"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "907c8d49c98e5a91-de48439becb7e0ef3862",
+        "why": "",
+        "extracted_at": "2026-12-21T14:55:06Z",
+        "linked_at": "2026-12-21T16:04:18Z"
+      },
+      "existing": [
+        "worldmodels"
+      ],
+      "proposed": [
+        "embodiedintelligence",
+        "modelarchitectures",
+        "spatialperception"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "World Models",
+        "canonical_key": "worldmodels",
+        "concept_id": "source-inc-cd13cdce6f11eac16fc6a74b",
+        "term": "World Models",
+        "standard": "World Models",
+        "parent": "Embodied Intelligence",
+        "term_id": "prior-worldmodels",
+        "events": [
+          {
+            "event_id": "inc-cd13cdce6f11eac16fc6a74b",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2130647680867041687",
+            "tweet_id": "2130691139577508131",
+            "created_at": "2026-12-09T15:48:48Z",
+            "available_at": "2026-12-09T15:48:48Z",
+            "url": "https://x.com/ylecun/status/2130691139577508131",
+            "surface": "world model",
+            "evidence_quote": "But if you already have a good world model making predictions in representation space, the value function is merely a tiny task-specific projection head on top of your world model encoder.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Embodied Intelligence",
+          "World Models"
+        ],
+        "retrieved": [
+          {
+            "name": "Reinforcement Learning"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Learning Generalization"
+          },
+          {
+            "name": "Robot Learning"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "907c8d49c98e5a91-de48439becb7e0ef3862",
+        "why": "",
+        "extracted_at": "2026-12-21T14:55:06Z",
+        "linked_at": "2026-12-21T16:04:18Z"
+      },
+      "existing": [
+        "worldmodels"
+      ],
+      "proposed": [
+        "embodiedintelligence",
+        "modelarchitectures",
+        "spatialperception"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "World Models",
+        "canonical_key": "worldmodels",
+        "concept_id": "source-inc-02f0c8d22867f5c0258b3abe",
+        "term": "World Models",
+        "standard": "World Models",
+        "parent": "Embodied Intelligence",
+        "term_id": "prior-worldmodels",
+        "events": [
+          {
+            "event_id": "inc-02f0c8d22867f5c0258b3abe",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2129800107147034833",
+            "tweet_id": "2130708477068685560",
+            "created_at": "2026-12-09T16:57:42Z",
+            "available_at": "2026-12-09T16:57:42Z",
+            "url": "https://x.com/ylecun/status/2130708477068685560",
+            "surface": "world model",
+            "evidence_quote": "You cannot expect an AI agent to be reliable *unless* it has the ability to predict and evaluate the consequences of its actions. That requires a world model, and guardrail objectives optimized at inference time.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Embodied Intelligence",
+          "World Models"
+        ],
+        "retrieved": [
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Coding Agents"
+          },
+          {
+            "name": "Reinforcement Learning"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "Large Reasoning Models"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "907c8d49c98e5a91-de48439becb7e0ef3862",
+        "why": "",
+        "extracted_at": "2026-12-21T14:55:07Z",
+        "linked_at": "2026-12-21T16:04:18Z"
+      },
+      "existing": [
+        "worldmodels"
+      ],
+      "proposed": [
+        "embodiedintelligence",
+        "modelarchitectures",
+        "spatialperception"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Gguf Training",
+        "canonical_key": "gguftraining",
+        "concept_id": "source-inc-4e04d5e0799925fa14977996",
+        "term": "Gguf Training",
+        "standard": "Gguf Training",
+        "parent": "ML Systems",
+        "term_id": "prior-gguftraining",
+        "events": [
+          {
+            "event_id": "inc-4e04d5e0799925fa14977996",
+            "researcher_id": "xid_717359704226172928",
+            "handle": "danielhanchen",
+            "conversation_id": "2131400842519749034",
+            "tweet_id": "2131400842519749034",
+            "created_at": "2026-12-11T14:48:55Z",
+            "available_at": "2026-12-11T14:48:55Z",
+            "url": "https://x.com/danielhanchen/status/2131400842519749034",
+            "surface": "GGUF training",
+            "evidence_quote": "We made GGUF training work in Unsloth with SSD, RAM aync offloading via CUDAStreams & multiple inflight layer prefetching!",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "ML Systems",
+          "Gguf Training"
+        ],
+        "retrieved": [
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "AI Economics"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Fluid Intelligence"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "cb90ead210eef29c-1a2d02c3db87b0448c2d",
+        "why": "",
+        "extracted_at": "2026-12-21T15:22:12Z",
+        "linked_at": "2026-12-21T16:05:01Z"
+      },
+      "existing": [],
+      "proposed": [
+        "mlsystems",
+        "modelcompression"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Gguf Training",
+        "canonical_key": "gguftraining",
+        "concept_id": "source-inc-c1803889d7351a0018ad27fd",
+        "term": "Gguf Training",
+        "standard": "Gguf Training",
+        "parent": "Model Compression",
+        "term_id": "prior-gguftraining",
+        "events": [
+          {
+            "event_id": "inc-c1803889d7351a0018ad27fd",
+            "researcher_id": "xid_717359704226172928",
+            "handle": "danielhanchen",
+            "conversation_id": "2131401227154178078",
+            "tweet_id": "2131401728235086026",
+            "created_at": "2026-12-11T14:52:26Z",
+            "available_at": "2026-12-11T14:52:26Z",
+            "url": "https://x.com/danielhanchen/status/2131401728235086026",
+            "surface": "GGUF training",
+            "evidence_quote": "Yes GGUF training now enables so many models that were out of reach for folks!",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Model Compression",
+          "Gguf Training"
+        ],
+        "retrieved": [
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Training Data"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "Test-Time Compute"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "c61d06c5bde44a4f-3f98e2de90a1fdce2479",
+        "why": "",
+        "extracted_at": "2026-12-21T15:22:11Z",
+        "linked_at": "2026-12-21T16:05:01Z"
+      },
+      "existing": [],
+      "proposed": [
+        "mlsystems",
+        "modelcompression"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Self-Supervised Learning",
+        "canonical_key": "selfsupervisedlearning",
+        "concept_id": "source-inc-1fd7f1606403836b42ec8c13",
+        "term": "Self-Supervised Learning",
+        "standard": "Self-Supervised Learning",
+        "parent": "Training Data",
+        "term_id": "prior-selfsupervisedlearning",
+        "events": [
+          {
+            "event_id": "inc-1fd7f1606403836b42ec8c13",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2130340980738215944",
+            "tweet_id": "2130631437644693931",
+            "created_at": "2026-12-09T11:51:34Z",
+            "available_at": "2026-12-09T15:36:17Z",
+            "url": "https://x.com/ylecun/status/2130631437644693931",
+            "surface": "self-supervised",
+            "evidence_quote": "The main point of the talk was that most of the learning needs to be self-supervised.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Training Data",
+          "Self-Supervised Learning"
+        ],
+        "retrieved": [
+          {
+            "name": "Reinforcement Learning"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Robot Learning"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Transformer Architecture"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "9721bdeb5050d4bb-99d4e012ec2957a13d38",
+        "why": "",
+        "extracted_at": "2026-12-21T14:55:06Z",
+        "linked_at": "2026-12-21T16:04:24Z"
+      },
+      "existing": [],
+      "proposed": [
+        "learninggeneralization",
+        "trainingdata"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Self-Supervised Learning",
+        "canonical_key": "selfsupervisedlearning",
+        "concept_id": "source-inc-73cfdb52a62b10b0c308110c",
+        "term": "Self-Supervised Learning",
+        "standard": "Self-Supervised Learning",
+        "parent": "Training Data",
+        "term_id": "prior-selfsupervisedlearning",
+        "events": [
+          {
+            "event_id": "inc-73cfdb52a62b10b0c308110c",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2130340980738215944",
+            "tweet_id": "2130687989885878733",
+            "created_at": "2026-12-09T15:36:17Z",
+            "available_at": "2026-12-09T15:36:17Z",
+            "url": "https://x.com/ylecun/status/2130687989885878733",
+            "surface": "unsupervised (or self-supervised) learning",
+            "evidence_quote": "until about 2005, I though unsupervised (or self-supervised) learning was too ill-defined to be useful. I was wrong, and completely changed my mind about this, in part because dataset started to get bigger.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Training Data",
+          "Self-Supervised Learning"
+        ],
+        "retrieved": [
+          {
+            "name": "Reinforcement Learning"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Robot Learning"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Transformer Architecture"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "9721bdeb5050d4bb-99d4e012ec2957a13d38",
+        "why": "",
+        "extracted_at": "2026-12-21T14:55:06Z",
+        "linked_at": "2026-12-21T16:04:24Z"
+      },
+      "existing": [],
+      "proposed": [
+        "learninggeneralization",
+        "trainingdata"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Agent Memory",
+        "canonical_key": "agentmemory",
+        "concept_id": "source-inc-f92113c0daa07b87f640c767",
+        "term": "Agent Memory",
+        "standard": "Agent Memory",
+        "parent": "Context Engineering",
+        "term_id": "prior-agentmemory",
+        "events": [
+          {
+            "event_id": "inc-f92113c0daa07b87f640c767",
+            "researcher_id": "xid_2286218053",
+            "handle": "sh_reya",
+            "conversation_id": "2132200636758523972",
+            "tweet_id": "2132200636758523972",
+            "created_at": "2026-12-13T19:47:00Z",
+            "available_at": "2026-12-13T19:47:00Z",
+            "url": "https://x.com/sh_reya/status/2132200636758523972",
+            "surface": "memories",
+            "evidence_quote": "we will want to capture which dashboards are good and store  some facts as “memories” for the agent to create future dashboards",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Context Engineering",
+          "Agent Memory"
+        ],
+        "retrieved": [
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "AI Economics"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Fluid Intelligence"
+          },
+          {
+            "name": "Machine Intelligence"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Test-Time Compute"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "da3daefb4045b5f5-ba8e1715c046a5b377cf",
+        "why": "",
+        "extracted_at": "2026-12-21T15:22:13Z",
+        "linked_at": "2026-12-21T16:04:22Z"
+      },
+      "existing": [],
+      "proposed": [
+        "agentharnesses",
+        "contextengineering"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Reward Hacking",
+        "canonical_key": "rewardhacking",
+        "concept_id": "source-inc-f52e68cc20389fffde006c13",
+        "term": "Reward Hacking",
+        "standard": "Reward Hacking",
+        "parent": "Reinforcement Learning",
+        "term_id": "prior-rewardhacking",
+        "events": [
+          {
+            "event_id": "inc-f52e68cc20389fffde006c13",
+            "researcher_id": "xid_3239181216",
+            "handle": "ahatamiz1",
+            "conversation_id": "2132574172920664296",
+            "tweet_id": "2132575486366933114",
+            "created_at": "2026-12-14T20:36:31Z",
+            "available_at": "2026-12-14T20:36:31Z",
+            "url": "https://x.com/ahatamiz1/status/2132575486366933114",
+            "surface": "reward hack",
+            "evidence_quote": "But something frozen can be an issue because the policy can easily reward hack it.",
+            "action": "discuss",
+            "kind": "problem"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Reinforcement Learning",
+          "Reward Hacking"
+        ],
+        "retrieved": [
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Open Research"
+          },
+          {
+            "name": "Large Reasoning Models"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "4a2ff299cf3120d5-5f2eae297f7d547b1e73",
+        "why": "",
+        "extracted_at": "2026-12-21T15:22:14Z",
+        "linked_at": "2026-12-21T16:04:23Z"
+      },
+      "existing": [],
+      "proposed": [
+        "modelalignment",
+        "reinforcementlearning"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Open Models",
+        "canonical_key": "openmodels",
+        "concept_id": "source-inc-741d18fad9b8b7a47686fd5b",
+        "term": "Open Models",
+        "standard": "Open Models",
+        "parent": "Open Research",
+        "term_id": "prior-openmodels",
+        "events": [
+          {
+            "event_id": "inc-741d18fad9b8b7a47686fd5b",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2134144679306481854",
+            "tweet_id": "2134280957049921806",
+            "created_at": "2026-12-19T13:33:27Z",
+            "available_at": "2026-12-19T13:33:27Z",
+            "url": "https://x.com/ylecun/status/2134280957049921806",
+            "surface": "open models",
+            "evidence_quote": "There has always been strong arguments for open research and open models.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Open Research",
+          "Open Models"
+        ],
+        "retrieved": [
+          {
+            "name": "Open Research"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Research Economics"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "6c67269a2859fcc7-7b0692f1d09de75605c9",
+        "why": "",
+        "extracted_at": "2026-12-21T14:55:08Z",
+        "linked_at": "2026-12-21T16:04:24Z"
+      },
+      "existing": [],
+      "proposed": [
+        "aieconomics",
+        "openresearch"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Moravec Paradox",
+        "canonical_key": "moravecparadox",
+        "concept_id": "source-inc-2481e2b4b6223d5d019464f8",
+        "term": "Moravec Paradox",
+        "standard": "Moravec Paradox",
+        "parent": "Embodied Intelligence",
+        "term_id": "prior-moravecparadox",
+        "events": [
+          {
+            "event_id": "inc-2481e2b4b6223d5d019464f8",
+            "researcher_id": "xid_48008938",
+            "handle": "ylecun",
+            "conversation_id": "2133961531800830323",
+            "tweet_id": "2134385177992237132",
+            "created_at": "2026-12-19T20:27:36Z",
+            "available_at": "2026-12-19T20:27:36Z",
+            "url": "https://x.com/ylecun/status/2134385177992237132",
+            "surface": "Moravec Paradox",
+            "evidence_quote": "What I'm talking about here is the Moravec Paradox, which roboticist Hans Moravec formulated in 1988.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Embodied Intelligence",
+          "Moravec Paradox"
+        ],
+        "retrieved": [
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "AI Economics"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Fluid Intelligence"
+          },
+          {
+            "name": "Test-Time Compute"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "9c5f2e5734a82814-4d1e8f15c9ff0461834b",
+        "why": "",
+        "extracted_at": "2026-12-21T14:55:08Z",
+        "linked_at": "2026-12-21T16:04:24Z"
+      },
+      "existing": [],
+      "proposed": [
+        "embodiedintelligence",
+        "machineintelligence"
+      ]
+    }
+  ]
+}

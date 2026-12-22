@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1964,
+    "completion_tokens": 35,
+    "total_tokens": 1999,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 172
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Machine Intelligence",
+        "Evolutionary Genetics",
+        "用进化与遗传机制解释智能或认知能力来源的跨学科理论视角。"
+      ]
+    ]
+  }
+}

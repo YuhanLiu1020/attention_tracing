@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:58:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 517,
+    "completion_tokens": 69,
+    "total_tokens": 586,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 261
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AI evals",
+        "Q: How can I do AI evals when traces contain sensitive data?"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "redaction and synthetic data",
+        "A: Four approaches: negotiate access to a defined scope, work with authorized experts, redaction and synthetic data."
+      ]
+    ]
+  }
+}

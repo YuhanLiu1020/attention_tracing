@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:42:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 476,
+    "completion_tokens": 60,
+    "total_tokens": 536,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 220
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "mega kernel",
+        "Another mega kernel drop!\nOne kernel per layer. Up to 1000 token/s on muse spark open."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "instruction cache",
+        "The finding of instruction cache is very interesting."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:55:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 497,
+    "completion_tokens": 46,
+    "total_tokens": 543,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 241
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "agents accelerate productivity",
+        "The primary way in which agents accelerate productivity is that they let you make better decisions, much faster, by turning every decision into an empirical problem."
+      ]
+    ]
+  }
+}

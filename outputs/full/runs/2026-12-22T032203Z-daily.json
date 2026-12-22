@@ -1,0 +1,9 @@
+{
+  "start": "2026-12-22T03:22:03Z",
+  "mode": "daily",
+  "online": true,
+  "until": "2026-12-22",
+  "status": "failed",
+  "error": "SystemExit",
+  "finish": "2026-12-22T03:25:00Z"
+}

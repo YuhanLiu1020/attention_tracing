@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "batch": "e8e4b707e5d3d1eadf7f",
+    "posts": 128,
+    "units": 123,
+    "evidence": 38,
+    "issues": 3,
+    "context_gaps": 117
+  },
+  "issues": [
+    {
+      "stage": "extract",
+      "unit": "2134964895905149010",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "一致性",
+          "name": "Consistency",
+          "sector": "reasoning",
+          "leaf": "reasoning",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "一致性是进行 rsi 的前提",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2135156313919307839",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "problem",
+          "surface": "minimize \"I/O\"",
+          "name": "Token I/O Minimization",
+          "sector": "infra",
+          "leaf": "inference_engine",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "(2) minimize \"I/O\" (i.e., # input/output tokens) for the agent answering data questions—having our agents do bulk data analysis in context is needlessly expensive.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Continual Learning",
+        "canonical_key": "continuallearning",
+        "concept_id": "source-inc-b784ec41b502f508dc6abb3e",
+        "term": "Continual Learning",
+        "standard": "Continual Learning",
+        "parent": "Learning Generalization",
+        "term_id": "prior-continuallearning",
+        "events": [
+          {
+            "event_id": "inc-b784ec41b502f508dc6abb3e",
+            "researcher_id": "xid_225054090",
+            "handle": "VictoriaLinML",
+            "conversation_id": "2135077173988139485",
+            "tweet_id": "2135077173988139485",
+            "created_at": "2026-12-21T18:17:20Z",
+            "available_at": "2026-12-21T18:17:20Z",
+            "url": "https://x.com/VictoriaLinML/status/2135077173988139485",
+            "surface": "continual learning",
+            "evidence_quote": "symbolic-world-model approach to continual learning help @thinkymachines’ on-device, open-weight Inkling 2 Mini reach 82% success",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Learning Generalization",
+          "Continual Learning"
+        ],
+        "retrieved": [
+          {
+            "name": "Robot Learning"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Reinforcement Learning"
+          },
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "Learning Generalization"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Reasoning Models"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "461b1012d276098e-948782478303f8d688bd",
+        "why": "",
+        "extracted_at": "2026-12-22T03:25:48Z",
+        "linked_at": "2026-12-22T03:25:52Z"
+      },
+      "existing": [
+        "continuallearning"
+      ],
+      "proposed": [
+        "learninggeneralization"
+      ]
+    }
+  ]
+}

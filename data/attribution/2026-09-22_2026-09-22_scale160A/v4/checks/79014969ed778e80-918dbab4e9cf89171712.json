@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:03:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 576,
+    "completion_tokens": 317,
+    "total_tokens": 893,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 192
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "scaling laws",
+        "I gave a talk to physicists on the potted history from LLMs to agent swarms, covering:\n\n> scaling laws"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "reasoning models",
+        "I gave a talk to physicists on the potted history from LLMs to agent swarms, covering:\n\n> scaling laws\n> reasoning models"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "coding agents",
+        "I gave a talk to physicists on the potted history from LLMs to agent swarms, covering:\n\n> scaling laws\n> reasoning models\n> coding agents & harnesses"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "harnesses",
+        "I gave a talk to physicists on the potted history from LLMs to agent swarms, covering:\n\n> scaling laws\n> reasoning models\n> coding agents & harnesses"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "autoresearch and idea basins",
+        "I gave a talk to physicists on the potted history from LLMs to agent swarms, covering:\n\n> scaling laws\n> reasoning models\n> coding agents & harnesses\n> autoresearch and idea basins"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "adding communication to steer / train swarms",
+        "I gave a talk to physicists on the potted history from LLMs to agent swarms, covering:\n\n> scaling laws\n> reasoning models\n> coding agents & harnesses\n> autoresearch and idea basins\n> adding communication to steer / train swarms"
+      ]
+    ]
+  }
+}

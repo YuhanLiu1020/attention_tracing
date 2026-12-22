@@ -1,0 +1,47 @@
+{
+  "unit_id": "2133595408941064698",
+  "at": "2026-12-21T06:50:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1399,
+    "completion_tokens": 184,
+    "total_tokens": 1583,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 375
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "underlying capabilities of models",
+        "name": "model capability evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "whether you're more interested in underlying capabilities of models and want to push those to the frontier (which is more the scientific angle)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "specific products that are popular among users",
+        "name": "product-centric evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "if you look at it more from a product/application standpoint (then it makes sense to look at specific products that are popular among users)",
+        "ref": -1
+      }
+    ]
+  }
+}

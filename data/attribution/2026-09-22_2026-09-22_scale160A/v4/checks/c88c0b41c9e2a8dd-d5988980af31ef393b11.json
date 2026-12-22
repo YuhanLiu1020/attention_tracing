@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 481,
+    "completion_tokens": 31,
+    "total_tokens": 512,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 225
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "order bias",
+        "i also wonder, if you use bigger models, does such order bias disappear?"
+      ]
+    ]
+  }
+}

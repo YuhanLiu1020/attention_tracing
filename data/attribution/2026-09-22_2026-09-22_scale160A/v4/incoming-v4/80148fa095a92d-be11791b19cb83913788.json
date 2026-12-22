@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T14:54:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2680,
+    "completion_tokens": 97,
+    "total_tokens": 2777,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1400
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "surface": "JEPA",
+        "name": "Joint Embedding Predictive Architecture",
+        "evidence_quote": "As of today, 4130 papers on JEPA have been published.\nThis is a concept I published a mere 4.5 years ago.",
+        "ref": -1
+      }
+    ]
+  },
+  "format_retry": "df19184adc95c4ec37c765f728e2b08be827c7b1a864266ad07de4b6b9d37b29.json"
+}

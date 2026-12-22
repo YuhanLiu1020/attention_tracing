@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:32:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 430,
+    "completion_tokens": 9,
+    "total_tokens": 439,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 174
+  },
+  "decision": {
+    "term": "Open Vision-Language Model"
+  }
+}

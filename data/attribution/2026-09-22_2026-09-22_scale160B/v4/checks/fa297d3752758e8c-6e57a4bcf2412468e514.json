@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:58:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 502,
+    "completion_tokens": 42,
+    "total_tokens": 544,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 246
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Auto Eval plugin for Claude",
+        "People keep asking about this new Auto Eval plugin for Claude this so I wrote a longer post reviewing it."
+      ]
+    ]
+  }
+}

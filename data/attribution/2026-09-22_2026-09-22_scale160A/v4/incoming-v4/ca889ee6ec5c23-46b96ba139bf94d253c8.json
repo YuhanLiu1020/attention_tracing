@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:08:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1988,
+    "completion_tokens": 360,
+    "total_tokens": 2348,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 708
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "DeepSeek V4.1 Flash",
+        "name": "DeepSeek V4.1 Flash",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "That’s DeepSeek V4.1 Flash on @vllm_project at ~900M toks/$, assuming the same cache hit rate and token mix.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "@vllm_project",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "That’s DeepSeek V4.1 Flash on @vllm_project at ~900M toks/$, assuming the same cache hit rate and token mix.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inference efficiency",
+        "name": "Inference Efficiency",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Ofc, this is inference efficiency. Model capability and cost per completed task are separate questions.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "cost per completed task",
+        "name": "Cost Per Completed Task",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Model capability and cost per completed task are separate questions.",
+        "ref": -1
+      }
+    ]
+  }
+}

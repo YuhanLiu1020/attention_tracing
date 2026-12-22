@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:40:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1333,
+    "completion_tokens": 80,
+    "total_tokens": 1413,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 181
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "2D projection",
+        "name": "2D projection",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The world is 3d but humans use 2D projection anyway",
+        "ref": -1
+      }
+    ]
+  }
+}

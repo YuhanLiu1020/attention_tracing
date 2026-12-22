@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:21:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1965,
+    "completion_tokens": 180,
+    "total_tokens": 2145,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 685
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "auto MoE offloading",
+        "name": "MoE Offloading",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We do auto MoE offloading, so if I recall, UD-Q3_K_XL most works great",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Q8_0",
+        "name": "Quantization Formats",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I think 64K Q8_0 (we auto will re-size) - you can also use Q4_0 as well",
+        "ref": -1
+      }
+    ]
+  }
+}

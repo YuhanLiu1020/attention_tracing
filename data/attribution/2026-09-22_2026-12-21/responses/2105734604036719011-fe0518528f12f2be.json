@@ -1,0 +1,47 @@
+{
+  "unit_id": "2105734604036719011",
+  "at": "2026-12-21T06:50:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1384,
+    "completion_tokens": 166,
+    "total_tokens": 1550,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 232
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "measure precision",
+        "name": "bug-fixing precision",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I think we also need some way to measure precision.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "churn the code by proactively fixing a bunch of non-bugs",
+        "name": "code churn from non-bug fixes",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "does *not* churn the code by proactively fixing a bunch of non-bugs.",
+        "ref": -1
+      }
+    ]
+  }
+}

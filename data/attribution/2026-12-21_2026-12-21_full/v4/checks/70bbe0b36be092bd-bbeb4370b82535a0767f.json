@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-22T03:25:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 506,
+    "completion_tokens": 53,
+    "total_tokens": 559,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 250
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "advanced delegation plugin",
+        "I have the advanced delegation plugin with a model set for reviews, and the factory goal has it shipping prs to Hermes and i then independently review those prs as well."
+      ]
+    ]
+  }
+}

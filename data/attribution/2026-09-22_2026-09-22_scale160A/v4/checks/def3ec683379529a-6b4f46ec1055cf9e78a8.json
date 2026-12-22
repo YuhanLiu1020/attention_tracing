@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 507,
+    "completion_tokens": 93,
+    "total_tokens": 600,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 251
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Harbor",
+        "I 100% agree that Harbor is one of the most popular tools for evals today, and we actually revamped the evals course over the summer to include a module on it!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "AI evals",
+        "The book, on the other hand, is less about tools & more about conceptual ideas; how to think about AI evals."
+      ]
+    ]
+  }
+}

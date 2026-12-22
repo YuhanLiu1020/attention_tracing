@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:53:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 483,
+    "completion_tokens": 62,
+    "total_tokens": 545,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 227
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "generative AI",
+        "About 65% of people in the US use generative AI several times a week. That's about 72% of those who use the Internet, so actually quite close to saturation. They just don't pay for it."
+      ]
+    ]
+  }
+}

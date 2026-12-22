@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:24:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 456,
+    "completion_tokens": 29,
+    "total_tokens": 485,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 200
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "fp16",
+        "So to preserve fp16 results you do change the asymptotic result..."
+      ]
+    ]
+  }
+}

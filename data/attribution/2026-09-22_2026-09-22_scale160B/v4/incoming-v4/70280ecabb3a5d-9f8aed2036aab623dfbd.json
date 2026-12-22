@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:59:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1891,
+    "completion_tokens": 67,
+    "total_tokens": 1958,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 611
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Very big kernels",
+        "name": "Large GPU Kernels",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Very big kernels",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T17:02:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 536,
+    "completion_tokens": 79,
+    "total_tokens": 615,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 152
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "modèles ouverts",
+        "Elles interdiraient la distribution de modèles ouverts."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "regulations",
+        "Le type de regulations que propose Amthropic ne serviront qu'à asseoir leur position dominante et leur contrôle de l'accès à l'information et à la connaissance."
+      ]
+    ]
+  }
+}

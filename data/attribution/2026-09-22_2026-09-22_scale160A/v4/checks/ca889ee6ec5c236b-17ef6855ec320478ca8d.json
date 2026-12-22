@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:08:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 551,
+    "completion_tokens": 161,
+    "total_tokens": 712,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 167
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "DeepSeek V4.1 Flash",
+        "That’s DeepSeek V4.1 Flash on @vllm_project at ~900M toks/$, assuming the same cache hit rate and token mix."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "@vllm_project",
+        "That’s DeepSeek V4.1 Flash on @vllm_project at ~900M toks/$, assuming the same cache hit rate and token mix."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "inference efficiency",
+        "Ofc, this is inference efficiency. Model capability and cost per completed task are separate questions."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "cost per completed task",
+        "Model capability and cost per completed task are separate questions."
+      ]
+    ]
+  }
+}

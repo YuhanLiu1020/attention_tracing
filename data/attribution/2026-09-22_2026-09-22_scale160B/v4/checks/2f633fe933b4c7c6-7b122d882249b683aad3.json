@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:06:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 519,
+    "completion_tokens": 107,
+    "total_tokens": 626,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 135
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "text+vision",
+        "Ok it's crazy what you can do with text+vision"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Adding vision can improve performance for text-based tasks",
+        "Adding vision can improve performance for text-based tasks"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "prompt engineering",
+        "OCR is trivial, so you don't need any prompt engineering"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "fast and cheap",
+        "It stays fast and cheap, even with extra vision inputs"
+      ]
+    ]
+  }
+}

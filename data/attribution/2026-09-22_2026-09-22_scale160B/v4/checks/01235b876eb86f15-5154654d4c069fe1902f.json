@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:59:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 652,
+    "completion_tokens": 168,
+    "total_tokens": 820,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 268
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AlphaProof Nexus",
+        "Back in May, we released the AlphaProof Nexus paper as a preprint. Following peer review, it has now appeared in @ScienceMagazine."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "AI-aided formal methods",
+        "We clearly demonstrated the value of AI-aided formal methods and open datasets like Formal Conjectures in research math."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Formal Conjectures",
+        "We clearly demonstrated the value of AI-aided formal methods and open datasets like Formal Conjectures in research math."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "formal proof assistants",
+        "These developments only strengthen my conviction that formal proof assistants are an essential trust substrate for AI-for-math, and  that meaningful progress in this field requires genuine collaboration with mathematical communities."
+      ]
+    ]
+  }
+}

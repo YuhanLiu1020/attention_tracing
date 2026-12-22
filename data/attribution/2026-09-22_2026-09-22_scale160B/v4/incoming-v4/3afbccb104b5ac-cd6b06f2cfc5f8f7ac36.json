@@ -1,0 +1,172 @@
+{
+  "at": "2026-12-21T15:24:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2283,
+    "completion_tokens": 941,
+    "total_tokens": 3224,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1003
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini Live Duplex 1",
+        "name": "Gemini Live Duplex 1",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Today we shipped Gemini Live Duplex 1 and Gemini Live 1. Duplex 1 is our first full-duplex audio-visual model, so it sees, listens, and talks at once.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini Live 1",
+        "name": "Gemini Live 1",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Today we shipped Gemini Live Duplex 1 and Gemini Live 1.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "Artificial Analysis Speech-to-Speech Index",
+        "name": "Artificial Analysis Speech-to-Speech Index",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Ranks #1 on the Artificial Analysis Speech-to-Speech Index.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini Live API",
+        "name": "Gemini Live API",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We rebuild the Gemini Live API on Interactions.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "full-duplex audio-visual",
+        "name": "Full-Duplex Audio-Visual Interaction",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Duplex 1 is our first full-duplex audio-visual model, so it sees, listens, and talks at once.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Turn-based models and streaming breaks the moment two sides overlap.",
+        "name": "Turn-Based Streaming Overlap Failure",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Turn-based models and streaming breaks the moment two sides overlap.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "WebRTC",
+        "name": "WebRTC",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It brings native WebRTC for browsers and mobile apps plus WebSockets for backends onto one unified API",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "WebSockets",
+        "name": "WebSockets",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It brings native WebRTC for browsers and mobile apps plus WebSockets for backends onto one unified API",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "echoCancellation",
+        "name": "Echo Cancellation",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "WebRTC for client apps with echoCancellation to stop playback from triggering false barge-ins.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "zero-PCM silence",
+        "name": "Zero-PCM Silence Streaming",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "On WebSockets with Duplex 1, stream zero-PCM silence every 100 to 500 ms and keep playback buffers near 250 ms.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "manual VAD",
+        "name": "Manual VAD",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Use gemini-live-1 for 70+ languages, mid-session text turns, manual VAD, or with partner SDKs.",
+        "ref": -1
+      }
+    ]
+  }
+}

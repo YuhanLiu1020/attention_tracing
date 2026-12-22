@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T10:42:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 617,
+    "completion_tokens": 149,
+    "total_tokens": 766,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 233
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "ECC",
+        "ECC has been broken / weakened. Anything at or below 256 bit should be considered insecure and crackable with very reasonable amounts of compute, making attacks not only theoretically feasible but practical."
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "open-source progress",
+        "We're now seeing trickle of open-source progress towards the results that the labs reached about a month ago. This was inevitable."
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "vulnerable wallets",
+        "Meanwhile a lab insider has already siphoned out 19,800 BTC from 396 vulnerable wallets from the 2009-2010 period (dead wallets, inactive for 17 years, which contained earning block mining rewards)"
+      ]
+    ]
+  }
+}

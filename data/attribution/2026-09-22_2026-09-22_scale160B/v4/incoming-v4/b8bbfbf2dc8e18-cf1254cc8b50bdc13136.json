@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:02:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1978,
+    "completion_tokens": 80,
+    "total_tokens": 2058,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 698
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "benchmaxx",
+        "name": "Benchmark Overfitting",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "If people do infact benchmaxx on them they statistically become worthless",
+        "ref": -1
+      }
+    ]
+  }
+}

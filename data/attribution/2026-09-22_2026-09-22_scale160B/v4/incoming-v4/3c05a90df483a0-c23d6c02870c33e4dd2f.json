@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:23:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2053,
+    "completion_tokens": 165,
+    "total_tokens": 2218,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 773
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pretraining alignment",
+        "name": "Pretraining Alignment",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "several co-authors created a pretraining alignment team. They now filter this kind of data and work on other research directions too!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "this kind of data",
+        "name": "Training Data Filtering",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "They now filter this kind of data and work on other research directions too!",
+        "ref": -1
+      }
+    ]
+  }
+}

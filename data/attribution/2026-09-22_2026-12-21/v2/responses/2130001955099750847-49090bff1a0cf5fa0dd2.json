@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:40:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1447,
+    "completion_tokens": 241,
+    "total_tokens": 1688,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 295
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "speculative decoding",
+        "name": "speculative decoding",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gumbo, a speculative decoding algorithm that uses Gumbel sampling to get better acceptance rates for high-temperature settings.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Gumbel sampling",
+        "name": "Gumbel sampling",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "uses Gumbel sampling to get better acceptance rates for high-temperature settings.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Gumbo",
+        "name": "Gumbo",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gumbo, a speculative decoding algorithm that uses Gumbel sampling to get better acceptance rates for high-temperature settings.",
+        "ref": -1
+      }
+    ]
+  }
+}

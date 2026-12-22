@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:01:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 549,
+    "completion_tokens": 107,
+    "total_tokens": 656,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 165
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "agent harnesses",
+        "The idea that smarter models will make agent harnesses obsolete is aging poorly."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Prime Agent",
+        "One \"gazillion\" (22.3K) stars later, there's still much to explore by scaling compute and memory in Prime Agent."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "scaling compute and memory",
+        "there's still much to explore by scaling compute and memory in Prime Agent."
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

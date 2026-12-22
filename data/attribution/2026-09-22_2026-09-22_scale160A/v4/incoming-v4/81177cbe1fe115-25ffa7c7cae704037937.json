@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1927,
+    "completion_tokens": 73,
+    "total_tokens": 2000,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 647
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open source",
+        "name": "Open Source",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "It was essentially an open source version of GPT-3.",
+        "ref": -1
+      }
+    ]
+  }
+}

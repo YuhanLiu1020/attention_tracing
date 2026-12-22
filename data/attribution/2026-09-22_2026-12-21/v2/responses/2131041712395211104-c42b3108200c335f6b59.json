@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:40:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1355,
+    "completion_tokens": 161,
+    "total_tokens": 1516,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 203
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "compression_bench",
+        "name": "compression_bench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "compression_bench contains 10 tasks like that.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "lossless (!) compression of wikipedia",
+        "name": "lossless compression of Wikipedia",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "On datasets like Wikipedia, LMs can’t even catch up to the best known solution.",
+        "ref": -1
+      }
+    ]
+  }
+}

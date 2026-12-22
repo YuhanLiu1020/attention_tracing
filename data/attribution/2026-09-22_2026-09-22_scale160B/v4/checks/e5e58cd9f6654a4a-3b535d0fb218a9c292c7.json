@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T15:23:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 549,
+    "completion_tokens": 115,
+    "total_tokens": 664,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 165
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "interpretability",
+        "I think interpretability, like maths prior, is benefitting from a \"science overhang\" where suddenly there is a vast increase in useful labour that can be pointed at areas where there was previously comparatively little labour."
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "mech interp",
+        "It seems really possible for mech interp to be net negative for the world; alignment is very hard, and a key way things could get worse is via misplaced confidence in unreliable evidence"
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

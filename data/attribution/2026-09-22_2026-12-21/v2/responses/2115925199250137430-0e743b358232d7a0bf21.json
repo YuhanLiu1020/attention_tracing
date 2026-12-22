@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T10:41:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1339,
+    "completion_tokens": 506,
+    "total_tokens": 1845,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 187
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "reinforcement learning for post-training",
+        "name": "reinforcement learning for post-training",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "If you want to learn more about reinforcement learning for post-training, check out this webinar.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RLVR with GRPO",
+        "name": "RLVR with GRPO",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "How the underlying algorithms work (e.g., RLVR with GRPO)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "on-policy distillation (OPD)",
+        "name": "on-policy distillation",
+        "sector": "reasoning",
+        "leaf": "distillation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Recent research advances (on-policy distillation (OPD), multi-teacher on-policy distillation (MOPD))",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "multi-teacher on-policy distillation (MOPD)",
+        "name": "multi-teacher on-policy distillation",
+        "sector": "reasoning",
+        "leaf": "distillation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Recent research advances (on-policy distillation (OPD), multi-teacher on-policy distillation (MOPD))",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "post-training a terminal agent",
+        "name": "terminal agent post-training",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Details of post-training a terminal agent (building evals, building custom environments, RL systems)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "SkyRL",
+        "name": "SkyRL",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "SkyRL deep dive (async RL, performance monitoring, tuning for RL rollouts)",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:05:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 663,
+    "completion_tokens": 140,
+    "total_tokens": 803,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 279
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Public benchmarks",
+        "Public benchmarks are usually so general that they are more valuable to big labs and research, and provide some nudges for everyone to try things"
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "private evals",
+        "And then private evals should be used for the rest “Is this model actually good for my workflow or product to make a business impact?”"
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "benchmarks",
+        "right now too many people using benchmarks for the whole funnel and as a singular point of decision making"
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "Evals are time consuming",
+        "Evals are time consuming so sometimes not feasible"
+      ]
+    ]
+  }
+}

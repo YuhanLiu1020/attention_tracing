@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 520,
+    "completion_tokens": 64,
+    "total_tokens": 584,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 136
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "advanced type system",
+        "has advanced type system (eg linear types, symbolic constraints etc)"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "can target all hardware",
+        "I'd add \"can target all hardware\" to your wishlist.  Mojo has you covered."
+      ]
+    ]
+  }
+}

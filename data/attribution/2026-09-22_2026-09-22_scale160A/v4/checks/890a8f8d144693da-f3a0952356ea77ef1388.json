@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:21:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 616,
+    "completion_tokens": 154,
+    "total_tokens": 770,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 232
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "30 minute timeout",
+        "we're silently setting a 30 minute timeout on long-running background commands that affects some of these tasks like kv compaction."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "kv compaction",
+        "we're silently setting a 30 minute timeout on long-running background commands that affects some of these tasks like kv compaction."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "CLI",
+        "in the meantime, you can just run the CLI with --print-timeout=6h if you don't want to wait."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "Argon",
+        "the reason why this didn't affect Argon is that Argon submits the solution before running these long-running tests which just so happen to be valid"
+      ]
+    ]
+  }
+}

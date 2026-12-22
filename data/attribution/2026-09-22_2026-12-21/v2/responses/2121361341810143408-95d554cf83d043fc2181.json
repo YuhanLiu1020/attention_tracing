@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:40:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1355,
+    "completion_tokens": 173,
+    "total_tokens": 1528,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 203
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "luna xhigh",
+        "name": "luna xhigh",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "when we initially launched, luna xhigh would've been my recommendation because it was so cheap for its performance.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4",
+        "name": "Gemini 4",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Now Gemini 4 seems to be top (we haven't updated the leaderboard yet, but they reported up to 13.5%)",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T10:40:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1321,
+    "completion_tokens": 299,
+    "total_tokens": 1620,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 169
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "interpolate",
+        "name": "interpolation",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Obviously a differentiable curve fitted via SGD can only interpolate. That's true by construction.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "search process",
+        "name": "search-guided sampling",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "But if you use this curve as a sampling guide in a search process, then you're doing search, you're no longer interpolating at all.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Theorem proving",
+        "name": "theorem proving",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Theorem proving is search.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Reasoning chain generation",
+        "name": "reasoning chain generation",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Reasoning chain generation is search.",
+        "ref": -1
+      }
+    ]
+  }
+}

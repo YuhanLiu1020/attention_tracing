@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:58:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1972,
+    "completion_tokens": 82,
+    "total_tokens": 2054,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 692
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "judge",
+        "name": "LLM-as-a-Judge",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Test whether the judge agrees with human labels on a held-out test set.",
+        "ref": -1
+      }
+    ]
+  }
+}

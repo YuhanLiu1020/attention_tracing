@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:22:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1981,
+    "completion_tokens": 167,
+    "total_tokens": 2148,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 701
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "faster-than-realtime simulations of biology",
+        "name": "Biological Simulation",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "But it could be sped up if the ASI made faster-than-realtime simulations of biology.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "testing on real organisms takes time",
+        "name": "Biological Testing Bottleneck",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "ASI can't cure all diseases instantly, because testing on real organisms takes time.",
+        "ref": -1
+      }
+    ]
+  }
+}

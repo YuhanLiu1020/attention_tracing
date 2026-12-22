@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1932,
+    "completion_tokens": 93,
+    "total_tokens": 2025,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 652
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Nemotron 10T MoE looped transformer",
+        "name": "Nemotron 10T MoE looped transformer",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Nemotron 10T MoE looped transformer is coming out in December",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 510,
+    "completion_tokens": 79,
+    "total_tokens": 589,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 254
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "cache hit rate",
+        "We've increased the cache hit rate for Neon in Antigravity again by another 4.5%."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "harness improvements",
+        "In the last 5 days, we've effectively increased Neon usage on the subscription by close to 75% through caching and harness improvements!"
+      ]
+    ]
+  }
+}

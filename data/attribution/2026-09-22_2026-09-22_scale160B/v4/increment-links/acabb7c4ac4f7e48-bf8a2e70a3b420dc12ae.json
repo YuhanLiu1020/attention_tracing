@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:06:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2087,
+    "completion_tokens": 169,
+    "total_tokens": 2256,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 167
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Generative Media",
+        "Neural Rendering",
+        "用神经表示合成或重建可实时渲染图像的技术。"
+      ],
+      [
+        1,
+        "NEST",
+        "Generative Media",
+        "Mesh Smoothing Before Decimation",
+        "在网格简化前先平滑几何以改善简化质量的处理。"
+      ],
+      [
+        2,
+        "NEST",
+        "Generative Media",
+        "Distance-Based Qef Decimation",
+        "基于距离度量与二次误差函数进行网格简化的方法。"
+      ],
+      [
+        3,
+        "NEST",
+        "Generative Media",
+        "In-Image Text Rendering",
+        "在生成图像内部准确合成可读文字的技术。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Applications",
+        "Image Search Grounding",
+        "利用图像搜索检索结果支撑生成内容的事实依据。"
+      ],
+      [
+        5,
+        "NEST",
+        "Generative Media",
+        "Character Consistency",
+        "在多次生成中保持同一角色外观一致的技术。"
+      ]
+    ]
+  }
+}

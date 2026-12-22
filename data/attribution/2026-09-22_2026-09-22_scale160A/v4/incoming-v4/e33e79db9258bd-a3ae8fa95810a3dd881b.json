@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:02:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1998,
+    "completion_tokens": 288,
+    "total_tokens": 2286,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 718
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "fwd/bwd pass becomes a major bottleneck",
+        "name": "Long-Rollout Forward Backward Bottleneck",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Async RL works best with large batch sizes, but then the fwd/bwd pass becomes a major bottleneck, especially with agentic training where rollouts are >100k tokens long 😢",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "tree data structure for shared prefixes across trajectories",
+        "name": "Shared Prefix Tree Trajectories",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "A neat solution is to use a tree data structure for shared prefixes across trajectories. In our experiments, this speeds up the fwd/bwd by >26x 🔥",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "TRL",
+        "name": "TRL",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Goated systems-level improvement to TRL by Amine!",
+        "ref": -1
+      }
+    ]
+  }
+}

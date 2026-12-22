@@ -1,0 +1,10 @@
+{
+  "id": "2130021679074353522",
+  "uid": "1697425833445715968",
+  "handle": "weikaih04",
+  "text": "(7/9) Results on our leak-free blip3d-test200 benchmark (200 artist assets across 15 categories, zero overlap with any training pool):\n\n- Image-to-3D: Beats TRELLIS.2 & Hunyuan3D 2.1 on geometry and all 7 PBR metrics (60% vs. 22% human pref).\n- Text-to-3D: Closest to reference objects, 67% human pref, and 90% part–attribute binding.\n- Multi-view (4 unposed views): Reconstructs unseen back-side geometry and texture (0.804 → 0.858).",
+  "url": "https://x.com/weikaih04/status/2130021679074353522",
+  "parent": "2130021433506218371",
+  "created_at": "2026-12-07T19:28:36Z",
+  "collected_at": "2026-12-21T06:45:15Z"
+}

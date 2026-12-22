@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:53:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1968,
+    "completion_tokens": 247,
+    "total_tokens": 2215,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 688
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "imitation learning",
+        "name": "Imitation Learning",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But those are largely trained from human-produced solutions  through imitation learning or through RLHF or other ways to compile existing human knowledge.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RLHF",
+        "name": "RLHF",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But those are largely trained from human-produced solutions  through imitation learning or through RLHF or other ways to compile existing human knowledge.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Inventing new solutions to new problems",
+        "name": "Novel Problem Solving",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Human level performance != Inventing new solutions to new problems.",
+        "ref": -1
+      }
+    ]
+  }
+}

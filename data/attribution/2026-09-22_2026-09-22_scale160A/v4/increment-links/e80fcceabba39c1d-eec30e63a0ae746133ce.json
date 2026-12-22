@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2222,
+    "completion_tokens": 279,
+    "total_tokens": 2501,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 302
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Explicit World Models",
+        "模型内部显式构建可预测环境状态与行动后果的世界模型结构。"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "World Models",
+        "模型内部用于预测环境状态与行动后果的世界模型表示。"
+      ],
+      [
+        2,
+        "NEST",
+        "Learning Generalization",
+        "Self-Supervised Learning",
+        "以自监督目标学习可泛化表示的学习范式。"
+      ],
+      [
+        3,
+        "NEST",
+        "Model Architectures",
+        "Looped Models",
+        "通过循环复用层或计算步骤使训练计算量与模型规模解耦的模型结构。"
+      ],
+      [
+        4,
+        "NEST",
+        "Reinforcement Learning",
+        "Base Model RL",
+        "直接在基础模型上以强化学习优化策略的方法。"
+      ],
+      [
+        5,
+        "NEST",
+        "AI Safety",
+        "Adaptive Attacker Signal",
+        "自适应攻击者用于迭代改进攻击的反馈信号。"
+      ],
+      [
+        6,
+        "NEST",
+        "Context Engineering",
+        "Functional In-Context Learning",
+        "在上下文中以函数式示例实现任务适应的机制。"
+      ],
+      [
+        7,
+        "NEST",
+        "Learning Generalization",
+        "Domain Reusability",
+        "模型对领域而非智能水平的可复用性。"
+      ],
+      [
+        8,
+        "NEST",
+        "Post-Training Methods",
+        "Knowledge Distillation",
+        "用强模型输出监督训练较弱模型的后训练方法。"
+      ],
+      [
+        9,
+        "NEST",
+        "Post-Training Methods",
+        "Teacher Model Absence",
+        "缺少更强教师模型时的后训练学习问题。"
+      ]
+    ]
+  }
+}

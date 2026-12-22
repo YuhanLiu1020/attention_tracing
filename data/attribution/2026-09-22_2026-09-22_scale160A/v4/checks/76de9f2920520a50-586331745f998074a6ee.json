@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T15:09:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 506,
+    "completion_tokens": 88,
+    "total_tokens": 594,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 250
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "spec problem",
+        "Verification has been two problems: the spec problem and equivalence (un)decidability. Such developments are pushing practical verification towards just the spec problem."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "equivalence (un)decidability",
+        "Verification has been two problems: the spec problem and equivalence (un)decidability."
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

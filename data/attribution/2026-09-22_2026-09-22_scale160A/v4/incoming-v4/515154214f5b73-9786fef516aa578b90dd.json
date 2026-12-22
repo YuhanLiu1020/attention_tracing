@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1977,
+    "completion_tokens": 104,
+    "total_tokens": 2081,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 697
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Unsloth Desktop",
+        "name": "Unsloth Desktop",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We merged the x64 & ARM64 Windows binaries for Unsloth Desktop on Windows into 1 .exe so it's less confusing for folks on RTX Spark & ARM64 machines!",
+        "ref": -1
+      }
+    ]
+  }
+}

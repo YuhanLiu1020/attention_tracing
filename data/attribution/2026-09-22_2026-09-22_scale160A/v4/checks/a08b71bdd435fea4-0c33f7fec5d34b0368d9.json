@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T14:55:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 634,
+    "completion_tokens": 62,
+    "total_tokens": 696,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 250
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "ECC",
+        "ECC has been broken / weakened. Anything at or below 256 bit should be considered insecure and crackable with very reasonable amounts of compute, making attacks not only theoretically feasible but practical."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

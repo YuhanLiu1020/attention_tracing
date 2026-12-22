@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:24:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1958,
+    "completion_tokens": 166,
+    "total_tokens": 2124,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 678
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Hermes",
+        "name": "Hermes",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Hermes can now take advantage of GPT-6.3 Astra's video and audio inputs!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT-6.3 Astra",
+        "name": "GPT-6.3 Astra",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Send it a video or a sound file and it'll interpret it, sound effects, movement, everything!",
+        "ref": -1
+      }
+    ]
+  }
+}

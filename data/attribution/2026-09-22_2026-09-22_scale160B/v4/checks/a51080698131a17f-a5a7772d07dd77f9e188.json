@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:10:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 461,
+    "completion_tokens": 52,
+    "total_tokens": 513,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 205
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Claude",
+        "Claude feels more generalizable but astra feels more thorough"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "astra",
+        "Claude feels more generalizable but astra feels more thorough"
+      ]
+    ]
+  }
+}

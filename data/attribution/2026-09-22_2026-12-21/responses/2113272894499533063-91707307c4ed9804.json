@@ -1,0 +1,47 @@
+{
+  "unit_id": "2113272894499533063",
+  "at": "2026-12-21T06:50:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1269,
+    "completion_tokens": 174,
+    "total_tokens": 1443,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 245
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "SWE-sweep",
+        "name": "SWE-sweep",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "The benchmark is open source (MIT license) at https://github.com/facebookresearch/swe-sweep",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "project",
+        "surface": "SWE-sweep",
+        "name": "SWE-sweep",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "SWE-sweep is a joint effort across Meta FAIR, Meta TBD, Stanford, Harvard, UW.",
+        "ref": -1
+      }
+    ]
+  }
+}

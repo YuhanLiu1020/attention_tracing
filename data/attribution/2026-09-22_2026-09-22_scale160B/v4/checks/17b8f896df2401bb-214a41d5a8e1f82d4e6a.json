@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T14:58:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 536,
+    "completion_tokens": 106,
+    "total_tokens": 642,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 152
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GPT-6 Sol",
+        "GPT-6 Sol and Luna are out, and they are better AND 50% cheaper than 5.6."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Luna",
+        "Luna is now $0.10 input / $0.50 output per 1M tokens."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "price cut",
+        "This is on top of the 80% price cut to Luna we made at the end of July."
+      ]
+    ]
+  }
+}

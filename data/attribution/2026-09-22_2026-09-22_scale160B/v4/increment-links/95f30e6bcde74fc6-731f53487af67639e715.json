@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:06:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2200,
+    "completion_tokens": 141,
+    "total_tokens": 2341,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 280
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Scaling Laws",
+        "Pretraining Compute Efficiency",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Scaling Laws",
+        "Pretraining Compute Efficiency",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Compute Infrastructure",
+        "Commoditized Consumer Compute",
+        ""
+      ],
+      [
+        4,
+        "MERGE",
+        "Test-Time Compute",
+        "Test-Time Compute Scaling",
+        ""
+      ],
+      [
+        5,
+        "MERGE",
+        "Test-Time Compute",
+        "Test-Time Compute Scaling",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Scaling Laws",
+        "Scale-Dependent Compute Multiplier",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Machine Intelligence",
+        "Information-Theoretic Lower Bound",
+        ""
+      ]
+    ]
+  }
+}

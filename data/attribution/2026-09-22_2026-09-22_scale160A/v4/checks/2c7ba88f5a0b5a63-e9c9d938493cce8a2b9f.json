@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:53:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 481,
+    "completion_tokens": 38,
+    "total_tokens": 519,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 225
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "UK AISI",
+        "UK AISI is one of the single most impactful places to be if you care about AI going well"
+      ]
+    ]
+  }
+}

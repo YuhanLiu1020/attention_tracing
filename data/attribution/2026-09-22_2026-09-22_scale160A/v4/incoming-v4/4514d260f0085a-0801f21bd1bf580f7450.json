@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1893,
+    "completion_tokens": 76,
+    "total_tokens": 1969,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 229
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Meta",
+        "name": "Meta",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Congrats to Meta on building the best open-weight model in the United States !",
+        "ref": -1
+      }
+    ]
+  }
+}

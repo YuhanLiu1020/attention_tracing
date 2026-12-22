@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2250,
+    "completion_tokens": 147,
+    "total_tokens": 2397,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 330
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Context Engineering",
+        "Context Deletion",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Context Engineering",
+        "Dead Branch Context Retention",
+        ""
+      ],
+      [
+        2,
+        "MERGE",
+        "Context Engineering",
+        "Context Compaction",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Skill Files",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Context Engineering",
+        "Context Window Limits",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Context Engineering",
+        "Context Compression Frequency",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Skills",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Applications",
+        "Agent Experience",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Applications",
+        "Human Agent Cognitive Load",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Applications",
+        "Crud Operations",
+        ""
+      ]
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2228,
+    "completion_tokens": 261,
+    "total_tokens": 2489,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 308
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Evaluation",
+        "Product-Specific Evaluations",
+        "针对具体产品场景而非通用基准的智能体任务评测。"
+      ],
+      [
+        1,
+        "NEST",
+        "Software Testing",
+        "Coding Agent Test Reliability",
+        "编码智能体工作流中端到端与单元测试的可靠性问题。"
+      ],
+      [
+        2,
+        "NEST",
+        "Software Testing",
+        "Almost Resolved Threshold",
+        "以接近全部单元测试通过作为任务解决判定的阈值标准。"
+      ],
+      [
+        3,
+        "NEST",
+        "Bug Detection",
+        "Repository-Only Bug Discovery",
+        "仅凭仓库内容即可发现并修复缺陷的任务设定。"
+      ],
+      [
+        4,
+        "NEST",
+        "Software Testing",
+        "Regression Testing",
+        "通过回归测试验证修改未破坏既有功能的测试方法。"
+      ],
+      [
+        5,
+        "MERGE",
+        "Bug Detection",
+        "Bug Detection",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Software Testing",
+        "Visible Test Regression",
+        "对仓库中可见测试不得破坏的回归约束与评分。"
+      ],
+      [
+        7,
+        "NEST",
+        "Software Testing",
+        "Test Specificity Annotation",
+        "对测试是否过度具体进行标注的质量控制。"
+      ],
+      [
+        8,
+        "NEST",
+        "Software Testing",
+        "Test Set Regression Scoring",
+        "依据既有测试集回归情况给出零分惩罚的评分规则。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Evaluation",
+        "False Positive Evaluation",
+        "对智能体误报或错误判定进行度量的评测方法。"
+      ]
+    ]
+  }
+}

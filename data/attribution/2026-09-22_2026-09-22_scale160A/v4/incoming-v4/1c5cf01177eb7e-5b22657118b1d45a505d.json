@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1890,
+    "completion_tokens": 71,
+    "total_tokens": 1961,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 610
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Robot world models",
+        "name": "Robot World Models",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Robot world models FTW !",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:22:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1995,
+    "completion_tokens": 246,
+    "total_tokens": 2241,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 715
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "SmolSwarm",
+        "name": "SmolSwarm",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Introducing SmolSwarm, a simple recipe for teaching agents to collaborate through self-distillation!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "self-distillation",
+        "name": "Agent Self-Distillation",
+        "sector": "reasoning",
+        "leaf": "distillation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "a simple recipe for teaching agents to collaborate through self-distillation!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "competition math",
+        "name": "Multi-Agent Token Efficiency",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "On competition math, 4 trained agents achieve similar accuracy to 16 base model agents while using 4.7× fewer output tokens.",
+        "ref": -1
+      }
+    ]
+  }
+}

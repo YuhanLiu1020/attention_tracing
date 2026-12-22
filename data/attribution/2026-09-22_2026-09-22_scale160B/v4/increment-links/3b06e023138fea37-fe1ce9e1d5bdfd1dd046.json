@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:06:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2159,
+    "completion_tokens": 217,
+    "total_tokens": 2376,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 239
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "ML Systems",
+        "GPU Kernel Optimization",
+        "针对 GPU 内核进行性能调优与实现优化的工程方法。"
+      ],
+      [
+        1,
+        "NEST",
+        "Software Engineering",
+        "SWE Automation",
+        "面向软件工程任务的自动化流程与实践。"
+      ],
+      [
+        2,
+        "NEST",
+        "Coding Agents",
+        "Long-Horizon Software Automation",
+        "智能体在长时程软件任务中的自主执行与风险管理。"
+      ],
+      [
+        3,
+        "NEST",
+        "Compute Infrastructure",
+        "GPU Clock Speed",
+        "GPU 时钟频率及其与 CPU 的性能比较。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Orchestration",
+        "Software Factories",
+        "以多智能体分工协作持续生产软件的运行组织模式。"
+      ],
+      [
+        5,
+        "NEST",
+        "ML Systems",
+        "Megakernel Compiler",
+        "将计算融合为单一内核的编译器优化策略。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Agentic Compiler Systems",
+        "由智能体驱动编译器系统进行优化与决策的运行框架。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Orchestration",
+        "Software Factories",
+        "以多智能体分工协作持续生产软件的运行组织模式。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1301,
+    "completion_tokens": 73,
+    "total_tokens": 1374,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 149
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Atlas",
+        "name": "Atlas",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Real time Atlas! Try it now! 🚀",
+        "ref": -1
+      }
+    ]
+  }
+}

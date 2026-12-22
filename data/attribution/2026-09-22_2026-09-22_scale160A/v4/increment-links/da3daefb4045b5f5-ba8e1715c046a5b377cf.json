@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2321,
+    "completion_tokens": 277,
+    "total_tokens": 2598,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 401
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Context Engineering",
+        "Agent Memory",
+        "智能体跨会话保存和复用事实与经验的状态管理机制。"
+      ],
+      [
+        1,
+        "NEST",
+        "Theorem Proving",
+        "Lambert Prize Problem",
+        "针对特定公开数学难题的求解与证明进展。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Research Systems",
+        "多个智能体分工协作完成开放式研究任务的系统。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Harnesses",
+        "Human Bottleneck in Agents",
+        "智能体运行中人工介入成为吞吐瓶颈的问题。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Scaling",
+        "增加并行智能体数量带来的收益与扩展规律。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Harnesses",
+        "Intent As System Argument",
+        "将用户意图作为显式系统输入参数传递的机制。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Intent-Driven Prefetching",
+        "依据智能体声明的未来访问意图预取数据的机制。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Team Scaling",
+        "智能体团队规模与任务完成效率之间的扩展关系。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Applications",
+        "Lab Validation Bottleneck",
+        "智能体产出候选需经实验验证时的验证吞吐瓶颈。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Harnesses",
+        "Long-Horizon Agent Sessions",
+        "长时程智能体会话中上下文持续增长的管理问题。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "unit_id": "2108596098277249441",
+  "at": "2026-12-21T06:50:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1235,
+    "completion_tokens": 264,
+    "total_tokens": 1499,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 211
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "results are trapped in isolated chat histories and nothing compounds",
+        "name": "agent output persistence",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "They do your work, but the results are trapped in isolated chat histories and nothing compounds.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Busabase",
+        "name": "Busabase",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "The Busabase team (@Busabase4agent) is launching an open-source (MIT) database and workspace for agents to fix this.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open-source (MIT) database and workspace for agents",
+        "name": "agent workspace",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Instead of losing work to ephemeral chats, your agents write directly to a structured workspace to turn their outputs into reusable data, docs, and skills your entire team can access.",
+        "ref": -1
+      }
+    ]
+  }
+}

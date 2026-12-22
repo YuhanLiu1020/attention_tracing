@@ -1,0 +1,44 @@
+Agent Orchestration	智能体编排	orchestration	multi-agent coordination roles subagents agent systems orchestration collaboration organization sequential scaling
+Agent Harnesses	智能体运行框架	orchestration,tool_use	agent harness scaffold environment tools shell symbolic execution architecture computer use
+Agent Evaluation	智能体评测	agent_evaluation	agent evaluation performance metrics rubric experiment reliability benchmarks agent tasks
+Context Engineering	上下文工程	context_engineering,memory,retrieval	context compaction memory retrieval chat histories attention context window long context
+Agent Applications	智能体应用	orchestration,tool_use	economic agents business education research decision conversational computer operation autonomous applications
+Coding Agents	编程智能体	coding_agents,software_automation,developer_tools	software engineering automation programming tasks code agent development coding manual repository code generation
+Bug Detection	缺陷发现	software_evaluation,software_automation	bug discovery identification detection proactive localization false positives repair fixing
+Software Testing	软件测试与评测	software_evaluation	testing benchmark software evaluation coverage regression unit tests harness ablation repository cost per bug
+Generative Media	生成式媒体	image_generation,video_generation,realtime_interaction	generation image graphics multimodal interaction flow matching compositional binding media
+Model Architectures	模型架构	architectures,pretraining	transformer architecture program graphs recurrent looped language models prediction pretraining
+Training Data	训练数据	data_quality,synthetic_data	data quality synthetic contamination training data collection generation samples
+Capability Evaluation	模型能力评测	model_evaluation	benchmarks progress evaluation performance measurement intelligence capabilities error rate evaluation
+Multimodal Learning	多模态学习	multimodal	visual language vision VLM multimodal encoders representation grounding questions
+Scaling Laws	规模与扩展规律	scaling_laws	scaling laws compute multiplier data compute efficiency training compute scale curves
+Research Economics	科研效率与成本	commercialization,new	research cost development R&D discovery scientific progress investment paper transparency productivity
+AI Economics	人工智能经济	commercialization,company_strategy	market capital spending ROI token demand commercialization AI capex return economics
+Open Research	开放研究	open_source	open science publishing open models transparency open weights release reproducibility
+AI Governance	人工智能治理	policy	regulation policy oversight tiered access governance public institutions
+Compute Infrastructure	算力基础设施	chips,datacenters,power_supply	GPU chip memory DRAM compute demand capacity datacenter deployment autoscaling heterogeneous cluster
+ML Systems	机器学习系统	compilers,distributed_training	compiler runtime backend training system distributed kernels hardware implementation framework deployment
+Edge Computing	端侧计算	edge_deployment	edge deployment device onboard hybrid cloud
+Inference Efficiency	推理效率	inference_engine	inference latency speed throughput serving KV cache speculative decoding tokens inference cost memory
+Model Compression	模型压缩	inference_engine,distillation	weight compression quantization bit packing redundancy low precision distillation
+Formal Verification	形式化验证	formal_verification	formal methods verification software specifications model checking logic correctness secure protocol implementation
+Theorem Proving	定理证明	theorem_proving,math_reasoning	theorem proof assistants Lean mathematical reasoning automated proofs
+Theoretical Computer Science	理论计算机科学	theory	algorithms game theory parity games logic computation complexity theory
+Quantum Information	量子信息	quantum	entanglement physics geometry quantum information
+Model Alignment	模型对齐	alignment	alignment interventions training safety behavior model refusal values routing
+Post-Training Methods	后训练方法	post_training,distillation	training fine tuning model adaptation posttraining offline data experience learning
+Reinforcement Learning	强化学习	reinforcement_learning	RL reward policy RLVR optimization reinforcement training progress feedback
+Continual Learning	持续学习	post_training	continual learning plasticity lifelong memory adaptation long term learning
+Recursive Self-Improvement	递归自我改进	reasoning,post_training	recursive self improvement research RSI automated discovery
+Reasoning Models	推理模型	reasoning	reasoning models logic LRM discrete reasoning chain search verification
+Test-Time Compute	测试时计算	reasoning,inference_engine	test time compute inference search sampling induction scaling reasoning effort decoding
+Learning Generalization	学习与泛化	reasoning,scaling_laws,math_reasoning	transfer generalization induction symbolic reasoning learning adaptation interpolation efficiency
+Machine Intelligence	机器智能	reasoning,new	fluid general intelligence autonomy human cognition conceptual understanding learning intelligence cognitive
+Embodied Intelligence	具身智能	embodied_agents	embodied robotics physical agents humanoid intelligence embodied navigation
+Robot Learning	机器人学习	robot_learning,embodied_agents,robot_data	robotics VLA policy action learning imitation real world skills sim simulation deployment training data
+Robot Control	机器人控制	robot_learning,embodied_agents	robot control reactive whole body humanoid robot manipulation catching motor actions motion closed loop
+Spatial Perception	空间感知	spatial_intelligence,multimodal,robot_data	3D spatial intelligence geometry perception tracking grounding object image detection projection vision egocentric RGB-D
+World Models	世界模型	world_models,embodied_agents	world model physical dynamics simulation forecasting action causal
+AI Safety	人工智能安全	ai_safety,red_teaming	safeguards guardrails safety oversight red teaming jailbreak monitoring sandbagging manipulation risks agents
+Machine Consciousness	机器意识	ai_safety	consciousness artificial sentience suffering machine mind
+Information Security	信息安全	cryptography,cybersecurity,privacy	security privacy cyber cryptography wallet digital identity implementation

@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:21:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1975,
+    "completion_tokens": 321,
+    "total_tokens": 2296,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 695
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude Messages API",
+        "name": "Claude Messages API",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "we recently migrated the Claude Messages API from Python to Rust.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Python to Rust migration",
+        "name": "Python to Rust migration",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "we recently migrated the Claude Messages API from Python to Rust.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "oracle-based verification loops",
+        "name": "Oracle-Based Verification Loops",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "we share how we used the Python API as an oracle, set up verification loops, and had a team of agents fix diffs until Rust matched production's observable behavior.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Coding Agents",
+        "name": "Coding Agents",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "had a team of agents fix diffs until Rust matched production's observable behavior.",
+        "ref": -1
+      }
+    ]
+  }
+}

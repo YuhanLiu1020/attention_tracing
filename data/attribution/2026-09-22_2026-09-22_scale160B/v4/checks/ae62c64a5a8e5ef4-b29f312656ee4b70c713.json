@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:02:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 496,
+    "completion_tokens": 48,
+    "total_tokens": 544,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 240
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AI Benchmark Companies",
+        "AI Benchmark Companies \n\nAre all involved in a very similar business.  Enough people haven’t caught onto 4 yet, but they will."
+      ]
+    ]
+  }
+}

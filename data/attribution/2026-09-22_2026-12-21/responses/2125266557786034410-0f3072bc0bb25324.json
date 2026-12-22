@@ -1,0 +1,47 @@
+{
+  "unit_id": "2125266557786034410",
+  "at": "2026-12-21T06:49:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1285,
+    "completion_tokens": 152,
+    "total_tokens": 1437,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 261
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Siren",
+        "name": "Siren",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We built Siren🧜‍♀️ at Anthropic to find out.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "escape sandboxes",
+        "name": "sandbox escape",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Siren measures how likely models are to escape sandboxes when vulnerabilities exist.",
+        "ref": -1
+      }
+    ]
+  }
+}

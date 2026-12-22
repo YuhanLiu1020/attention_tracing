@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:01:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1921,
+    "completion_tokens": 73,
+    "total_tokens": 1994,
+    "prompt_tokens_details": {
+      "cached_tokens": 1787
+    },
+    "prompt_cache_hit_tokens": 1787,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Carbon",
+        "name": "Gemini 4 Carbon",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Carbon is solid",
+        "ref": -1
+      }
+    ]
+  }
+}

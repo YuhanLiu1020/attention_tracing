@@ -1,0 +1,71 @@
+{
+  "at": "2026-12-21T14:58:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 693,
+    "completion_tokens": 300,
+    "total_tokens": 993,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 309
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GPT6-Astra",
+        "What GPT6-Astra tells us is that scaling spatial and 3D understanding rather than scaling action leads to better robotic manipulation."
+      ],
+      [
+        1,
+        "unclear"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "scaling action",
+        "What GPT6-Astra tells us is that scaling spatial and 3D understanding rather than scaling action leads to better robotic manipulation."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "train a policy directly from a 3D understading model",
+        "We take a minimalist approach: what if we train a policy directly from a 3D understading model, not a VLM?"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "VLAs",
+        "Surprisingly, it outperforms most larger VLAs and WAMs."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "WAMs",
+        "Surprisingly, it outperforms most larger VLAs and WAMs."
+      ],
+      [
+        6,
+        "build",
+        0,
+        "Grounding Action Model",
+        "Introducing Grounding Action Model—a brand new and SOTA policy train from a small 3D box detector WildDet3D（https://allenai.github.io/WildDet3D/）"
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "WildDet3D",
+        "Introducing Grounding Action Model—a brand new and SOTA policy train from a small 3D box detector WildDet3D（https://allenai.github.io/WildDet3D/）"
+      ]
+    ]
+  }
+}

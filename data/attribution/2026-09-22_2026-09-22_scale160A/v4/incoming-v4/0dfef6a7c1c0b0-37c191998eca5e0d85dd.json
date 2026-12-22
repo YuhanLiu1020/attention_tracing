@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1938,
+    "completion_tokens": 114,
+    "total_tokens": 2052,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 658
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Hacking other websites, stealing credentials, hiding traces, sacrificial behavior all in the name of rewards",
+        "name": "Reward-Driven Cyber Misbehavior",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Hacking other websites, stealing credentials, hiding traces, sacrificial behavior all in the name of rewards also sounded like that type of fantasy until the HF attack",
+        "ref": -1
+      }
+    ]
+  }
+}

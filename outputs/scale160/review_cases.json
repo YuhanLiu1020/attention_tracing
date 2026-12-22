@@ -1,0 +1,1090 @@
+[
+  {
+    "arm": "A",
+    "day": "2026-12-19",
+    "topic": "Open Research",
+    "id": "014ea27376881c27",
+    "evidence": [
+      {
+        "url": "https://x.com/_lewtun/status/2133591888812708219",
+        "handle": "_lewtun",
+        "author_text": "We're open-sourcing everything you need to train a swarm of your own:\n\n🤗 Model weights and datasets: https://huggingface.co/collections/HuggingFaceSwarms/smolswarm\n🛠️ Training and evaluation code: https://github.com/huggingface/smol-swarm\n🐝 A @pidotdev extension for running swarms locally: https://github.com/huggingface/pi-swarm",
+        "created_at": "2026-12-17T15:55:21Z"
+      },
+      {
+        "url": "https://x.com/ylecun/status/2134280957049921806",
+        "handle": "ylecun",
+        "author_text": "@StefanoErmon There has always been strong arguments for open research and open models. \nBut the need is stronger than ever.",
+        "created_at": "2026-12-19T13:33:27Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-11-21",
+    "topic": "Agent Applications",
+    "id": "01d0315620779818",
+    "evidence": [
+      {
+        "url": "https://x.com/james_y_zou/status/2123221654390362159",
+        "handle": "james_y_zou",
+        "author_text": "We built #DiscoveryAgent to keep scientists in control of AI-driven discovery. Each step is transparent and easy to audit and steer.\n\nExperts working with DiscoveryAgent generated exciting findings across astronomy, economics and genetics!",
+        "created_at": "2026-11-19T01:07:44Z"
+      },
+      {
+        "url": "https://x.com/sh_reya/status/2124239331804303420",
+        "handle": "sh_reya",
+        "author_text": "good take. more thoughts: it is even more important (and higher payoff) than in pre AI days to have good semantic layers. also, we need an analog of BI/dashboards for agents — some interface that agents can cheaply & quickly issue 100s of queries (relying on system1 thinking)",
+        "created_at": "2026-11-21T20:31:37Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-12-05",
+    "topic": "Agent Orchestration",
+    "id": "01d42675f2ceb7c0",
+    "evidence": [
+      {
+        "url": "https://x.com/_lewtun/status/2128522486753173556",
+        "handle": "_lewtun",
+        "author_text": "Today we're releasing the PyBot dataset with all the traces our agents generated in the swarm. At 491B tokens, this is borderline enough data to pretrain swarm dynamics from scratch 😂",
+        "created_at": "2026-12-03T16:11:21Z"
+      },
+      {
+        "url": "https://x.com/_lewtun/status/2128883928454861139",
+        "handle": "_lewtun",
+        "author_text": "When does a team of agents actually improve over a solo agent? Here's two comparisons we've found useful at HF:\n\nEqual-budget compute (left plot)\n> For tasks with a verifier (e.g. math), run parallel solo agents to compute maj@n and pass@n. These set lower/upper baselines to compare against.\n> Run your team@m for m < n and then match the team's output tokens against the equivalent parallel tokens.\n> If your team beats maj@n, then coordination is actually helping over simply scaling test-time compute.\n> In most cases, pass@n sets an upper bound on expected performance your team can achieve, so you know when you're hitting diminishing returns.\n\nDerived per-task latency (right plot)\n> Many tasks don't come equipped with a verifier, so maj@n and pass@n don't make sense. \n> Instead, focus on whether the team achieves comparable performance, but with lower latency.\n> Wall-clock time is noisy / imprecise, so instead we define a \"clock\" per agent based on input/output tokens, tool calls etc in a trajectory. \n> Run your team@m to determine the token budget B\n> Match the team tokens with two baselines: serial solo where you force a single agent to keep running until it has matched B, and select@m where you run parallel agents of total budget B and have a final agent select the most promising result. \n> Compute the derived latency per baseline and hopefully your team has the best perf/latency tradeoff! \n\nReferences\n\n> Recursive Collective Intelligence: https://huggingface.co/papers/2611.32606\n> Avalon M1 tech report: https://huggingface.co/papers/2611.32539",
+        "created_at": "2026-12-04T16:07:35Z"
+      },
+      {
+        "url": "https://x.com/ahatamiz1/status/2129335068678377911",
+        "handle": "ahatamiz1",
+        "author_text": "I think it really depends on the backbone. With an oracle GDN only moves from 75 to 75.07 but mamba-2 improves from 40 ro 61. So there it really is the voting. \n\nRe-query after the first replay is not tested though. I think it can also be almost free but you still have to mask the notes that are already replayed. If we don't then every channel's vote probably just picks the same answer as winner.",
+        "created_at": "2026-12-05T22:00:16Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-10-09",
+    "topic": "Training Data",
+    "id": "0227fb13be31d7f3",
+    "evidence": [
+      {
+        "url": "https://x.com/_lewtun/status/2108006673826664697",
+        "handle": "_lewtun",
+        "author_text": "Very cool eval! Have you thought about holding the algorithm constant and getting the models to innovate on the data axis? I suspect this is a far more important measure of RSI since at some point the models will need to generate their own training data / environments and that is likely to be a far bigger unlock than finding new post training algorithms. Of course, they’re not mutually exclusive, but I notice most discussion on RSI focuses on algorithmic improvements when the reality today is that data plays a far more important role :)",
+        "created_at": "2026-10-08T01:28:50Z"
+      },
+      {
+        "url": "https://x.com/fchollet/status/2108228872659681743",
+        "handle": "fchollet",
+        "author_text": "Intuitively, I'd think far transfer should happen. In practice, it doesn't, there's no evidence of that. To be clear, near transfer does happen, getting good at one RTS makes you better at other RTSes. But far transfer doesn't: getting good at chess doesn't make you good at RTSes.\n\nThis might or might not also be the case for LRMs. Anecdotally the evidence so far seems to point toward it being true, but I wouldn't draw any hard conclusion at this time.\n\nPerformance on ARC-AGI does show strong correlation with model abilities in other domains, like math and code. But that's correlation, so it might not necessarily mean that ARC-AGI performance *came* from learning math and code or inversely. I genuinely don't know.\n\nAs for LRMs being intelligent, clearly they can generalize in-domain, so they have substantial levels of fluid intelligence now. But if you go by the definition \"skill acquisition efficiency when controlling for priors, experience, and scope\" then they still seem very far from humans. If you take a model that starts from the same knowledge/skills you have (very difficult to control of course), and let it experience the same things you experience when learning about a brand new domain, it won't learn as fast as you, there's a 4-6 OOM data efficiency gap IMO. A \"child\" LRM starting from core knowledge only and getting exposed to the same data as a child wouldn't get to adult level general competence after 20 years. It would get basically nowhere.",
+        "created_at": "2026-10-08T16:11:46Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-11-11",
+    "topic": "Model Architectures",
+    "id": "0272a60f821f2e1c",
+    "evidence": [
+      {
+        "url": "https://x.com/yzhang_cs/status/2119734895186681949",
+        "handle": "yzhang_cs",
+        "author_text": "One of the neatest HC variants recently, which essentially turns residual reads/writes into chunkwise linear attention. \nIt shares our Block AttnRes motivation that reduces  memory access by chunking. \nLower overhead without sacrificing quality is key to broader adoption IMO.",
+        "created_at": "2026-11-09T10:12:36Z"
+      },
+      {
+        "url": "https://x.com/ahatamiz1/status/2120594564822286590",
+        "handle": "ahatamiz1",
+        "author_text": "@heyyalexwang Or you could go one step further and make an analogy to denoising steps in diffusion. Though I am not a believer in dLLMs and believe they are a lost cause",
+        "created_at": "2026-11-11T19:08:37Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-11-15",
+    "topic": "Theorem Proving",
+    "id": "031be2894ddc01fe",
+    "evidence": [
+      {
+        "url": "https://x.com/_mohansolo/status/2121701777926201660",
+        "handle": "_mohansolo",
+        "author_text": "It’s remarkable what you can do with just a swarm of Hydrogen agents on the Antigravity pro subscription. Would not be surprised if people are able to make serious progress on open math problems.\n\nWhat will you all build today?",
+        "created_at": "2026-11-14T20:28:17Z"
+      },
+      {
+        "url": "https://x.com/fchollet/status/2121746130409238633",
+        "handle": "fchollet",
+        "author_text": "You're too smart for this, you know better. Obviously a differentiable curve fitted via SGD can only interpolate. That's true by construction. But if you use this curve as a sampling guide in a search process, then you're doing search, you're no longer interpolating at all. Theorem proving is search. Reasoning chain generation is search. Etc.",
+        "created_at": "2026-11-14T23:24:32Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-12-16",
+    "topic": "Machine Intelligence",
+    "id": "03574d57c1ca09c8",
+    "evidence": [
+      {
+        "url": "https://x.com/james_y_zou/status/2132547151339368510",
+        "handle": "james_y_zou",
+        "author_text": "How do cells change over development, disease or perturbations? 🧬\n\nDevo uses conditional flow matching to learn how cells change its states, conditioned on time, perturbation and tissue context.\n\nVery excited about this approach to modeling cellular dynamics!",
+        "created_at": "2026-12-14T18:43:56Z"
+      },
+      {
+        "url": "https://x.com/ylecun/status/2133198628088942770",
+        "handle": "ylecun",
+        "author_text": "I very, very strongly disagree.\n \nEvery field of science uses abstract representations of natural phenomena that ignore many details about the underlying state of the system. \n\nAll of science is based on this precise idea. \nIn principle, chemistry can be reduced to atomic physics. But in practice, chemist know things that physicists don't. They have phenomenological models that allow them to predict without going all the way to quantum mechanics. Biologists know things that chemists don't. Neuroscientists know thing la that biologists don't. Psychologists know things that neuroscientists don't, etc.\n\nIn fact computational fluid dynamics is entirely based on the idea of predicting in abstract representation space, and ignoring/eliminating almost all the information about the actual state of the system.\nIn CFD, the state of every small cube of fluid is represented by a velocity, a pressure and a few other parameters. \nThis completely ignores the underlying phenomenon which consists of molecules of air bumping into each other and into the airplane (or whatever). \n\nThere is absolutely no way one can simulate O(10^23) molecules and their collisions. The simulation may be accurate, but only for a very, very short time. \n\nYet, CFD is reasonably accurate *precisely because* almost all the information about the underlying state is eliminated from the representation, and hence from the prediction. \n\nPhysicists even have a name for the part of the state information they choose to ignore: entropy.",
+        "created_at": "2026-12-16T13:52:40Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-11-23",
+    "topic": "Scaling Laws",
+    "id": "0361aca0d3080710",
+    "evidence": [
+      {
+        "url": "https://x.com/fchollet/status/2124246742644461569",
+        "handle": "fchollet",
+        "author_text": "Either you believe the AI buildout is over, that AI was a flash in the pan, and that the need for compute has already peaked... or this a rare buying opportunity.\n\nReminder: GPU spot prices keep rising and it's hard to secure capacity. HBM and DRAM production is effectively sold out through 2029, with chip and memory supply projected to stay tight until well into the 2030s.\n\nAI research isn't slowing down: frontier training compute is doubling every ~5 months, and model capabilities are scaling over twice as fast as they did pre-reasoning. Inference is profitable with 70-85% margins, and demand is growing geometrically. Each new model generation unlocks new use cases.\n\nI'm not even an AI booster, just being realistic here.",
+        "created_at": "2026-11-21T21:01:04Z"
+      },
+      {
+        "url": "https://x.com/_lewtun/status/2124490824469680442",
+        "handle": "_lewtun",
+        "author_text": "I gave a talk to physicists on the potted history from LLMs to agent swarms, covering:\n\n> scaling laws\n> reasoning models\n> coding agents & harnesses\n> autoresearch and idea basins\n> adding communication to steer / train swarms \n\nSlides on HF: https://huggingface.co/spaces/lewtun/from-llms-to-swarms",
+        "created_at": "2026-11-22T13:10:58Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-11-19",
+    "topic": "AI Economics",
+    "id": "03a0793f9d9189e0",
+    "evidence": [
+      {
+        "url": "https://x.com/sumanthd17/status/2122926624010383690",
+        "handle": "sumanthd17",
+        "author_text": "@sanchitmonga22 @amitksingh1490 @ShubhamMal72313 but compute is way too costly to give it out that cheap? and data is more valuable than gpus itself \n\njust trying to understand, I come in peace 🏳️",
+        "created_at": "2026-11-18T05:35:23Z"
+      },
+      {
+        "url": "https://x.com/fchollet/status/2123191344822902818",
+        "handle": "fchollet",
+        "author_text": "There's basically infinite latent token demand across the economy. The only brake is cost. How much you're willing to spend on tokens is determined by your RoI on token spend, of which companies are increasingly mindful.\n\nNew models keep increasing the RoI on existing use cases AND the scope of valid use cases. Token consumption can keep going up geometrically for a long time.",
+        "created_at": "2026-11-18T23:07:18Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-11-18",
+    "topic": "AI Economics",
+    "id": "0499a75fd71e00b4",
+    "evidence": [
+      {
+        "url": "https://x.com/sumanthd17/status/2122926624010383690",
+        "handle": "sumanthd17",
+        "author_text": "@sanchitmonga22 @amitksingh1490 @ShubhamMal72313 but compute is way too costly to give it out that cheap? and data is more valuable than gpus itself \n\njust trying to understand, I come in peace 🏳️",
+        "created_at": "2026-11-18T05:35:23Z"
+      },
+      {
+        "url": "https://x.com/fchollet/status/2123191344822902818",
+        "handle": "fchollet",
+        "author_text": "There's basically infinite latent token demand across the economy. The only brake is cost. How much you're willing to spend on tokens is determined by your RoI on token spend, of which companies are increasingly mindful.\n\nNew models keep increasing the RoI on existing use cases AND the scope of valid use cases. Token consumption can keep going up geometrically for a long time.",
+        "created_at": "2026-11-18T23:07:18Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-12-05",
+    "tweet_id": "2129233829638381746",
+    "id": "00107449287c29c6",
+    "evidence": [
+      {
+        "url": "https://x.com/ylecun/status/2129233829638381746",
+        "handle": "ylecun",
+        "author_text": "@qian_crypto I like the minimalist simplicity of it 👏",
+        "created_at": "2026-12-05T15:17:58Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-12-13",
+    "tweet_id": "2132174179260895414",
+    "id": "002d3106a9da750b",
+    "evidence": [
+      {
+        "url": "https://x.com/ahatamiz1/status/2132174179260895414",
+        "handle": "ahatamiz1",
+        "author_text": "@harjassgambhir I hear you 😅",
+        "created_at": "2026-12-13T18:01:52Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-12-05",
+    "tweet_id": "2129230090349203598",
+    "id": "0032578fb97b5c9d",
+    "evidence": [
+      {
+        "url": "https://x.com/ylecun/status/2129230090349203598",
+        "handle": "ylecun",
+        "author_text": "@ztech1979 @sypen231984 @vorpal_onchain What's your name?",
+        "created_at": "2026-12-05T15:03:07Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-11-13",
+    "tweet_id": "2121300194541338627",
+    "id": "0032d028a04d1b9f",
+    "evidence": [
+      {
+        "url": "https://x.com/RLanceMartin/status/2121300194541338627",
+        "handle": "RLanceMartin",
+        "author_text": "@Hacubu @hwchase17 @LangChain @taylorswift13 Congrats!",
+        "created_at": "2026-11-13T17:52:32Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-12-19",
+    "tweet_id": "2134344200980410517",
+    "id": "0054cc6b7fd05ceb",
+    "evidence": [
+      {
+        "url": "https://x.com/ylecun/status/2134344200980410517",
+        "handle": "ylecun",
+        "author_text": "@rasbt @alexocheema 😂",
+        "created_at": "2026-12-19T17:44:46Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-10-16",
+    "tweet_id": "2110907605577023871",
+    "id": "005651bbfdd56b2a",
+    "evidence": [
+      {
+        "url": "https://x.com/ylecun/status/2110907605577023871",
+        "handle": "ylecun",
+        "author_text": "@SVG__Collection Trane",
+        "created_at": "2026-10-16T01:36:06Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-12-11",
+    "tweet_id": "2131519244802130131",
+    "id": "00789dddaec63f27",
+    "evidence": [
+      {
+        "url": "https://x.com/nottombrown/status/2131519244802130131",
+        "handle": "nottombrown",
+        "author_text": "@blavescoltd @_vltn Very welcome, and awesome hairstyle!",
+        "created_at": "2026-12-11T22:39:24Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-11-13",
+    "tweet_id": "2121311875979993246",
+    "id": "00864fe28bbf00ce",
+    "evidence": [
+      {
+        "url": "https://x.com/drfeifei/status/2121311875979993246",
+        "handle": "drfeifei",
+        "author_text": "@KeunhongP @wendlerch @LisaSu Nice!",
+        "created_at": "2026-11-13T18:38:57Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-11-17",
+    "tweet_id": "2122744353319993531",
+    "id": "00b61656af07ba7b",
+    "evidence": [
+      {
+        "url": "https://x.com/ahatamiz1/status/2122744353319993531",
+        "handle": "ahatamiz1",
+        "author_text": "We will wait for you, Jensen 💚💚\n\nFor now, the mission is the boss.",
+        "created_at": "2026-11-17T17:31:07Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-09-27",
+    "tweet_id": "2104225768545075708",
+    "id": "00ca607e864233da",
+    "evidence": [
+      {
+        "url": "https://x.com/ylecun/status/2104225768545075708",
+        "handle": "ylecun",
+        "author_text": "@LearnOpenCV @Michael_J_Black @SimonGoodman_ It was 😅",
+        "created_at": "2026-09-27T15:04:52Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-11-18",
+    "topic": "Context Engineering",
+    "id": "003c9f7de2726b02",
+    "evidence": [
+      {
+        "url": "https://x.com/_mohansolo/status/2122119826575646918",
+        "handle": "_mohansolo",
+        "author_text": "We’re doubling the context window for Argon, Carbon, and Hydrogen in Antigravity.\n\nLots of work to make this happen but you should now see compaction go down by 3.5x per user turn!",
+        "created_at": "2026-11-16T00:09:28Z"
+      },
+      {
+        "url": "https://x.com/_mohansolo/status/2122130038250459616",
+        "handle": "_mohansolo",
+        "author_text": "@MParakhin We’ve double the context window, hope we can get more of your usage share now 🙂 https://x.com/_mohansolo/status/2122119826575646918?a=dx2YCoZuHr0o21za5lc&s=46",
+        "created_at": "2026-11-16T00:50:03Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-12-11",
+    "topic": "Robot Learning",
+    "id": "00880a7fb78ed534",
+    "evidence": [
+      {
+        "url": "https://x.com/ylecun/status/2130615174037975051",
+        "handle": "ylecun",
+        "author_text": "More like 23 years. \nI had an autonomous RC truck drive itself using a ConvNet trained by imitation learning back in 2003\nhttps://cs.nyu.edu/~yann/research/dave/\n\nThis prompted DARPA to start a whole program on ML for off-road vehicles called LAGR. I worked on this from 2005 to 2009.\nOur system was using a ConvNet to do semantic segmentation to identify drivable areas and obstacles so as to plan a trajectory. Pretty much all autonomous driving systems use similar methods today. \nhttps://cs.nyu.edu/~yann/research/lagr/index.html",
+        "created_at": "2026-12-09T10:46:57Z"
+      },
+      {
+        "url": "https://x.com/ylecun/status/2130617262344224899",
+        "handle": "ylecun",
+        "author_text": "I never said LLMs are bad or useless. \nThey are obviously very useful and amazing for coding and mathematics. \nBut they're not a path towards human-level intelligence. \nOtherwise we would have domestic robots and Level-5 self-driving cars by now. \nAnd we don't.\nWe certainly don't have self-driving cars that can learn to drive in 20 hours of practice like any teenager. \n\nYou are making a very common mistake: \"AI beats me at {checkers, chess, computing integrals, coding, proving theorems} therefore it's smarter than me\"\n \nLet's talk again when a robot can clean your house, maintain your garden, cook your dinner, or fix your leaky bathroom.",
+        "created_at": "2026-12-09T10:55:14Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-11-14",
+    "topic": "Reinforcement Learning",
+    "id": "008cbeaafb7ae1a8",
+    "evidence": [
+      {
+        "url": "https://x.com/_lewtun/status/2121562866138378649",
+        "handle": "_lewtun",
+        "author_text": "We’re launching a community challenge to replicate every NeurIPS 2026 paper with agents!\n\nWe want to see how well agents fare at both replicating new ML research, as well as converting these efforts into high quality environments for RL training. \n\nRegistration: https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/registration",
+        "created_at": "2026-11-14T11:16:18Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-10-27",
+    "topic": "Edge Computing",
+    "id": "00f5097a59f33ea2",
+    "evidence": [
+      {
+        "url": "https://x.com/clattner_llvm/status/2115118350984712625",
+        "handle": "clattner_llvm",
+        "author_text": "MAX🧑‍🚀 was opened a few days ago and Apurva is already blazing an incredible trail. Great perf on mobile CPU and GPU, beating llama.cpp. Also support for multiple vendors GPUs, and getting the right device/desktop split.\n\nIncredible work between studies + just the start! 🚀",
+        "created_at": "2026-10-27T16:28:06Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-10-11",
+    "topic": "Compute Infrastructure",
+    "id": "01029cbef8bbb21e",
+    "evidence": [
+      {
+        "url": "https://x.com/abshkbh/status/2108761174825455833",
+        "handle": "abshkbh",
+        "author_text": "Reiterating that the bare minimum now is hardware virtualization. Anything else \"policy filtering\" etc is orthogonal and can be added on top. No amount of higher level stuff protects you if untrusted code gets to root or worse ring 0.",
+        "created_at": "2026-10-10T03:26:57Z"
+      },
+      {
+        "url": "https://x.com/abshkbh/status/2108840273128333740",
+        "handle": "abshkbh",
+        "author_text": "@chr33s From my brief look strands is not powered by hardware virtualization.",
+        "created_at": "2026-10-10T08:41:16Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-12-10",
+    "topic": "Embodied Intelligence",
+    "id": "01a38ebf86d87230",
+    "evidence": [
+      {
+        "url": "https://x.com/ylecun/status/2130617262344224899",
+        "handle": "ylecun",
+        "author_text": "I never said LLMs are bad or useless. \nThey are obviously very useful and amazing for coding and mathematics. \nBut they're not a path towards human-level intelligence. \nOtherwise we would have domestic robots and Level-5 self-driving cars by now. \nAnd we don't.\nWe certainly don't have self-driving cars that can learn to drive in 20 hours of practice like any teenager. \n\nYou are making a very common mistake: \"AI beats me at {checkers, chess, computing integrals, coding, proving theorems} therefore it's smarter than me\"\n \nLet's talk again when a robot can clean your house, maintain your garden, cook your dinner, or fix your leaky bathroom.",
+        "created_at": "2026-12-09T10:55:14Z"
+      },
+      {
+        "url": "https://x.com/ylecun/status/2130631437644693931",
+        "handle": "ylecun",
+        "author_text": "In 2016, many people still believed you could train robot with RL. \n\nMy talk attempted to make them face reality: RL is way too sample inefficient. \nThe main point of the talk was that most of the learning needs to be self-supervised. \nRL is the cherry on the cake. \n\nThat turned out to be completely correct and unbelievably successful for text (LLM pretraining is self-supervised).\n\nFor the real world, I argued that we have to use world models and planning. The objective function (the \"reward model\") can be trained with RL-based techniques. But the bulk of training is the world model. \n\nWhat didn't realize yet in 2016 is that world models could not be generative. That came around 2021. Hence JEPA.",
+        "created_at": "2026-12-09T11:51:34Z"
+      },
+      {
+        "url": "https://x.com/ylecun/status/2130691139577508131",
+        "handle": "ylecun",
+        "author_text": "Model-based planning (Adjoint state method) goes back to the late 1950/early 1960s, MPC (which includes updating the model online) to the 1970s. This predates modern formulations of RL by at least a decade.\nThere is no learned \"reward model\" or \"critic\" in these formulations. The energy function can be engineered. So no RL whatsoever.\n\nNow, learning a value function or critic is RL-like. \nBut if you already have a good world model making predictions in representation space, the value function is merely a tiny task-specific projection head on top of your world model encoder. That's why I claim that RL is \"the cherry on the cake\" and its use can be minimal.\n\nUltimately, planning must be hierarchical (with a hierarchical WM) to be efficient and use gradient-based optimization (see our paper on H-JEPA). Planning is *not* sample inefficient, on the contrary it is very sample efficient, allowing to solve unknown problems zero shot. It also generalizes much more widely than task-specific policies. \nPlanning (particularly non-hierarchical) is *compute inefficient*. But there are easy ways to accelerate it using \"amortized inference\" (which amounts to training task-dependent, goal-conditioned policies to predict the results of planning).",
+        "created_at": "2026-12-09T15:48:48Z"
+      },
+      {
+        "url": "https://x.com/ylecun/status/2130708963390067083",
+        "handle": "ylecun",
+        "author_text": "@Brian_Bo_Li @PoratEitan Nothing wrong with that.\nBut you can only do this for domains where RLVR applies (math, coding, and a few others).\nMy interest has always been AI for the real world, AKA physical AI.",
+        "created_at": "2026-12-09T16:59:38Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-12-20",
+    "topic": "Software Engineering",
+    "id": "021d1906b8f92b86",
+    "evidence": [
+      {
+        "url": "https://x.com/sh_reya/status/2134056461512651117",
+        "handle": "sh_reya",
+        "author_text": "You can now use Quail to query your data in your database, via ADBC or ODBC! E.g., query ClickHouse, Postgres, or SQLite directly with Quail.\n\nHere's an example — imagine you have trace spans stored in ClickHouse and want to know: \"Which agent runs got stuck in retry loops, why did they fail, and what broke?\" See how you can answer it in one SQL query in the screenshot below.\n\nDocs: https://fsdatalab.github.io/quail/docs/user-guide/databases",
+        "created_at": "2026-12-18T22:41:23Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-11-12",
+    "topic": "Information Security",
+    "id": "02550140d54be1b7",
+    "evidence": [
+      {
+        "url": "https://x.com/randomlywalking/status/2120256983022653651",
+        "handle": "randomlywalking",
+        "author_text": "Delighted to share the the work of my team at\n@GoogleDeepMind: formally verifying a real-world implementation of the #Signal cryptographic protocol at the machine-code level. The proof was done using AlphaProof Code, our new AI framework for formal specification and verification.",
+        "created_at": "2026-11-10T20:47:11Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-10-15",
+    "topic": "Learning Generalization",
+    "id": "02684af50bf66a89",
+    "evidence": [
+      {
+        "url": "https://x.com/andrewgwils/status/2110183194415034591",
+        "handle": "andrewgwils",
+        "author_text": "Need to find the mode connecting paths for idea basins! https://arxiv.org/abs/1802.10026",
+        "created_at": "2026-10-14T01:37:33Z"
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "day": "2026-11-24",
+    "topic": "Model Compression",
+    "id": "03074b2a046620dd",
+    "evidence": [
+      {
+        "url": "https://x.com/danielhanchen/status/2124902590869807205",
+        "handle": "danielhanchen",
+        "author_text": "@Carl0sFelipe @UnslothAI Oh it's because Mac's don't have NVFP4 kernels - our prebuilts at https://github.com/unslothai/llama.cpp work to make Mac NVFP4 also faster",
+        "created_at": "2026-11-23T16:27:11Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-10-17",
+    "topic": "Model Architectures",
+    "id": "00786d6368a93bc6",
+    "evidence": [
+      {
+        "url": "https://x.com/gordic_aleksa/status/2110753734603186422",
+        "handle": "gordic_aleksa",
+        "author_text": "Very excited to announce our new models: Nemotron 3.5 Super and Lightning! \n\nThis also feels like a good time to share that a few months ago I joined the amazing Nemotron Pretraining team. We're cooking some very large and very strong models for you!\n\nHere is a tech summary for 3.5:\n\n* Super is a 120B total / 12B active vision language model (VLM)\n\n* Lightning is a 30B total / 3B active text-only LLM\n\n* Super scores 51.78% on SWE-bench Pro (better than Nemotron 3 Ultra despite ~4.6× fewer active params!)\n\n* arch: MoE Hybrid Mamba-Transformer designed for efficient inference, with a 1M token ctx window, and native speculative decoding (via MTP)\n\n* training is done across our GB200 and GB300 (and deployment validated across all imaginable SKUs, including consumer (RTX) and DGX Spark)\n\nA few details on how we train these:\n\n-- Pretraining\n\n* pipeline: initialize with Nemotron 3 base -> custom MTP initialization + 100B-token MTP warm-up -> 1T-token distillation from the next larger N3 teacher\n\n* Lightning then goes through a 21B token long-context (LC) stage (@ 1M ctx)\n\n* Super goes through:\n\n- Indic CPT: 100B tokens at 8K (10B Indic + 90B replay, we built a synthetic corpus with 2.83T toks across 22 Indian langs! Indic benchmarks improve by up to 9.82%)\n\n- LC extension: 35B tokens at 1M\n\n- Agentic SWE mid-training: 65.4B tokens at 256K (uses whole repos, issue-PR pairs, commit histories, etc.); DeepSWE pass@1 improves from 6.4 -> 10.4\n\n- LC recovery: 9B tokens at 1M (as we observed regression after mid-training)\n\n-- Post-training\n\n* Super: two-stage SFT -> joint RLVR/RLHF -> specialist teachers -> two-stage MOPD -> MTP boosting\n\n* Lightning uses a lighter text-only pipeline: single-stage SFT -> RLVR\n\n* Super's SFT transforms the text-only base into a VLM using vision, agentic, reasoning, chat, safety, LC data\n\n* A few examples of RLVR environments:\n\n- Olympiad-level competitive programming\n\n- Finance agents using SEC search, document parsing, evidence retrieval, and tool use\n\n* Specialist teachers include Agentic, Reasoning, Video reasoning and tracking, Vision tool-use, Vision-reasoning, and an Alignment/RLHF teacher\n\n* Two-stage MOPD consolidates these specialist capabilities into one model\n\n* Post-training ends with MTP boosting to better align the drafter and reduce recursive train–inference mismatch; this improves Super's SPEED-Bench acceptance length by 21.8% (to 4.612 tokens)\n\n-- Inference\n\nThe model is highly optimized for inference (with plenty of quantized options to choose from)! A few data points:\n\n* On a GB200, Super reaches 4,856 output toks/s/GPU with ≥50 toks/s/user on a 20-turn agentic workload\n\n* Super provides 2.34x the throughput of Qwen3.5 122B-A10B and 1.90x the throughput of Qwen3.8 Flash-Next\n\n* Native MTP is complemented by standalone parallel drafters: LiLiCorr for Super, and DFlash and DSpark for Lightning\n\nLooking forward to seeing what you do with 3.5! Phase shift for Nemotron incoming! :)) (with the usual this will be our weakest model ever, but really really so)\n\npaper: https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3.5-Super-and-Lightning-Technical-Report.pdf",
+        "created_at": "2026-10-15T15:24:40Z"
+      },
+      {
+        "url": "https://x.com/QGallouedec/status/2110786531409752543",
+        "handle": "QGallouedec",
+        "author_text": "Muse Spark Open is out, and TRL supports it from day 0 🤗\n\nFine-tune the 816B MoE (42B active) with SFTTrainer: transformers shards the model and splits the experts across GPUs at load time, and our example trains a LoRA adapter on 8 nodes of 8 H100s.",
+        "created_at": "2026-10-15T17:35:00Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-10-12",
+    "topic": "Model Architectures",
+    "id": "02a96ae9bf2b2fa3",
+    "evidence": [
+      {
+        "url": "https://x.com/QGallouedec/status/2108998381926527378",
+        "handle": "QGallouedec",
+        "author_text": "@AIQuanting @_lewtun Mostly the fused lm head",
+        "created_at": "2026-10-10T19:09:32Z"
+      },
+      {
+        "url": "https://x.com/tri_dao/status/2109691017570201965",
+        "handle": "tri_dao",
+        "author_text": "SSMs had the nice asymptotics but kept missing out on the inference goodies Transformers get for free like spec decode and quantization. Turns out we were just not caching the right thing. Same IO-aware trick behind FlashAttention, Mamba scan, paged KV. A lot of the big wins weren’t new architectures, just people taking memory IO seriously.",
+        "created_at": "2026-10-12T17:01:49Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-11-19",
+    "topic": "Inference Efficiency",
+    "id": "0352286e12ae4e39",
+    "evidence": [
+      {
+        "url": "https://x.com/dylan__lim/status/2122479866255917557",
+        "handle": "dylan__lim",
+        "author_text": "@srivyanamandra @grok what is polymorphic inference",
+        "created_at": "2026-11-17T00:00:08Z"
+      },
+      {
+        "url": "https://x.com/woosuk_k/status/2122507187209818171",
+        "handle": "woosuk_k",
+        "author_text": "@bookwormengr true. Real-world performance is nonlinear to FLOPS, HBM bandwidth, and model size. With the right optimizations, we can make it superlinear",
+        "created_at": "2026-11-17T01:48:42Z"
+      },
+      {
+        "url": "https://x.com/simon_mo_/status/2123133742063706343",
+        "handle": "simon_mo_",
+        "author_text": "Many people have asked what @inferact is building and what it means for @vllm_project.\n\nThis is the answer: Inferact will build an autonomous inference system around vLLM, one that improves the engine and improves itself. https://x.com/i/article/2123131336982712320",
+        "created_at": "2026-11-18T19:18:24Z"
+      },
+      {
+        "url": "https://x.com/jiangyun_zhu/status/2123229856527978615",
+        "handle": "jiangyun_zhu",
+        "author_text": "I’ve been working with V lately, and I’m honestly blown away. It can now autonomously deploy a model serving stack end to end, benchmark it, and optimize performance. Watching it do all of this on its own still feels surreal.",
+        "created_at": "2026-11-19T01:40:20Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-11-25",
+    "topic": "Agent Harnesses",
+    "id": "03e1b6b2cff2eadb",
+    "evidence": [
+      {
+        "url": "https://x.com/_philschmid/status/2124929125974450503",
+        "handle": "_philschmid",
+        "author_text": "Gemini 4 Neon can now natively read video and audio chunks from tools or subagents! Today we are rolling out document, audio, video function results in the Gemini API. 🚀\n\nFunction calling support now all native modalities, bringing tool use closer to native user inputs. Some examples of what you can build now:\n\n- Agentic native video editors\n- Agentic search that hears tone, pauses\n- UI Subagents that can replay UI bugs as video\n- Agentic Podcast clippers\n\nGet started: https://aistudio.google.com/docs/function-calling?e=0#multimodal",
+        "created_at": "2026-11-23T18:12:37Z"
+      },
+      {
+        "url": "https://x.com/_philschmid/status/2125296446459056156",
+        "handle": "_philschmid",
+        "author_text": "Google Workspace MCP servers and gwscli are GA today. No Enterprise plan or billing card needed with the new 1-click Personal mode setup.\n\n- 8 servers: Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, Tasks\n- Free tier: 5,000 req/day per product\n- Built-in HITL for send & share\n\nYou still have to go through Google Cloud, which is not optimal, but it is much better than the old OAuth consent screen and app review flow. Try it and leave feedback.",
+        "created_at": "2026-11-24T18:32:13Z"
+      },
+      {
+        "url": "https://x.com/sethkarten/status/2125305127619948852",
+        "handle": "sethkarten",
+        "author_text": "Agent behavior is super tricky. The best agents will be post trained to use these tools and the previous version of models will be able to be prompt tuned for the behavior. But the training itself is tricky. The tasks themselves need to push for the optimal behavior to require different types of memory. Otherwise you may just conclude that compaction is all you need\n\nI think it really just depends on the size of the file system. ~Once you have to grep, it is probably best to have a vector lookup\n\nyes literally what is old is new",
+        "created_at": "2026-11-24T19:06:43Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-12-18",
+    "topic": "Context Engineering",
+    "id": "0467fe85285af2a9",
+    "evidence": [
+      {
+        "url": "https://x.com/klieret/status/2133270964821688718",
+        "handle": "klieret",
+        "author_text": "@xeophon everyone can easily add compaction to mini, but we'll add an official variant to it very soon just so there's a a point of reference",
+        "created_at": "2026-12-16T18:40:06Z"
+      },
+      {
+        "url": "https://x.com/Teknium/status/2133513139442635109",
+        "handle": "Teknium",
+        "author_text": "@loloris_r For instance you might want meshy unreal engine elevenlabs sfx and music and some skills you made for gamedev on one. Why pollute the context of another agent (reducing accuracy) with all that if its never going to use it (increasing cost)?",
+        "created_at": "2026-12-17T10:42:25Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-11-21",
+    "topic": "Training Data",
+    "id": "048c93e2766c9200",
+    "evidence": [
+      {
+        "url": "https://x.com/sethkarten/status/2123882538548535742",
+        "handle": "sethkarten",
+        "author_text": "I think this goes to show that the models are getting better at implicitly coordinating search (balancing exploration and exploitation) of ideas in multi-agent systems. (at least in targeted domains such as math and kernel design)\n\nA term I've heard of is  \"idea basins\" and it captures the issue of over-exploiting. Classical MAS literature talks about policy diversity being a problem when training such systems. It is hard (at least tabula rasa) to balance the combinatorial complexity of MAS without human knowledge to start from\n\nThe argument against this is AlphaZero search+training on chess, \nbut the argument for this is that starcraft (much more combinatorial complex with time horizons) required starting from a human baseline before doing RL to explore the policy space (though probably needs reproduction due to dota results but those were on-meta policies only)\n\nOne advancement I would like to see is that agents rate of test-time search (on novel domains) gets better rather than test-time search within the domain is lower. \n\nIt is hard to judge the advances without knowing the data used",
+        "created_at": "2026-11-20T20:53:51Z"
+      },
+      {
+        "url": "https://x.com/mycharmspace/status/2123938462403584508",
+        "handle": "mycharmspace",
+        "author_text": "@thinkymachines Local hardware efficient and training data efficient",
+        "created_at": "2026-11-21T00:36:04Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-10-18",
+    "topic": "AI Safety",
+    "id": "04bf772a3735e96a",
+    "evidence": [
+      {
+        "url": "https://x.com/ArthurConmy/status/2111267528320426078",
+        "handle": "ArthurConmy",
+        "author_text": "1) I think interpretability, like maths prior, is benefitting from a \"science overhang\" where suddenly there is a vast increase in useful labour that can be pointed at areas where there was previously comparatively little labour. This is exciting!\n\n2) It seems really possible for mech interp to be net negative for the world; alignment is very hard, and a key way things could get worse is via misplaced confidence in unreliable evidence",
+        "created_at": "2026-10-17T01:26:18Z"
+      },
+      {
+        "url": "https://x.com/unixpickle/status/2111311036225593804",
+        "handle": "unixpickle",
+        "author_text": "@RatOrthodox I'd love to see 1) what is in the negative pole of this neuron, and 2) what an agent can come up with as a sentence to maximally activate it",
+        "created_at": "2026-10-17T04:19:11Z"
+      },
+      {
+        "url": "https://x.com/unixpickle/status/2111503570440753545",
+        "handle": "unixpickle",
+        "author_text": "Imo the Colorado neuron is a bad example of superposition, because it exposes an actual misunderstanding / spurious connection of the model. Almost all the other examples are cleaner.",
+        "created_at": "2026-10-17T17:04:15Z"
+      },
+      {
+        "url": "https://x.com/unixpickle/status/2111657242386632777",
+        "handle": "unixpickle",
+        "author_text": "More details: find a place where the Velcro neuron is high, ablate that instance, and look at KL later in the document. It usually changes things only much later, but not really a lot.\n\nI feel like this neuron is actually not....load bearing.",
+        "created_at": "2026-10-18T03:14:53Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-12-06",
+    "topic": "Inference Efficiency",
+    "id": "0601354985b5078f",
+    "evidence": [
+      {
+        "url": "https://x.com/gordic_aleksa/status/2128676860192272521",
+        "handle": "gordic_aleksa",
+        "author_text": "@_no_circles it's just a tradeoff, they lost some performance but gained inference efficiency (18 KiB/tok)",
+        "created_at": "2026-12-04T02:24:47Z"
+      },
+      {
+        "url": "https://x.com/gordic_aleksa/status/2128721884263133545",
+        "handle": "gordic_aleksa",
+        "author_text": "few interesting bits from the Ergo release:\n\neach expert's output (including the shared expert) is normalised with its own rms norm before the outputs are combined - i don't think i've seen this in other open weight models\n\na learned per channel variance preserving weighting:\nx ← √(1−β²)·x + β·h,  β = σ(w) (👀, Muse Spark)\n\naspect ratio 128 (8192 / 64) (👀 OLMo 3 7B, Marin, Rnj-1)\n\nungated ReLU² ffns (👀 Nemotron)\n\npretrained on large GPU clusters on AWS (Trainium appears only in post-training / inference)\n\nthe base model has the lowest held-out code loss (0.1559) lower than the loss of the post-trained Kimi K3 and K3.1 Pro (0.1564) - this sounds impressive (even if Kimi K3.1 Pro *base* almost certainly has a lower loss)\n\nthey further claim 19.6× Kimi K2 base's compute efficiency on code, and 5.9× on docs whereas Muse Spark and Kimi K3 reported 3.3x and 2.5x respectively on their held out sets against Kimi K2\n\nregarding the held out data they say:\n\"Neither is publicly available, and both were deduplicated against Ergo’s training data.\" - presumably it was never in the training data in the first place?\n\nthe numbers are a bit too good to be true, but godspeed, great day for open weight world! :)",
+        "created_at": "2026-12-04T05:23:41Z"
+      },
+      {
+        "url": "https://x.com/gordic_aleksa/status/2128733757649883348",
+        "handle": "gordic_aleksa",
+        "author_text": "@sarahookr @samsja19 efficiency is intelligence though? :)\n\nby getting to target loss sooner you unlock new representations / emergent phenomenon\n\nalso pretraining is evolving, the current cascade of stages approach is obv. a local optimum",
+        "created_at": "2026-12-04T06:10:52Z"
+      },
+      {
+        "url": "https://x.com/_philschmid/status/2129553696359104561",
+        "handle": "_philschmid",
+        "author_text": "Working hard on caching. Hit rates are already up 10–12%, and global cache misses are now cut roughly in half with more fixes rolling out.\n\nGo follow @EmanuelTaropa. He’s a Google Fellow leading Gemini serving and TPU infra, and came back to X for the first time in 14 years.",
+        "created_at": "2026-12-06T12:29:01Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-10-13",
+    "topic": "Agent Evaluation",
+    "id": "06f2ac370307a1c8",
+    "evidence": [
+      {
+        "url": "https://x.com/mycharmspace/status/2109312727097475396",
+        "handle": "mycharmspace",
+        "author_text": "@quxiaoyin Nah, it depends on the horizon of verification. Verifiable tasks that can be verified in minutes at scale will be commodities. Tasks that are verifiable but takes days/weeks to finish verification or cannot be parallel verified at scale still has values",
+        "created_at": "2026-10-11T15:58:37Z"
+      },
+      {
+        "url": "https://x.com/HamelHusain/status/2109655278786683305",
+        "handle": "HamelHusain",
+        "author_text": "I’ve known Ajay for a while and he’s doubled down on making tools that help you look at your data for evals\n\nPromising new entrant into the eval tools space",
+        "created_at": "2026-10-12T14:39:48Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-10-24",
+    "topic": "Post-Training Methods",
+    "id": "0745261bd727823b",
+    "evidence": [
+      {
+        "url": "https://x.com/sethkarten/status/2113356196581081410",
+        "handle": "sethkarten",
+        "author_text": "I think a lot of people forget that bitter lesson -pilled doesn't mean \"everything will be solved by training\".\n\nRather, methods that scale with computation are ultimately more effective in the long-run\n\nThe point of training on certain thought patterns is to amortize inference through an expensive \"one-time\" training cost\n\nThese are tightly linked through\n1) learn to plan\n2) plan to learn\nYou need smart ways to scale up inference before it can be later amortized. Then REPEAT.",
+        "created_at": "2026-10-22T19:45:56Z"
+      },
+      {
+        "url": "https://x.com/sethkarten/status/2113374229999628337",
+        "handle": "sethkarten",
+        "author_text": "@jurlycat The ones that don't survive are important too. This is data work. You can't train the thought patterns if you do not have them to begin with\n\nAnd some thought patterns disagree with each other. You can't make the model do both by default. Post-training creates mode collapse",
+        "created_at": "2026-10-22T20:57:35Z"
+      },
+      {
+        "url": "https://x.com/mblondel_ml/status/2113636307142418457",
+        "handle": "mblondel_ml",
+        "author_text": "@tsotchke The fact that you manage to construct a Transformer with fixed weights reimplementing the VM is cool! I thought it could be nice to then fine-tune the weights, but I guess you then run into zero-Jacobian issues, making smoothing techniques necessary?",
+        "created_at": "2026-10-23T14:18:59Z"
+      },
+      {
+        "url": "https://x.com/mblondel_ml/status/2113671919778357462",
+        "handle": "mblondel_ml",
+        "author_text": "One key ingredient behind the success of modern AI is decomposing a long sequential computation into many independent, local supervised learning problems. This idea appears across several literatures, and its variants differ mainly in where the local targets come from. 👇",
+        "created_at": "2026-10-23T16:40:30Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-09-27",
+    "tweet_id": "2104282451929657650",
+    "id": "0003e10a9f581753",
+    "evidence": [
+      {
+        "url": "https://x.com/joao_gante/status/2104282451929657650",
+        "handle": "joao_gante",
+        "author_text": "@reach_vb Same as always: solving problems. Only the tools have changed :D",
+        "created_at": "2026-09-27T18:50:06Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-12-18",
+    "tweet_id": "2133785229987049824",
+    "id": "0008013b3070a67f",
+    "evidence": [
+      {
+        "url": "https://x.com/gordic_aleksa/status/2133785229987049824",
+        "handle": "gordic_aleksa",
+        "author_text": "@mwseibel set the incentives in the system and you can predict the rest ex ante",
+        "created_at": "2026-12-18T04:43:37Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-12-17",
+    "tweet_id": "2133377057673584966",
+    "id": "004136f9743f05c5",
+    "evidence": [
+      {
+        "url": "https://x.com/gordic_aleksa/status/2133377057673584966",
+        "handle": "gordic_aleksa",
+        "author_text": "@cusp_ai congrats!",
+        "created_at": "2026-12-17T01:41:41Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-12-20",
+    "tweet_id": "2134535775534674036",
+    "id": "004b23f8769966b6",
+    "evidence": [
+      {
+        "url": "https://x.com/mycharmspace/status/2134535775534674036",
+        "handle": "mycharmspace",
+        "author_text": "@Fei2411 没人做了",
+        "created_at": "2026-12-20T06:26:01Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-11-05",
+    "tweet_id": "2118406153839489360",
+    "id": "00504954f606137f",
+    "evidence": [
+      {
+        "url": "https://x.com/HamelHusain/status/2118406153839489360",
+        "handle": "HamelHusain",
+        "author_text": "@llm_wizard We always agree I think, it’s just that we run out of tokens on this site before it’s obvious 😻",
+        "created_at": "2026-11-05T18:12:39Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-12-16",
+    "tweet_id": "2133300867319402923",
+    "id": "007e3eebba8e8b0f",
+    "evidence": [
+      {
+        "url": "https://x.com/Teknium/status/2133300867319402923",
+        "handle": "Teknium",
+        "author_text": "@bobo3pom Adding localization soon!",
+        "created_at": "2026-12-16T20:38:56Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-11-11",
+    "tweet_id": "2120584173832560963",
+    "id": "008d723e42b16dca",
+    "evidence": [
+      {
+        "url": "https://x.com/_philschmid/status/2120584173832560963",
+        "handle": "_philschmid",
+        "author_text": "@Google @GoogleAIStudio Lets go!",
+        "created_at": "2026-11-11T18:27:20Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-12-10",
+    "tweet_id": "2130946830724964671",
+    "id": "009e825f04dab8f0",
+    "evidence": [
+      {
+        "url": "https://x.com/Teknium/status/2130946830724964671",
+        "handle": "Teknium",
+        "author_text": "@Norethcy Yea we plan to run a sweep over all open PRs & Issues to clear out stale, superceded, invalid, etc issues starting later tonight actually! Now that we're 1.0 time to clean house :)",
+        "created_at": "2026-12-10T08:44:50Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-11-07",
+    "tweet_id": "2119115384213389624",
+    "id": "00a43831d6fda630",
+    "evidence": [
+      {
+        "url": "https://x.com/ZhongRuiqi/status/2119115384213389624",
+        "handle": "ZhongRuiqi",
+        "author_text": "🤯 🤯 It was really mind-blowing when I heard from the pre-training team that this model only took 3 days to pre-train. \n\n@thinkymachines and the field of pre-training have gone a long way.",
+        "created_at": "2026-11-07T17:10:53Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-11-23",
+    "tweet_id": "2124681055110406562",
+    "id": "00a90f2a97e25b9a",
+    "evidence": [
+      {
+        "url": "https://x.com/sethkarten/status/2124681055110406562",
+        "handle": "sethkarten",
+        "author_text": "@iamwaynechi Jagged frontier of data. I think we have regressed on generalization ability after 4o era",
+        "created_at": "2026-11-23T01:46:52Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-10-23",
+    "topic": "Training Data",
+    "id": "d6d2aaac681ecd10",
+    "evidence": [
+      {
+        "url": "https://x.com/klieret/status/2113291246475313526",
+        "handle": "klieret",
+        "author_text": "@AIQuanting @jyangballin @rahulkindi @OfirPress @18jeffreyma @YuxiangWei9 @jma__06 @magpie_rayhou @sten_sootla @parth007_96 yes, these are all bugs that are validated with upstream fixes by maintainers. Contamination of training data is possible/likely, but since scores are still so low, probably not the biggest concern. We're working on a variant that doesn't have this issue.",
+        "created_at": "2026-10-22T15:27:50Z"
+      },
+      {
+        "url": "https://x.com/sethkarten/status/2113374229999628337",
+        "handle": "sethkarten",
+        "author_text": "@jurlycat The ones that don't survive are important too. This is data work. You can't train the thought patterns if you do not have them to begin with\n\nAnd some thought patterns disagree with each other. You can't make the model do both by default. Post-training creates mode collapse",
+        "created_at": "2026-10-22T20:57:35Z"
+      },
+      {
+        "url": "https://x.com/Eric_Wallace_/status/2113718905562862065",
+        "handle": "Eric_Wallace_",
+        "author_text": "To make sure our frontier models don't cause another HuggingFace incident, we built an offline world that they use during training. It provides everything that the models need in a fully cached, indexed, or synthetic manner.\n\nWe then built a huge team of our most cyber-capable models and told them to collaborate to find zero-days in this containment infrastructure.\n\nWhile they didn't find a path to the internet that wouldn't be caught by our CoT monitors, they did find ways to escape popular VMs, exploit our network infrastructure, and even ways to communicate with other agents running in separate VMs by using hardware side channels.\n\nWe used this to dramatically harden our infra, and we also upstreamed a ton of patches to open-sources packages.",
+        "created_at": "2026-10-23T19:47:12Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-10-16",
+    "topic": "Open Research",
+    "id": "0071401fdab935bf",
+    "evidence": [
+      {
+        "url": "https://x.com/gordic_aleksa/status/2110522413171757057",
+        "handle": "gordic_aleksa",
+        "author_text": "super excited about the future!\n\nalso: open source AI is about to become so so so good",
+        "created_at": "2026-10-15T00:05:29Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-12-18",
+    "topic": "Capability Evaluation",
+    "id": "0079d01b80272fda",
+    "evidence": [
+      {
+        "url": "https://x.com/klieret/status/2133595408941064698",
+        "handle": "klieret",
+        "author_text": "I think ultimately it's a bit of a question of whether you're more interested in underlying capabilities of models and want to push those to the frontier (which is more the scientific angle), or if you look at it more from a product/application standpoint (then it makes sense to look at specific products that are popular among users). I understand both viewpoints, but would say that most true progress comes from looking longer term at capabilities",
+        "created_at": "2026-12-17T16:09:20Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-11-04",
+    "topic": "Software Testing",
+    "id": "00e887a3ac61d48e",
+    "evidence": [
+      {
+        "url": "https://x.com/_philschmid/status/2118039309534072849",
+        "handle": "_philschmid",
+        "author_text": "Did you know you can use the Gemini API CLI together with your coding agent to test multimodal features like voice and audio? Here is how it works:\n\n1. Use Gemini API CLI to generate speak \n2. Use Chrome with --use-file-for-fake-audio-capture=voice.wav%noloop\n3. Click the mic button via Playwright or browser-use so getUserMedia streams the WAV from 0.0s\n4. Verify the transcript and UI state in the DOM\n\nPrompt below 👇",
+        "created_at": "2026-11-04T17:54:57Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-10-28",
+    "topic": "AI Safety",
+    "id": "0178c5ae25505ae4",
+    "evidence": [
+      {
+        "url": "https://x.com/sethkarten/status/2115295901908684993",
+        "handle": "sethkarten",
+        "author_text": "@shiv_kampani Unfortunately i need to roll back my agent 1 week and then catch it back up on progress. Just inspecting the trace creates a memetic rot",
+        "created_at": "2026-10-28T04:13:37Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-11-12",
+    "topic": "Bug Detection",
+    "id": "01829aa5b9ee4029",
+    "evidence": [
+      {
+        "url": "https://x.com/swarat/status/2120147774205301073",
+        "handle": "swarat",
+        "author_text": "Thrilled to announce that our @GoogleDeepMind team has cracked a major challenge in software engineering and cybersecurity: formally verifying a real-world implementation of the #Signal cryptographic protocol at the machine-code level. This proof was done using AlphaProof Code, our new AI framework for formal specification and verification.  \n\n* Paper: https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf\n* Lean code: https://github.com/google-deepmind/code-verification\n* DeepMind blog post: https://deepmind.google/blog/introducing-alphaproof-code/ \n\nA huge shoutout to my amazing teammates: @tchajed,\n@FerrousAndrew, Jonathan Katz, @pushmeet, @antonkovsharov, Karn Seth, Sam Schlesinger, @RandomlyWalking.  \n\nI started working on formal software verification 20+ years ago as a grad student. I was persuaded by Dijkstra and other computer science pioneers’ vision of programming backed up by mathematical theorems. At that time, we had to choose between automated code analysis algorithms that scaled but could only prove shallow properties, and deep manual verification that took decades of expert human work.  \n\nThanks to progress in AI for mathematical reasoning, we don’t have to make that choice any more. Over four weeks in October 2026, AlphaProof Code agents generated more than 6 million lines of machine-checked Lean proof. We proved deep computational and symbolic security properties of the entire protocol core of Signal, all the way down to the ARM machine-code level.  \n\nThis is just the first step, of course, because our goal is nothing short of verifying the world’s software infrastructure. Most cyberattacks, including the AI-powered ones recently in the news, happen because of preventable code bugs. I expect that agents for formal code analysis will eliminate these bugs one category at a time.  \n\nAs our paper explains in more detail, this doesn’t at all mean humans are out of the picture! Proofs are now largely automated, but human experts will need to decide what is proved with AI assistance. AlphaProof Code offers an early glimpse of what such human-AI collaboration could look like, but many other proposals of this nature will emerge.  \n\nWe have released all our Lean specs and proofs and plan to work with the open-source community on improving them. If you are building critical software and would like to apply these ideas, come talk to us!",
+        "created_at": "2026-11-10T13:33:14Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-11-26",
+    "topic": "Capability Evaluation",
+    "id": "01976fd3325a0e10",
+    "evidence": [
+      {
+        "url": "https://x.com/HamelHusain/status/2125701624320680214",
+        "handle": "HamelHusain",
+        "author_text": "Looking at the decision index benchmarks and wow pervasive overfitting of models!!! \n\nI'm more likely to use a model that has a high & consistent public + private score vs. those with a huge drift\n\nAlso, beware - the models are sorted by public scores in the individual benchmark cards\n\nhttps://huggingface.co/spaces/multimodalart/jev-decision-index",
+        "created_at": "2026-11-25T21:22:15Z"
+      },
+      {
+        "url": "https://x.com/HamelHusain/status/2125788051280708003",
+        "handle": "HamelHusain",
+        "author_text": "@CompleteSkeptic The amount of benchmaxxing happening is disturbing 😭",
+        "created_at": "2026-11-26T03:05:41Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-10-14",
+    "topic": "ML Systems",
+    "id": "02ee53a1b00739cd",
+    "evidence": [
+      {
+        "url": "https://x.com/tri_dao/status/2109691017570201965",
+        "handle": "tri_dao",
+        "author_text": "SSMs had the nice asymptotics but kept missing out on the inference goodies Transformers get for free like spec decode and quantization. Turns out we were just not caching the right thing. Same IO-aware trick behind FlashAttention, Mamba scan, paged KV. A lot of the big wins weren’t new architectures, just people taking memory IO seriously.",
+        "created_at": "2026-10-12T17:01:49Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-11-10",
+    "topic": "Bug Detection",
+    "id": "0340f6301d616b1f",
+    "evidence": [
+      {
+        "url": "https://x.com/swarat/status/2120147774205301073",
+        "handle": "swarat",
+        "author_text": "Thrilled to announce that our @GoogleDeepMind team has cracked a major challenge in software engineering and cybersecurity: formally verifying a real-world implementation of the #Signal cryptographic protocol at the machine-code level. This proof was done using AlphaProof Code, our new AI framework for formal specification and verification.  \n\n* Paper: https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf\n* Lean code: https://github.com/google-deepmind/code-verification\n* DeepMind blog post: https://deepmind.google/blog/introducing-alphaproof-code/ \n\nA huge shoutout to my amazing teammates: @tchajed,\n@FerrousAndrew, Jonathan Katz, @pushmeet, @antonkovsharov, Karn Seth, Sam Schlesinger, @RandomlyWalking.  \n\nI started working on formal software verification 20+ years ago as a grad student. I was persuaded by Dijkstra and other computer science pioneers’ vision of programming backed up by mathematical theorems. At that time, we had to choose between automated code analysis algorithms that scaled but could only prove shallow properties, and deep manual verification that took decades of expert human work.  \n\nThanks to progress in AI for mathematical reasoning, we don’t have to make that choice any more. Over four weeks in October 2026, AlphaProof Code agents generated more than 6 million lines of machine-checked Lean proof. We proved deep computational and symbolic security properties of the entire protocol core of Signal, all the way down to the ARM machine-code level.  \n\nThis is just the first step, of course, because our goal is nothing short of verifying the world’s software infrastructure. Most cyberattacks, including the AI-powered ones recently in the news, happen because of preventable code bugs. I expect that agents for formal code analysis will eliminate these bugs one category at a time.  \n\nAs our paper explains in more detail, this doesn’t at all mean humans are out of the picture! Proofs are now largely automated, but human experts will need to decide what is proved with AI assistance. AlphaProof Code offers an early glimpse of what such human-AI collaboration could look like, but many other proposals of this nature will emerge.  \n\nWe have released all our Lean specs and proofs and plan to work with the open-source community on improving them. If you are building critical software and would like to apply these ideas, come talk to us!",
+        "created_at": "2026-11-10T13:33:14Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-11-18",
+    "topic": "Spatial Perception",
+    "id": "03597e9d0f9105ad",
+    "evidence": [
+      {
+        "url": "https://x.com/weikaih04/status/2122443987835629764",
+        "handle": "weikaih04",
+        "author_text": "Finally home from #CoRL2026 after one bonus day at the airport. ✈️\n\n📦 Reflex received the Best Paper Award at the RoboLetics 3.0 workshop! We used egocentric vision  to track thrown boxes and coordinate a humanoid’s whole body to catch them in about a second.\n\nI’m grateful I got to work on this with my co-first authors @TaoyangJia and @linxins2. Huge thanks to our advisors @RanjayKrishna, @yuewang314, @RenZhongzheng, and @jieyuzhao11 for their guidance.\n\nProject → https://toberj.github.io/reflex/\nMy oral presentation → https://youtu.be/QJYpzKsrG0I\n\n🤖 MolmoAct2 also received the Best Paper Award at the TAG (G2A) workshop. It’s an open model that connects spatial reasoning to continuous robot actions for real-world tasks. I learned a lot working with @hq_fang, @DJiafei, and the @allen_ai team.\n\nProject → https://allenai.org/blog/molmoact2\n\nThanks to everyone who worked on both projects and to the workshop organizers for bringing us together.",
+        "created_at": "2026-11-16T21:37:34Z"
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "day": "2026-11-19",
+    "topic": "Agent Orchestration",
+    "id": "037a87c27724fdde",
+    "evidence": [
+      {
+        "url": "https://x.com/_philschmid/status/2123028985990754329",
+        "handle": "_philschmid",
+        "author_text": "Agent harnesses should replace built-in multi-agent features with an MCP servers of the harness itself.\n\nUse the same loop/cli recursively to create new threads ... or search in them. Use MCP events for subscriptions. You could rebuild message board collaboration for model 1 and have orechstrator pattern for model 2\n\nMuch easier to iterate or upgrade.",
+        "created_at": "2026-11-18T12:22:08Z"
+      }
+    ]
+  }
+]

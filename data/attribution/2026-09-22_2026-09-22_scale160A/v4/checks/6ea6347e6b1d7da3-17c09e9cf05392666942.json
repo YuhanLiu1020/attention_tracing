@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:08:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 462,
+    "completion_tokens": 41,
+    "total_tokens": 503,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 206
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "built in tools",
+        "Most of the built in tools can be represented by pieces of code the agent can write very quickly with a python program"
+      ]
+    ]
+  }
+}

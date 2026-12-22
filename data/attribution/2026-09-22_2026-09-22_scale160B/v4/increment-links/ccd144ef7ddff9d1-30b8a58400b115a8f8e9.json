@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:07:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2245,
+    "completion_tokens": 262,
+    "total_tokens": 2507,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 325
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Generative Media",
+        "Multi-Speaker Transcription",
+        "从混合音轨中分离并转写多个说话人的语音内容。"
+      ],
+      [
+        1,
+        "NEST",
+        "Generative Media",
+        "Domain-Specific Transcription",
+        "利用领域术语表提升专业词汇转写准确性的语音转写。"
+      ],
+      [
+        2,
+        "NEST",
+        "Generative Media",
+        "Self-Correction Resolution",
+        "将口述中句内自我纠正解析为规范文本的语音处理。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Harnesses",
+        "Persistent Mode",
+        "智能体在长时运行中保持状态并持续改进输出的运行模式。"
+      ],
+      [
+        4,
+        "NEST",
+        "Software Testing",
+        "Bug Fix Cost Metric",
+        "以修复缺陷的成本效率衡量软件修复质量的指标。"
+      ],
+      [
+        5,
+        "MERGE",
+        "Test-Time Compute",
+        "Test-Time Compute Scaling",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Test-Time Compute",
+        "Thinking Levels",
+        "按推理投入档位调节模型思考深度的推理时计算策略。"
+      ],
+      [
+        7,
+        "MERGE",
+        "Test-Time Compute",
+        "Test-Time Compute Scaling",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Bug Detection",
+        "Bug Fixing",
+        "发现并修复软件缺陷的任务。"
+      ],
+      [
+        9,
+        "NEST",
+        "Learning Generalization",
+        "Small-Scale Inducibility",
+        "在极小规模下诱导特定能力或行为出现的条件。"
+      ]
+    ]
+  }
+}

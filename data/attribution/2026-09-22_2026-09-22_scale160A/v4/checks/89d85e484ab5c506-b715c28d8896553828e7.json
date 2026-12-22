@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:22:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 632,
+    "completion_tokens": 204,
+    "total_tokens": 836,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 248
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "341M RL gain",
+        "First, it seems like 341M RL gain is mostly from submitting more patches but not patch quality itself."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "positive-only training",
+        "Second, pass @ 1 now seems to be stuck around 46% which is probably the ceiling of positive-only training."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "RL that learns from failures",
+        "Something interesting to do could be RL that learns from failures (not sure if you already had one)."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "grpo at a smaller step size",
+        "But with grpo at a smaller step size."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "dropping samples that break passing test",
+        "Also maybe adding a harness side check like dropping samples that break passing test can help."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "masking",
+        "In general, for swe-like tasks, masking is really important, but that's a discussion for another day."
+      ]
+    ]
+  }
+}

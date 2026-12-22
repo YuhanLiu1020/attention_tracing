@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2208,
+    "completion_tokens": 163,
+    "total_tokens": 2371,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 288
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Theorem Proving",
+        "Mathematical Proof",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Theorem Proving",
+        "Riemann Hypothesis Proof",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Theorem Proving",
+        "New Mathematical Knowledge",
+        ""
+      ],
+      [
+        3,
+        "MERGE",
+        "Theorem Proving",
+        "Theorem Proving",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Embodied Intelligence",
+        "Level-5 Autonomous Driving",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Applications",
+        "Agentic Research",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Theorem Proving",
+        "Research-Level Mathematics",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Reinforcement Learning",
+        "Score Centering",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Reinforcement Learning",
+        "Zero-Advantage Group Filtering",
+        ""
+      ],
+      [
+        9,
+        "MERGE",
+        "Theorem Proving",
+        "Theorem Proving",
+        ""
+      ]
+    ]
+  }
+}

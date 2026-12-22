@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1953,
+    "completion_tokens": 97,
+    "total_tokens": 2050,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 673
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "teaching an LLM to do arithmetics",
+        "name": "LLM Arithmetic Learning",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Kind a like teaching an LLM to do arithmetics. \nWhat's the point when you can call a tool ?",
+        "ref": -1
+      }
+    ]
+  }
+}

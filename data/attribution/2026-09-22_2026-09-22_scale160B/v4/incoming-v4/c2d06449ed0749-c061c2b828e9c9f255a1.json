@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T16:05:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2026,
+    "completion_tokens": 475,
+    "total_tokens": 2501,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 746
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "code mode",
+        "name": "Code Mode",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Wrote down how Code Mode works, why a typed JS/Python sandbox can beat raw bash, and why MCP is going to go back strong in 2027.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "dynamic tool search",
+        "name": "Dynamic Tool Search",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We went from a handful of tools, to dynamic tool search, and now to collapsing everything into code mode.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "typed JS/Python sandbox",
+        "name": "Typed Code Sandbox",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "why a typed JS/Python sandbox can beat raw bash",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "MCP",
+        "name": "MCP",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "why MCP is going to go back strong in 2027",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Argon",
+        "name": "Gemini 4 Argon",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "With an a minimal example for Gemini 4 Argon.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "pi",
+        "name": "pi",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "If you plan to explore code mode i can recommend testing with pi! Easily hackable and comes with strong foundation.",
+        "ref": -1
+      }
+    ]
+  }
+}

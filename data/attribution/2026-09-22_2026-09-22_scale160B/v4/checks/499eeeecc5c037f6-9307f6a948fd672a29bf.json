@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:01:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 504,
+    "completion_tokens": 189,
+    "total_tokens": 693,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 248
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "TPUs",
+        "TPUs have different bottlenecks from GPUs: few cores so you don’t need yo think about parallelism as much, large VMEM so easier to fuse kernels, but vector units have lower throughput so anything non matmul require much more care"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "fuse kernels",
+        "TPUs have different bottlenecks from GPUs: few cores so you don’t need yo think about parallelism as much, large VMEM so easier to fuse kernels, but vector units have lower throughput so anything non matmul require much more care"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "vector units have lower throughput",
+        "TPUs have different bottlenecks from GPUs: few cores so you don’t need yo think about parallelism as much, large VMEM so easier to fuse kernels, but vector units have lower throughput so anything non matmul require much more care"
+      ]
+    ]
+  }
+}

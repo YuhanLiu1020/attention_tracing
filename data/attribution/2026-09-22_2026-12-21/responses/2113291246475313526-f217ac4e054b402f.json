@@ -1,0 +1,47 @@
+{
+  "unit_id": "2113291246475313526",
+  "at": "2026-12-21T06:50:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1234,
+    "completion_tokens": 174,
+    "total_tokens": 1408,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 210
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Contamination of training data",
+        "name": "training data contamination",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Contamination of training data is possible/likely, but since scores are still so low, probably not the biggest concern.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "bugs that are validated with upstream fixes by maintainers",
+        "name": "benchmark bugs",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "yes, these are all bugs that are validated with upstream fixes by maintainers.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T10:42:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 474,
+    "completion_tokens": 49,
+    "total_tokens": 523,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 218
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "speculative decoding",
+        "It’s pretty cool how even after everyone has been using speculative decoding for years, principled analysis of the basic math behind the sampling algorithm yields new insights."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T14:55:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 621,
+    "completion_tokens": 206,
+    "total_tokens": 827,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 237
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "stochastic auto-regressive prediction",
+        "If you use stochastic auto-regressive prediction as a way to generate many hypotheses, and then evaluate the various hypotheses and output the best one, the overall process:"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "inference process by search/optimization",
+        "uses an inference process by search/optimization, which is what I've been advocating for two decades (energy-based models)."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "energy-based models",
+        "uses an inference process by search/optimization, which is what I've been advocating for two decades (energy-based models)."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "discrete input token space",
+        "but still performs this search in discrete input token space, which works for math and code, but is too restrictive for other domains."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "representation space",
+        "Prediction/reasoning must take place in representation space, not token space. (hence JEPA)."
+      ]
+    ]
+  }
+}

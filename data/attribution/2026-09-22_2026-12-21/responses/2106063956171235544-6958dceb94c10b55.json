@@ -1,0 +1,33 @@
+{
+  "unit_id": "2106063956171235544",
+  "at": "2026-12-21T06:50:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1221,
+    "completion_tokens": 81,
+    "total_tokens": 1302,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 197
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "tests aren't overly specific",
+        "name": "overly specific tests",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We do have annotations that ensure tests aren't overly specific, see paper",
+        "ref": -1
+      }
+    ]
+  }
+}

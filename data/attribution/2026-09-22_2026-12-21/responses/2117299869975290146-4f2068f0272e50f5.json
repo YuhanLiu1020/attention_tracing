@@ -1,0 +1,61 @@
+{
+  "unit_id": "2117299869975290146",
+  "at": "2026-12-21T06:50:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1251,
+    "completion_tokens": 238,
+    "total_tokens": 1489,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 227
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "mini",
+        "name": "mini",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "My main claim is that mini is a good proxy for single agent performance and that gains on mini transfer to other (more complex) scaffolds.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "single agent performance",
+        "name": "single agent performance",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "mini is a good proxy for single agent performance",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "litellm",
+        "name": "LiteLLM",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Wouldn't count litellm as an opinion, you can also write your own model class if you don't like it",
+        "ref": -1
+      }
+    ]
+  }
+}

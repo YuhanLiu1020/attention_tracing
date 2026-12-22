@@ -1,0 +1,75 @@
+{
+  "unit_id": "2130364010222797031",
+  "at": "2026-12-21T06:49:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1289,
+    "completion_tokens": 311,
+    "total_tokens": 1600,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 265
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Atlas",
+        "name": "Atlas",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We have worked our butts off to build Atlas – @theworldlabs’ world model for generating and reconstructing 3D worlds.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "generating and reconstructing 3D worlds",
+        "name": "3D world generation and reconstruction",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Atlas – @theworldlabs’ world model for generating and reconstructing 3D worlds",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "@theworldlabs",
+        "name": "World Labs",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "@theworldlabs’ world model for generating and reconstructing 3D worlds",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "@AMD",
+        "name": "AMD",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "@AMD",
+        "ref": -1
+      }
+    ]
+  }
+}

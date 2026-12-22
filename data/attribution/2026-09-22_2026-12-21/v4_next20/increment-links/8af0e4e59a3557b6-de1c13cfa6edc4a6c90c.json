@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2213,
+    "completion_tokens": 158,
+    "total_tokens": 2371,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 421
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Context Engineering",
+        "Context Compaction",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Experience",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Harnesses",
+        "Human Agent Cognitive Load",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Harnesses",
+        "CRUD Operations",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Context Engineering",
+        "Context Tool Abstraction",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Harnesses",
+        "Harness Feature Training",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Constraint Attribution",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "User Modelling POMDP",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Context Engineering",
+        "Context Compaction",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Harnesses",
+        "Model Output Clarity",
+        ""
+      ]
+    ]
+  }
+}

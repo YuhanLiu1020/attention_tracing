@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:03:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 852,
+    "completion_tokens": 238,
+    "total_tokens": 1090,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 468
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "context/semantic layers",
+        "100% we can learn a lot from the history of database development to predict the future of context/semantic layers."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "A context layer is lossy by design",
+        "A context layer is lossy by design, since the LLM only sees what we put in the context (and maybe progressive disclosure like instructions to read more of the data if it wants)."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "every decision about what to retrieve or summarize is also a decision about correctness",
+        "So every decision about what to retrieve or summarize is also a decision about correctness, which we don’t know how to rigorously model."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "company-specific evals",
+        "It all comes down to having good, company-specific evals, if I may"
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "file systems for the context layer",
+        "Relatedly I am bearish on file systems for the context layer."
+      ],
+      [
+        5,
+        "discuss",
+        1,
+        "logical/physical data independence",
+        "the future of context layers is probably in some logical/physical data independence"
+      ]
+    ]
+  }
+}

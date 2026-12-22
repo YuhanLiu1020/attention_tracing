@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1300,
+    "completion_tokens": 88,
+    "total_tokens": 1388,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 148
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "ARC-AGI-2",
+        "name": "ARC-AGI-2",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We're reaching really good ARC-AGI-2 scores on Kaggle now!",
+        "ref": -1
+      }
+    ]
+  }
+}

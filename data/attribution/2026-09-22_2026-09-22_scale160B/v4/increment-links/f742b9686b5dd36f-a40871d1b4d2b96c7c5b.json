@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2253,
+    "completion_tokens": 264,
+    "total_tokens": 2517,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 333
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Inference Efficiency",
+        "Autonomous Inference System",
+        "自主改进推理引擎与部署栈的系统，区别于固定推理优化。"
+      ],
+      [
+        1,
+        "NEST",
+        "Inference Efficiency",
+        "Model Serving Stack",
+        "端到端模型服务部署、基准测试与性能优化栈。"
+      ],
+      [
+        2,
+        "NEST",
+        "Inference Efficiency",
+        "Decode Throughput",
+        "自回归解码阶段的每秒输出 token 吞吐量。"
+      ],
+      [
+        3,
+        "NEST",
+        "Inference Efficiency",
+        "Local Hardware Efficiency",
+        "本地设备上的推理性能与资源利用效率。"
+      ],
+      [
+        4,
+        "NEST",
+        "Model Architectures",
+        "Hardware Efficient Architectures",
+        "面向硬件效率设计的模型架构，区别于推理时优化。"
+      ],
+      [
+        5,
+        "NEST",
+        "Scaling Laws",
+        "Pretraining Compute Estimation",
+        "从公开信息估计预训练计算量，区别于规模关系本身。"
+      ],
+      [
+        6,
+        "NEST",
+        "Compute Infrastructure",
+        "Sandbox Workload Scaling",
+        "沙箱工作负载的扩展能力与资源调度。"
+      ],
+      [
+        7,
+        "NEST",
+        "Inference Efficiency",
+        "Multi-LoRA Serving",
+        "在同一服务中动态加载多个 LoRA 适配器的推理服务。"
+      ],
+      [
+        8,
+        "NEST",
+        "Scaling Laws",
+        "Pretraining Scaling",
+        "预训练阶段的规模扩展与数据点共享。"
+      ],
+      [
+        9,
+        "MERGE",
+        "Inference Efficiency",
+        "Inference Efficiency",
+        ""
+      ]
+    ]
+  }
+}

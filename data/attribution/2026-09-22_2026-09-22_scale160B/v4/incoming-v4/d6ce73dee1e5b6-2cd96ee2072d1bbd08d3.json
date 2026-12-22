@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:01:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1923,
+    "completion_tokens": 86,
+    "total_tokens": 2009,
+    "prompt_tokens_details": {
+      "cached_tokens": 1789
+    },
+    "prompt_cache_hit_tokens": 1789,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "prime-agent",
+        "name": "prime-agent",
+        "sector": "agents",
+        "leaf": "agent_harnesses",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "@arthurkatcher The OG prime agent\n\nhttps://github.com/PrimeIntellect-ai/prime-agent",
+        "ref": -1
+      }
+    ]
+  }
+}

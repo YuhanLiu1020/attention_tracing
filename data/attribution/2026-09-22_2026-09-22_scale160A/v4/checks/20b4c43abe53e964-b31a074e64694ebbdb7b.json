@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:21:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 575,
+    "completion_tokens": 252,
+    "total_tokens": 827,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 191
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Unsloth",
+        "New Unsloth release - 1.9x faster decode for Inkling-2-Mini reaching 125 tokens/s on RTX PRO 6000!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Inkling-2-Mini",
+        "New Unsloth release - 1.9x faster decode for Inkling-2-Mini reaching 125 tokens/s on RTX PRO 6000!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "llama.cpp",
+        "We also updated https://huggingface.co/unsloth/Inkling-2-Mini-GGUF with mainline llama.cpp support & fixed KV cache quantization using more VRAM than F16!"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "KV cache quantization",
+        "We also updated https://huggingface.co/unsloth/Inkling-2-Mini-GGUF with mainline llama.cpp support & fixed KV cache quantization using more VRAM than F16!"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "decode",
+        "New Unsloth release - 1.9x faster decode for Inkling-2-Mini reaching 125 tokens/s on RTX PRO 6000!"
+      ]
+    ]
+  }
+}

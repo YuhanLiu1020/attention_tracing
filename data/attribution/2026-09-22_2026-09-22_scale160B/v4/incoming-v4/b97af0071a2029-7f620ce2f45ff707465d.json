@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:10:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1946,
+    "completion_tokens": 88,
+    "total_tokens": 2034,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 666
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "qwen4",
+        "name": "qwen4",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It works as good as I can make it on qwen4 all the way to fable 5.2",
+        "ref": -1
+      }
+    ]
+  }
+}

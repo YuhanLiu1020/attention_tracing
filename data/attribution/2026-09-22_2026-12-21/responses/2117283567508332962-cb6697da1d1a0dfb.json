@@ -1,0 +1,89 @@
+{
+  "unit_id": "2117283567508332962",
+  "at": "2026-12-21T06:49:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1480,
+    "completion_tokens": 380,
+    "total_tokens": 1860,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 456
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "refusing is not the same as being safe",
+        "name": "refusal-based alignment",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But refusing is not the same as being safe.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "unsafe data",
+        "name": "unsafe data for safety",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "can unsafe data actually make models safer?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "Dialectics of Alignment: Harnessing Unsafe Knowledge for Dynamic Safety Routing",
+        "name": "Dialectics of Alignment",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Dialectics of Alignment: Harnessing Unsafe Knowledge for Dynamic Safety Routing",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "Unsafe models often know more, but they're unsafe.",
+        "name": "unsafe model knowledge retention",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Unsafe models often know more, but they're unsafe.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "safe router",
+        "name": "safety routing",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "use a safe router to steer it toward safe responses",
+        "ref": -1
+      }
+    ]
+  }
+}

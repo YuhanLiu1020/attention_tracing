@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2338,
+    "completion_tokens": 168,
+    "total_tokens": 2506,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 418
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "ML Systems",
+        "MLX Backend",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "ML Systems",
+        "Apple Silicon Metal Acceleration",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "ML Systems",
+        "Backend Portability",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "ML Systems",
+        "Triton Kernels",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "ML Systems",
+        "Fullgraph Torch Compile",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "ML Systems",
+        "Flex Attention",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "ML Systems",
+        "AI-Generated Triton Kernels",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "ML Systems",
+        "Auto-Derived Triton Kernels",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Model Architectures",
+        "Euclidean Tensor Geometry",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Model Architectures",
+        "Distance-Weighted Entanglement",
+        ""
+      ]
+    ]
+  }
+}

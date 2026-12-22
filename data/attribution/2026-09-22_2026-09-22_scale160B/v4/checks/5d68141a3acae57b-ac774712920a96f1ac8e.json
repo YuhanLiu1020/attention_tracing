@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:06:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 518,
+    "completion_tokens": 64,
+    "total_tokens": 582,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "synthetic turns with concise inputs/outputs",
+        "If understand your tests correctly you used synthetic turns with concise inputs/outputs which could explain the difference."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "normal coding workloads",
+        "Current normal coding workloads shouldn't be much affected."
+      ]
+    ]
+  }
+}

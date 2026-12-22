@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T16:05:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2403,
+    "completion_tokens": 465,
+    "total_tokens": 2868,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1123
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Inkling 2 Small",
+        "name": "Inkling 2 Small",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Inkling 2 Small adopts Kimi's attn residuals! :)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "attn residuals",
+        "name": "Attention Residuals",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Inkling 2 Small adopts Kimi's attn residuals! :)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Kimi K3",
+        "name": "Kimi K3",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "differences from Kimi K3:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RMSNorm",
+        "name": "RMSNorm",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "mixes RMS normed candidates (scaled by 1/sqrt(d)), Kimi mixes the raw vectors and has no sqrt(d)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "conv4",
+        "name": "Conv4 Branch Mixing",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "conv4 on every branch output before the add (Kimi has no conv)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "optimizer details",
+        "name": "Training Recipe Disclosure",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "conspicuously missing (could help explain the big bump in compute efficiency :))",
+        "ref": -1
+      }
+    ]
+  }
+}

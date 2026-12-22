@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:02:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2045,
+    "completion_tokens": 159,
+    "total_tokens": 2204,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "SWE automation",
+        "name": "SWE Automation",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "There are massive parallels between the automation in this book and the SWE automation of today",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agentic loops and graphs",
+        "name": "Agentic Loops and Graphs",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We manage agentic loops and graphs instead of reading billions of tokens directly",
+        "ref": -1
+      }
+    ]
+  }
+}

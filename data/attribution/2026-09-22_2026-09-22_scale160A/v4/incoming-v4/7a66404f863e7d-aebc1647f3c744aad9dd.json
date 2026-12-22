@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:03:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1997,
+    "completion_tokens": 385,
+    "total_tokens": 2382,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 717
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "PyBot",
+        "name": "PyBot",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Our new field report takes a deep dive into how we built PyBot, covering:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "run a swarm with 1,000 agents",
+        "name": "Large-Scale Agent Swarms",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "How do you, like practically, run a swarm with 1,000 agents?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "steering swarms on open-ended tasks",
+        "name": "Swarm Steering",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "steering swarms on open-ended tasks",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "measuring idea basins to encourage diversity",
+        "name": "Idea Basin Diversity Measurement",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "measuring idea basins to encourage diversity",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "new open-source tools to scale swarms and let them communicate",
+        "name": "Open-Source Swarm Scaling Tools",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "new open-source tools to scale swarms and let them communicate",
+        "ref": -1
+      }
+    ]
+  }
+}

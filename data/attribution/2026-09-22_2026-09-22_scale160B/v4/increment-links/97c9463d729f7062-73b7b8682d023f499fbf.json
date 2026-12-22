@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T16:06:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2032,
+    "completion_tokens": 102,
+    "total_tokens": 2134,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 240
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Safety",
+        "ASI Controllability",
+        "对超级智能行为进行可控性约束与监督的边界，排除一般模型对齐训练。"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Safety",
+        "Welfare Regard",
+        "模型对其他智能体福利表现出的关切行为及其评估边界，排除模型对齐训练。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Safety",
+        "Welfare Regard",
+        "模型对其他智能体福利表现出的关切行为及其评估边界，排除模型对齐训练。"
+      ]
+    ]
+  }
+}

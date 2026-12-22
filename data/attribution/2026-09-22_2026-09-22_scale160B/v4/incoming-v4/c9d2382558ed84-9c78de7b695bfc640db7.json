@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:00:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1956,
+    "completion_tokens": 225,
+    "total_tokens": 2181,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 164
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "FrontierMemory",
+        "name": "FrontierMemory",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Prime agent #2 on FrontierMemory ranking after Letta Dream!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "self-improving memory benchmark",
+        "name": "Self-Improving Memory Benchmark",
+        "sector": "agents",
+        "leaf": "memory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Great to see Prime Agent do so well on this new self-improving memory benchmark.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "agent versions",
+        "name": "Agent Version Reporting",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "My only nit: Let's add agent versions to results!",
+        "ref": -1
+      }
+    ]
+  }
+}

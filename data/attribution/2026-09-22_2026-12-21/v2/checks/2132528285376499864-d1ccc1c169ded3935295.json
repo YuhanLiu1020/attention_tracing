@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:42:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 492,
+    "completion_tokens": 89,
+    "total_tokens": 581,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 236
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Scalable Worlds built the first benchmark to evaluate how reliably models can audit their work in RSI loops.",
+        "Scalable Worlds built the first benchmark to evaluate how reliably models can audit their work in RSI loops."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Self-verification is very important capability for RSI.",
+        "Self-verification is very important capability for RSI."
+      ]
+    ]
+  }
+}

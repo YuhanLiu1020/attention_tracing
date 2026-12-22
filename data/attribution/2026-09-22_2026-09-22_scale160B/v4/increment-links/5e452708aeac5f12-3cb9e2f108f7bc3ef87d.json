@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:07:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2266,
+    "completion_tokens": 274,
+    "total_tokens": 2540,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 346
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Applications",
+        "Phone-Line Voice Agents",
+        "面向电话线路语音交互的智能体应用，处理窄带噪声通话并完成订单信息采集。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Routing",
+        "按任务或负载将请求分派给不同智能体的路由机制。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Groupchats",
+        "多个智能体在同一群聊中相互通信与协作的交互形式。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Orchestration",
+        "Owned Agent Boundaries",
+        "限定智能体仅能访问自身拥有或授权范围边界的机制。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Closed Agent Harnesses",
+        "封闭运行框架中限制访问其他模型或外部能力的智能体执行环境。"
+      ],
+      [
+        5,
+        "MERGE",
+        "Coding Agents",
+        "Coding Agents",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Specialization",
+        "按上下文管理与专长分工配置不同智能体角色的机制。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Container Isolation",
+        "通过容器隔离智能体运行环境并限制其访问自身配置与密钥。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Identity Isolation",
+        "为智能体隔离并分配独立身份凭据的运行机制。"
+      ],
+      [
+        9,
+        "MERGE",
+        "Coding Agents",
+        "Coding Agents",
+        ""
+      ]
+    ]
+  }
+}

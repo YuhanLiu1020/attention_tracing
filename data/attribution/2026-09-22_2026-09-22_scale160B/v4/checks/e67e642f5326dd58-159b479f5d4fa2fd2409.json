@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-21T16:06:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 783,
+    "completion_tokens": 135,
+    "total_tokens": 918,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 399
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini Decisions API",
+        "Excited to announce the Gemini Decisions API, a new API for yes/no, multiple choice, and rubric questions, powered by our new Gemini Decision 1 model."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Gemini Decision 1",
+        "powered by our new Gemini Decision 1 model."
+      ],
+      [
+        2,
+        "build",
+        1,
+        "Gemini Decision 1",
+        "I helped design, build, and evaluate the API and Gemini Decision 1."
+      ],
+      [
+        3,
+        "build",
+        1,
+        "API",
+        "I helped design, build, and evaluate the API and Gemini Decision 1."
+      ],
+      [
+        4,
+        "context"
+      ]
+    ]
+  }
+}

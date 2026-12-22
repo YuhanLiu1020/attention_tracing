@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:01:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1966,
+    "completion_tokens": 97,
+    "total_tokens": 2063,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 686
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI Benchmark Companies",
+        "name": "AI Benchmark Industry",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "4. AI Benchmark Companies \n\nAre all involved in a very similar business.  Enough people haven’t caught onto 4 yet, but they will.",
+        "ref": -1
+      }
+    ]
+  }
+}

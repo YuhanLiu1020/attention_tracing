@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-21T14:59:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 713,
+    "completion_tokens": 202,
+    "total_tokens": 915,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 329
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Simulations are incredibly useful for evals when you do them well.",
+        "Simulations are incredibly useful for evals when you do them well."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "simulation awareness",
+        "my favorite being \"simulation awareness\" - when models know they are in a simulation."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Why input/output tests miss agent failures",
+        "Why input/output tests miss agent failures"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Replay production traces to see what a change breaks",
+        "Replay production traces to see what a change breaks"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Recreate the data and tools around the agent",
+        "Recreate the data and tools around the agent"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "Common mistakes that make simulations misleading",
+        "Common mistakes that make simulations misleading"
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "Check that the simulation reproduces production behavior",
+        "Check that the simulation reproduces production behavior"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1983,
+    "completion_tokens": 112,
+    "total_tokens": 2095,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 703
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Prompts, code context, tool calls, and responses may be logged and used to improve and develop Google products and models.",
+        "name": "Prompt Data Logging",
+        "sector": "safety",
+        "leaf": "privacy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Prompts, code context, tool calls, and responses may be logged and used to improve and develop Google products and models.",
+        "ref": -1
+      }
+    ]
+  }
+}

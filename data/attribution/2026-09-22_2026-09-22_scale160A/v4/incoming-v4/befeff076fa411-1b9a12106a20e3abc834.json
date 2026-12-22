@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:21:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2056,
+    "completion_tokens": 574,
+    "total_tokens": 2630,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 776
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Qwen4",
+        "name": "Qwen4",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Local AI is growing rapidly with Qwen4.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Unsloth Qwen4 GGUFs",
+        "name": "Unsloth Qwen4 GGUFs",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "In just 4 days, Unsloth Qwen4 GGUFs were downloaded 200-500GB every second - our fastest downloaded quants ever!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "engrams / lookup tables",
+        "name": "Engram Lookup Tables",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Especially engrams / lookup tables where the cost of FLOPs for inference is so small, that placing them on the SSD works fine - and because it's only reads and not writes, the SSD does not wear out that much!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "sparse atn & MoEs",
+        "name": "Sparse Attention and MoE",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "And it's not stopping! Engrams, sparse atn & MoEs are what make local shine & it's the \"cheatcode\" for scaling laws - keeping inference costs constant whilst params can still scale!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scaling laws",
+        "name": "Scaling Laws",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Engrams, sparse atn & MoEs are what make local shine & it's the \"cheatcode\" for scaling laws - keeping inference costs constant whilst params can still scale!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "keeping inference costs constant whilst params can still scale",
+        "name": "Constant Inference Cost Scaling",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "keeping inference costs constant whilst params can still scale!",
+        "ref": -1
+      }
+    ]
+  }
+}

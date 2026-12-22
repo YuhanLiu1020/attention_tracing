@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-21T15:23:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 530,
+    "completion_tokens": 100,
+    "total_tokens": 630,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 146
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Muse Wonder",
+        "Today we are launching Muse Wonder and Muse Wonder Full, our best models yet, with state-of-the-art performance on personal and professional agentic tasks."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Muse Wonder Full",
+        "Today we are launching Muse Wonder and Muse Wonder Full, our best models yet, with state-of-the-art performance on personal and professional agentic tasks."
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

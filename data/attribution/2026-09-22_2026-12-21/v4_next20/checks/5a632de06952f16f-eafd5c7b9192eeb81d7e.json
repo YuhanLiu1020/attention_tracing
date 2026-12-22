@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T13:21:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 520,
+    "completion_tokens": 109,
+    "total_tokens": 629,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 136
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "evals",
+        "Both require evals and an agent interface."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "agent interface",
+        "Both require evals and an agent interface."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "software factories",
+        "The models will only learn if the people make the software factories, seeding the data for the models."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "seeding the data",
+        "The models will only learn if the people make the software factories, seeding the data for the models."
+      ]
+    ]
+  }
+}

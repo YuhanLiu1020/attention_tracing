@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:05:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2041,
+    "completion_tokens": 330,
+    "total_tokens": 2371,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 761
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Nano Banana 2.1",
+        "name": "Nano Banana 2.1",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Nano Banana 2.1 (`gemini-nano-banana-2.1`) is now available. Outperforming previous Pro model at 4x cheaper price (now $0.034 per image vs $0.134).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "in-image text rendering",
+        "name": "In-Image Text Rendering",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "🔤 Better in-image text rendering",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Grounded with Google Image Search",
+        "name": "Image Search Grounding",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "🔍 Grounded with Google Image Search",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "characters consistency",
+        "name": "Character Consistency",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "🎭 up to 5 characters consistency + 14 references images",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-21T15:09:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 548,
+    "completion_tokens": 49,
+    "total_tokens": 597,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 164
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "Dots",
+        "We’re bringing Dots to ChatGPT Plus, a step toward personal AGI for everyone."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

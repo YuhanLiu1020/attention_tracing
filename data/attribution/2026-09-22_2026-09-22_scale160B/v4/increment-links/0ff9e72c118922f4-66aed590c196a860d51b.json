@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2219,
+    "completion_tokens": 263,
+    "total_tokens": 2482,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 299
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Exploration Ability",
+        "智能体在任务中主动探索未知状态与行动空间的能力评测。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Design Principles",
+        "从第一性原理设计单智能体运行框架的原则与方法。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Systems",
+        "多个智能体分工协作完成任务的系统。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Systems",
+        "多个智能体分工协作完成任务的系统。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Swarms",
+        "大量智能体并行协作与扩展的群体系统。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Harnesses",
+        "Stateless Agent Tooling",
+        "无状态、由智能体持有上下文与计划的工具调用框架。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harness Design",
+        "单智能体运行框架的系统设计与性能扩展。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Model Harness Co-Design",
+        "模型与单智能体运行框架的协同设计。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "Agentic OS",
+        "面向智能体运行的操作系统式执行环境。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Loop",
+        "驱动智能体与工具环境交互的执行循环。"
+      ]
+    ]
+  }
+}

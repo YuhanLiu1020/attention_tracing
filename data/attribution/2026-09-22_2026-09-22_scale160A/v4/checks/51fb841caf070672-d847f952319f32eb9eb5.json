@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:21:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 494,
+    "completion_tokens": 36,
+    "total_tokens": 530,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 238
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Paperclip Datasets",
+        "Paperclip Datasets is very useful for creating multi-modal datasets!"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

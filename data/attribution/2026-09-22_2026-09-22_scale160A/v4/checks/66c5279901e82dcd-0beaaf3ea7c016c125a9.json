@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:08:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 493,
+    "completion_tokens": 57,
+    "total_tokens": 550,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 237
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "ML4",
+        "ML4 is a 1T model with 49B active. Amazing performance across coding, agentic workflows, and multimodal understanding. Competitive with the strongest OSS models, weights drop end of month"
+      ]
+    ]
+  }
+}

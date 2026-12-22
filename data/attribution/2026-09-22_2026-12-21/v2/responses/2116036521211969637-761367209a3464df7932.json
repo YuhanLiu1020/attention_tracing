@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1251,
+    "completion_tokens": 80,
+    "total_tokens": 1331,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 227
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Carbon",
+        "name": "Gemini 4 Carbon",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Gemini 4 Carbon: our next frontier model @google",
+        "ref": -1
+      }
+    ]
+  }
+}

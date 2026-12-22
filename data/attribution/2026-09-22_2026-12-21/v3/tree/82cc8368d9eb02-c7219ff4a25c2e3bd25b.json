@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-21T11:33:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1334,
+    "completion_tokens": 153,
+    "total_tokens": 1487,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 950
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Reasoning Models",
+        "Reasoning Model Inference Latency"
+      ],
+      [
+        1,
+        "NEST",
+        "Reasoning Models",
+        "Reasoning Chain Generation"
+      ],
+      [
+        2,
+        "NEST",
+        "Learning Generalization",
+        "Near Transfer"
+      ],
+      [
+        3,
+        "NEST",
+        "Reasoning Models",
+        "Discrete Reasoning"
+      ],
+      [
+        4,
+        "NEST",
+        "Reasoning Models",
+        "Reasoning Performance Bottleneck"
+      ],
+      [
+        5,
+        "NEST",
+        "Learning Generalization",
+        "Mathematical Reasoning Transfer"
+      ],
+      [
+        6,
+        "NEST",
+        "Learning Generalization",
+        "General Reasoning Transfer"
+      ],
+      [
+        7,
+        "MERGE",
+        "Learning Generalization",
+        "Inductive reasoning paradigm"
+      ],
+      [
+        8,
+        "NEST",
+        "Test-Time Compute",
+        "Reasoning Effort Parameter"
+      ],
+      [
+        9,
+        "NEST",
+        "Learning Generalization",
+        "Far Transfer"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:06:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 498,
+    "completion_tokens": 30,
+    "total_tokens": 528,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 242
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SynthID",
+        "SynthID bakes the signal directly into the pixel values."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "tweet_id": "demo-1",
+    "extracted_at": "2026-11-19T09:05:00Z",
+    "targets": [
+      {
+        "type": "model",
+        "id": "openvla",
+        "surface": "OpenVLA",
+        "question": "机器人策略泛化",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence": "How does OpenVLA handle reflections?",
+        "decision": "accept"
+      }
+    ]
+  },
+  {
+    "tweet_id": "demo-2",
+    "extracted_at": "2026-11-27T09:05:00Z",
+    "targets": [
+      {
+        "type": "model",
+        "id": "openvla",
+        "surface": "OpenVLA",
+        "question": "机器人策略泛化",
+        "role": "focus",
+        "action": "test",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence": "I tested OpenVLA under low light.",
+        "decision": "accept"
+      }
+    ]
+  },
+  {
+    "tweet_id": "demo-3",
+    "extracted_at": "2026-12-03T09:05:00Z",
+    "targets": [
+      {
+        "type": "model",
+        "id": "openvla",
+        "surface": "OpenVLA",
+        "question": "机器人策略泛化",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence": "What explains OpenVLA errors on transparent objects?",
+        "decision": "accept"
+      }
+    ]
+  },
+  {
+    "tweet_id": "demo-4",
+    "extracted_at": "2026-12-09T09:05:00Z",
+    "targets": [
+      {
+        "type": "model",
+        "id": "openvla",
+        "surface": "OpenVLA",
+        "question": "机器人策略泛化",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence": "Does OpenVLA generalize to new grippers?",
+        "decision": "accept"
+      }
+    ]
+  },
+  {
+    "tweet_id": "demo-5",
+    "extracted_at": "2026-12-18T09:05:00Z",
+    "targets": [
+      {
+        "type": "model",
+        "id": "openvla",
+        "surface": "OpenVLA",
+        "question": "机器人策略泛化",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence": "How stable is OpenVLA under camera motion?",
+        "decision": "accept"
+      }
+    ]
+  },
+  {
+    "tweet_id": "demo-6",
+    "extracted_at": "2026-12-18T09:05:00Z",
+    "targets": [
+      {
+        "type": "model",
+        "id": "openvla",
+        "surface": "OpenVLA",
+        "question": "机器人策略泛化",
+        "role": "focus",
+        "action": "test",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence": "I tested OpenVLA with a moving camera.",
+        "decision": "accept"
+      }
+    ]
+  },
+  {
+    "tweet_id": "demo-7",
+    "extracted_at": "2026-12-19T09:05:00Z",
+    "targets": [
+      {
+        "type": "model",
+        "id": "openvla",
+        "surface": "OpenVLA",
+        "question": "机器人策略泛化",
+        "role": "focus",
+        "action": "test",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence": "We tested OpenVLA in outdoor scenes.",
+        "decision": "accept"
+      }
+    ]
+  },
+  {
+    "tweet_id": "demo-8",
+    "extracted_at": "2026-12-21T09:05:00Z",
+    "targets": [
+      {
+        "type": "model",
+        "id": "openvla",
+        "surface": "OpenVLA",
+        "question": "机器人策略泛化",
+        "role": "focus",
+        "action": "test",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence": "I tested OpenVLA under a shifted viewpoint.",
+        "decision": "accept"
+      }
+    ]
+  }
+]

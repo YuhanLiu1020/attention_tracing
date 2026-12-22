@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-21T15:07:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 824,
+    "completion_tokens": 335,
+    "total_tokens": 1159,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 184
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "BLIP-3D",
+        "Everything is open — weights, 3-stage training & data pipeline, 1.92M training-ready assets, leak-free benchmark, and an interactive demo:\n\n📄 Paper: https://arxiv.org/abs/2612.04855\n🌐 Project Page (interactive 3D comparisons): https://weikaih04.github.io/blip3d/\n💻 GitHub: https://github.com/SalesforceAIResearch/BLIP-3D\n🤗 Weights & 1.92M Data: https://huggingface.co/collections/weikaih/blip-3d-6b0f63cc734f543f1bf202f4\n🎮 Live Demo: https://huggingface.co/spaces/weikaih/BLIP-3D"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "1.92M training-ready assets",
+        "Everything is open — weights, 3-stage training & data pipeline, 1.92M training-ready assets, leak-free benchmark, and an interactive demo:"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "leak-free benchmark",
+        "Everything is open — weights, 3-stage training & data pipeline, 1.92M training-ready assets, leak-free benchmark, and an interactive demo:"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "3-stage training & data pipeline",
+        "Everything is open — weights, 3-stage training & data pipeline, 1.92M training-ready assets, leak-free benchmark, and an interactive demo:"
+      ],
+      [
+        4,
+        "unclear"
+      ]
+    ]
+  }
+}

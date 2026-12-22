@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2000,
+    "completion_tokens": 32,
+    "total_tokens": 2032,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 208
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Open Research",
+        "Affiliated Researcher Review",
+        "对附属机构研究人员开放研究成果的审查要求与透明度边界。"
+      ]
+    ]
+  }
+}

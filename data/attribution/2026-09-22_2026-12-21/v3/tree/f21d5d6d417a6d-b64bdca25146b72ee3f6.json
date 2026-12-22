@@ -1,0 +1,72 @@
+{
+  "at": "2026-12-21T11:33:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1293,
+    "completion_tokens": 131,
+    "total_tokens": 1424,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 909
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Safety",
+        "AI Safeguards"
+      ],
+      [
+        1,
+        "NEST",
+        "Machine Consciousness",
+        "AI Sentience"
+      ],
+      [
+        2,
+        "NEST",
+        "Capability Evaluation",
+        "AI Capability Scaling"
+      ],
+      [
+        3,
+        "NEST",
+        "AI Economics",
+        "Replicable AI Researchers"
+      ],
+      [
+        4,
+        "NEST",
+        "AI Economics",
+        "AI Buildout"
+      ],
+      [
+        5,
+        "NEST",
+        "AI Governance",
+        "Tiered Access Frontier AI"
+      ],
+      [
+        6,
+        "NEST",
+        "AI Economics",
+        "AI Progress"
+      ],
+      [
+        7,
+        "NEST",
+        "AI Governance",
+        "Public AI Oversight"
+      ],
+      [
+        8,
+        "NEST",
+        "AI Economics",
+        "AI Capital Expenditure"
+      ]
+    ]
+  }
+}

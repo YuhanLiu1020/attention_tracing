@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:53:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 680,
+    "completion_tokens": 261,
+    "total_tokens": 941,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 296
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "inductive paradigm",
+        "It's the switch from a transductive paradigm (intuit the answer to the query) to an inductive paradigm (intuit the program/instructions that produce the answer to the query)."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "test-time induction",
+        "They're trained to be inductive, and they perform test-time induction, i.e. test-time prediction of a NL program / reasoning chain."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "fluid intelligence",
+        "This unlocks entirely new capabilities -- in particular fluid intelligence. Base LLMs, to this day, have ~0 fluid intelligence. LRMs have substantial levels of fluid intelligence."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "ARC 1",
+        "The performance of LLMs on ARC 1 (a benchmark from 2019) remains ~10-15% today. Scaling them up by a factor ~100,000x got them from 0% to 10%. Meanwhile LRMs the same size or smaller saturated ARC 1 in 2025."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Base LLMs",
+        "Base LLMs, to this day, have ~0 fluid intelligence."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "LRMs",
+        "LRMs have substantial levels of fluid intelligence."
+      ]
+    ]
+  }
+}

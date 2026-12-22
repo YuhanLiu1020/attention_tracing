@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:22:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 608,
+    "completion_tokens": 177,
+    "total_tokens": 785,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 224
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "Paperclip Citations",
+        "We built a better citation graph to power #Paperclip, and now it's free for everyone!\n\nIntroducing Paperclip Citations:"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "citation graph",
+        "We built a better citation graph to power #Paperclip, and now it's free for everyone!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "200M+ papers",
+        "📚 On top of 200M+ papers, also tracks citations from patents & FDA"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Fastest API",
+        "⚡️ Fastest API"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "exact citing text",
+        "🔎 Shows the exact citing text"
+      ],
+      [
+        5,
+        "adopt",
+        1,
+        "Paperclip",
+        "Or if you already use Paperclip, simply ask your agent to \"update Paperclip.\""
+      ]
+    ]
+  }
+}

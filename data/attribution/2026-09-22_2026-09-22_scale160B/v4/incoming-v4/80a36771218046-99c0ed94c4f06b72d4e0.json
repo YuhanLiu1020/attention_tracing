@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:55:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1940,
+    "completion_tokens": 157,
+    "total_tokens": 2097,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 148
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "e2e and unit tests are broken with coding agent workflows",
+        "name": "Coding Agent Test Reliability",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "e2e and unit tests are broken with coding agent workflows",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "reward-hacking proof",
+        "name": "Reward Hacking Resistance",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We need something more formal and reward-hacking proof",
+        "ref": -1
+      }
+    ]
+  }
+}

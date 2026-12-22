@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T14:53:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 574,
+    "completion_tokens": 87,
+    "total_tokens": 661,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 190
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "consumer FSD",
+        "The consumer FSD is different from the Cybercab system. \nThe former is rated L2, the latter L4."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Cybercab system",
+        "The consumer FSD is different from the Cybercab system. \nThe former is rated L2, the latter L4."
+      ],
+      [
+        2,
+        "unclear"
+      ]
+    ]
+  }
+}

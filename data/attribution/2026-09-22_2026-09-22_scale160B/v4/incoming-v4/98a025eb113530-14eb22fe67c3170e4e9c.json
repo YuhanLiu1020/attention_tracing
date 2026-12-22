@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:22:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1945,
+    "completion_tokens": 237,
+    "total_tokens": 2182,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 665
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "ChatGPT over DNS",
+        "name": "ChatGPT over DNS",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Updated my \"ChatGPT over DNS\" app to use the agents API to spin up sandboxes and run code.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "agents API",
+        "name": "agents API",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Updated my \"ChatGPT over DNS\" app to use the agents API to spin up sandboxes and run code.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "codex",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Now I can basically use codex without buying internet on a plane.",
+        "ref": -1
+      }
+    ]
+  }
+}

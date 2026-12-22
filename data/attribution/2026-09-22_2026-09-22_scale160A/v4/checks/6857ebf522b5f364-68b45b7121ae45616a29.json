@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:55:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 39,
+    "total_tokens": 548,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "IntentMiner",
+        "Our tool IntentMiner learns latent program specs from structurally related code, identifying peers that violate shared invariants"
+      ]
+    ]
+  }
+}

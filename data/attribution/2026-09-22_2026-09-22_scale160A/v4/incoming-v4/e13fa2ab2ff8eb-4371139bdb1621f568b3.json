@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:08:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1995,
+    "completion_tokens": 181,
+    "total_tokens": 2176,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 715
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "KL (ELBO)",
+        "name": "KL ELBO few-step decoding",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "For few-step decoding, KL (ELBO) seems suboptimal: KL and the resulting MSE tend to collapse the embeddings, which makes decoding hard.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "CE",
+        "name": "Cross-Entropy Embedding Geometry",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "CE seems to learn a more uniformly spread embedding geometry with larger minimum distance, which decodes better.",
+        "ref": -1
+      }
+    ]
+  }
+}

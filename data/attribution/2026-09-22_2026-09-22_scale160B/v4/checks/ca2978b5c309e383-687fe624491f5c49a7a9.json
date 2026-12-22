@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-21T15:09:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 582,
+    "completion_tokens": 105,
+    "total_tokens": 687,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 198
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Argon",
+        "Gemini 4 Argon @GoogleDeepMind is here for robotics! 🤖  \n\nWe put together examples showing how Gemini 4 Argon accelerates robotics across the stack: agentic robotics & reasoning, real2sim, diverse control policies, value prediction, progress tracking, etc."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "context"
+      ]
+    ]
+  }
+}

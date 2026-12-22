@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 538,
+    "completion_tokens": 82,
+    "total_tokens": 620,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 154
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "KDA leakage issue",
+        "Was just thinking about the [KDA leakage issue](https://drisspg.github.io/nuggets/KDA-Future-Token-Leakage) issue"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "gate-shift trick",
+        "remembered @nathancgy4’s simple & clever gate-shift trick"
+      ]
+    ]
+  }
+}

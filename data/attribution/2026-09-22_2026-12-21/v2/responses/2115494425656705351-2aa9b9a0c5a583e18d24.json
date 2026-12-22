@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:41:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1336,
+    "completion_tokens": 168,
+    "total_tokens": 1504,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 184
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "SWE-sweep",
+        "name": "SWE-sweep",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Congratulations to the Gemini team on reaching SoTA on SWE-sweep, scoring 9.6% (narrow leaderboard over Astra 6)!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Astra 6",
+        "name": "Astra 6",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "narrow leaderboard over Astra 6",
+        "ref": -1
+      }
+    ]
+  }
+}

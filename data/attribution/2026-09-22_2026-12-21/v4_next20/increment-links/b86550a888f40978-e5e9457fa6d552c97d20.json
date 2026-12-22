@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T13:22:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2239,
+    "completion_tokens": 124,
+    "total_tokens": 2363,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 447
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Information Security",
+        "Phishing Email Detection",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Information Security",
+        "Security Vulnerability Discovery",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Information Security",
+        "Php2shell Vulnerability",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Information Security",
+        "VM Escape",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Information Security",
+        "Infrastructure Vulnerability Discovery",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Information Security",
+        "Open Source Vulnerability Discovery",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Information Security",
+        "Linux Privilege Escalation",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Information Security",
+        "Browser Security Releases",
+        ""
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:06:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 464,
+    "completion_tokens": 65,
+    "total_tokens": 529,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 208
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Cognition's new flash model",
+        "Cognition's new flash model is post-trained on top of Inkling-small!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Inkling-small",
+        "Cognition's new flash model is post-trained on top of Inkling-small!"
+      ]
+    ]
+  }
+}

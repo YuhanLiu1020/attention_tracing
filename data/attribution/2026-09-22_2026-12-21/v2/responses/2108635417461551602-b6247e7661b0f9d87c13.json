@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T10:41:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1468,
+    "completion_tokens": 466,
+    "total_tokens": 1934,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 316
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Reflex",
+        "name": "Reflex",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Reflex catches human-thrown boxes on a Unitree G1 using only onboard RGB-D, in ~1s.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL for whole-body catching",
+        "name": "whole-body catching reinforcement learning",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We train in 3 stages: RL for whole-body catching → infer box dynamics from delayed, partial observations → learn that representation from RGB-D history, controller frozen.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "infer box dynamics from delayed, partial observations",
+        "name": "box dynamics inference from delayed partial observations",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We train in 3 stages: RL for whole-body catching → infer box dynamics from delayed, partial observations → learn that representation from RGB-D history, controller frozen.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "learn that representation from RGB-D history",
+        "name": "representation learning from RGB-D history",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We train in 3 stages: RL for whole-body catching → infer box dynamics from delayed, partial observations → learn that representation from RGB-D history, controller frozen.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Unitree G1",
+        "name": "Unitree G1",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Reflex catches human-thrown boxes on a Unitree G1 using only onboard RGB-D, in ~1s.",
+        "ref": -1
+      }
+    ]
+  }
+}

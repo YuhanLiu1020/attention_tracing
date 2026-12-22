@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1954,
+    "completion_tokens": 80,
+    "total_tokens": 2034,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 674
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "fundamental research papers",
+        "name": "Fundamental Research Papers",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "the dozen of fundamental research papers that made those possible 20 years earlier.",
+        "ref": -1
+      }
+    ]
+  }
+}

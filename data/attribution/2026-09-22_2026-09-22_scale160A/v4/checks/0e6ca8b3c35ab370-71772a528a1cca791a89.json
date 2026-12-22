@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T14:53:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 585,
+    "completion_tokens": 43,
+    "total_tokens": 628,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 201
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "self-supervised learning",
+        "A generalisation theory that applies to self-supervised learning scenarios:"
+      ],
+      [
+        1,
+        "unclear"
+      ],
+      [
+        2,
+        "unclear"
+      ]
+    ]
+  }
+}

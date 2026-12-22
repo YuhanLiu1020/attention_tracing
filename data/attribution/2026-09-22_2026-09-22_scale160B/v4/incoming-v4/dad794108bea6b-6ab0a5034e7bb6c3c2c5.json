@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:58:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2086,
+    "completion_tokens": 339,
+    "total_tokens": 2425,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 806
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Reflex",
+        "name": "Reflex",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Reflex catches human-thrown boxes on a Unitree G1 using only onboard RGB-D, in ~1s.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL for whole-body catching",
+        "name": "Whole-Body Catching RL",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We train in 3 stages: RL for whole-body catching → infer box dynamics from delayed, partial observations → learn that representation from RGB-D history, controller frozen.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "infer box dynamics from delayed, partial observations",
+        "name": "Delayed Partial Observation Dynamics",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "infer box dynamics from delayed, partial observations",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "learn that representation from RGB-D history, controller frozen",
+        "name": "Frozen Controller Representation Learning",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "learn that representation from RGB-D history, controller frozen.",
+        "ref": -1
+      }
+    ]
+  }
+}

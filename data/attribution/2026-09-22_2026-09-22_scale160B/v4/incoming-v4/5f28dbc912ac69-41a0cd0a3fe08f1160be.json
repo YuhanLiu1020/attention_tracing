@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:22:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2101,
+    "completion_tokens": 180,
+    "total_tokens": 2281,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 821
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Agentic workflows",
+        "name": "Agentic Workflows",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Agentic workflows work great (and the talk is interesting btw) when you know the project and own the feedback loop.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "agent-generated PRs",
+        "name": "Agent-Generated Pull Requests",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "maintainers are increasingly flooded with agent-generated PRs that can be technically valid and well-verified, but still solve problems nobody asked to solve.",
+        "ref": -1
+      }
+    ]
+  }
+}

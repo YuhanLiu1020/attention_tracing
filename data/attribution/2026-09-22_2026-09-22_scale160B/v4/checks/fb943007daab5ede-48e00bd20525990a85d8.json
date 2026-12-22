@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:10:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 459,
+    "completion_tokens": 36,
+    "total_tokens": 495,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 203
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "self-play",
+        "you mean, against self-play?\nit's easier to set the level, ie control the curriculum."
+      ]
+    ]
+  }
+}

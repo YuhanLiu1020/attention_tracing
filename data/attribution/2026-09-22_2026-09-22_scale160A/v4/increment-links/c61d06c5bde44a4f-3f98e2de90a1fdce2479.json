@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:05:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1971,
+    "completion_tokens": 38,
+    "total_tokens": 2009,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 179
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Compression",
+        "GGUF Training",
+        "在 GGUF 格式下对模型进行训练或微调以降低存储与计算需求。"
+      ]
+    ]
+  }
+}

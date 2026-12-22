@@ -1,0 +1,47 @@
+{
+  "unit_id": "2105756000573915489",
+  "at": "2026-12-21T06:50:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1209,
+    "completion_tokens": 155,
+    "total_tokens": 1364,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 185
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inductive reasoning",
+        "name": "inductive reasoning",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "What matters is that you train the model to be inductive and that you let it perform induction at test time.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "train the model to be inductive",
+        "name": "inductive training",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "you train the model to be inductive",
+        "ref": -1
+      }
+    ]
+  }
+}

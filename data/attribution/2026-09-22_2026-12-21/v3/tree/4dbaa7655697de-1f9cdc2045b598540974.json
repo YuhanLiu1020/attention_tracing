@@ -1,0 +1,72 @@
+{
+  "at": "2026-12-21T11:33:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1257,
+    "completion_tokens": 147,
+    "total_tokens": 1404,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 873
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "MERGE",
+        "World Models",
+        "World Models"
+      ],
+      [
+        1,
+        "NEST",
+        "Generative Media",
+        "Compositional Binding"
+      ],
+      [
+        2,
+        "NEST",
+        "Spatial Perception",
+        "Native 3D Representation"
+      ],
+      [
+        3,
+        "NEST",
+        "Generative Media",
+        "Native 3D Flow Matching"
+      ],
+      [
+        4,
+        "NEST",
+        "Spatial Perception",
+        "Generalized 3D Encoder"
+      ],
+      [
+        5,
+        "NEST",
+        "World Models",
+        "World Action Model"
+      ],
+      [
+        6,
+        "NEST",
+        "Spatial Perception",
+        "Native 3D Understanding"
+      ],
+      [
+        7,
+        "MERGE",
+        "Multimodal Learning",
+        "Multimodal Models"
+      ],
+      [
+        8,
+        "NEST",
+        "Spatial Perception",
+        "3D Input Representation"
+      ]
+    ]
+  }
+}

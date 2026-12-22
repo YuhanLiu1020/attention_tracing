@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:53:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 474,
+    "completion_tokens": 50,
+    "total_tokens": 524,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 218
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "perturbation-based learning",
+        "Every fifteen years or so, someone resurrects perturbation-based learning. \nThen someone else runs the numbers and rediscovers that it doesn't scale."
+      ]
+    ]
+  }
+}

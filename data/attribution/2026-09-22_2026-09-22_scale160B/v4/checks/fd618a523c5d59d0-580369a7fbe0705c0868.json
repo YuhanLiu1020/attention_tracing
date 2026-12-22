@@ -1,0 +1,86 @@
+{
+  "at": "2026-12-21T15:10:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 665,
+    "completion_tokens": 426,
+    "total_tokens": 1091,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 153
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "@MiniMax_AI M4 seems to strike good balance to solve vision input’s loading balancing issue to let expert choose routing.",
+        "@MiniMax_AI M4 seems to strike good balance to solve vision input’s loading balancing issue to let expert choose routing."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "expert choice for vision input, token choice for text.",
+        "expert choice for vision input, token choice for text."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Llama4 had export choice converted to token choice.",
+        "Llama4 had export choice converted to token choice."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "@MiniMax_AI M4 seems to strike good balance to solve vision input’s loading balancing issue to let expert choose routing.",
+        "@MiniMax_AI M4 seems to strike good balance to solve vision input’s loading balancing issue to let expert choose routing."
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "context"
+      ],
+      [
+        6,
+        "context"
+      ],
+      [
+        7,
+        "discuss",
+        1,
+        "Also shared kv, non blocking indexer, large head dim, and attn ffn disagg (!).",
+        "Also shared kv, non blocking indexer, large head dim, and attn ffn disagg (!)."
+      ],
+      [
+        8,
+        "discuss",
+        1,
+        "Also shared kv, non blocking indexer, large head dim, and attn ffn disagg (!).",
+        "Also shared kv, non blocking indexer, large head dim, and attn ffn disagg (!)."
+      ],
+      [
+        9,
+        "discuss",
+        1,
+        "Also shared kv, non blocking indexer, large head dim, and attn ffn disagg (!).",
+        "Also shared kv, non blocking indexer, large head dim, and attn ffn disagg (!)."
+      ],
+      [
+        10,
+        "discuss",
+        1,
+        "Also shared kv, non blocking indexer, large head dim, and attn ffn disagg (!).",
+        "Also shared kv, non blocking indexer, large head dim, and attn ffn disagg (!)."
+      ]
+    ]
+  }
+}

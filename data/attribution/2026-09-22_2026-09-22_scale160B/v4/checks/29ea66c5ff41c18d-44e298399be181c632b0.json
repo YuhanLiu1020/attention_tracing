@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T16:06:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1001,
+    "completion_tokens": 119,
+    "total_tokens": 1120,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 617
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "dynamically chunk raw bytes",
+        "instead of a fixed BPE tokenizer, the model learns to dynamically chunk raw bytes into semantically meaningful units end to end!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "H-Net work",
+        "H-Net work is very cool (i'm commenting only on what they published so far in the prev. paper)"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "in context tokenization",
+        "the interesting bit is that tokenization is context-dependent (\"in context tokenization\") and can change during inference."
+      ]
+    ]
+  }
+}

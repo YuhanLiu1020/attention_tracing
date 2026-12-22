@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:53:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2092,
+    "completion_tokens": 315,
+    "total_tokens": 2407,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 812
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Galactica",
+        "name": "Galactica",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Galactica was a 120b-parameter LLM-based system from Meta-FAIR designed to help scientist write papers.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open sourced",
+        "name": "Open Source",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "It was open sourced (link below).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "claimed it was dangerous and toxic",
+        "name": "LLM Safety Criticism",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "A mob of haters, including Michael, claimed it was dangerous and toxic and was going to destroy Science.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "ChatGPT",
+        "name": "ChatGPT",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "Then, only 3 weeks later, ChatGPT was released and was welcomed as the second coming of the Messiah🤔",
+        "ref": -1
+      }
+    ]
+  }
+}

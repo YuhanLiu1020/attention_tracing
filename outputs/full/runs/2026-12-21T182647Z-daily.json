@@ -1,0 +1,13 @@
+{
+  "start": "2026-12-21T18:26:47Z",
+  "mode": "daily",
+  "online": true,
+  "until": null,
+  "status": "up_to_date",
+  "result": {
+    "mode": "daily",
+    "status": "up_to_date",
+    "next_day": "2026-12-21"
+  },
+  "finish": "2026-12-21T18:26:47Z"
+}

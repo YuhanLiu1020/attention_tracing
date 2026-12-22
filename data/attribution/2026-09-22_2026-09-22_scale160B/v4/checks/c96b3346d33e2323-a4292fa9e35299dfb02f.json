@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 486,
+    "completion_tokens": 60,
+    "total_tokens": 546,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 230
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "@vllm_project",
+        "Rubin support is here in @vllm_project."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Locality Domain",
+        "We deep dive into Locality Domain; which is the key feature in this generation."
+      ]
+    ]
+  }
+}

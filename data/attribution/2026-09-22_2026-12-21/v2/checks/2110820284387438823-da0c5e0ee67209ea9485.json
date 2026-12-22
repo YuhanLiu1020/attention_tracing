@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T10:42:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 102,
+    "total_tokens": 611,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "recover",
+        "Also, it seems like it didn’t recover after mistyping “Robotics” as “roobotixs.”"
+      ],
+      [
+        1,
+        "question",
+        0,
+        "end-to-end model",
+        "Is it an end-to-end model, or a pipeline with OCR and a motion planner?"
+      ],
+      [
+        2,
+        "question",
+        0,
+        "OCR and a motion planner",
+        "Is it an end-to-end model, or a pipeline with OCR and a motion planner?"
+      ]
+    ]
+  }
+}

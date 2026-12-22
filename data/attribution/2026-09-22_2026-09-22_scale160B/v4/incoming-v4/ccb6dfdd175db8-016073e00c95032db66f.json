@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:02:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2090,
+    "completion_tokens": 314,
+    "total_tokens": 2404,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 810
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "public benchmarks",
+        "name": "Public Benchmark Limitations",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Public benchmarks are usually so general that they are more valuable to big labs and research, and provide some nudges for everyone to try things",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "evals",
+        "name": "Private Model Evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Businesses and enterprises should always have their own evals and make decisions largely based on that IMO",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "benchmarks",
+        "name": "Benchmark Overreliance",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "right now too many people using benchmarks for the whole funnel and as a singular point of decision making",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "Evals",
+        "name": "Evaluation Cost",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Evals are time consuming so sometimes not feasible",
+        "ref": -1
+      }
+    ]
+  }
+}

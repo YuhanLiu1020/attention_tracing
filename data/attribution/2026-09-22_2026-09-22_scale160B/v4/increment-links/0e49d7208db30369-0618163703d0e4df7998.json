@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1977,
+    "completion_tokens": 43,
+    "total_tokens": 2020,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 185
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Training Data",
+        "Content Defined Chunking",
+        "用于训练数据去重的内容定义分块方法，按内容边界切分以识别跨样本重复片段。"
+      ]
+    ]
+  }
+}

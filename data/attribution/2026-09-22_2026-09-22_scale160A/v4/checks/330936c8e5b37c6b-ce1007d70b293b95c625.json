@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:03:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 491,
+    "completion_tokens": 51,
+    "total_tokens": 542,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 235
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "adopt",
+        0,
+        "Neon",
+        "I've been using Neon with Perplexity Computer."
+      ],
+      [
+        1,
+        "adopt",
+        0,
+        "Perplexity Computer",
+        "I've been using Neon with Perplexity Computer."
+      ]
+    ]
+  }
+}

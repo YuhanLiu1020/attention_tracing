@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-21T15:01:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 625,
+    "completion_tokens": 166,
+    "total_tokens": 791,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 241
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SWE-sweep",
+        "Updated SWE-sweep leaderboard sees OpenAI and Anthropic models double the number of bugs found, while halving costs."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Astra",
+        "Astra is the best model, but still finds less than 10% of all real-world bugs tested."
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "discuss",
+        2,
+        "Astra 6",
+        "Astra 6 significantly outperforms all other models and gets closer than any other model to fully solving all bugs for one repository."
+      ],
+      [
+        5,
+        "discuss",
+        2,
+        "Astra 6",
+        "Astra 6 significantly outperforms all other models and gets closer than any other model to fully solving all bugs for one repository."
+      ]
+    ]
+  }
+}

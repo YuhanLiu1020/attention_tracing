@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:05:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2150,
+    "completion_tokens": 458,
+    "total_tokens": 2608,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 870
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "benchmarks",
+        "name": "Benchmark Overfitting",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "1. Don't make decisions based on benchmarks.  They have too many flaws.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "own evals",
+        "name": "Custom Evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "2. Use your own evals",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "benchmarks",
+        "name": "Benchmark Data Inspection",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "3. If you must use benchmarks, look at the data.  Looking at just one failed task is often enough to uncover major issues.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "memorized the benchmark",
+        "name": "Benchmark Memorization",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "- The model has memorized the benchmark",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "benchmark is saturated",
+        "name": "Benchmark Saturation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "- The benchmark is saturated b/c models are better now",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "tasks, graders, envs that have issues",
+        "name": "Benchmark Task Grader Defects",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "- The benchmark has tasks, graders, envs that have issues",
+        "ref": -1
+      }
+    ]
+  }
+}

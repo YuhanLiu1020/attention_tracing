@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:22:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 528,
+    "completion_tokens": 107,
+    "total_tokens": 635,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 144
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SFT",
+        "At least for SFT, it's generally good to train on the positive behaviour."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "RL",
+        "For RL though, you can also penalise the bad behaviour (e.g. silent agents which never post on the message board)"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "silent agents",
+        "For RL though, you can also penalise the bad behaviour (e.g. silent agents which never post on the message board)"
+      ]
+    ]
+  }
+}

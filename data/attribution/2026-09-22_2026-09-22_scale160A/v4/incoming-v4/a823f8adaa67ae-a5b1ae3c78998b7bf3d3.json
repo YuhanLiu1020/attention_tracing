@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2041,
+    "completion_tokens": 258,
+    "total_tokens": 2299,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 761
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "imitation learning",
+        "name": "Imitation Learning",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I had an autonomous RC truck drive itself using a ConvNet trained by imitation learning back in 2003",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "semantic segmentation",
+        "name": "Semantic Segmentation",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our system was using a ConvNet to do semantic segmentation to identify drivable areas and obstacles so as to plan a trajectory.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "LAGR",
+        "name": "LAGR",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "This prompted DARPA to start a whole program on ML for off-road vehicles called LAGR. I worked on this from 2005 to 2009.",
+        "ref": -1
+      }
+    ]
+  }
+}

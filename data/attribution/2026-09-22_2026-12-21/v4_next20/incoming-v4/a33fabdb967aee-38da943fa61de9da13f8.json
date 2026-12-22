@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:16:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1946,
+    "completion_tokens": 87,
+    "total_tokens": 2033,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 666
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Harness benchmarks",
+        "name": "Harness Benchmark Evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Harness benchmarks need a lot of work. It is hard to determine with the model-harness entanglement.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2261,
+    "completion_tokens": 161,
+    "total_tokens": 2422,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 341
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "MERGE",
+        "Test-Time Compute",
+        "Test-Time Compute",
+        ""
+      ],
+      [
+        1,
+        "MERGE",
+        "Test-Time Compute",
+        "Test-Time Compute",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Inference Efficiency",
+        "Asymptotic Complexity Analysis",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "AI Safety",
+        "Containment Infrastructure Zero-Days",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Orchestration",
+        "Parallel Computation Scaling",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Compute Infrastructure",
+        "GPU Unlocking",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Compute Infrastructure",
+        "GPU Unlock Numerical Correctness",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Compute Memory Scaling",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Edge Computing",
+        "Edge GPU Inference",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Edge Computing",
+        "On-Device Deployment",
+        ""
+      ]
+    ]
+  }
+}

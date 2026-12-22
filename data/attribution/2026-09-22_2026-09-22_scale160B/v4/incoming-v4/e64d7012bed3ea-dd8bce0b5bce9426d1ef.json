@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:23:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1942,
+    "completion_tokens": 305,
+    "total_tokens": 2247,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 662
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "tool calls",
+        "name": "Tool Call Efficiency",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "use trl + openenv to train a lora adapter\n> same success rate, -39% tools calls",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "trl",
+        "name": "trl",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "use trl + openenv to train a lora adapter",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "openenv",
+        "name": "openenv",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "use trl + openenv to train a lora adapter",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "lora adapter",
+        "name": "LoRA Adapter Training",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "use trl + openenv to train a lora adapter\n> same success rate, -39% tools calls",
+        "ref": -1
+      }
+    ]
+  }
+}

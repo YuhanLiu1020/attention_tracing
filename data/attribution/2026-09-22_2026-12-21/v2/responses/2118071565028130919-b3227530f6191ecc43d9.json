@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:40:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1659,
+    "completion_tokens": 241,
+    "total_tokens": 1900,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 507
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Together Compiler",
+        "name": "Together Compiler",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Super excited to (officially) share Together Compiler with the world!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "polymorphic world",
+        "name": "polymorphic inference workloads",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "how to scale inference in an increasingly polymorphic world (many models, archs, traffic, hardware).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Deployed across our inference fleet today",
+        "name": "inference fleet deployment",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Deployed across our inference fleet today 🚀 1/",
+        "ref": -1
+      }
+    ]
+  }
+}

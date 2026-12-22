@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:58:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 477,
+    "completion_tokens": 63,
+    "total_tokens": 540,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 221
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "SGLang-Omni",
+        "Have you compared with other frameworks like SGLang-Omni and M-star?"
+      ],
+      [
+        1,
+        "question",
+        0,
+        "M-star",
+        "Have you compared with other frameworks like SGLang-Omni and M-star?"
+      ]
+    ]
+  }
+}

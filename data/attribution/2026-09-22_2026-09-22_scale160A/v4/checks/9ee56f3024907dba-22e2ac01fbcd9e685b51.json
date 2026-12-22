@@ -1,0 +1,82 @@
+{
+  "at": "2026-12-21T15:08:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 724,
+    "completion_tokens": 292,
+    "total_tokens": 1016,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 340
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "/btw",
+        "/btw has been a slash command for months. It’s getting its own conversation panel imminently."
+      ],
+      [
+        1,
+        "question",
+        0,
+        "/review",
+        "What is your version of /review doing? Is this custom or the one baked in to Claude."
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "custom skills",
+        "I find that the more powerful models don’t need as many custom skills to do these kinds of operations, just ask a swarm to review the code."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "swarm",
+        "just ask a swarm to review the code."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "Dynamic workflows",
+        "Dynamic workflows are likely launching in the next week or so and have been used at Google internally for some time."
+      ],
+      [
+        6,
+        "context"
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "python interpreter",
+        "Bit of an annoyance in bundling python interpreter but happening."
+      ],
+      [
+        8,
+        "discuss",
+        0,
+        "CLI",
+        "ACP is now coming through the CLI (instead of it being its own team). It was being maintained by a different group not in lockstep with the CLI which was a mistake."
+      ],
+      [
+        9,
+        "discuss",
+        1,
+        "frontier model providers",
+        "We have models across all frontier model providers and trying to increase the number of them we offer so should be able to swarm them all but understood that that’s different"
+      ]
+    ]
+  }
+}

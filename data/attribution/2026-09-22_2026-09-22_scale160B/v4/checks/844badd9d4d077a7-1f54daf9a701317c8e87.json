@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-21T15:07:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 641,
+    "completion_tokens": 135,
+    "total_tokens": 776,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 257
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AlphaProof Code paper",
+        "A (somewhat improved) version of the AlphaProof Code paper is now on arXiv: https://arxiv.org/abs/2612.26424."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "ProofLib",
+        "More details on ProofLib, our learned proof-automation library"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "computational security definitions",
+        "Concrete-security forms of our computational security definitions"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "code-verification",
+        "Code and proofs are open: http://github.com/google-deepmind/code-verification."
+      ]
+    ]
+  }
+}

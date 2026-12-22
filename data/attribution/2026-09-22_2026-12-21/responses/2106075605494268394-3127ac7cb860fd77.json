@@ -1,0 +1,145 @@
+{
+  "unit_id": "2106075605494268394",
+  "at": "2026-12-21T06:50:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1252,
+    "completion_tokens": 680,
+    "total_tokens": 1932,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 228
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Keras",
+        "name": "Keras",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "New pluggable backend plan, upcoming MLX and PaddlePaddle backends; new backends are installed as add-on libraries",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "MLX",
+        "name": "MLX",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "upcoming MLX and PaddlePaddle backends",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "PaddlePaddle",
+        "name": "PaddlePaddle",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "upcoming MLX and PaddlePaddle backends",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pluggable backend",
+        "name": "pluggable backend architecture",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "New pluggable backend plan, upcoming MLX and PaddlePaddle backends; new backends are installed as add-on libraries",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "backend-agnostic implementations",
+        "name": "backend-agnostic op implementations",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "adding backend-agnostic implementations of all secondary ops",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "single harness",
+        "name": "op unit-test harness",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Streamlining unit testing for new ops; a single harness can now test all ops functionality like casting consistency, etc.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "KerasHub",
+        "name": "KerasHub",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Lots of new models available in KerasHub",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "PyGrain",
+        "name": "PyGrain",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Moving KerasHub away from tf-text preprocessing and adopting PyGrain instead",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "tf-text",
+        "name": "tf-text",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Moving KerasHub away from tf-text preprocessing and adopting PyGrain instead",
+        "ref": -1
+      }
+    ]
+  }
+}

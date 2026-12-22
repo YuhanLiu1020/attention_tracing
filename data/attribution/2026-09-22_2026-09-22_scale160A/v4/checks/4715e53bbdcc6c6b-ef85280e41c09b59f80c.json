@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T14:55:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 600,
+    "completion_tokens": 112,
+    "total_tokens": 712,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 216
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LLMs do not understand the physical world",
+        "LLMs do not understand the physical world. \nThey still don't."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "world models",
+        "We do have models that are beginning to understand the physical world. \nBut they are not LLMs. \nThey are world models."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "predict continuous abstract representations",
+        "The best ones are not generative and predict continuous abstract representations rather than discrete symbols."
+      ]
+    ]
+  }
+}

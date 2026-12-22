@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1320,
+    "completion_tokens": 80,
+    "total_tokens": 1400,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 168
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "real-time multimodal interaction",
+        "name": "real-time multimodal interaction",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We've made a lot of progress on real-time multimodal interaction.",
+        "ref": -1
+      }
+    ]
+  }
+}

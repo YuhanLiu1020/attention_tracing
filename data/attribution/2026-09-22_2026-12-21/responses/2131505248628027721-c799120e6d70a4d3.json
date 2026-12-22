@@ -1,0 +1,47 @@
+{
+  "unit_id": "2131505248628027721",
+  "at": "2026-12-21T06:50:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1287,
+    "completion_tokens": 152,
+    "total_tokens": 1439,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 263
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT 6.3",
+        "name": "GPT 6.3",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "GPT 6.3 is a model we worked hard for better ergonomics.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "hard to work with",
+        "name": "model ergonomics",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "Traditionally GPT models are smart but hard to work with.",
+        "ref": -1
+      }
+    ]
+  }
+}

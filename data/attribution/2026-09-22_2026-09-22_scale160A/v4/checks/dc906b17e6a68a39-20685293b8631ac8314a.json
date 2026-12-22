@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:08:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 555,
+    "completion_tokens": 123,
+    "total_tokens": 678,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 171
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "DeepSeek-V4.1-Flash",
+        "So glad to see a third party serving DeepSeek-V4.1-Flash with vLLM and reproducing our results!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "vLLM",
+        "Regardless, vLLM is the full-fledged serving engine that takes care of the heavy lifting."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Engram RDMA fetch bottleneck",
+        "Also love how the blog identifies DeepInfer's Engram RDMA fetch bottleneck, which we've observed and taken seriously as well."
+      ]
+    ]
+  }
+}

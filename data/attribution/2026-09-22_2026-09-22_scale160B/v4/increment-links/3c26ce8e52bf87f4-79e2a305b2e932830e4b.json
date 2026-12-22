@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:06:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2191,
+    "completion_tokens": 229,
+    "total_tokens": 2420,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 271
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Safety",
+        "SynthID Watermarking",
+        "在生成内容像素或信号中嵌入可检测水印以标识来源的防护技术。"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Safety",
+        "Watermark Removal Risk",
+        "生成内容水印被移除或规避所带来的安全风险。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Safety",
+        "Fuzzing Model Anomalies",
+        "通过模糊测试发现模型异常行为的安全检测方法。"
+      ],
+      [
+        3,
+        "NEST",
+        "AI Safety",
+        "Token Sequence Divergence",
+        "定位模型输出中偏离基线的 token 序列以识别异常。"
+      ],
+      [
+        4,
+        "NEST",
+        "Compute Infrastructure",
+        "TPU Architecture",
+        "张量处理器的核心、内存与向量单元架构及其计算瓶颈。"
+      ],
+      [
+        5,
+        "NEST",
+        "Compute Infrastructure",
+        "Vector Unit Throughput",
+        "加速器向量单元吞吐能力及其对非矩阵运算的影响。"
+      ],
+      [
+        6,
+        "NEST",
+        "Compute Infrastructure",
+        "Aws Trainium",
+        "AWS Trainium 加速器及其软件栈支持。"
+      ],
+      [
+        7,
+        "NEST",
+        "Compute Infrastructure",
+        "Amd GPU Support",
+        "AMD GPU 在机器学习框架中的官方支持与适配。"
+      ]
+    ]
+  }
+}

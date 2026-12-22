@@ -1,0 +1,58 @@
+{
+  "at": "2026-12-21T15:24:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 955,
+    "completion_tokens": 132,
+    "total_tokens": 1087,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 571
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Neon",
+        "Gemini 4 Neon is really good at performance optimization."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "performance optimization",
+        "Gemini 4 Neon is really good at performance optimization."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "autoresearch loop",
+        "Once it can measure its changes, you can let the autoresearch loop run on its own."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "optimization loop",
+        "Here is the prompt template I use to kick off an optimization loop with Gemini 4 Neon:"
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "context"
+      ],
+      [
+        6,
+        "context"
+      ]
+    ]
+  }
+}

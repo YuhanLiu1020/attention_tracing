@@ -1,0 +1,52 @@
+{
+  "at": "2026-12-22T03:25:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 570,
+    "completion_tokens": 83,
+    "total_tokens": 653,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 186
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Hermes",
+        "What makes you think it's specific to Hermes?"
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "adopt",
+        0,
+        "Astra",
+        "Astra really works great for me in hermes replaced opus with it just this week entirely"
+      ],
+      [
+        6,
+        "context"
+      ]
+    ]
+  }
+}

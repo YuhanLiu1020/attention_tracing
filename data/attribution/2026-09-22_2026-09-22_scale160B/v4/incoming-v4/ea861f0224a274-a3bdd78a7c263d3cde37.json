@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:59:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1945,
+    "completion_tokens": 100,
+    "total_tokens": 2045,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 665
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "clear definition of “tuning”",
+        "name": "Tuning Definition Ambiguity",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Imo it’s not trivial to have a clear definition of “tuning” here since there could be so many moving pieces and objectives",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "at": "2026-12-21T15:05:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 568,
+    "completion_tokens": 190,
+    "total_tokens": 758,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 184
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "@raydistributed",
+        "Impressive talk at KubeCon on how @hark_labs builds computer-use agents and multi-modal models. @kaihsunchen and Hao Jiang explain how they use @raydistributed  & @kubernetesio together for\n- data processing\n- training\n- evals\n- inference\n\nAll across autoscaling, heterogeneous clusters."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "@kubernetesio",
+        "Impressive talk at KubeCon on how @hark_labs builds computer-use agents and multi-modal models. @kaihsunchen and Hao Jiang explain how they use @raydistributed  & @kubernetesio together for\n- data processing\n- training\n- evals\n- inference\n\nAll across autoscaling, heterogeneous clusters."
+      ],
+      [
+        4,
+        "context"
+      ]
+    ]
+  }
+}

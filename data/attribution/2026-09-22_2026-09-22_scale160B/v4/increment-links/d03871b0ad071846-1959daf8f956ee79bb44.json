@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:07:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2314,
+    "completion_tokens": 160,
+    "total_tokens": 2474,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 394
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Test-Time Compute",
+        "Test-Time Compute Scaling",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Inference Efficiency",
+        "Compute Efficiency Claims",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Harnesses",
+        "Training Event Logging",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmark Harness Validity",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Score Compute Curve",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmark Score Validity",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "Evaluation Design",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Reasoning Models",
+        "Thinking Level Control",
+        ""
+      ],
+      [
+        8,
+        "MERGE",
+        "Test-Time Compute",
+        "Test-Time Compute",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Evaluation",
+        "Data-Informed Evaluation",
+        ""
+      ]
+    ]
+  }
+}

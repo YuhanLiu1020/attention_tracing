@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:22:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1965,
+    "completion_tokens": 180,
+    "total_tokens": 2145,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 685
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "finite MCMC steps",
+        "name": "Finite MCMC Mixing",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Instead of a hard constraint on consistency, finite MCMC steps basically reweights the base model by some function of the expert-prompted base model's distribution.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "infinite mixing",
+        "name": "Infinite MCMC Mixing",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "With infinite mixing, they'd basically end up back at sampling from the base model.",
+        "ref": -1
+      }
+    ]
+  }
+}

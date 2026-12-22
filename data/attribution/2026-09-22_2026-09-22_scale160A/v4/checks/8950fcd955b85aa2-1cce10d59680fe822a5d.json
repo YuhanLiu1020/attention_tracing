@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 499,
+    "completion_tokens": 53,
+    "total_tokens": 552,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 243
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Antigravity",
+        "Antigravity now has Voice mode powered by Gemini Live."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Gemini Live",
+        "Antigravity now has Voice mode powered by Gemini Live."
+      ]
+    ]
+  }
+}

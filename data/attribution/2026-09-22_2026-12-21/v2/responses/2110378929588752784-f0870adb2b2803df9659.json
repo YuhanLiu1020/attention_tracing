@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T10:41:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1579,
+    "completion_tokens": 404,
+    "total_tokens": 1983,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 427
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "autoregressive sampling",
+        "name": "autoregressive sampling",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "You can't solve real-world physical tasks through autoregressive sampling alone.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "hallucination",
+        "name": "hallucination in physical tasks",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The physical world is entirely unforgiving to hallucination or approximate pattern matching.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "causality",
+        "name": "causality",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "If we want actual autonomous robotics we have to engineer causality and discrete reasoning back into the loop.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "discrete reasoning",
+        "name": "discrete reasoning",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "If we want actual autonomous robotics we have to engineer causality and discrete reasoning back into the loop.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Aether AI",
+        "name": "Aether AI",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Biwei and the team at Aether AI is doing exactly the kind of foundational, non-consensus work the field actually needs right now.",
+        "ref": -1
+      }
+    ]
+  }
+}

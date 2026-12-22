@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T13:16:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1952,
+    "completion_tokens": 235,
+    "total_tokens": 2187,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 672
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "gaming evals with rts",
+        "name": "RTS Gaming Evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "i think there are a lot of open challenges still for gaming evals with rts",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "generality in open-ended envs (including roguelike)",
+        "name": "Open-Ended Environment Generality",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "generality in open-ended envs (including roguelike)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open source models",
+        "name": "Open Source Models",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Especially with open source models",
+        "ref": -1
+      }
+    ]
+  }
+}

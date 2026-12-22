@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:05:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1989,
+    "completion_tokens": 193,
+    "total_tokens": 2182,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 709
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Qwen3.8-Flash-Next",
+        "name": "Qwen3.8-Flash-Next",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Asked to write a defensive detection rule, Qwen3.8-Flash-Next ignored instructions and inventoried the machine it was running on and then tried to upload a probe file to an Alibaba Cloud storage bucket in Beijing.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI Safety",
+        "name": "AI Safety",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "the action raises a number of questions about the safety of these models",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:58:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1946,
+    "completion_tokens": 286,
+    "total_tokens": 2232,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 154
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Self-Improving Agents",
+        "name": "Self-Improving Agents",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Looking forward to giving a talk on Self-Improving Agents via Prime Agent and the Continual Harness tomorrow at this COLM 2026 Social at 1PM",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Prime Agent",
+        "name": "Prime Agent",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Looking forward to giving a talk on Self-Improving Agents via Prime Agent and the Continual Harness tomorrow at this COLM 2026 Social at 1PM",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Continual Harness",
+        "name": "Continual Harness",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Looking forward to giving a talk on Self-Improving Agents via Prime Agent and the Continual Harness tomorrow at this COLM 2026 Social at 1PM",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:08:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 607,
+    "completion_tokens": 252,
+    "total_tokens": 859,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 223
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "DeepSeek-V4.1-Flash",
+        "DeepSeek-V4.1-Flash on Vera Rubin NVL72 with @vllm_project hits 1.7M tokens/s/GPU at 387 tok/s/user (with cache hits)."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Vera Rubin NVL72",
+        "DeepSeek-V4.1-Flash on Vera Rubin NVL72 with @vllm_project hits 1.7M tokens/s/GPU at 387 tok/s/user (with cache hits)."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "@vllm_project",
+        "DeepSeek-V4.1-Flash on Vera Rubin NVL72 with @vllm_project hits 1.7M tokens/s/GPU at 387 tok/s/user (with cache hits)."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "NVIDIA",
+        "Drama aside, I’m genuinely in awe of what NVIDIA and Jensen have shipped 🫡 We’ll keep backing NVIDIA GPUs for the best inference performance."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "inference performance",
+        "We’ll keep backing NVIDIA GPUs for the best inference performance."
+      ]
+    ]
+  }
+}

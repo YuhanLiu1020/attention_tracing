@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:09:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1947,
+    "completion_tokens": 160,
+    "total_tokens": 2107,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 667
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Antigravity",
+        "name": "Antigravity",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Large Antigravity release for the weekend. We’ve closed the gap between local agents and remote agents.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "remote agents",
+        "name": "Remote Agents",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Remote agents now have browser use, scheduled actions, /swarm, and much more!",
+        "ref": -1
+      }
+    ]
+  }
+}

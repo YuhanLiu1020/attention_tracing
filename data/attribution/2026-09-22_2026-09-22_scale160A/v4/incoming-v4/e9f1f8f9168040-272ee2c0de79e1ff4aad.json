@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:22:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1980,
+    "completion_tokens": 285,
+    "total_tokens": 2265,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 700
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "current systems can’t really take advantage of intent as an argument",
+        "name": "Intent-Aware System Architecture",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I agree that current systems can’t really take advantage of intent as an argument; intent is a new piece of information.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "intent as an argument",
+        "name": "Intent as System Argument",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "intent is a new piece of information. It is an interesting research question to ask, how can we re architect systems to take advantage of this new information?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "prefetch data accordingly",
+        "name": "Intent-Driven Prefetching",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "if the database system knows what data the agent will access in the future, because the agent told the database, the database can prefetch data accordingly.",
+        "ref": -1
+      }
+    ]
+  }
+}

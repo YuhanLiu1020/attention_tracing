@@ -1,0 +1,3545 @@
+{
+  "watch": [
+    {
+      "target_date": "2026-10-08",
+      "topic_id": "parent:2e4f1b2b779171d449c0",
+      "topic": "Model Architectures",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.1875,
+      "baseline_share": 0.020175438596491225,
+      "delta": 0.16732456140350876,
+      "momentum": 9.293478260869566,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-313b7de74728fb11146f588f",
+          null
+        ],
+        [
+          "inc-f66ebcf82b2d48c9561bad82",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-08",
+      "topic_id": "parent:48a76e4e1c92dec2085e",
+      "topic": "Theorem Proving",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.09375,
+      "baseline_share": 0.017543859649122806,
+      "delta": 0.0762061403508772,
+      "momentum": 5.34375,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-92ad449461a2115fbded981f",
+          null
+        ],
+        [
+          "inc-b19e1bd3a0f9e3fd76a7e153",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-08",
+      "topic_id": "parent:77a9515d7309ffc1b511",
+      "topic": "Learning Generalization",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.09134615384615385,
+      "baseline_share": 0.008771929824561405,
+      "delta": 0.08257422402159245,
+      "momentum": 10.413461538461538,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 4,
+      "events": [],
+      "refs": [
+        [
+          "inc-3124f9e1f81705aee74e848a",
+          null
+        ],
+        [
+          "inc-22655566ad3e70e0d5378ce1",
+          null
+        ],
+        [
+          "inc-fa1324425a99d52781475a5a",
+          null
+        ],
+        [
+          "inc-1e84ccb8fdc37fbe755c7320",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-08",
+      "topic_id": "parent:a87258e44a1ef5c078b1",
+      "topic": "Capability Evaluation",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.14423076923076922,
+      "baseline_share": 0.043859649122807015,
+      "delta": 0.1003711201079622,
+      "momentum": 3.2884615384615383,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-88b4a7c3923612bef47bc43d",
+          null
+        ],
+        [
+          "inc-3b74793febed76981fee1e1b",
+          null
+        ],
+        [
+          "inc-3d580c2d6691ff41f949d1a3",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-08",
+      "topic_id": "parent:f85d2769bba3ba882414",
+      "topic": "Reinforcement Learning",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.1875,
+      "baseline_share": 0.017543859649122806,
+      "delta": 0.1699561403508772,
+      "momentum": 10.6875,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-084d21bdd89dbb4117188329",
+          null
+        ],
+        [
+          "inc-6386ab66786c7cd8dd207f42",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-09",
+      "topic_id": "parent:77a9515d7309ffc1b511",
+      "topic": "Learning Generalization",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.09791666666666667,
+      "baseline_share": 0.007936507936507938,
+      "delta": 0.08998015873015873,
+      "momentum": 12.337499999999999,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-10-08",
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 3,
+      "conversations": 5,
+      "events": [],
+      "refs": [
+        [
+          "inc-3124f9e1f81705aee74e848a",
+          null
+        ],
+        [
+          "inc-22655566ad3e70e0d5378ce1",
+          null
+        ],
+        [
+          "inc-fa1324425a99d52781475a5a",
+          null
+        ],
+        [
+          "inc-1e84ccb8fdc37fbe755c7320",
+          null
+        ],
+        [
+          "inc-c4b4ff0768d0abcbff25f118",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-09",
+      "topic_id": "parent:a87258e44a1ef5c078b1",
+      "topic": "Capability Evaluation",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.11458333333333333,
+      "baseline_share": 0.023809523809523808,
+      "delta": 0.09077380952380952,
+      "momentum": 4.8125,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-10-08",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 3,
+      "conversations": 4,
+      "events": [],
+      "refs": [
+        [
+          "inc-88b4a7c3923612bef47bc43d",
+          null
+        ],
+        [
+          "inc-3b74793febed76981fee1e1b",
+          null
+        ],
+        [
+          "inc-3d580c2d6691ff41f949d1a3",
+          null
+        ],
+        [
+          "inc-4bea2df3017ba72769ab04e4",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-10",
+      "topic_id": "parent:2e4f1b2b779171d449c0",
+      "topic": "Model Architectures",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.16483516483516483,
+      "baseline_share": 0.048711755233494365,
+      "delta": 0.11612340960167047,
+      "momentum": 3.383888838434293,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-10-08",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-f66ebcf82b2d48c9561bad82",
+          null
+        ],
+        [
+          "inc-183487d6e0bc0f18ccfab786",
+          "new"
+        ],
+        [
+          "inc-809ba36993e893baca9385c1",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-10",
+      "topic_id": "parent:a87258e44a1ef5c078b1",
+      "topic": "Capability Evaluation",
+      "breadth": 3,
+      "active_authors": 7,
+      "mean_share": 0.10146520146520147,
+      "baseline_share": 0.030193236714975844,
+      "delta": 0.07127196475022562,
+      "momentum": 3.3605274725274725,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-10-08",
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 3,
+      "conversations": 4,
+      "events": [],
+      "refs": [
+        [
+          "inc-3b74793febed76981fee1e1b",
+          null
+        ],
+        [
+          "inc-3d580c2d6691ff41f949d1a3",
+          null
+        ],
+        [
+          "inc-4bea2df3017ba72769ab04e4",
+          null
+        ],
+        [
+          "inc-f3f18f9d08ea9480746fa4ce",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-10",
+      "topic_id": "parent:e811c7c0818c5cb11665",
+      "topic": "ML Systems",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.19047619047619047,
+      "baseline_share": 0.011674718196457327,
+      "delta": 0.17880147227973314,
+      "momentum": 16.31527093596059,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-0385206e1dee34dddf124560",
+          "new"
+        ],
+        [
+          "inc-6046b70a6a826504ed08dd59",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-10",
+      "topic_id": "parent:f52c4ff2732f7f3ea039",
+      "topic": "Training Data",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.05714285714285714,
+      "baseline_share": 0.0035842293906810036,
+      "delta": 0.05355862775217614,
+      "momentum": 15.942857142857143,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-1066d9742f2ebbb859a8ad15",
+          null
+        ],
+        [
+          "inc-41219a53c431aa305d084c45",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-11",
+      "topic_id": "parent:e811c7c0818c5cb11665",
+      "topic": "ML Systems",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.3333333333333333,
+      "baseline_share": 0.01036682615629984,
+      "delta": 0.32296650717703346,
+      "momentum": 32.15384615384615,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-10-10",
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-0385206e1dee34dddf124560",
+          null
+        ],
+        [
+          "inc-6046b70a6a826504ed08dd59",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-12",
+      "topic_id": "parent:77a9515d7309ffc1b511",
+      "topic": "Learning Generalization",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.09999999999999999,
+      "baseline_share": 0.015107212475633527,
+      "delta": 0.08489278752436646,
+      "momentum": 6.619354838709677,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-10-08",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-eb9cf918a61358238d5e19e5",
+          null
+        ],
+        [
+          "inc-741c3f47131edb488d8af0e4",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-12",
+      "topic_id": "parent:e811c7c0818c5cb11665",
+      "topic": "ML Systems",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.2222222222222222,
+      "baseline_share": 0.01023391812865497,
+      "delta": 0.21198830409356723,
+      "momentum": 21.714285714285715,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-10-10",
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-0385206e1dee34dddf124560",
+          null
+        ],
+        [
+          "inc-6046b70a6a826504ed08dd59",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-12",
+      "topic_id": "parent:f8553a402568ab68c735",
+      "topic": "Software Testing",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.07222222222222223,
+      "baseline_share": 0.0014619883040935672,
+      "delta": 0.07076023391812866,
+      "momentum": 49.400000000000006,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-8d2629810f4d6f7a69f51841",
+          null
+        ],
+        [
+          "inc-42051a3e73abd102ae7e80d1",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-14",
+      "topic_id": "parent:644add8e79121a1c5e79",
+      "topic": "AI Safety",
+      "breadth": 2,
+      "active_authors": 5,
+      "mean_share": 0.23333333333333334,
+      "baseline_share": 0.06655931293612453,
+      "delta": 0.1667740203972088,
+      "momentum": 3.5056451612903223,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-645d24bbd56979edc498e1a8",
+          "new"
+        ],
+        [
+          "inc-f8d2546144698d9068cfe7fa",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-15",
+      "topic_id": "parent:644add8e79121a1c5e79",
+      "topic": "AI Safety",
+      "breadth": 3,
+      "active_authors": 9,
+      "mean_share": 0.24074074074074073,
+      "baseline_share": 0.0704745666382495,
+      "delta": 0.17026617410249123,
+      "momentum": 3.415994623655914,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-10-14",
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-645d24bbd56979edc498e1a8",
+          null
+        ],
+        [
+          "inc-f8d2546144698d9068cfe7fa",
+          null
+        ],
+        [
+          "inc-54dd2072d3ba3dab38e1e8cf",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-16",
+      "topic_id": "parent:644add8e79121a1c5e79",
+      "topic": "AI Safety",
+      "breadth": 3,
+      "active_authors": 10,
+      "mean_share": 0.16666666666666669,
+      "baseline_share": 0.012379227053140096,
+      "delta": 0.1542874396135266,
+      "momentum": 13.463414634146343,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "accelerated",
+      "previous_watch": "2026-10-14",
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-645d24bbd56979edc498e1a8",
+          null
+        ],
+        [
+          "inc-f8d2546144698d9068cfe7fa",
+          null
+        ],
+        [
+          "inc-54dd2072d3ba3dab38e1e8cf",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-16",
+      "topic_id": "parent:a1a5fd04a178c86df3dc",
+      "topic": "AI Economics",
+      "breadth": 2,
+      "active_authors": 10,
+      "mean_share": 0.08333333333333333,
+      "baseline_share": 0.00625,
+      "delta": 0.07708333333333332,
+      "momentum": 13.333333333333332,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-0aa1db7e427fe9d08ed3c0c3",
+          null
+        ],
+        [
+          "inc-bb73fc8eedbd942a6d2f889f",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-17",
+      "topic_id": "parent:e603ebae9c68a33f56af",
+      "topic": "Agent Applications",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.10416666666666666,
+      "baseline_share": 0.001838235294117647,
+      "delta": 0.10232843137254902,
+      "momentum": 56.666666666666664,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-bbe83fcab63625ba42fe259e",
+          null
+        ],
+        [
+          "inc-3e907127a1eee31099b5a533",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-19",
+      "topic_id": "parent:c7b4703b12fb44fa223b",
+      "topic": "Agent Harnesses",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.3333333333333333,
+      "baseline_share": 0.011764705882352941,
+      "delta": 0.32156862745098036,
+      "momentum": 28.333333333333332,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-b5d34af5789db3f1d6b783ce",
+          null
+        ],
+        [
+          "inc-034420e2fcf8babe0b8fc4d8",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-20",
+      "topic_id": "parent:c7b4703b12fb44fa223b",
+      "topic": "Agent Harnesses",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.25,
+      "baseline_share": 0.011764705882352941,
+      "delta": 0.23823529411764705,
+      "momentum": 21.25,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-10-19",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-b5d34af5789db3f1d6b783ce",
+          null
+        ],
+        [
+          "inc-034420e2fcf8babe0b8fc4d8",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-24",
+      "topic_id": "parent:8c3d768957184f909edf",
+      "topic": "Machine Intelligence",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.16666666666666666,
+      "baseline_share": 0.015873015873015872,
+      "delta": 0.15079365079365079,
+      "momentum": 10.5,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 4,
+      "events": [],
+      "refs": [
+        [
+          "inc-12a2ff9e05a13907cb74437e",
+          "new"
+        ],
+        [
+          "inc-8f24ef7ae717d5dc182f686d",
+          "new"
+        ],
+        [
+          "inc-1895d5d6b95131f659bf64f4",
+          "new"
+        ],
+        [
+          "inc-10576eca7a047d8d718a5b94",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-24",
+      "topic_id": "parent:a87258e44a1ef5c078b1",
+      "topic": "Capability Evaluation",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.10416666666666666,
+      "baseline_share": 0.019206349206349206,
+      "delta": 0.08496031746031746,
+      "momentum": 5.423553719008264,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-10-08",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-e120a460d96d9fe732371514",
+          null
+        ],
+        [
+          "inc-65f1467becef43a96cc07459",
+          "new"
+        ],
+        [
+          "inc-f0a8b41522576038ac931042",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-24",
+      "topic_id": "parent:b1806c066c2f5adcde09",
+      "topic": "Inference Efficiency",
+      "breadth": 3,
+      "active_authors": 8,
+      "mean_share": 0.3125,
+      "baseline_share": 0.019393939393939394,
+      "delta": 0.2931060606060606,
+      "momentum": 16.11328125,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 4,
+      "events": [],
+      "refs": [
+        [
+          "inc-ce4da345cb87c04010f4ec30",
+          null
+        ],
+        [
+          "inc-be2ab2ff32c9db8326fd631c",
+          "new"
+        ],
+        [
+          "inc-afcb1bb888906646a24e07a2",
+          "new"
+        ],
+        [
+          "inc-72ff0f6a03a30236d1f05505",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-25",
+      "topic_id": "parent:8c3d768957184f909edf",
+      "topic": "Machine Intelligence",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.2222222222222222,
+      "baseline_share": 0.00980392156862745,
+      "delta": 0.21241830065359477,
+      "momentum": 22.666666666666664,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "accelerated",
+      "previous_watch": "2026-10-24",
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 4,
+      "events": [],
+      "refs": [
+        [
+          "inc-12a2ff9e05a13907cb74437e",
+          null
+        ],
+        [
+          "inc-8f24ef7ae717d5dc182f686d",
+          null
+        ],
+        [
+          "inc-1895d5d6b95131f659bf64f4",
+          null
+        ],
+        [
+          "inc-10576eca7a047d8d718a5b94",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-25",
+      "topic_id": "parent:b1806c066c2f5adcde09",
+      "topic": "Inference Efficiency",
+      "breadth": 3,
+      "active_authors": 6,
+      "mean_share": 0.4166666666666667,
+      "baseline_share": 0.017112299465240642,
+      "delta": 0.39955436720142606,
+      "momentum": 24.348958333333332,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-10-24",
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 3,
+      "conversations": 5,
+      "events": [],
+      "refs": [
+        [
+          "inc-ce4da345cb87c04010f4ec30",
+          null
+        ],
+        [
+          "inc-be2ab2ff32c9db8326fd631c",
+          null
+        ],
+        [
+          "inc-afcb1bb888906646a24e07a2",
+          null
+        ],
+        [
+          "inc-72ff0f6a03a30236d1f05505",
+          null
+        ],
+        [
+          "inc-7acf8045eaf45a337067ac8d",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-26",
+      "topic_id": "parent:8c3d768957184f909edf",
+      "topic": "Machine Intelligence",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.19047619047619047,
+      "baseline_share": 0.011111111111111112,
+      "delta": 0.17936507936507937,
+      "momentum": 17.142857142857142,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-10-25",
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 4,
+      "events": [],
+      "refs": [
+        [
+          "inc-12a2ff9e05a13907cb74437e",
+          null
+        ],
+        [
+          "inc-8f24ef7ae717d5dc182f686d",
+          null
+        ],
+        [
+          "inc-1895d5d6b95131f659bf64f4",
+          null
+        ],
+        [
+          "inc-10576eca7a047d8d718a5b94",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-26",
+      "topic_id": "parent:b1806c066c2f5adcde09",
+      "topic": "Inference Efficiency",
+      "breadth": 3,
+      "active_authors": 7,
+      "mean_share": 0.38095238095238093,
+      "baseline_share": 0.04393939393939394,
+      "delta": 0.337012987012987,
+      "momentum": 8.669950738916256,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-10-24",
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 3,
+      "conversations": 6,
+      "events": [],
+      "refs": [
+        [
+          "inc-be2ab2ff32c9db8326fd631c",
+          null
+        ],
+        [
+          "inc-afcb1bb888906646a24e07a2",
+          null
+        ],
+        [
+          "inc-72ff0f6a03a30236d1f05505",
+          null
+        ],
+        [
+          "inc-7acf8045eaf45a337067ac8d",
+          null
+        ],
+        [
+          "inc-ed506fdfeffa6a469eaf5c8f",
+          "new"
+        ],
+        [
+          "inc-faf4b7007e83515319518420",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-27",
+      "topic_id": "parent:b1806c066c2f5adcde09",
+      "topic": "Inference Efficiency",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.27777777777777773,
+      "baseline_share": 0.08888888888888889,
+      "delta": 0.18888888888888883,
+      "momentum": 3.1249999999999996,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-10-24",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-7acf8045eaf45a337067ac8d",
+          null
+        ],
+        [
+          "inc-ed506fdfeffa6a469eaf5c8f",
+          null
+        ],
+        [
+          "inc-faf4b7007e83515319518420",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-29",
+      "topic_id": "parent:c75faa1b1d51fbb45b4f",
+      "topic": "Open Research",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.14583333333333334,
+      "baseline_share": 0.017543859649122806,
+      "delta": 0.12828947368421054,
+      "momentum": 8.312500000000002,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-e53a18f670aa0b13c9076957",
+          null
+        ],
+        [
+          "inc-202ab077766704d2318c56f9",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-29",
+      "topic_id": "parent:c7b4703b12fb44fa223b",
+      "topic": "Agent Harnesses",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.25,
+      "baseline_share": 0.07894736842105263,
+      "delta": 0.17105263157894737,
+      "momentum": 3.166666666666667,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-10-19",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-296f78177a255e54cc76386c",
+          null
+        ],
+        [
+          "inc-952c99ba05e22e3558bc739e",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-30",
+      "topic_id": "parent:c75faa1b1d51fbb45b4f",
+      "topic": "Open Research",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.16666666666666669,
+      "baseline_share": 0.016666666666666666,
+      "delta": 0.15000000000000002,
+      "momentum": 10.000000000000002,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-10-29",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-e53a18f670aa0b13c9076957",
+          null
+        ],
+        [
+          "inc-202ab077766704d2318c56f9",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-10-30",
+      "topic_id": "parent:c7b4703b12fb44fa223b",
+      "topic": "Agent Harnesses",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.2857142857142857,
+      "baseline_share": 0.075,
+      "delta": 0.2107142857142857,
+      "momentum": 3.8095238095238093,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-10-29",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-296f78177a255e54cc76386c",
+          null
+        ],
+        [
+          "inc-952c99ba05e22e3558bc739e",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-02",
+      "topic_id": "parent:644add8e79121a1c5e79",
+      "topic": "AI Safety",
+      "breadth": 3,
+      "active_authors": 8,
+      "mean_share": 0.2638888888888889,
+      "baseline_share": 0.1105263157894737,
+      "delta": 0.1533625730994152,
+      "momentum": 2.3875661375661372,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-10-16",
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 3,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-ff756119f193e9f883c027e4",
+          null
+        ],
+        [
+          "inc-9698769c7f66d67cc773efbe",
+          null
+        ],
+        [
+          "inc-2d03a59f51bcfe779a3a7b1c",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-04",
+      "topic_id": "parent:2e4f1b2b779171d449c0",
+      "topic": "Model Architectures",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.21428571428571427,
+      "baseline_share": 0.028070175438596492,
+      "delta": 0.18621553884711778,
+      "momentum": 7.633928571428571,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-10-08",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-2c7176531cd74539e181bd57",
+          null
+        ],
+        [
+          "inc-dbda4d7e851344bd935daff0",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-04",
+      "topic_id": "parent:b1806c066c2f5adcde09",
+      "topic": "Inference Efficiency",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.2857142857142857,
+      "baseline_share": 0.14122807017543862,
+      "delta": 0.14448621553884708,
+      "momentum": 2.0230700976042586,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-10-24",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-41ecc446c43b3a39cc13cb05",
+          null
+        ],
+        [
+          "inc-2f4d23e4137e550002ea6c6e",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-04",
+      "topic_id": "parent:e603ebae9c68a33f56af",
+      "topic": "Agent Applications",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.15714285714285717,
+      "baseline_share": 0.013815789473684212,
+      "delta": 0.14332706766917297,
+      "momentum": 11.374149659863946,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-10-17",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-9eaf14f7dd581879e6e6ca1f",
+          null
+        ],
+        [
+          "inc-6fd2231dfebc5d8caa0d4357",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-05",
+      "topic_id": "parent:2e4f1b2b779171d449c0",
+      "topic": "Model Architectures",
+      "breadth": 2,
+      "active_authors": 5,
+      "mean_share": 0.3,
+      "baseline_share": 0.022916666666666665,
+      "delta": 0.27708333333333335,
+      "momentum": 13.090909090909092,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-04",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-2c7176531cd74539e181bd57",
+          null
+        ],
+        [
+          "inc-dbda4d7e851344bd935daff0",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-05",
+      "topic_id": "parent:e603ebae9c68a33f56af",
+      "topic": "Agent Applications",
+      "breadth": 2,
+      "active_authors": 5,
+      "mean_share": 0.24,
+      "baseline_share": 0.012380952380952381,
+      "delta": 0.2276190476190476,
+      "momentum": 19.384615384615383,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-04",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-9eaf14f7dd581879e6e6ca1f",
+          null
+        ],
+        [
+          "inc-6fd2231dfebc5d8caa0d4357",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-06",
+      "topic_id": "parent:f85d2769bba3ba882414",
+      "topic": "Reinforcement Learning",
+      "breadth": 2,
+      "active_authors": 5,
+      "mean_share": 0.16666666666666666,
+      "baseline_share": 0.006578947368421052,
+      "delta": 0.1600877192982456,
+      "momentum": 25.333333333333332,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-10-08",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-8112851fd96013ab9527f0f4",
+          null
+        ],
+        [
+          "inc-d5de6a42396ec4ae782da425",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-09",
+      "topic_id": "parent:2e4f1b2b779171d449c0",
+      "topic": "Model Architectures",
+      "breadth": 2,
+      "active_authors": 5,
+      "mean_share": 0.2,
+      "baseline_share": 0.06666666666666667,
+      "delta": 0.13333333333333336,
+      "momentum": 3.0,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-11-04",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-187614e288408e9c8e653491",
+          null
+        ],
+        [
+          "inc-9d18629e6496343d7b94cf28",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-10",
+      "topic_id": "parent:2e4f1b2b779171d449c0",
+      "topic": "Model Architectures",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.16666666666666666,
+      "baseline_share": 0.08333333333333333,
+      "delta": 0.08333333333333333,
+      "momentum": 2.0,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-09",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-187614e288408e9c8e653491",
+          null
+        ],
+        [
+          "inc-9d18629e6496343d7b94cf28",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-12",
+      "topic_id": "parent:102ef76177ccbf3d15f5",
+      "topic": "Agent Orchestration",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.125,
+      "baseline_share": 0.027777777777777776,
+      "delta": 0.09722222222222222,
+      "momentum": 4.5,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 5,
+      "events": [],
+      "refs": [
+        [
+          "inc-48606b53a92deb3558637cfc",
+          null
+        ],
+        [
+          "inc-18941ba2942bfb5ab33bf628",
+          null
+        ],
+        [
+          "inc-8d3800df94563f00eeec26a7",
+          null
+        ],
+        [
+          "inc-4067d027e201c6679a1f37b1",
+          null
+        ],
+        [
+          "inc-318941066346d82691f56ad9",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-12",
+      "topic_id": "parent:e603ebae9c68a33f56af",
+      "topic": "Agent Applications",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.140625,
+      "baseline_share": 0.03260869565217391,
+      "delta": 0.10801630434782608,
+      "momentum": 4.3125,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-11-04",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-b535645b6c1ca30384ffc389",
+          null
+        ],
+        [
+          "inc-057d193a24b2eea7da5f573a",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-13",
+      "topic_id": "parent:e603ebae9c68a33f56af",
+      "topic": "Agent Applications",
+      "breadth": 3,
+      "active_authors": 7,
+      "mean_share": 0.30357142857142855,
+      "baseline_share": 0.034759358288770054,
+      "delta": 0.2688120702826585,
+      "momentum": 8.733516483516484,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "accelerated",
+      "previous_watch": "2026-11-12",
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-b535645b6c1ca30384ffc389",
+          null
+        ],
+        [
+          "inc-057d193a24b2eea7da5f573a",
+          null
+        ],
+        [
+          "inc-66ee0173018d83f2f1194462",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-14",
+      "topic_id": "parent:48a76e4e1c92dec2085e",
+      "topic": "Theorem Proving",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.08888888888888889,
+      "baseline_share": 0.0196078431372549,
+      "delta": 0.06928104575163399,
+      "momentum": 4.533333333333333,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-10-08",
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-6894a61f3ec1b9d2e48871d3",
+          "new"
+        ],
+        [
+          "inc-f2bfa1d837e1ae89c566bd54",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-14",
+      "topic_id": "parent:e603ebae9c68a33f56af",
+      "topic": "Agent Applications",
+      "breadth": 3,
+      "active_authors": 6,
+      "mean_share": 0.3055555555555555,
+      "baseline_share": 0.07005347593582888,
+      "delta": 0.23550207961972663,
+      "momentum": 4.361747243426632,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-13",
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-057d193a24b2eea7da5f573a",
+          null
+        ],
+        [
+          "inc-66ee0173018d83f2f1194462",
+          null
+        ],
+        [
+          "inc-b06caab16af8b737d7a3c809",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-15",
+      "topic_id": "parent:48a76e4e1c92dec2085e",
+      "topic": "Theorem Proving",
+      "breadth": 2,
+      "active_authors": 4,
+      "mean_share": 0.1,
+      "baseline_share": 0.017543859649122806,
+      "delta": 0.0824561403508772,
+      "momentum": 5.700000000000001,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-14",
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-6894a61f3ec1b9d2e48871d3",
+          null
+        ],
+        [
+          "inc-f2bfa1d837e1ae89c566bd54",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-16",
+      "topic_id": "parent:102ef76177ccbf3d15f5",
+      "topic": "Agent Orchestration",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.125,
+      "baseline_share": 0.05092592592592593,
+      "delta": 0.07407407407407407,
+      "momentum": 2.454545454545454,
+      "strong_ratio": 0.3333333333333333,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-12",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-a281d7bd45b1989a06fcc5ab",
+          "new"
+        ],
+        [
+          "inc-0a27b9abefc43ea5028b30b3",
+          null
+        ],
+        [
+          "inc-34e4a7d01c9b38c9dad6d395",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-16",
+      "topic_id": "parent:e603ebae9c68a33f56af",
+      "topic": "Agent Applications",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.16071428571428573,
+      "baseline_share": 0.0775462962962963,
+      "delta": 0.08316798941798943,
+      "momentum": 2.072494669509595,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-13",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-b06caab16af8b737d7a3c809",
+          null
+        ],
+        [
+          "inc-8cee24ae5ced3c16d97684e2",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-16",
+      "topic_id": "parent:f85d2769bba3ba882414",
+      "topic": "Reinforcement Learning",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.16071428571428573,
+      "baseline_share": 0.02199074074074074,
+      "delta": 0.138723544973545,
+      "momentum": 7.30827067669173,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-11-06",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-f4f71ca035bb5c69314d9ad9",
+          null
+        ],
+        [
+          "inc-6c197932d994e73b0555f1e9",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-18",
+      "topic_id": "parent:a1a5fd04a178c86df3dc",
+      "topic": "AI Economics",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.25,
+      "baseline_share": 0.00989010989010989,
+      "delta": 0.24010989010989012,
+      "momentum": 25.27777777777778,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-10-16",
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-43c66d76fc2e3039ebdcf1a8",
+          "new"
+        ],
+        [
+          "inc-e2cf9430e7cfd5c53a978bc1",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-18",
+      "topic_id": "parent:c75faa1b1d51fbb45b4f",
+      "topic": "Open Research",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.10416666666666666,
+      "baseline_share": 0.008333333333333333,
+      "delta": 0.09583333333333333,
+      "momentum": 12.499999999999998,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-10-29",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-2a8b38576084b92dafd6ec2b",
+          null
+        ],
+        [
+          "inc-d0c036b361ebb85a4a1ca03f",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-19",
+      "topic_id": "parent:a1a5fd04a178c86df3dc",
+      "topic": "AI Economics",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.2857142857142857,
+      "baseline_share": 0.008888888888888889,
+      "delta": 0.2768253968253968,
+      "momentum": 32.14285714285714,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-18",
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-43c66d76fc2e3039ebdcf1a8",
+          null
+        ],
+        [
+          "inc-e2cf9430e7cfd5c53a978bc1",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-20",
+      "topic_id": "parent:102ef76177ccbf3d15f5",
+      "topic": "Agent Orchestration",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.17142857142857143,
+      "baseline_share": 0.07700892857142858,
+      "delta": 0.09441964285714285,
+      "momentum": 2.226086956521739,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-11-12",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-1f67f9b1cb73ff509adb4416",
+          null
+        ],
+        [
+          "inc-278cce42fbb16494433e813f",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-20",
+      "topic_id": "parent:a1a5fd04a178c86df3dc",
+      "topic": "AI Economics",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.17142857142857143,
+      "baseline_share": 0.00390625,
+      "delta": 0.16752232142857143,
+      "momentum": 43.885714285714286,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-18",
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-43c66d76fc2e3039ebdcf1a8",
+          null
+        ],
+        [
+          "inc-e2cf9430e7cfd5c53a978bc1",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-22",
+      "topic_id": "parent:2e4f1b2b779171d449c0",
+      "topic": "Model Architectures",
+      "breadth": 3,
+      "active_authors": 5,
+      "mean_share": 0.25,
+      "baseline_share": 0.06875,
+      "delta": 0.18125,
+      "momentum": 3.6363636363636362,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-11-09",
+      "quality": "thin",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 5,
+      "events": [],
+      "refs": [
+        [
+          "inc-49279de3c662afe6577408b4",
+          null
+        ],
+        [
+          "inc-88bcff4f2301fe0a2f5e33cc",
+          null
+        ],
+        [
+          "inc-604b4e230321e2a09b0c76b7",
+          null
+        ],
+        [
+          "inc-f3e1372c2dcd26ef05b677fb",
+          null
+        ],
+        [
+          "inc-7694cd37ce37c0d06db34977",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-22",
+      "topic_id": "parent:d93ac3f64eb05395338a",
+      "topic": "Test-Time Compute",
+      "breadth": 2,
+      "active_authors": 5,
+      "mean_share": 0.1,
+      "baseline_share": 0.0125,
+      "delta": 0.08750000000000001,
+      "momentum": 8.0,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 6,
+      "events": [],
+      "refs": [
+        [
+          "inc-3cc891fd2f8397a8c6597a55",
+          null
+        ],
+        [
+          "inc-cfc11ef592a4c8929b223dc4",
+          "new"
+        ],
+        [
+          "inc-ed8740bb82cfb15de428462b",
+          "new"
+        ],
+        [
+          "inc-0cd4c96a1636a62ea79cc7e2",
+          "new"
+        ],
+        [
+          "inc-7187ec79701d6f5f00b7f08e",
+          "new"
+        ],
+        [
+          "inc-057db106c3291ca056214b94",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-22",
+      "topic_id": "parent:dc1719f55b5777b16134",
+      "topic": "Scaling Laws",
+      "breadth": 2,
+      "active_authors": 5,
+      "mean_share": 0.08,
+      "baseline_share": 0.011057692307692308,
+      "delta": 0.06894230769230769,
+      "momentum": 7.234782608695652,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 3,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-2f2a2b30f246705da72edf7f",
+          null
+        ],
+        [
+          "inc-3d04413d11041454740c1809",
+          null
+        ],
+        [
+          "inc-0c4c1297b225c843bc066ae8",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-23",
+      "topic_id": "parent:93b174ffb9e4a9be2d0b",
+      "topic": "Context Engineering",
+      "breadth": 2,
+      "active_authors": 5,
+      "mean_share": 0.08666666666666667,
+      "baseline_share": 0.010526315789473684,
+      "delta": 0.07614035087719298,
+      "momentum": 8.233333333333334,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-5bc564ab9c352edca0a47417",
+          null
+        ],
+        [
+          "inc-4be521995dc6bff35f39070d",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-23",
+      "topic_id": "parent:d93ac3f64eb05395338a",
+      "topic": "Test-Time Compute",
+      "breadth": 2,
+      "active_authors": 5,
+      "mean_share": 0.1118279569892473,
+      "baseline_share": 0.009523809523809523,
+      "delta": 0.10230414746543778,
+      "momentum": 11.741935483870968,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-22",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 3,
+      "conversations": 8,
+      "events": [],
+      "refs": [
+        [
+          "inc-3cc891fd2f8397a8c6597a55",
+          null
+        ],
+        [
+          "inc-cfc11ef592a4c8929b223dc4",
+          null
+        ],
+        [
+          "inc-ed8740bb82cfb15de428462b",
+          null
+        ],
+        [
+          "inc-0cd4c96a1636a62ea79cc7e2",
+          null
+        ],
+        [
+          "inc-7187ec79701d6f5f00b7f08e",
+          null
+        ],
+        [
+          "inc-057db106c3291ca056214b94",
+          null
+        ],
+        [
+          "inc-99bb67048008525df64b3d7d",
+          null
+        ],
+        [
+          "inc-1df55529421dbc5562b181b8",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-24",
+      "topic_id": "parent:48a76e4e1c92dec2085e",
+      "topic": "Theorem Proving",
+      "breadth": 3,
+      "active_authors": 5,
+      "mean_share": 0.11102150537634407,
+      "baseline_share": 0.028956228956228954,
+      "delta": 0.08206527642011512,
+      "momentum": 3.8341147786946737,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-11-14",
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 3,
+      "conversations": 5,
+      "events": [],
+      "refs": [
+        [
+          "inc-05304d8ea29c029540739dfe",
+          null
+        ],
+        [
+          "inc-c523c8486d77be139711de03",
+          null
+        ],
+        [
+          "inc-722f2598c15e577493b18057",
+          null
+        ],
+        [
+          "inc-0175d649fa1a93cfa8a90926",
+          null
+        ],
+        [
+          "inc-f67232ee43c032235fbb5205",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-25",
+      "topic_id": "parent:48a76e4e1c92dec2085e",
+      "topic": "Theorem Proving",
+      "breadth": 4,
+      "active_authors": 8,
+      "mean_share": 0.13035714285714287,
+      "baseline_share": 0.033889502310554945,
+      "delta": 0.09646764054658792,
+      "momentum": 3.8465345894602563,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-24",
+      "quality": "topic",
+      "independent_proxy": 4,
+      "low_sample": false,
+      "active_days": 3,
+      "conversations": 4,
+      "events": [],
+      "refs": [
+        [
+          "inc-722f2598c15e577493b18057",
+          null
+        ],
+        [
+          "inc-0175d649fa1a93cfa8a90926",
+          null
+        ],
+        [
+          "inc-f67232ee43c032235fbb5205",
+          null
+        ],
+        [
+          "inc-330466c52acd8a5658e25295",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-25",
+      "topic_id": "parent:f3efd8aa5135338e14f8",
+      "topic": "Post-Training Methods",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.14166666666666666,
+      "baseline_share": 0.035897435897435895,
+      "delta": 0.10576923076923077,
+      "momentum": 3.9464285714285716,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-8b4349007931a0e1444efb9f",
+          null
+        ],
+        [
+          "inc-bea246762de1c2d43285f96f",
+          null
+        ],
+        [
+          "inc-2b929a6da55269a7c7ccf410",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-26",
+      "topic_id": "parent:2e4f1b2b779171d449c0",
+      "topic": "Model Architectures",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.19444444444444445,
+      "baseline_share": 0.04450113378684807,
+      "delta": 0.14994331065759636,
+      "momentum": 4.369426751592357,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-22",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-4def677ac8dcb5d2cc7497a9",
+          null
+        ],
+        [
+          "inc-5cc31e92dc6c25a3045cf853",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-26",
+      "topic_id": "parent:48a76e4e1c92dec2085e",
+      "topic": "Theorem Proving",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.125,
+      "baseline_share": 0.05625128839414554,
+      "delta": 0.06874871160585447,
+      "momentum": 2.222171323866239,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-24",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 3,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-f67232ee43c032235fbb5205",
+          null
+        ],
+        [
+          "inc-330466c52acd8a5658e25295",
+          null
+        ],
+        [
+          "inc-b48a8d2a3723aa0b44a1389c",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-27",
+      "topic_id": "parent:48a76e4e1c92dec2085e",
+      "topic": "Theorem Proving",
+      "breadth": 3,
+      "active_authors": 7,
+      "mean_share": 0.25,
+      "baseline_share": 0.06378343878343878,
+      "delta": 0.18621656121656122,
+      "momentum": 3.9195127256906677,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-24",
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 3,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-330466c52acd8a5658e25295",
+          null
+        ],
+        [
+          "inc-b48a8d2a3723aa0b44a1389c",
+          null
+        ],
+        [
+          "inc-f32725c5f31150c44bf04d66",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-28",
+      "topic_id": "parent:48a76e4e1c92dec2085e",
+      "topic": "Theorem Proving",
+      "breadth": 2,
+      "active_authors": 4,
+      "mean_share": 0.5,
+      "baseline_share": 0.06858318324384072,
+      "delta": 0.4314168167561593,
+      "momentum": 7.290416926585333,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-24",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-b48a8d2a3723aa0b44a1389c",
+          null
+        ],
+        [
+          "inc-f32725c5f31150c44bf04d66",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-11-30",
+      "topic_id": "parent:8c3d768957184f909edf",
+      "topic": "Machine Intelligence",
+      "breadth": 2,
+      "active_authors": 4,
+      "mean_share": 0.175,
+      "baseline_share": 0.019047619047619046,
+      "delta": 0.15595238095238095,
+      "momentum": 9.1875,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-10-25",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-f24965f4d66a3fcc57737981",
+          null
+        ],
+        [
+          "inc-8b534a461916be76cee4705c",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-01",
+      "topic_id": "parent:8c3d768957184f909edf",
+      "topic": "Machine Intelligence",
+      "breadth": 3,
+      "active_authors": 6,
+      "mean_share": 0.2341269841269841,
+      "baseline_share": 0.020551378446115286,
+      "delta": 0.2135756056808688,
+      "momentum": 11.392276422764228,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-30",
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 3,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-f24965f4d66a3fcc57737981",
+          null
+        ],
+        [
+          "inc-8b534a461916be76cee4705c",
+          null
+        ],
+        [
+          "inc-62c21c81771f65e985b74c38",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-02",
+      "topic_id": "parent:8c3d768957184f909edf",
+      "topic": "Machine Intelligence",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.2222222222222222,
+      "baseline_share": 0.023628048780487805,
+      "delta": 0.1985941734417344,
+      "momentum": 9.405017921146953,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-30",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-8b534a461916be76cee4705c",
+          null
+        ],
+        [
+          "inc-62c21c81771f65e985b74c38",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-03",
+      "topic_id": "parent:8c3d768957184f909edf",
+      "topic": "Machine Intelligence",
+      "breadth": 2,
+      "active_authors": 5,
+      "mean_share": 0.21333333333333332,
+      "baseline_share": 0.04840116279069767,
+      "delta": 0.16493217054263565,
+      "momentum": 4.407607607607607,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-11-30",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-62c21c81771f65e985b74c38",
+          null
+        ],
+        [
+          "inc-6dc73cb17e06abffe9d4d618",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-03",
+      "topic_id": "parent:c7b4703b12fb44fa223b",
+      "topic": "Agent Harnesses",
+      "breadth": 3,
+      "active_authors": 5,
+      "mean_share": 0.18,
+      "baseline_share": 0.049632352941176475,
+      "delta": 0.13036764705882353,
+      "momentum": 3.626666666666666,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-10-29",
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-eb8e235007b1d3a1211451b7",
+          null
+        ],
+        [
+          "inc-9aa2f9d372fcf00184390dd1",
+          null
+        ],
+        [
+          "inc-bfa7f1e280fe9b3e7ddfa0f2",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-04",
+      "topic_id": "parent:b1806c066c2f5adcde09",
+      "topic": "Inference Efficiency",
+      "breadth": 2,
+      "active_authors": 5,
+      "mean_share": 0.3,
+      "baseline_share": 0.039999999999999994,
+      "delta": 0.26,
+      "momentum": 7.500000000000001,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-11-04",
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-5abc27005899f8d080cf62cc",
+          "new"
+        ],
+        [
+          "inc-e653b244ac96716dfc4fd368",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-05",
+      "topic_id": "parent:b1806c066c2f5adcde09",
+      "topic": "Inference Efficiency",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.2222222222222222,
+      "baseline_share": 0.04047619047619048,
+      "delta": 0.18174603174603174,
+      "momentum": 5.490196078431372,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-12-04",
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-5abc27005899f8d080cf62cc",
+          null
+        ],
+        [
+          "inc-e653b244ac96716dfc4fd368",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-05",
+      "topic_id": "parent:c7b4703b12fb44fa223b",
+      "topic": "Agent Harnesses",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.3333333333333333,
+      "baseline_share": 0.08140151515151514,
+      "delta": 0.2519318181818182,
+      "momentum": 4.094927873429502,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-12-03",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-bfa7f1e280fe9b3e7ddfa0f2",
+          null
+        ],
+        [
+          "inc-8c46bbfa120437b12986ed10",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-06",
+      "topic_id": "parent:b1806c066c2f5adcde09",
+      "topic": "Inference Efficiency",
+      "breadth": 3,
+      "active_authors": 5,
+      "mean_share": 0.31666666666666665,
+      "baseline_share": 0.03743589743589744,
+      "delta": 0.2792307692307692,
+      "momentum": 8.45890410958904,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-12-04",
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-5abc27005899f8d080cf62cc",
+          null
+        ],
+        [
+          "inc-e653b244ac96716dfc4fd368",
+          null
+        ],
+        [
+          "inc-f97e4c29db973abf4f706cb5",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-06",
+      "topic_id": "parent:e603ebae9c68a33f56af",
+      "topic": "Agent Applications",
+      "breadth": 2,
+      "active_authors": 5,
+      "mean_share": 0.0625,
+      "baseline_share": 0.00625,
+      "delta": 0.05625,
+      "momentum": 10.0,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-11-13",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-0f8d1128e75865ce03ee63aa",
+          null
+        ],
+        [
+          "inc-793213056de4a4970dabdc8f",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-07",
+      "topic_id": "parent:56c5d170d79fa7044453",
+      "topic": "Recursive Self-Improvement",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.14857142857142858,
+      "baseline_share": 0.001466275659824047,
+      "delta": 0.14710515291160453,
+      "momentum": 101.32571428571428,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-fef1a639ffeba31285c12e3c",
+          null
+        ],
+        [
+          "inc-09eebc5791fbf0db528258e4",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-07",
+      "topic_id": "parent:b1806c066c2f5adcde09",
+      "topic": "Inference Efficiency",
+      "breadth": 3,
+      "active_authors": 7,
+      "mean_share": 0.33333333333333337,
+      "baseline_share": 0.12547746371275784,
+      "delta": 0.20785586962057553,
+      "momentum": 2.656519533231862,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-12-04",
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-f97e4c29db973abf4f706cb5",
+          null
+        ],
+        [
+          "inc-9d54db918152329b6469be51",
+          "new"
+        ],
+        [
+          "inc-d5561e11211f12f5592b8994",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-07",
+      "topic_id": "parent:c75faa1b1d51fbb45b4f",
+      "topic": "Open Research",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.07714285714285715,
+      "baseline_share": 0.018026565464895637,
+      "delta": 0.059116291677961515,
+      "momentum": 4.279398496240602,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-11-18",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-b811914b3fee0122ba9c8b3e",
+          null
+        ],
+        [
+          "inc-ddf97a1669a7f686e04054ac",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-07",
+      "topic_id": "parent:e603ebae9c68a33f56af",
+      "topic": "Agent Applications",
+      "breadth": 2,
+      "active_authors": 7,
+      "mean_share": 0.07714285714285715,
+      "baseline_share": 0.006493506493506493,
+      "delta": 0.07064935064935066,
+      "momentum": 11.880000000000003,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-12-06",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-0f8d1128e75865ce03ee63aa",
+          null
+        ],
+        [
+          "inc-793213056de4a4970dabdc8f",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-08",
+      "topic_id": "parent:56c5d170d79fa7044453",
+      "topic": "Recursive Self-Improvement",
+      "breadth": 2,
+      "active_authors": 10,
+      "mean_share": 0.10454545454545454,
+      "baseline_share": 0.0014204545454545455,
+      "delta": 0.103125,
+      "momentum": 73.6,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-12-07",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-fef1a639ffeba31285c12e3c",
+          null
+        ],
+        [
+          "inc-09eebc5791fbf0db528258e4",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-08",
+      "topic_id": "parent:e603ebae9c68a33f56af",
+      "topic": "Agent Applications",
+      "breadth": 2,
+      "active_authors": 10,
+      "mean_share": 0.2,
+      "baseline_share": 0.010511363636363636,
+      "delta": 0.1894886363636364,
+      "momentum": 19.027027027027028,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-12-06",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-793213056de4a4970dabdc8f",
+          null
+        ],
+        [
+          "inc-4097a4453d1cb6f4eabdf73e",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-10",
+      "topic_id": "parent:e603ebae9c68a33f56af",
+      "topic": "Agent Applications",
+      "breadth": 2,
+      "active_authors": 9,
+      "mean_share": 0.11851851851851852,
+      "baseline_share": 0.015376984126984126,
+      "delta": 0.1031415343915344,
+      "momentum": 7.7075268817204305,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-12-06",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-4097a4453d1cb6f4eabdf73e",
+          null
+        ],
+        [
+          "inc-2b78ce7592b1a7470a9ac130",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-10",
+      "topic_id": "parent:e811c7c0818c5cb11665",
+      "topic": "ML Systems",
+      "breadth": 2,
+      "active_authors": 9,
+      "mean_share": 0.11851851851851852,
+      "baseline_share": 0.0202991452991453,
+      "delta": 0.09821937321937323,
+      "momentum": 5.838596491228071,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-10-10",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-0fc1161d63304c5849253832",
+          null
+        ],
+        [
+          "inc-3f74be4552cae7ccf3ca406d",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-10",
+      "topic_id": "parent:ef0eb0c0f6be1b333bde",
+      "topic": "Model Alignment",
+      "breadth": 2,
+      "active_authors": 9,
+      "mean_share": 0.11851851851851852,
+      "baseline_share": 0.016666666666666666,
+      "delta": 0.10185185185185186,
+      "momentum": 7.111111111111112,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-f553f0dbb444f1b49113f3ea",
+          null
+        ],
+        [
+          "inc-f8c914e8907aecda39386140",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-11",
+      "topic_id": "parent:102ef76177ccbf3d15f5",
+      "topic": "Agent Orchestration",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.19999999999999998,
+      "baseline_share": 0.06837606837606837,
+      "delta": 0.1316239316239316,
+      "momentum": 2.9250000000000003,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-11-20",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 4,
+      "events": [],
+      "refs": [
+        [
+          "inc-2c0ca084b9cd2154df7c81dd",
+          null
+        ],
+        [
+          "inc-190dc15f0788a5c4496051d8",
+          null
+        ],
+        [
+          "inc-c18ee8bcd110f8f659974f37",
+          null
+        ],
+        [
+          "inc-7ea6b346ab636131307803cd",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-11",
+      "topic_id": "parent:da62f93616fbeb1c9b23",
+      "topic": "Spatial Perception",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.06280193236714976,
+      "baseline_share": 0.002797202797202797,
+      "delta": 0.060004729569946964,
+      "momentum": 22.45169082125604,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "first",
+      "previous_watch": null,
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-1256caa3548bb24229fc3557",
+          null
+        ],
+        [
+          "inc-cc96a07ac67f6403fb6a5371",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-11",
+      "topic_id": "parent:e811c7c0818c5cb11665",
+      "topic": "ML Systems",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.09444444444444444,
+      "baseline_share": 0.01282051282051282,
+      "delta": 0.08162393162393163,
+      "momentum": 7.366666666666667,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-12-10",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-0fc1161d63304c5849253832",
+          null
+        ],
+        [
+          "inc-3f74be4552cae7ccf3ca406d",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-11",
+      "topic_id": "parent:ef0eb0c0f6be1b333bde",
+      "topic": "Model Alignment",
+      "breadth": 2,
+      "active_authors": 6,
+      "mean_share": 0.17777777777777778,
+      "baseline_share": 0.01282051282051282,
+      "delta": 0.16495726495726495,
+      "momentum": 13.866666666666667,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-12-10",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-f553f0dbb444f1b49113f3ea",
+          null
+        ],
+        [
+          "inc-f8c914e8907aecda39386140",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-12",
+      "topic_id": "parent:102ef76177ccbf3d15f5",
+      "topic": "Agent Orchestration",
+      "breadth": 2,
+      "active_authors": 5,
+      "mean_share": 0.24,
+      "baseline_share": 0.03571428571428571,
+      "delta": 0.2042857142857143,
+      "momentum": 6.72,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "accelerated",
+      "previous_watch": "2026-12-11",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 4,
+      "events": [],
+      "refs": [
+        [
+          "inc-2c0ca084b9cd2154df7c81dd",
+          null
+        ],
+        [
+          "inc-190dc15f0788a5c4496051d8",
+          null
+        ],
+        [
+          "inc-c18ee8bcd110f8f659974f37",
+          null
+        ],
+        [
+          "inc-7ea6b346ab636131307803cd",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-15",
+      "topic_id": "parent:56c5d170d79fa7044453",
+      "topic": "Recursive Self-Improvement",
+      "breadth": 2,
+      "active_authors": 10,
+      "mean_share": 0.12,
+      "baseline_share": 0.0048141891891891895,
+      "delta": 0.11518581081081081,
+      "momentum": 24.926315789473684,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-12-07",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-77b546aa08bd78567169d6f3",
+          null
+        ],
+        [
+          "inc-5b076054f6edc615473eb13a",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-15",
+      "topic_id": "parent:c75faa1b1d51fbb45b4f",
+      "topic": "Open Research",
+      "breadth": 2,
+      "active_authors": 10,
+      "mean_share": 0.075,
+      "baseline_share": 0.013742760617760617,
+      "delta": 0.061257239382239384,
+      "momentum": 5.457418788410887,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-12-07",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-42593784da6feb4de185f23d",
+          null
+        ],
+        [
+          "inc-6df310c29717d3f6c6c607e0",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-15",
+      "topic_id": "parent:e603ebae9c68a33f56af",
+      "topic": "Agent Applications",
+      "breadth": 2,
+      "active_authors": 10,
+      "mean_share": 0.2,
+      "baseline_share": 0.023314832689832688,
+      "delta": 0.1766851673101673,
+      "momentum": 8.578230119027085,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-12-06",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-65fefa5a59c7e342af2f4bc0",
+          null
+        ],
+        [
+          "inc-627bfafb5e5df89414d5657f",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-16",
+      "topic_id": "parent:56c5d170d79fa7044453",
+      "topic": "Recursive Self-Improvement",
+      "breadth": 2,
+      "active_authors": 12,
+      "mean_share": 0.09999999999999999,
+      "baseline_share": 0.004575163398692811,
+      "delta": 0.09542483660130718,
+      "momentum": 21.857142857142854,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-12-15",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-77b546aa08bd78567169d6f3",
+          null
+        ],
+        [
+          "inc-5b076054f6edc615473eb13a",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-16",
+      "topic_id": "parent:c75faa1b1d51fbb45b4f",
+      "topic": "Open Research",
+      "breadth": 5,
+      "active_authors": 12,
+      "mean_share": 0.15555555555555556,
+      "baseline_share": 0.011928104575163398,
+      "delta": 0.14362745098039215,
+      "momentum": 13.04109589041096,
+      "strong_ratio": 0.2,
+      "status": "emitted",
+      "reason": "accelerated",
+      "previous_watch": "2026-12-15",
+      "quality": "topic",
+      "independent_proxy": 5,
+      "low_sample": false,
+      "active_days": 3,
+      "conversations": 5,
+      "events": [],
+      "refs": [
+        [
+          "inc-af6926af82a6906ab2c0f9f6",
+          "new"
+        ],
+        [
+          "inc-42593784da6feb4de185f23d",
+          null
+        ],
+        [
+          "inc-6df310c29717d3f6c6c607e0",
+          null
+        ],
+        [
+          "inc-ae298886f5799593954b24b4",
+          "new"
+        ],
+        [
+          "inc-d80a9ac67eb0285d2e2a57e3",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-16",
+      "topic_id": "parent:e603ebae9c68a33f56af",
+      "topic": "Agent Applications",
+      "breadth": 3,
+      "active_authors": 12,
+      "mean_share": 0.20833333333333334,
+      "baseline_share": 0.020915032679738564,
+      "delta": 0.18741830065359477,
+      "momentum": 9.9609375,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-12-15",
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 3,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-65fefa5a59c7e342af2f4bc0",
+          null
+        ],
+        [
+          "inc-627bfafb5e5df89414d5657f",
+          null
+        ],
+        [
+          "inc-f8db7133ca15d93bf98d8ec2",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-17",
+      "topic_id": "parent:c75faa1b1d51fbb45b4f",
+      "topic": "Open Research",
+      "breadth": 4,
+      "active_authors": 12,
+      "mean_share": 0.16666666666666666,
+      "baseline_share": 0.012120673304883832,
+      "delta": 0.15454599336178282,
+      "momentum": 13.750611246943764,
+      "strong_ratio": 0.2,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-12-16",
+      "quality": "topic",
+      "independent_proxy": 4,
+      "low_sample": false,
+      "active_days": 3,
+      "conversations": 5,
+      "events": [],
+      "refs": [
+        [
+          "inc-af6926af82a6906ab2c0f9f6",
+          null
+        ],
+        [
+          "inc-6df310c29717d3f6c6c607e0",
+          null
+        ],
+        [
+          "inc-ae298886f5799593954b24b4",
+          null
+        ],
+        [
+          "inc-d80a9ac67eb0285d2e2a57e3",
+          null
+        ],
+        [
+          "inc-a703cdc59d1e41a567ad8e0d",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-17",
+      "topic_id": "parent:e811c7c0818c5cb11665",
+      "topic": "ML Systems",
+      "breadth": 2,
+      "active_authors": 12,
+      "mean_share": 0.125,
+      "baseline_share": 0.016812865497076022,
+      "delta": 0.10818713450292397,
+      "momentum": 7.434782608695652,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-12-10",
+      "quality": "topic",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 2,
+      "events": [],
+      "refs": [
+        [
+          "inc-3d599b5a75606fe3c8f1e066",
+          null
+        ],
+        [
+          "inc-040a9f91cb1e2d02542f059e",
+          "new"
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-18",
+      "topic_id": "parent:102ef76177ccbf3d15f5",
+      "topic": "Agent Orchestration",
+      "breadth": 3,
+      "active_authors": 12,
+      "mean_share": 0.08796296296296297,
+      "baseline_share": 0.024552429667519183,
+      "delta": 0.06341053329544379,
+      "momentum": 3.5826581790123457,
+      "strong_ratio": 0.0,
+      "status": "emitted",
+      "reason": "expired",
+      "previous_watch": "2026-12-12",
+      "quality": "topic",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 4,
+      "events": [],
+      "refs": [
+        [
+          "inc-c416f7d16307c631bf391c98",
+          null
+        ],
+        [
+          "inc-16c56ea5fbd6d2b8ef1b4b19",
+          null
+        ],
+        [
+          "inc-1d692ee3058fb46f5429e4e1",
+          null
+        ],
+        [
+          "inc-979e54cf155614486fced67e",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-18",
+      "topic_id": "parent:c75faa1b1d51fbb45b4f",
+      "topic": "Open Research",
+      "breadth": 3,
+      "active_authors": 12,
+      "mean_share": 0.12962962962962962,
+      "baseline_share": 0.03332610218000243,
+      "delta": 0.0963035274496272,
+      "momentum": 3.8897327064973957,
+      "strong_ratio": 0.25,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-12-16",
+      "quality": "thin",
+      "independent_proxy": 3,
+      "low_sample": false,
+      "active_days": 2,
+      "conversations": 4,
+      "events": [],
+      "refs": [
+        [
+          "inc-af6926af82a6906ab2c0f9f6",
+          null
+        ],
+        [
+          "inc-ae298886f5799593954b24b4",
+          null
+        ],
+        [
+          "inc-d80a9ac67eb0285d2e2a57e3",
+          null
+        ],
+        [
+          "inc-a703cdc59d1e41a567ad8e0d",
+          null
+        ]
+      ]
+    },
+    {
+      "target_date": "2026-12-19",
+      "topic_id": "parent:102ef76177ccbf3d15f5",
+      "topic": "Agent Orchestration",
+      "breadth": 2,
+      "active_authors": 8,
+      "mean_share": 0.09821428571428571,
+      "baseline_share": 0.03222222222222222,
+      "delta": 0.06599206349206349,
+      "momentum": 3.0480295566502464,
+      "strong_ratio": 0.0,
+      "status": "suppressed",
+      "reason": "cooldown",
+      "previous_watch": "2026-12-18",
+      "quality": "thin",
+      "independent_proxy": 2,
+      "low_sample": false,
+      "active_days": 1,
+      "conversations": 3,
+      "events": [],
+      "refs": [
+        [
+          "inc-16c56ea5fbd6d2b8ef1b4b19",
+          null
+        ],
+        [
+          "inc-1d692ee3058fb46f5429e4e1",
+          null
+        ],
+        [
+          "inc-979e54cf155614486fced67e",
+          null
+        ]
+      ]
+    }
+  ],
+  "strong": []
+}

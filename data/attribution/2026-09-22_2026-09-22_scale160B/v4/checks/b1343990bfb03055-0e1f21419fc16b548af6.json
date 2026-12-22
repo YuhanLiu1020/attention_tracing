@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:24:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 495,
+    "completion_tokens": 77,
+    "total_tokens": 572,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 239
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "decision models",
+        "Internally, our usage of decision models keeps expanding to new applications across data, reinforcement learning, and evals."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "post-training stack",
+        "I really believe they're now core infrastructure of a modern post-training stack thanks to their unique combination of low latency and generalizability."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:24:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 483,
+    "completion_tokens": 67,
+    "total_tokens": 550,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 227
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LoRA inference",
+        "we finally got to offering inference/serving -- largely targeted for our existing customers on LoRA inference for now."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "training -> production",
+        "pretty excited to keep the full loop of training -> production within a single stack!"
+      ]
+    ]
+  }
+}

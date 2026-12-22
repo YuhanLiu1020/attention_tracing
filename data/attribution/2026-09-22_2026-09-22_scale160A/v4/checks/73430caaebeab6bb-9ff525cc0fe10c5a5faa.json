@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:21:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 501,
+    "completion_tokens": 89,
+    "total_tokens": 590,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 245
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "DGX Spark",
+        "DGX Spark has optimized kernels already for llama.cpp!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "llama.cpp",
+        "DGX Spark has optimized kernels already for llama.cpp!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Unsloth Desktop",
+        "Unsloth Desktop auto detects it as well, and will get the correct llama.cpp prebuilts for your machine!"
+      ]
+    ]
+  }
+}

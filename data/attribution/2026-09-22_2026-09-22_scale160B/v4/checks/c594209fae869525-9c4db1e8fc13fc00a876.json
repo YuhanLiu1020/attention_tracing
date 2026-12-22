@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:10:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 487,
+    "completion_tokens": 116,
+    "total_tokens": 603,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 231
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "vLLM",
+        "@nvidia NIM has been building on top of @vllm_project for as long as I can tell! We continue to collaborate deeply with the team and enable enterprises to deploy vLLM via NIM."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "NIM",
+        "@nvidia NIM has been building on top of @vllm_project for as long as I can tell! We continue to collaborate deeply with the team and enable enterprises to deploy vLLM via NIM."
+      ]
+    ]
+  }
+}

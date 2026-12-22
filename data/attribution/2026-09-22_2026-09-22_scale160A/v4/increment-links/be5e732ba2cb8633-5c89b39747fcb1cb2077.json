@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2316,
+    "completion_tokens": 294,
+    "total_tokens": 2610,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 396
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Team Scaling",
+        "多智能体团队在规模扩展时的分工、协调与安全运行。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Team Scaling",
+        "多智能体团队在规模扩展时的分工、协调与安全运行。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Orchestration",
+        "多个智能体协同完成复杂任务的原生编排机制。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Scaling",
+        "多智能体系统在数量与任务规模上的扩展方式。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Orchestration",
+        "多个智能体或子任务的分工、协调、调度与扩展。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Swarm Coordination",
+        "大规模智能体群体通过消息与共享仓库协同完成任务。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Message Board Coordination",
+        "智能体通过消息板与共享仓库进行异步协作。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Orchestration",
+        "Swarm Orchestration",
+        "以系统提示定义群体目标、通信与协作方式的编排。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Orchestration",
+        "多个智能体或子任务的分工、协调、调度与扩展。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Orchestration",
+        "Role-Based Agent Organization",
+        "按角色组织智能体并模拟人类团队分工的协作方式。"
+      ]
+    ]
+  }
+}

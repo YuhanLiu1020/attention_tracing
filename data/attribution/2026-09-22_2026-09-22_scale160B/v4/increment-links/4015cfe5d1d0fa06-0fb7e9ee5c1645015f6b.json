@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2248,
+    "completion_tokens": 165,
+    "total_tokens": 2413,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 328
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Robot Control",
+        "Whole-Body Humanoid Catching",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Robot Learning",
+        "Whole-Body Catching RL",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Robot Learning",
+        "Delayed Partial Observation Dynamics",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Robot Learning",
+        "Frozen Controller Representation Learning",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Robot Control",
+        "Closed-Loop Visuomotor Control",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Robot Control",
+        "Live Throw Robustness Testing",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "AI Safety",
+        "Biological Simulation",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "AI Safety",
+        "Biological Testing Bottleneck",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Robot Control",
+        "End-to-End Robot Policy",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Robot Learning",
+        "Robot Learning",
+        ""
+      ]
+    ]
+  }
+}

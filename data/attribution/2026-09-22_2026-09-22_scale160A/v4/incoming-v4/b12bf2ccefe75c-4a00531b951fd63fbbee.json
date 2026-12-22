@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:53:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1996,
+    "completion_tokens": 239,
+    "total_tokens": 2235,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 716
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI",
+        "name": "Machine Intelligence",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Such AI does not exist today.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "single scale to measure of intelligence",
+        "name": "Intelligence Measurement",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The is no single scale to measure of intelligence. So, expressions like \"orders of magnitude smarter\" are at best notional.",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "topic",
+        "surface": "intelligent in some domains and very stupid in most others",
+        "name": "Domain-Specific Intelligence",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Entities can be intelligent in some domains and very stupid in most others.",
+        "ref": -1
+      }
+    ]
+  }
+}

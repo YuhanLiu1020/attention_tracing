@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T16:03:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 526,
+    "completion_tokens": 132,
+    "total_tokens": 658,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 142
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Distillation is the most common trick in the post-training toolbox: sample from a stronger model, SFT on its outputs.",
+        "Distillation is the most common trick in the post-training toolbox: sample from a stronger model, SFT on its outputs."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "But what do you do when there's no stronger model to learn from?",
+        "But what do you do when there's no stronger model to learn from?"
+      ],
+      [
+        2,
+        "build",
+        0,
+        "FineDNA",
+        "We hit this problem while building the SFT and RL subsets of 🧬 FineDNA."
+      ]
+    ]
+  }
+}

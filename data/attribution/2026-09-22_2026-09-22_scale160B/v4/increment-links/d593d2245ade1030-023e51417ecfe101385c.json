@@ -1,0 +1,89 @@
+{
+  "at": "2026-12-21T16:07:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2310,
+    "completion_tokens": 164,
+    "total_tokens": 2474,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 518
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Continuous Diffusion",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "Latent Thinking",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "LLM As-A-Judge",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Robot Control",
+        "Agentic LLM Humanoid Control",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Model Architectures",
+        "State Space Models",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Robot Control",
+        "Outdoor Robot Deployment",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Model Architectures",
+        "MoE Hybrid Mamba-Transformer",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "ML Systems",
+        "Autonomous Model Optimization",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "ML Systems",
+        "Autonomous Model Optimization",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Model Architectures",
+        "Diffusion LLM",
+        ""
+      ]
+    ]
+  },
+  "format_retry": "9e090066564d7ae8eb7bebdaa0018bb5a89690893403f922e0807b9fc55c1673.json"
+}

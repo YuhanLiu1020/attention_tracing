@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:06:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2159,
+    "completion_tokens": 218,
+    "total_tokens": 2377,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 239
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "MERGE",
+        "Open Research",
+        "Open Source",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Reinforcement Learning",
+        "Tree Packing",
+        "多轮强化学习中用于组织轨迹分支与共享前缀的树状打包机制。"
+      ],
+      [
+        2,
+        "NEST",
+        "Open Research",
+        "Open Models",
+        "开放权重或开放许可的模型发布与共享。"
+      ],
+      [
+        3,
+        "NEST",
+        "Reinforcement Learning",
+        "Fixed Population Exploitative Policy",
+        "固定对手或策略总体下训练出的可利用策略及其过拟合问题。"
+      ],
+      [
+        4,
+        "NEST",
+        "Reinforcement Learning",
+        "Self-Play Policy Diversity",
+        "自博弈训练中维持策略多样性以改善能力评估与泛化。"
+      ],
+      [
+        5,
+        "NEST",
+        "Open Research",
+        "Small Open Source Models",
+        "小规模开源模型在智能体任务中的能力与泛化表现。"
+      ],
+      [
+        6,
+        "NEST",
+        "Context Engineering",
+        "Vector Retrieval",
+        "通过向量检索为模型或智能体补充相关上下文。"
+      ],
+      [
+        7,
+        "NEST",
+        "Context Engineering",
+        "Primary Source Retrieval",
+        "直接检索原始文件而非搜索摘要的上下文获取方式。"
+      ]
+    ]
+  }
+}

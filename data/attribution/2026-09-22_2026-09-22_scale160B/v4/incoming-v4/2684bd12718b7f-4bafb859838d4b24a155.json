@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:00:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2104,
+    "completion_tokens": 312,
+    "total_tokens": 2416,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 824
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "average benchmark quality is surprisingly bad",
+        "name": "Benchmark Quality",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But I can tell you that the average benchmark quality is surprisingly bad for the ones that I have checked, which makes me skeptical in general",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "ill specified questions, bad graders, bad assertions, or unrealistic situations or poor harness design",
+        "name": "Benchmark Grader Failures",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I've found that these tend to correlate highly with ill specified questions, bad graders, bad assertions, or unrealistic situations or poor harness design and the only way to pass is to \"memorize that thing\", rather than real signal about model intelligence",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "running bench yourself",
+        "name": "Benchmark Auditing",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I am just advocating the value in being super skeptical, running bench yourself, and looking at the traces where the grader fails it (which is what I said).",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-21T15:21:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 657,
+    "completion_tokens": 325,
+    "total_tokens": 982,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 273
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "formalize of Fermat's Last Theorem",
+        "i'll be giving a talk Thurs (tmrw) 12:30p on two recent articles i worked on: (1) how we scaled a team of 1,000 Fable 5.2 agents to formalize of Fermat's Last Theorem and (2) a few ways to think about memory + dreaming."
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "dreaming to correct memory, update it, or create new memory representations",
+        "i'll talk about ways to use dreaming to correct memory, update it, or create new memory representations, showing some example from the article: \nhttps://www.anthropic.com/research/components-of-agent-memory"
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "dreaming to correct memory, update it, or create new memory representations",
+        "i'll talk about ways to use dreaming to correct memory, update it, or create new memory representations, showing some example from the article: \nhttps://www.anthropic.com/research/components-of-agent-memory"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "scaled a team of 1,000 Fable 5.2 agents",
+        "i'll be giving a talk Thurs (tmrw) 12:30p on two recent articles i worked on: (1) how we scaled a team of 1,000 Fable 5.2 agents to formalize of Fermat's Last Theorem and (2) a few ways to think about memory + dreaming."
+      ]
+    ]
+  }
+}

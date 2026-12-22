@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T13:22:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2190,
+    "completion_tokens": 267,
+    "total_tokens": 2457,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 398
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Evaluation",
+        "Open-Ended Environment Generality",
+        "在开放式环境中评估智能体泛化能力的条件，排除封闭任务基准。"
+      ],
+      [
+        1,
+        "NEST",
+        "Reasoning Models",
+        "Full Reasoning Traces",
+        "保留完整思维链的推理轨迹及其对推理与监督的作用。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Performance Optimization",
+        "面向智能体任务表现的系统性优化，排除单一技巧或通用模型能力度量。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Version Reporting",
+        "在智能体评测结果中报告智能体版本以保证可比性。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Trace Inspection",
+        "对智能体执行轨迹进行检查与分析，排除运行框架本身。"
+      ],
+      [
+        5,
+        "NEST",
+        "AI Safety",
+        "Investigator Agents",
+        "用调查型智能体审查模型工作、代码与日志以重建风险事件。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Applications",
+        "Single-Player Video Game Training",
+        "在单人电子游戏环境中训练智能体完成游戏任务。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Applications",
+        "Institutional Identity Training",
+        "面向长期运行智能体的机构身份与行为规范训练。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Evaluation",
+        "Slow Agent Iteration Loops",
+        "迭代与验证较慢、难以快速搜索验证的智能体任务评估条件。"
+      ]
+    ]
+  }
+}

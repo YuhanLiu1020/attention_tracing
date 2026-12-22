@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2333,
+    "completion_tokens": 169,
+    "total_tokens": 2502,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 413
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Conditional Flow Matching",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "Looped Model Architectures",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Model Architectures",
+        "Gated DeltaNet",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Model Architectures",
+        "Sliding Window Attention",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Model Architectures",
+        "Hybrid Attention Architecture",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Model Architectures",
+        "GDN-2 Memory Management",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Model Architectures",
+        "NoPE Attention",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Model Architectures",
+        "NoPE Length Extrapolation",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Model Architectures",
+        "Attention Temperature Scaling",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Model Architectures",
+        "Decoupled Erase Write",
+        ""
+      ]
+    ]
+  }
+}

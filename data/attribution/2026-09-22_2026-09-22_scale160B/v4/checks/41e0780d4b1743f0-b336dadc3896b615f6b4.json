@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:23:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 478,
+    "completion_tokens": 52,
+    "total_tokens": 530,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 222
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "gemma-3-1b",
+        "@Benogju exactly, and that's why we picked gemma-3-1b: 262k vocab makes it the clearest case."
+      ]
+    ]
+  }
+}

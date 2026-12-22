@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:06:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1971,
+    "completion_tokens": 189,
+    "total_tokens": 2160,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 691
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "benchmark",
+        "name": "Benchmark Incentive Distortion",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The more popular a benchmark is, the more incentives encourage “pay to play” which transforms the benchmark into Gartner instead of truth seeking",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "benchmark",
+        "name": "Benchmark Governance Transparency",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "For a benchmark, it’s always worthwhile to understand who runs and funds it, who profits from it, and what data or services are sold to improve scores and by whom.",
+        "ref": -1
+      }
+    ]
+  }
+}

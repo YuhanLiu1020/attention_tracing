@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T15:23:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2214,
+    "completion_tokens": 682,
+    "total_tokens": 2896,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 934
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Nano Banana 3",
+        "name": "Nano Banana 3",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Introducing Nano Banana 3, our biggest update since v1 with new editing controls incl. transparent and SVG layering for professional workflows 🍌",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "Promptable 2D instance segmentation",
+        "name": "Promptable 2D Instance Segmentation",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Promptable 2D instance segmentation, metric depth, and 3D surface normals",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "metric depth",
+        "name": "Metric Depth Estimation",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Promptable 2D instance segmentation, metric depth, and 3D surface normals",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "3D surface normals",
+        "name": "3D Surface Normals",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Promptable 2D instance segmentation, metric depth, and 3D surface normals",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "Exact HEX color and named font control",
+        "name": "Exact Color and Font Control",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Exact HEX color and named font control, plus up to 14 reference images",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "thinking_level",
+        "name": "Thinking Level Control",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "thinking_level supports minimal, medium (default), and high (no \"low\" option)",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "Set 300s client timeout for 8K, layer splits, and SVG",
+        "name": "High Resolution Image Generation Latency",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Set 300s client timeout for 8K, layer splits, and SVG",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "For alpha PNGs, leave \"checkerboard\" and background colors out of your prompt",
+        "name": "Alpha PNG Background Artifacts",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "For alpha PNGs, leave \"checkerboard\" and background colors out of your prompt",
+        "ref": -1
+      }
+    ]
+  }
+}

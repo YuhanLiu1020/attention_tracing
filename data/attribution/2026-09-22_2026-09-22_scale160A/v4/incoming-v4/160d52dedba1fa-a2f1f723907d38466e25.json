@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:53:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1933,
+    "completion_tokens": 148,
+    "total_tokens": 2081,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 653
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "SGLang",
+        "name": "SGLang",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Meta's production inference also runs on SGLang.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open-weight models",
+        "name": "Open Weight Models",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Today we (meta) released the most capable US open-weight models.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:07:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1927,
+    "completion_tokens": 77,
+    "total_tokens": 2004,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 647
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "codex",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Looking forward to using while showing people how to use codex for error discovery",
+        "ref": -1
+      }
+    ]
+  }
+}

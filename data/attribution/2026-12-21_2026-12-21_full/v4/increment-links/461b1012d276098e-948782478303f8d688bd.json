@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-22T03:25:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2317,
+    "completion_tokens": 268,
+    "total_tokens": 2585,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 525
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Information Security",
+        "Dependency Supply Chain Attacks",
+        "针对软件依赖引入环节的供应链攻击防护与准入控制。"
+      ],
+      [
+        1,
+        "NEST",
+        "Open Research",
+        "Open Model Distribution",
+        "开放模型权重与制品的发布、分发与获取渠道。"
+      ],
+      [
+        2,
+        "NEST",
+        "Machine Intelligence",
+        "Model Plurality",
+        "多种模型与智能路径并存以保持能力多样性的性质。"
+      ],
+      [
+        3,
+        "NEST",
+        "Robot Learning",
+        "Symbolic World Models",
+        "以符号化世界模型支持机器人技能学习与迁移的表示方法。"
+      ],
+      [
+        4,
+        "NEST",
+        "Learning Generalization",
+        "Continual Learning",
+        "跨时间持续获取与保留技能或知识的学习过程。"
+      ],
+      [
+        5,
+        "NEST",
+        "Edge Computing",
+        "On-Device Inference",
+        "在端侧设备本地执行模型推理的部署方式。"
+      ],
+      [
+        6,
+        "NEST",
+        "Open Research",
+        "Open-Weight Models",
+        "公开模型权重以供获取、使用和再分发的模型发布形式。"
+      ],
+      [
+        7,
+        "MERGE",
+        "Open Research",
+        "Open Source",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Open Research",
+        "Open Weight Foundation Models",
+        "公开基础模型权重以供获取、使用和再分发的发布形式。"
+      ],
+      [
+        9,
+        "NEST",
+        "Machine Intelligence",
+        "LLM Paradigm Limits",
+        "对以大语言模型作为通用智能主路径的能力边界与范式局限的判断。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1967,
+    "completion_tokens": 87,
+    "total_tokens": 2054,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 687
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "linux exploitation techniques",
+        "name": "Linux Exploitation Techniques",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "the model came up with ~10 linux exploitation techniques that none of us or anyone we talked to had seen before",
+        "ref": -1
+      }
+    ]
+  }
+}

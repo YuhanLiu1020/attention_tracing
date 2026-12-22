@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2206,
+    "completion_tokens": 282,
+    "total_tokens": 2488,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 414
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Safety",
+        "Loss of Control Risk",
+        "模型或智能体失去人类有效控制的风险识别与防护。"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Safety",
+        "Existential Risk",
+        "先进智能系统可能造成人类生存性灾难的风险讨论与防范。"
+      ],
+      [
+        2,
+        "NEST",
+        "Bug Detection",
+        "Vulnerability Patching Pipeline",
+        "面向软件漏洞发现、修复与补丁部署的自动化流水线。"
+      ],
+      [
+        3,
+        "NEST",
+        "Bug Detection",
+        "Browser Vulnerability Patching",
+        "浏览器软件漏洞的识别、修复与补丁部署。"
+      ],
+      [
+        4,
+        "NEST",
+        "Software Engineering",
+        "SWE Automation",
+        "软件工程任务与开发流程的自动化。"
+      ],
+      [
+        5,
+        "NEST",
+        "AI Safety",
+        "Control Center Simplification",
+        "简化控制中心导致信息损失并影响系统吞吐与可控性的风险。"
+      ],
+      [
+        6,
+        "NEST",
+        "Coding Agents",
+        "Long-Horizon Software Automation",
+        "从人在回路编码智能体到超长时程软件自动化的能力与挑战。"
+      ],
+      [
+        7,
+        "NEST",
+        "AI Safety",
+        "Tail Risk Management",
+        "对低概率高影响尾部风险场景的管理与安全防护。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Orchestration",
+        "Software Factories",
+        "以长期运行的多智能体组织规模化生产软件的协调体系。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Orchestration",
+        "Software Factories",
+        "以长期运行的多智能体组织规模化生产软件的协调体系。"
+      ]
+    ]
+  }
+}

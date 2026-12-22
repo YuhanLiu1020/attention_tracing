@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 481,
+    "completion_tokens": 54,
+    "total_tokens": 535,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 225
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "context window",
+        "We doubled the context window a couple days ago."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "cache hit rate",
+        "Neon should also be much faster but working on increasing the cache hit rate!"
+      ]
+    ]
+  }
+}

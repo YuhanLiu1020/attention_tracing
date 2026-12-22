@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:58:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 503,
+    "completion_tokens": 26,
+    "total_tokens": 529,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 247
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "production traces",
+        "How can I efficiently sample production traces for review?"
+      ]
+    ]
+  }
+}

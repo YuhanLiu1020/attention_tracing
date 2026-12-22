@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:04:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2183,
+    "completion_tokens": 133,
+    "total_tokens": 2316,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 263
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Gated DeltaNet",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "State Representation Dimension",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Model Architectures",
+        "Anti-Collapse Regularization",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Model Architectures",
+        "Barlow Twins",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Model Architectures",
+        "Block AttnRes",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Model Architectures",
+        "Transformer Substrate",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Model Architectures",
+        "State Tracking",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Model Architectures",
+        "Smooth ODE Trajectories",
+        ""
+      ]
+    ]
+  }
+}

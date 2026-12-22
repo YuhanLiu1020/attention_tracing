@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-21T15:23:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 576,
+    "completion_tokens": 146,
+    "total_tokens": 722,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 192
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "IPython harness",
+        "A simple IPython harness can compete with production-grade agents"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Harness choice",
+        "Harness choice significantly affects performance and consistency"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Qwen3.5-0.8B",
+        "Targeted RL improved Qwen3.5-0.8B from 10% → 36% pass@1 for under $20!"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Targeted RL",
+        "Targeted RL improved Qwen3.5-0.8B from 10% → 36% pass@1 for under $20!"
+      ]
+    ]
+  }
+}

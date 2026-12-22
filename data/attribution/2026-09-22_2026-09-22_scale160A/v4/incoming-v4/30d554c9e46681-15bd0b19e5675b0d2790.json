@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1970,
+    "completion_tokens": 168,
+    "total_tokens": 2138,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 178
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Genie 4",
+        "name": "Genie 4",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Genie 4 lets you step into a live world with native audio. Talk with characters in real time and steer scenes on the fly,  powered by Gemini reasoning in the loop.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini",
+        "name": "Gemini",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "powered by Gemini reasoning in the loop.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2261,
+    "completion_tokens": 163,
+    "total_tokens": 2424,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 341
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Coding Agents",
+        "Agentic Coding",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Formal Verification",
+        "Machine-Code Formal Verification",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Information Security",
+        "Signal Cryptographic Protocol",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Bug Detection",
+        "Preventable Code Bugs",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Formal Verification",
+        "Learned Machine-Code Semantics",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Compute Infrastructure",
+        "Local Chip Ecosystem",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Software Testing",
+        "Code-to-Test Loops",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Information Security",
+        "Public Key Cryptography",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Information Security",
+        "Symmetric Key Encryption",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Coding Agents",
+        "Pixel to-Code",
+        ""
+      ]
+    ]
+  }
+}

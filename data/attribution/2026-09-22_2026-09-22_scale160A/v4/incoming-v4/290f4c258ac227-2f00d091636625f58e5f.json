@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:21:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1958,
+    "completion_tokens": 231,
+    "total_tokens": 2189,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 678
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "OSVerify",
+        "name": "OSVerify",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our answer: one-sided verifiers.\n\n#OSVerify filters out as much flawed research as possible while keeping human review manageable.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Sloppy research is outpacing peer review",
+        "name": "Peer Review Bottleneck",
+        "sector": "industry",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Sloppy research is outpacing peer review.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "one-sided verifiers",
+        "name": "One-Sided Verification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Our answer: one-sided verifiers.",
+        "ref": -1
+      }
+    ]
+  }
+}

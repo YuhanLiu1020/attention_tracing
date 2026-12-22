@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:07:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 491,
+    "completion_tokens": 79,
+    "total_tokens": 570,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 235
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "popular AI benchmarks don't use a proper harness, resulting in flawed scores",
+        "You'd be surprised how often popular AI benchmarks don't use a proper harness, resulting in flawed scores."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "AutomationBench",
+        "@xeophon  who routinely audits benchmarks, fixed AutomationBench, and it immediately saturated."
+      ]
+    ]
+  }
+}

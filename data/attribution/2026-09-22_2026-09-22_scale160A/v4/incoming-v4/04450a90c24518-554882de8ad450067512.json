@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T15:22:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2147,
+    "completion_tokens": 683,
+    "total_tokens": 2830,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 867
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "posttraining recipe",
+        "name": "Post-Training Methods",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Run a fixed, cheap posttraining recipe on a checkpoint and look at the final model.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pretraining ladder",
+        "name": "Pretraining Ladder",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The pretraining ladder and the loss curves are still there and you can track loss separately for each data source including the chat and agentic data, which is a much smoother signal than the benchmarks.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "loss curves",
+        "name": "Per-Source Loss Curves",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "you can track loss separately for each data source including the chat and agentic data, which is a much smoother signal than the benchmarks.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ablation",
+        "name": "Checkpoint Ablation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Hold one side fixed, change the other, and you can see which side a regression is coming from.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "schedule",
+        "name": "Unified Training Schedule",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The point is that the schedule is one plan both sides can see, and you can still branch from any checkpoint to run an ablation.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "base checkpoint",
+        "name": "Base Checkpoint Branching",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "On pivots, you still get a base checkpoint, and you can still branch it into different products.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "general stuff",
+        "name": "General Capability Pretraining",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I'd put the general stuff early (broad knowledge, long context, basic tool use) and keep the product-specific stuff late, where it's cheap to change.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "product-specific stuff",
+        "name": "Product-Specific Post-Training",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "keep the product-specific stuff late, where it's cheap to change.",
+        "ref": -1
+      }
+    ]
+  }
+}

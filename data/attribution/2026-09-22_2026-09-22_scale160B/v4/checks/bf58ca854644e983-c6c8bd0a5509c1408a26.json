@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T14:59:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 470,
+    "completion_tokens": 38,
+    "total_tokens": 508,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 214
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Recursive Self-Improvement",
+        "MACHINE.md is all you need for RSI"
+      ],
+      [
+        1,
+        "unclear"
+      ]
+    ]
+  }
+}

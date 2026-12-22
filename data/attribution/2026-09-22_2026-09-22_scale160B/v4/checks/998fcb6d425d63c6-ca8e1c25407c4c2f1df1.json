@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:23:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 598,
+    "completion_tokens": 145,
+    "total_tokens": 743,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 214
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "MCMC steps / block size",
+        "It would be nice to measure how correctness changes with # MCMC steps / block size."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "post-filtering",
+        "I didn't see mention of post-filtering in the paper. It'd be useful to mention it in this paragraph:"
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "reweighted sampling",
+        "Probably beyond the scope of your original paper, but I'm also curious about alternatives that replace MCMC with simple reweighted sampling."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "base+prompt logits",
+        "E.g. slightly guide the base model with base+prompt logits."
+      ]
+    ]
+  }
+}

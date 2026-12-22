@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:08:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1932,
+    "completion_tokens": 171,
+    "total_tokens": 2103,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 652
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vllm_project",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Just last week, we land AMD Mono Kernels on @vllm_project to push latency even lower.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AMD Mono Kernels",
+        "name": "AMD Mono Kernels",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Just last week, we land AMD Mono Kernels on @vllm_project to push latency even lower.",
+        "ref": -1
+      }
+    ]
+  }
+}

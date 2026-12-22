@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:07:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2178,
+    "completion_tokens": 231,
+    "total_tokens": 2409,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 258
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Open Research",
+        "Open Models",
+        "开放模型作为可获取、可复用的模型资产及其生态，区别于研究透明度与开放共享。"
+      ],
+      [
+        1,
+        "NEST",
+        "Open Research",
+        "Open Models",
+        "开放模型作为可获取、可复用的模型资产及其生态，区别于研究透明度与开放共享。"
+      ],
+      [
+        2,
+        "MERGE",
+        "Open Research",
+        "Open Source",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Embodied Intelligence",
+        "Whole-Body Intelligence",
+        "智能体在全身尺度上融合感知、认知与行动的能力，区别于实时运动控制。"
+      ],
+      [
+        4,
+        "MERGE",
+        "Open Research",
+        "Open Source",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Open Research",
+        "Open Weight Research",
+        "围绕开放权重模型的研究与共享活动，区别于一般研究透明度。"
+      ],
+      [
+        6,
+        "NEST",
+        "Open Research",
+        "AI Democratization",
+        "推动 AI 能力、资源与参与机会广泛可及的过程，区别于研究透明度。"
+      ],
+      [
+        7,
+        "MERGE",
+        "Open Research",
+        "Open Source",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Software Engineering",
+        "CI Guards",
+        "在持续集成流程中设置自动检查与审批门禁以约束代码变更。"
+      ]
+    ]
+  }
+}

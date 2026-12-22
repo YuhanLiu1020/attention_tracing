@@ -1,0 +1,2430 @@
+{
+  "summary": {
+    "batch": "0a330d975c9332f17dd4",
+    "posts": 4275,
+    "units": 4051,
+    "evidence": 988,
+    "issues": 76,
+    "context_gaps": 3576
+  },
+  "issues": [
+    {
+      "stage": "extract",
+      "unit": "2102781788531667322",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "SynthID",
+          "name": "SynthID",
+          "sector": "safety",
+          "leaf": "ai_safety",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Consent check on replication, SynthID on every clip",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2102826898984415377",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "Megakernels",
+          "name": "Megakernels",
+          "sector": "infra",
+          "leaf": "inference_engine",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "Megakernels on TPU, open sourced today!",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2103529976624492564",
+      "issue": "invalid_output",
+      "ids": [
+        "2103529976624492564"
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2104713707892920722",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 1,
+          "kind": "topic",
+          "surface": "bend",
+          "name": "Bend",
+          "sector": "infra",
+          "leaf": "compilers",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "mixed",
+          "relation": "unknown",
+          "evidence_quote": "ive been hearing bend might be better",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2105005136024404423",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "problem",
+          "surface": "if an AI lab can't get their supporting software (sandboxes, etc) to work they risk leaking IP (including model weights), reputational damage, and loss of customer trust.",
+          "name": "AI Lab Sandbox Security",
+          "sector": "safety",
+          "leaf": "ai_safety",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "if an AI lab can't get their supporting software (sandboxes, etc) to work they risk leaking IP (including model weights), reputational damage, and loss of customer trust.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2107165932288438518",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "OCR",
+          "name": "OCR",
+          "sector": "foundation",
+          "leaf": "multimodal",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "OCR is trivial, so you don't need any prompt engineering",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2108468004128424042",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "DPO",
+          "name": "DPO",
+          "sector": "reasoning",
+          "leaf": "post_training",
+          "role": "focus",
+          "action": "experiment",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "DPO 10k → 59k tokens",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "GRPO",
+          "name": "GRPO",
+          "sector": "reasoning",
+          "leaf": "reinforcement_learning",
+          "role": "focus",
+          "action": "experiment",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "GRPO 29k → 115k",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2108598975620169845",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "GRPO",
+          "name": "GRPO",
+          "sector": "reasoning",
+          "leaf": "reinforcement_learning",
+          "role": "focus",
+          "action": "experiment",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Yes, measured: GRPO Qwen3-4B LoRA 13.7 → 10.5 GiB, Qwen3-8B LoRA 22.2 → 19.4.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2108756056063258882",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "python",
+          "name": "Python",
+          "sector": "coding",
+          "leaf": "developer_tools",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Bun is slightly better but people like python",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2109365383086170602",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "MCP",
+          "name": "MCP",
+          "sector": "agents",
+          "leaf": "tool_use",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "MCP works great & has animations etc.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2109691017570201965",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "FlashAttention",
+          "name": "FlashAttention",
+          "sector": "infra",
+          "leaf": "inference_engine",
+          "role": "context",
+          "action": "mention",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Same IO-aware trick behind FlashAttention, Mamba scan, paged KV.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2109887576853315890",
+      "issue": "invalid_output",
+      "ids": [
+        "2109887576853315890"
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2110377400681050141",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "Argon",
+          "name": "Argon",
+          "sector": "agents",
+          "leaf": "agent_harnesses",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "From my experience Argon takes rules much more literal.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2110753734603186422",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "distillation",
+          "name": "Distillation",
+          "sector": "reasoning",
+          "leaf": "distillation",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "own",
+          "evidence_quote": "pipeline: initialize with Nemotron 3 base -> custom MTP initialization + 100B-token MTP warm-up -> 1T-token distillation from the next larger N3 teacher",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "RLVR",
+          "name": "RLVR",
+          "sector": "reasoning",
+          "leaf": "reinforcement_learning",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "own",
+          "evidence_quote": "Super: two-stage SFT -> joint RLVR/RLHF -> specialist teachers -> two-stage MOPD -> MTP boosting",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "MOPD",
+          "name": "MOPD",
+          "sector": "reasoning",
+          "leaf": "post_training",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "own",
+          "evidence_quote": "Two-stage MOPD consolidates these specialist capabilities into one model",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2111345466353049608",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "interpretability",
+          "name": "Interpretability",
+          "sector": "safety",
+          "leaf": "interpretability",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "it is extremely reasonable to be most nervous about interpretability being oversold as an alignment technique",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2112263652070043733",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "SFT & RL",
+          "name": "SFT and RL",
+          "sector": "reasoning",
+          "leaf": "post_training",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "We now have a platform for SFT & RL.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2112471131860955314",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "TorchNeuron",
+          "name": "TorchNeuron",
+          "sector": "infra",
+          "leaf": "compilers",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Fine-tune (vision-)language models with TorchNeuron, and get up to 2× faster training on Trainium2 with smarter sequence-length handling.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2112770876206915903",
+      "issue": "invalid_output",
+      "ids": [
+        "2112770876206915903"
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2112923546792214558",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "problem",
+          "surface": "php2shell",
+          "name": "php2shell",
+          "sector": "safety",
+          "leaf": "cybersecurity",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "own",
+          "evidence_quote": "Today we are publicly disclosing php2shell, one of the most critical security vulnerabilities of the last few years, which was discovered using GPT models.",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "patching and detection mechanisms",
+          "name": "Vulnerability Patching and Detection",
+          "sector": "safety",
+          "leaf": "cybersecurity",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "own",
+          "evidence_quote": "folks internally have been grinding to build out patching and detection mechanisms in collaboration with external parties.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2112937350070448508",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "BenchmarkGate",
+          "name": "BenchmarkGate",
+          "sector": "foundation",
+          "leaf": "model_evaluation",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "BenchmarkGate is a real thing",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2114131147332428047",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "data and environments problem",
+          "name": "Training Data and Environments",
+          "sector": "foundation",
+          "leaf": "data_quality",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "this is a data and environments problem. Models eat the data we feed them.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2115490204345868756",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "cybersecurity",
+          "name": "Cybersecurity",
+          "sector": "safety",
+          "leaf": "cybersecurity",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "Building on Argon with stronger coding and cybersecurity.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2115531348161028374",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "BPE",
+          "name": "BPE",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "context",
+          "action": "mention",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "it scales much better on code compared to BPE",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2117278154918092817",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "MCP",
+          "name": "MCP",
+          "sector": "agents",
+          "leaf": "tool_use",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "why MCP is going to go back strong in 2027",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2118056818672861339",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 2,
+          "kind": "problem",
+          "surface": "this made the model way dumber",
+          "name": "Capability degradation from style fine-tuning",
+          "sector": "reasoning",
+          "leaf": "post_training",
+          "role": "focus",
+          "action": "experiment",
+          "stance": "critical",
+          "relation": "own",
+          "evidence_quote": "However, this made the model way dumber.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2118759328488317347",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "agentic loops and graphs",
+          "name": "Agentic Loops and Graphs",
+          "sector": "agents",
+          "leaf": "orchestration",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "We manage agentic loops and graphs instead of reading billions of tokens directly",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2119851002543346076",
+      "issue": "invalid_output",
+      "ids": [
+        "2119851002543346076"
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2120044261957943761",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "problem",
+          "surface": "how much we are scaling up human data and RL environment creation effort",
+          "name": "Human Data and RL Environment Scaling",
+          "sector": "reasoning",
+          "leaf": "reinforcement_learning",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "we need to adjust for how much we are scaling up human data and RL environment creation effort.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2120898979940446627",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "Visually Grounded Reactive Humanoid Control",
+          "name": "Visually Grounded Reactive Humanoid Control",
+          "sector": "robotics",
+          "leaf": "robot_learning",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "own",
+          "evidence_quote": "Presenting Reflex: Visually Grounded Reactive Humanoid Control at CoRL today!",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2121048112399880604",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "RMSNorm",
+          "name": "RMSNorm",
+          "sector": "foundation",
+          "leaf": "architectures",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "mixes RMS normed candidates (scaled by 1/sqrt(d)), Kimi mixes the raw vectors and has no sqrt(d)",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2121692776500756963",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "refinement",
+          "name": "Refinement",
+          "sector": "math",
+          "leaf": "formal_verification",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "our agents’ proofs combined ideas like refinement, coupling of probabilistic programs, and separation logic, all born in academic formal methods research, in alien ways.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2122758684828967323",
+      "issue": "invalid_output",
+      "ids": [
+        "2122758684828967323"
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2123524964565545328",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "WebRTC",
+          "name": "WebRTC",
+          "sector": "agents",
+          "leaf": "realtime_interaction",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "bringing native WebRTC (with ephemeral tokens) and WebSocket support directly to Interactions and Gemini API.",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "WebSocket",
+          "name": "WebSocket",
+          "sector": "agents",
+          "leaf": "realtime_interaction",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "bringing native WebRTC (with ephemeral tokens) and WebSocket support directly to Interactions and Gemini API.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2125296446459056156",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "HITL",
+          "name": "Human-in-the-Loop Approval",
+          "sector": "agents",
+          "leaf": "tool_use",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "Built-in HITL for send & share",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2125343147286814891",
+      "issue": "invalid_output",
+      "ids": [
+        "2125343147286814891"
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2125945282072297794",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "MCP",
+          "name": "MCP",
+          "sector": "agents",
+          "leaf": "tool_use",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "Everyone hated on MCP when Skills and CLIs took over. I'm more bullish on MCP than ever",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2127640476845052146",
+      "issue": "invalid_output",
+      "ids": [
+        "2127640476845052146"
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2127839422783860772",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "System 1 / System 2 multi-agent setups",
+          "name": "System 1 System 2 Multi-Agent",
+          "sector": "agents",
+          "leaf": "orchestration",
+          "role": "focus",
+          "action": "build",
+          "stance": "neutral",
+          "relation": "own",
+          "evidence_quote": "Decision model support for System 1 / System 2 multi-agent setups",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "Agent programmable software factory state machines",
+          "name": "Agent Software Factory State Machines",
+          "sector": "agents",
+          "leaf": "orchestration",
+          "role": "focus",
+          "action": "build",
+          "stance": "neutral",
+          "relation": "own",
+          "evidence_quote": "Agent programmable software factory state machines",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2128008122077724939",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "GRPO",
+          "name": "GRPO",
+          "sector": "reasoning",
+          "leaf": "reinforcement_learning",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "the algorithm level has been heavily commoditized with GRPO, etc",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2128589638621372760",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "GRPO",
+          "name": "GRPO",
+          "sector": "reasoning",
+          "leaf": "reinforcement_learning",
+          "role": "context",
+          "action": "mention",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "using only single-turn RL tools (reward modeling + GRPO)",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2128744819912585232",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "Lean",
+          "name": "Lean",
+          "sector": "math",
+          "leaf": "theorem_proving",
+          "role": "focus",
+          "action": "build",
+          "stance": "neutral",
+          "relation": "own",
+          "evidence_quote": "I'm making my way towards proving the fundamental theorem of arithmetic in Lean.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2128850474069590093",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "TRL's AsyncGRPO",
+          "name": "AsyncGRPO",
+          "sector": "reasoning",
+          "leaf": "reinforcement_learning",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "the training script (TRL's AsyncGRPO) appends events to a JSONL log (rollouts, tool calls, rewards, metrics etc)",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2129667167797035213",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "Lean",
+          "name": "Lean",
+          "sector": "math",
+          "leaf": "theorem_proving",
+          "role": "context",
+          "action": "mention",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Sadly, Lean doesn't make you immune to AI psychosis.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2130347558979682377",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 1,
+          "kind": "topic",
+          "surface": "Exact HEX color and named font control",
+          "name": "Exact Color and Font Control",
+          "sector": "creative",
+          "leaf": "image_generation",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Exact HEX color and named font control, plus up to 14 reference images",
+          "ref": -1
+        },
+        {
+          "part": 1,
+          "kind": "problem",
+          "surface": "Set 300s client timeout for 8K, layer splits, and SVG",
+          "name": "High Resolution Image Generation Latency",
+          "sector": "creative",
+          "leaf": "image_generation",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "Set 300s client timeout for 8K, layer splits, and SVG",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2130493480719835320",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "Lean",
+          "name": "Lean",
+          "sector": "math",
+          "leaf": "theorem_proving",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "Lean is the *perfect* place to apply agentic coding.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2130563067226493074",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "bots",
+          "name": "Bots",
+          "sector": "agents",
+          "leaf": "orchestration",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "mixed",
+          "relation": "unknown",
+          "evidence_quote": "Many of you want bots. The above UX is just bots.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2130899923168350244",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "LiquidCodec",
+          "name": "LiquidCodec",
+          "sector": "creative",
+          "leaf": "audio_generation",
+          "role": "focus",
+          "action": "mention",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "new vision and audio encoders, LiquidCodec, pre-training, post-training",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2131937352138494075",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "MCP",
+          "name": "MCP",
+          "sector": "agents",
+          "leaf": "tool_use",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "There is a lot that is possible.  MCP is not a dead end at all.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2132632977708593625",
+      "issue": "invalid_output",
+      "ids": [
+        "2132632977708593625"
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2133367314980782579",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "WebRTC",
+          "name": "WebRTC",
+          "sector": "creative",
+          "leaf": "realtime_interaction",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "It brings native WebRTC for browsers and mobile apps plus WebSockets for backends onto one unified API",
+          "ref": -1
+        },
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "WebSockets",
+          "name": "WebSockets",
+          "sector": "creative",
+          "leaf": "realtime_interaction",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "It brings native WebRTC for browsers and mobile apps plus WebSockets for backends onto one unified API",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2134010475092566277",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "System 0, 1, & 2",
+          "name": "System 0 1 2 Hierarchy",
+          "sector": "robotics",
+          "leaf": "embodied_agents",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "The boundaries between System 0, 1, & 2 will get increasingly blurry.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2134012555010142386",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "NorMuon",
+          "name": "NorMuon",
+          "sector": "foundation",
+          "leaf": "pretraining",
+          "role": "focus",
+          "action": "mention",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "or else square experts, NorMuon, etc.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2134324419959140404",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "super intelligence",
+          "name": "Superintelligence",
+          "sector": "foundation",
+          "leaf": "scaling_laws",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "critical",
+          "relation": "unknown",
+          "evidence_quote": "I don’t think the field is on track to solve super intelligence soon enough.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2134729430534930890",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "Security",
+          "name": "Security",
+          "sector": "safety",
+          "leaf": "ai_safety",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "positive",
+          "relation": "unknown",
+          "evidence_quote": "Security is somewhat non-negotiable, and simplification and reliability is necessary.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "extract",
+      "unit": "2134753184375509156",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "mathlib",
+          "name": "mathlib",
+          "sector": "math",
+          "leaf": "theorem_proving",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "I think if I were willing to use mathlib there is a finite multiset type built on top of quotient types that I could have used.",
+          "ref": -1
+        }
+      ]
+    },
+    {
+      "stage": "verify",
+      "unit": "2111128797181567466",
+      "issue": "invalid_output",
+      "ids": [
+        "2111128797181567466",
+        "2111128798645416006",
+        "2111128799895269643"
+      ]
+    },
+    {
+      "stage": "verify",
+      "unit": "2121692776500756963",
+      "issue": "invalid_output",
+      "ids": [
+        "2121692776500756963",
+        "2121694209484710039"
+      ]
+    },
+    {
+      "stage": "verify",
+      "unit": "2130110022084616608",
+      "issue": "invalid_output",
+      "ids": [
+        "2130110022084616608"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Economic Alignment",
+        "canonical_key": "economicalignment",
+        "concept_id": "source-inc-7dd23ece94bca90ea69c18ad",
+        "term": "Economic Alignment",
+        "standard": "Economic Alignment",
+        "parent": "AI Safety",
+        "term_id": "prior-economicalignment",
+        "events": [
+          {
+            "event_id": "inc-7dd23ece94bca90ea69c18ad",
+            "researcher_id": "xid_855688826",
+            "handle": "sethkarten",
+            "conversation_id": "2103255734951739704",
+            "tweet_id": "2103255734951739704",
+            "created_at": "2026-09-24T22:50:18Z",
+            "available_at": "2026-09-24T23:03:30Z",
+            "url": "https://x.com/sethkarten/status/2103255734951739704",
+            "surface": "Economic Alignment",
+            "evidence_quote": "We introduced Economic Alignment to study the risks that come with that.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "AI Safety",
+          "Economic Alignment"
+        ],
+        "retrieved": [
+          {
+            "name": "Agent Applications"
+          },
+          {
+            "name": "Agent Evaluation"
+          },
+          {
+            "name": "Agent Harnesses"
+          },
+          {
+            "name": "Coding Agents"
+          },
+          {
+            "name": "Agent Orchestration"
+          },
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "ab1024c90cbfdd2d-9053fe22983eab448426",
+        "why": "",
+        "extracted_at": "2026-12-21T14:59:15Z",
+        "linked_at": "2026-12-21T16:06:43Z"
+      },
+      "existing": [],
+      "proposed": [
+        "aieconomics",
+        "aisafety"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Model Alignment",
+        "canonical_key": "economicalignment",
+        "concept_id": "source-inc-2aec72d748b6754abd2841aa",
+        "term": "Model Alignment",
+        "standard": "Economic Alignment",
+        "parent": "AI Safety",
+        "term_id": "prior-economicalignment",
+        "events": [
+          {
+            "event_id": "inc-2aec72d748b6754abd2841aa",
+            "researcher_id": "xid_855688826",
+            "handle": "sethkarten",
+            "conversation_id": "2104266403855393113",
+            "tweet_id": "2104266403855393113",
+            "created_at": "2026-09-27T17:46:20Z",
+            "available_at": "2026-09-27T17:46:20Z",
+            "url": "https://x.com/sethkarten/status/2104266403855393113",
+            "surface": "alignment",
+            "evidence_quote": "Multi agent economic safety means rethinking alignment.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "AI Safety",
+          "Economic Alignment"
+        ],
+        "retrieved": [
+          {
+            "name": "Agent Evaluation"
+          },
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "Agent Applications"
+          },
+          {
+            "name": "Agent Harnesses"
+          },
+          {
+            "name": "Agent Orchestration"
+          },
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "Coding Agents"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "ab1024c90cbfdd2d-9053fe22983eab448426",
+        "why": "",
+        "extracted_at": "2026-12-21T14:58:47Z",
+        "linked_at": "2026-12-21T16:06:43Z"
+      },
+      "existing": [],
+      "proposed": [
+        "aieconomics",
+        "aisafety"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Economic Alignment",
+        "canonical_key": "economicalignment",
+        "concept_id": "source-inc-21b244465fe229cc154fe04d",
+        "term": "Economic Alignment",
+        "standard": "Economic Alignment",
+        "parent": "AI Economics",
+        "term_id": "prior-economicalignment",
+        "events": [
+          {
+            "event_id": "inc-21b244465fe229cc154fe04d",
+            "researcher_id": "xid_855688826",
+            "handle": "sethkarten",
+            "conversation_id": "2108706907859116280",
+            "tweet_id": "2108766628557295925",
+            "created_at": "2026-10-10T03:48:37Z",
+            "available_at": "2026-10-10T03:48:37Z",
+            "url": "https://x.com/sethkarten/status/2108766628557295925",
+            "surface": "economic alignment",
+            "evidence_quote": "it's the agent bazaar and we need economic alignment",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "AI Economics",
+          "Economic Alignment"
+        ],
+        "retrieved": [
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "Agent Evaluation"
+          },
+          {
+            "name": "Agent Applications"
+          },
+          {
+            "name": "Agent Harnesses"
+          },
+          {
+            "name": "Agent Orchestration"
+          },
+          {
+            "name": "Coding Agents"
+          },
+          {
+            "name": "AI Safety"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "173eec07699aeacb-7801c341f733586b4d37",
+        "why": "",
+        "extracted_at": "2026-12-21T14:59:08Z",
+        "linked_at": "2026-12-21T16:06:45Z"
+      },
+      "existing": [],
+      "proposed": [
+        "aieconomics",
+        "aisafety"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Public Benchmark Limitations",
+        "canonical_key": "publicbenchmarklimitations",
+        "concept_id": "source-inc-a29e21b3e7d9ac5ea4e3b461",
+        "term": "Public Benchmark Limitations",
+        "standard": "Public Benchmark Limitations",
+        "parent": "Capability Evaluation",
+        "term_id": "prior-publicbenchmarklimitations",
+        "events": [
+          {
+            "event_id": "inc-a29e21b3e7d9ac5ea4e3b461",
+            "researcher_id": "xid_825766640",
+            "handle": "HamelHusain",
+            "conversation_id": "2112729675411939463",
+            "tweet_id": "2112747202355540394",
+            "created_at": "2026-10-21T03:26:00Z",
+            "available_at": "2026-10-21T03:26:00Z",
+            "url": "https://x.com/HamelHusain/status/2112747202355540394",
+            "surface": "public benchmarks",
+            "evidence_quote": "why public benchmarks should be ignored.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Capability Evaluation",
+          "Public Benchmark Limitations"
+        ],
+        "retrieved": [
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Reasoning Models"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Test-Time Compute"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "173eec07699aeacb-7801c341f733586b4d37",
+        "why": "",
+        "extracted_at": "2026-12-21T15:01:55Z",
+        "linked_at": "2026-12-21T16:06:45Z"
+      },
+      "existing": [],
+      "proposed": [
+        "agentevaluation",
+        "capabilityevaluation"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Tool Call Overhead",
+        "canonical_key": "toolcalloverhead",
+        "concept_id": "source-inc-4fc7afe15746da501e087446",
+        "term": "Tool Call Overhead",
+        "standard": "Tool Call Overhead",
+        "parent": "Agent Harnesses",
+        "term_id": "prior-toolcalloverhead",
+        "events": [
+          {
+            "event_id": "inc-4fc7afe15746da501e087446",
+            "researcher_id": "xid_1199285793564479488",
+            "handle": "yiliang114",
+            "conversation_id": "2111554659911622752",
+            "tweet_id": "2111764580750012622",
+            "created_at": "2026-10-18T10:21:25Z",
+            "available_at": "2026-10-18T10:21:25Z",
+            "url": "https://x.com/yiliang114/status/2111764580750012622",
+            "surface": "工具调用次数",
+            "evidence_quote": "跟上下文窗口、工具调用次数、轮次关系还挺大的。",
+            "action": "discuss",
+            "kind": "problem"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Agent Harnesses",
+          "Tool Call Overhead"
+        ],
+        "retrieved": [
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Open Research"
+          },
+          {
+            "name": "Robot Control"
+          },
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "Robot Learning"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "4294161884a8f5fd-139ab52074e65ec20bc1",
+        "why": "",
+        "extracted_at": "2026-12-21T15:09:49Z",
+        "linked_at": "2026-12-21T16:06:45Z"
+      },
+      "existing": [],
+      "proposed": [
+        "agentevaluation",
+        "agentharnesses"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Continual Learning",
+        "canonical_key": "continuallearning",
+        "concept_id": "source-inc-a68eff7f5d809626e248ac62",
+        "term": "Continual Learning",
+        "standard": "Continual Learning",
+        "parent": "Learning Generalization",
+        "term_id": "prior-continuallearning",
+        "events": [
+          {
+            "event_id": "inc-a68eff7f5d809626e248ac62",
+            "researcher_id": "xid_855688826",
+            "handle": "sethkarten",
+            "conversation_id": "2112977676684378536",
+            "tweet_id": "2112979070828908797",
+            "created_at": "2026-10-21T18:47:22Z",
+            "available_at": "2026-10-21T18:47:22Z",
+            "url": "https://x.com/sethkarten/status/2112979070828908797",
+            "surface": "continual learning",
+            "evidence_quote": "We are going to need an L0.5 for continual learning",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Learning Generalization",
+          "Continual Learning"
+        ],
+        "retrieved": [
+          {
+            "name": "Reinforcement Learning"
+          },
+          {
+            "name": "Robot Learning"
+          },
+          {
+            "name": "Learning Generalization"
+          },
+          {
+            "name": "Inductive Reasoning Paradigm"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Training Data"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "de0816442fdc9477-9a3b9b44bcf01df0df46",
+        "why": "",
+        "extracted_at": "2026-12-21T15:01:55Z",
+        "linked_at": "2026-12-21T16:07:23Z"
+      },
+      "existing": [
+        "continuallearning"
+      ],
+      "proposed": [
+        "continuallearning",
+        "learninggeneralization"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Nvfp4 Training",
+        "canonical_key": "nvfp4training",
+        "concept_id": "source-inc-b30c80606ec865d815f147e8",
+        "term": "Nvfp4 Training",
+        "standard": "Nvfp4 Training",
+        "parent": "Post-Training Methods",
+        "term_id": "prior-nvfp4training",
+        "events": [
+          {
+            "event_id": "inc-b30c80606ec865d815f147e8",
+            "researcher_id": "xid_70831441",
+            "handle": "soumithchintala",
+            "conversation_id": "2118490925634556026",
+            "tweet_id": "2118490925634556026",
+            "created_at": "2026-11-05T23:49:30Z",
+            "available_at": "2026-11-05T23:49:30Z",
+            "url": "https://x.com/soumithchintala/status/2118490925634556026",
+            "surface": "NVFP4",
+            "evidence_quote": "Entirely pre-mid-post trained in NVFP4.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Post-Training Methods",
+          "Nvfp4 Training"
+        ],
+        "retrieved": [
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Training Data"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "Open Research"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "7e8bd3326a8802ce-ef76dee99e167a68836e",
+        "why": "",
+        "extracted_at": "2026-12-21T16:06:16Z",
+        "linked_at": "2026-12-21T16:06:48Z"
+      },
+      "existing": [],
+      "proposed": [
+        "modelcompression",
+        "posttrainingmethods"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Benchmark Auditing",
+        "canonical_key": "benchmarkauditing",
+        "concept_id": "source-inc-d072df4740e0a2118e9011be",
+        "term": "Benchmark Auditing",
+        "standard": "Benchmark Auditing",
+        "parent": "Capability Evaluation",
+        "term_id": "prior-benchmarkauditing",
+        "events": [
+          {
+            "event_id": "inc-d072df4740e0a2118e9011be",
+            "researcher_id": "xid_825766640",
+            "handle": "HamelHusain",
+            "conversation_id": "2114484767446147271",
+            "tweet_id": "2114496406497157388",
+            "created_at": "2026-10-25T23:16:43Z",
+            "available_at": "2026-10-25T23:16:43Z",
+            "url": "https://x.com/HamelHusain/status/2114496406497157388",
+            "surface": "running bench yourself",
+            "evidence_quote": "I am just advocating the value in being super skeptical, running bench yourself, and looking at the traces where the grader fails it (which is what I said).",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Capability Evaluation",
+          "Benchmark Auditing"
+        ],
+        "retrieved": [
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Training Data"
+          },
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "Fluid Intelligence"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "f5dd98d344bc71ae-cf63b1bbe2ddbe1cca6c",
+        "why": "",
+        "extracted_at": "2026-12-21T15:01:59Z",
+        "linked_at": "2026-12-21T16:06:53Z"
+      },
+      "existing": [],
+      "proposed": [
+        "agentevaluation",
+        "capabilityevaluation"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Tool Call Overhead",
+        "canonical_key": "toolcalloverhead",
+        "concept_id": "source-inc-493220de5314ac545b49c7ce",
+        "term": "Tool Call Overhead",
+        "standard": "Tool Call Overhead",
+        "parent": "Agent Evaluation",
+        "term_id": "prior-toolcalloverhead",
+        "events": [
+          {
+            "event_id": "inc-493220de5314ac545b49c7ce",
+            "researcher_id": "xid_855688826",
+            "handle": "sethkarten",
+            "conversation_id": "2115990264108200174",
+            "tweet_id": "2116002161582637311",
+            "created_at": "2026-10-30T03:00:03Z",
+            "available_at": "2026-10-30T03:00:03Z",
+            "url": "https://x.com/sethkarten/status/2116002161582637311",
+            "surface": "tool call overhead bench",
+            "evidence_quote": "Otherwise this is just a tool call overhead bench",
+            "action": "discuss",
+            "kind": "problem"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Agent Evaluation",
+          "Tool Call Overhead"
+        ],
+        "retrieved": [
+          {
+            "name": "Agent Harnesses"
+          },
+          {
+            "name": "Robot Control"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Robot Learning"
+          },
+          {
+            "name": "Edge Computing"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Large Reasoning Models"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "5c30e6580c7e07c8-eb03caf3e367dcd412e9",
+        "why": "",
+        "extracted_at": "2026-12-21T15:02:13Z",
+        "linked_at": "2026-12-21T16:06:50Z"
+      },
+      "existing": [],
+      "proposed": [
+        "agentevaluation",
+        "agentharnesses"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Nvfp4 Training",
+        "canonical_key": "nvfp4training",
+        "concept_id": "source-inc-dd5e8cafaa9e0ec16c2b908a",
+        "term": "Nvfp4 Training",
+        "standard": "Nvfp4 Training",
+        "parent": "Model Compression",
+        "term_id": "prior-nvfp4training",
+        "events": [
+          {
+            "event_id": "inc-dd5e8cafaa9e0ec16c2b908a",
+            "researcher_id": "xid_70831441",
+            "handle": "soumithchintala",
+            "conversation_id": "2121361306087252093",
+            "tweet_id": "2121361306087252093",
+            "created_at": "2026-11-13T21:55:23Z",
+            "available_at": "2026-11-13T21:55:23Z",
+            "url": "https://x.com/soumithchintala/status/2121361306087252093",
+            "surface": "NVFP4 training",
+            "evidence_quote": "we wrote a detailed post on our NVFP4 training, worth a read!",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Model Compression",
+          "Nvfp4 Training"
+        ],
+        "retrieved": [
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Training Data"
+          },
+          {
+            "name": "Open Research"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Agent Evaluation"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Reinforcement Learning"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "7995db38de5d6372-a45420f904385b197b2c",
+        "why": "",
+        "extracted_at": "2026-12-21T16:06:18Z",
+        "linked_at": "2026-12-21T16:06:51Z"
+      },
+      "existing": [],
+      "proposed": [
+        "modelcompression",
+        "posttrainingmethods"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Thinking Levels",
+        "canonical_key": "thinkinglevels",
+        "concept_id": "source-inc-6f6fe80732b02482cdfaa6db",
+        "term": "Thinking Levels",
+        "standard": "Thinking Levels",
+        "parent": "Reasoning Models",
+        "term_id": "prior-thinkinglevels",
+        "events": [
+          {
+            "event_id": "inc-6f6fe80732b02482cdfaa6db",
+            "researcher_id": "xid_1141052916570214400",
+            "handle": "_philschmid",
+            "conversation_id": "2120940382477517000",
+            "tweet_id": "2120940382477517000",
+            "created_at": "2026-11-12T18:02:47Z",
+            "available_at": "2026-11-12T18:02:47Z",
+            "url": "https://x.com/_philschmid/status/2120940382477517000",
+            "surface": "thinking levels",
+            "evidence_quote": "4 thinking levels: low, medium, high, xhigh",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Reasoning Models",
+          "Thinking Levels"
+        ],
+        "retrieved": [
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "AI Economics"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Fluid Intelligence"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Machine Intelligence"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "3bdebccef74069c1-a3710627ef37452e0051",
+        "why": "",
+        "extracted_at": "2026-12-21T16:06:18Z",
+        "linked_at": "2026-12-21T16:06:54Z"
+      },
+      "existing": [],
+      "proposed": [
+        "reasoningmodels",
+        "testtimecompute"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Public Benchmark Limitations",
+        "canonical_key": "publicbenchmarklimitations",
+        "concept_id": "source-inc-76ca01d5b62477e735d0ffcc",
+        "term": "Public Benchmark Limitations",
+        "standard": "Public Benchmark Limitations",
+        "parent": "Agent Evaluation",
+        "term_id": "prior-publicbenchmarklimitations",
+        "events": [
+          {
+            "event_id": "inc-76ca01d5b62477e735d0ffcc",
+            "researcher_id": "xid_825766640",
+            "handle": "HamelHusain",
+            "conversation_id": "2119571308912767383",
+            "tweet_id": "2119572765133124011",
+            "created_at": "2026-11-08T23:28:21Z",
+            "available_at": "2026-11-08T23:35:05Z",
+            "url": "https://x.com/HamelHusain/status/2119572765133124011",
+            "surface": "Public benchmarks",
+            "evidence_quote": "Public benchmarks are usually so general that they are more valuable to big labs and research, and provide some nudges for everyone to try things",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Agent Evaluation",
+          "Public Benchmark Limitations"
+        ],
+        "retrieved": [
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Open Research"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Large Reasoning Models"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "7fa583865ab8e0ac-e2ede88644e174ef5adb",
+        "why": "",
+        "extracted_at": "2026-12-21T15:05:40Z",
+        "linked_at": "2026-12-21T16:06:55Z"
+      },
+      "existing": [],
+      "proposed": [
+        "agentevaluation",
+        "capabilityevaluation"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Decision Models",
+        "canonical_key": "decisionmodels",
+        "concept_id": "source-inc-3edaba82622235c8bc860629",
+        "term": "Decision Models",
+        "standard": "Decision Models",
+        "parent": "Robot Control",
+        "term_id": "prior-decisionmodels",
+        "events": [
+          {
+            "event_id": "inc-3edaba82622235c8bc860629",
+            "researcher_id": "xid_855688826",
+            "handle": "sethkarten",
+            "conversation_id": "2120735789231255701",
+            "tweet_id": "2120736581740884447",
+            "created_at": "2026-11-12T04:32:57Z",
+            "available_at": "2026-11-12T04:32:57Z",
+            "url": "https://x.com/sethkarten/status/2120736581740884447",
+            "surface": "decisions model",
+            "evidence_quote": "there is a whole decisions model craze right now that has been rejuvenating fast control",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Robot Control",
+          "Decision Models"
+        ],
+        "retrieved": [
+          {
+            "name": "Robot Control"
+          },
+          {
+            "name": "Model Alignment"
+          },
+          {
+            "name": "Model Compression"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Model Architectures"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "743775070da42ab3-248eb0471d98b79279c4",
+        "why": "",
+        "extracted_at": "2026-12-21T15:05:47Z",
+        "linked_at": "2026-12-21T16:06:55Z"
+      },
+      "existing": [],
+      "proposed": [
+        "agentapplications",
+        "robotcontrol"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Continual Learning",
+        "canonical_key": "continuallearning",
+        "concept_id": "source-inc-b5cad3823f3c51305d0846ae",
+        "term": "Continual Learning",
+        "standard": "Continual Learning",
+        "parent": "Learning Generalization",
+        "term_id": "prior-continuallearning",
+        "events": [
+          {
+            "event_id": "inc-b5cad3823f3c51305d0846ae",
+            "researcher_id": "xid_855688826",
+            "handle": "sethkarten",
+            "conversation_id": "2124943654385283208",
+            "tweet_id": "2124943654385283208",
+            "created_at": "2026-11-23T19:10:21Z",
+            "available_at": "2026-11-23T19:10:22Z",
+            "url": "https://x.com/sethkarten/status/2124943654385283208",
+            "surface": "continual learning",
+            "evidence_quote": "Generalist Gaming Agents evaluates an agent's ability to play real-time games, leveraging continual learning across private unseen games",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Learning Generalization",
+          "Continual Learning"
+        ],
+        "retrieved": [
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "Coding Agents"
+          },
+          {
+            "name": "Agent Evaluation"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Agent Harnesses"
+          },
+          {
+            "name": "Agent Applications"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "05262aa719cbad1e-4197aeb96dda7936d753",
+        "why": "",
+        "extracted_at": "2026-12-21T15:05:59Z",
+        "linked_at": "2026-12-21T16:07:25Z"
+      },
+      "existing": [
+        "continuallearning"
+      ],
+      "proposed": [
+        "continuallearning",
+        "learninggeneralization"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Thinking Levels",
+        "canonical_key": "thinkinglevels",
+        "concept_id": "source-inc-96c762ab332b0f6cf935d748",
+        "term": "Thinking Levels",
+        "standard": "Thinking Levels",
+        "parent": "Test-Time Compute",
+        "term_id": "prior-thinkinglevels",
+        "events": [
+          {
+            "event_id": "inc-96c762ab332b0f6cf935d748",
+            "researcher_id": "xid_1141052916570214400",
+            "handle": "_philschmid",
+            "conversation_id": "2133964396422664378",
+            "tweet_id": "2133964396422664378",
+            "created_at": "2026-12-18T16:35:33Z",
+            "available_at": "2026-12-18T16:35:33Z",
+            "url": "https://x.com/_philschmid/status/2133964396422664378",
+            "surface": "thinking levels",
+            "evidence_quote": "with 5 thinking levels (minimal is back).",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Test-Time Compute",
+          "Thinking Levels"
+        ],
+        "retrieved": [
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "AI Economics"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Fluid Intelligence"
+          },
+          {
+            "name": "Machine Intelligence"
+          },
+          {
+            "name": "Coding Agents"
+          },
+          {
+            "name": "Test-Time Compute Scaling"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "ccd144ef7ddff9d1-30b8a58400b115a8f8e9",
+        "why": "",
+        "extracted_at": "2026-12-21T15:25:01Z",
+        "linked_at": "2026-12-21T16:07:06Z"
+      },
+      "existing": [],
+      "proposed": [
+        "reasoningmodels",
+        "testtimecompute"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Decision Models",
+        "canonical_key": "decisionmodels",
+        "concept_id": "source-inc-91d590ce85999b5d51e4fc42",
+        "term": "Decision Models",
+        "standard": "Decision Models",
+        "parent": "Agent Applications",
+        "term_id": "prior-decisionmodels",
+        "events": [
+          {
+            "event_id": "inc-91d590ce85999b5d51e4fc42",
+            "researcher_id": "xid_923114064460558336",
+            "handle": "maximelabonne",
+            "conversation_id": "2131470500790677850",
+            "tweet_id": "2131470500790677850",
+            "created_at": "2026-12-11T19:25:42Z",
+            "available_at": "2026-12-11T19:25:42Z",
+            "url": "https://x.com/maximelabonne/status/2131470500790677850",
+            "surface": "decision models",
+            "evidence_quote": "Internally, our usage of decision models keeps expanding to new applications across data, reinforcement learning, and evals.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Agent Applications",
+          "Decision Models"
+        ],
+        "retrieved": [
+          {
+            "name": "Reinforcement Learning"
+          },
+          {
+            "name": "Training Data"
+          },
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "Large Reasoning Models"
+          },
+          {
+            "name": "Agent Applications"
+          },
+          {
+            "name": "Compute Infrastructure"
+          },
+          {
+            "name": "Robot Learning"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "60212578f59a6c1f-96af3e0d08f332a1cf0f",
+        "why": "",
+        "extracted_at": "2026-12-21T15:24:59Z",
+        "linked_at": "2026-12-21T16:07:06Z"
+      },
+      "existing": [],
+      "proposed": [
+        "agentapplications",
+        "robotcontrol"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Benchmark Auditing",
+        "canonical_key": "benchmarkauditing",
+        "concept_id": "source-inc-07ae7ede210751e4f53a9ac4",
+        "term": "Benchmark Auditing",
+        "standard": "Benchmark Auditing",
+        "parent": "Agent Evaluation",
+        "term_id": "prior-benchmarkauditing",
+        "events": [
+          {
+            "event_id": "inc-07ae7ede210751e4f53a9ac4",
+            "researcher_id": "xid_825766640",
+            "handle": "HamelHusain",
+            "conversation_id": "2133598108437316080",
+            "tweet_id": "2133598108437316080",
+            "created_at": "2026-12-17T16:20:04Z",
+            "available_at": "2026-12-17T16:24:38Z",
+            "url": "https://x.com/HamelHusain/status/2133598108437316080",
+            "surface": "audit a benchmark",
+            "evidence_quote": "In this post, we describe how you can quickly audit a benchmark and come to your own conclusions on how to best use them.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Agent Evaluation",
+          "Benchmark Auditing"
+        ],
+        "retrieved": [
+          {
+            "name": "Post-Training Methods"
+          },
+          {
+            "name": "AI Safety"
+          },
+          {
+            "name": "AI Economics"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Open Research"
+          },
+          {
+            "name": "Fluid Intelligence"
+          },
+          {
+            "name": "Open Source"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "c85481e672718ec7-03f50e67a9d5a09c3b27",
+        "why": "",
+        "extracted_at": "2026-12-21T15:07:21Z",
+        "linked_at": "2026-12-21T16:07:07Z"
+      },
+      "existing": [],
+      "proposed": [
+        "agentevaluation",
+        "capabilityevaluation"
+      ]
+    },
+    {
+      "stage": "link",
+      "issue": "conflicting_parent",
+      "proposal": {
+        "name": "Benchmark Auditing",
+        "canonical_key": "benchmarkauditing",
+        "concept_id": "source-inc-a25836c6b21eded5ef7c1e12",
+        "term": "Benchmark Auditing",
+        "standard": "Benchmark Auditing",
+        "parent": "Agent Evaluation",
+        "term_id": "prior-benchmarkauditing",
+        "events": [
+          {
+            "event_id": "inc-a25836c6b21eded5ef7c1e12",
+            "researcher_id": "xid_825766640",
+            "handle": "HamelHusain",
+            "conversation_id": "2133954244021809587",
+            "tweet_id": "2133968061816602966",
+            "created_at": "2026-12-18T16:50:07Z",
+            "available_at": "2026-12-18T16:50:07Z",
+            "url": "https://x.com/HamelHusain/status/2133968061816602966",
+            "surface": "Benchlord",
+            "evidence_quote": "I think the looming threat of Benchlord is good enough to fix things.",
+            "action": "discuss",
+            "kind": "topic"
+          }
+        ],
+        "operation": "NEST",
+        "proposal": [
+          "NEST",
+          "Agent Evaluation",
+          "Benchmark Auditing"
+        ],
+        "retrieved": [
+          {
+            "name": "Test-Time Compute Scaling"
+          },
+          {
+            "name": "Test-Time Compute"
+          },
+          {
+            "name": "Open Source"
+          },
+          {
+            "name": "AI-Assisted Formal Methods"
+          },
+          {
+            "name": "Open Research"
+          },
+          {
+            "name": "Robot Control"
+          },
+          {
+            "name": "Post-Training Methods"
+          }
+        ],
+        "term_source": "new_batch",
+        "cluster": "c85481e672718ec7-03f50e67a9d5a09c3b27",
+        "why": "",
+        "extracted_at": "2026-12-21T15:07:22Z",
+        "linked_at": "2026-12-21T16:07:07Z"
+      },
+      "existing": [],
+      "proposed": [
+        "agentevaluation",
+        "capabilityevaluation"
+      ]
+    }
+  ]
+}

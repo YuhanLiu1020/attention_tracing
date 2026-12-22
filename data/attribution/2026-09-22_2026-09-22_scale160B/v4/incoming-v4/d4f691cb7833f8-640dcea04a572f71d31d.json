@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:06:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1910,
+    "completion_tokens": 72,
+    "total_tokens": 1982,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 246
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "P space",
+        "name": "P space problem hardness",
+        "sector": "math",
+        "leaf": "theory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Most real problems are actually much harder: P space",
+        "ref": -1
+      }
+    ]
+  }
+}

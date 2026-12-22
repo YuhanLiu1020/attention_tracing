@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2151,
+    "completion_tokens": 79,
+    "total_tokens": 2230,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 871
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "LLM Economist",
+        "name": "LLM Economist",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We saw a closely related dynamic in 100 agent societies in the LLM Economist",
+        "ref": -1
+      }
+    ]
+  }
+}

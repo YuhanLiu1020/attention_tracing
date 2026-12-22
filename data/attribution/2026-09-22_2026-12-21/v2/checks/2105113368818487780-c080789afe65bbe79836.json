@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:42:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 649,
+    "completion_tokens": 234,
+    "total_tokens": 883,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 265
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        2,
+        "MolmoAct2",
+        "We bring these pieces together in a fully open VLA with SOTA performance—releasing all the model weights, training code, and data so others can build on it."
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "VLM training benefit VLAs",
+        "1. Which kinds of VLM training benefit VLAs?"
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "VLA architecture choices",
+        "2. Which VLA architecture choices make a difference?"
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "train a policy that works out of the box on real robots",
+        "3. Most importantly, how do we train a policy that works out of the box on real robots?"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Scaling is important for robotics",
+        "Scaling is important for robotics, but \"what we scale\" matters just as much as \"how much we scale\""
+      ],
+      [
+        5,
+        "discuss",
+        2,
+        "fully open VLA",
+        "We bring these pieces together in a fully open VLA with SOTA performance—releasing all the model weights, training code, and data so others can build on it."
+      ]
+    ]
+  }
+}

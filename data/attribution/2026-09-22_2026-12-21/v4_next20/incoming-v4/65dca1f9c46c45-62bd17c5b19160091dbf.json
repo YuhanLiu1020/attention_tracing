@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1949,
+    "completion_tokens": 87,
+    "total_tokens": 2036,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 669
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "GSM8K",
+        "name": "GSM8K",
+        "sector": "math",
+        "leaf": "math_reasoning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "AI labs would highlight their frontier LLM performance on grade school math benchmarks (GSM8K).",
+        "ref": -1
+      }
+    ]
+  }
+}

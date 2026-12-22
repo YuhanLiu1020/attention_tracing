@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T10:42:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 595,
+    "completion_tokens": 96,
+    "total_tokens": 691,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 211
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "automation of software engineering",
+        "Some observations about the \"total\" automation of software engineering:"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "agents write ~100% of the code",
+        "They largely don't write code anymore, agents write ~100% of the code."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "moves the bottlenecks elsewhere",
+        "Automating one aspect of a system creates its own friction and moves the bottlenecks elsewhere."
+      ]
+    ]
+  }
+}

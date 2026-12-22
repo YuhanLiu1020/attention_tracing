@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-21T15:05:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 761,
+    "completion_tokens": 155,
+    "total_tokens": 916,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 377
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "vendor selection",
+        "Much of the frustration stems from the unreasonable sway benchmarks have on vendor selection: nobody looks behind the top level score!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "benchmarks of benchmarks",
+        "Also sometimes \"benchmarks of benchmarks\" are slop."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "failing tasks",
+        "As a consumer of models, if you are relying on benchmarks the least you should do is look at the traces from 3-5 failing tasks and try to make an informed decision yourself."
+      ],
+      [
+        4,
+        "discuss",
+        2,
+        "product specific evals",
+        "You need to use your own product specific evals to know if something really works rather than an abstract benchmark."
+      ]
+    ]
+  }
+}

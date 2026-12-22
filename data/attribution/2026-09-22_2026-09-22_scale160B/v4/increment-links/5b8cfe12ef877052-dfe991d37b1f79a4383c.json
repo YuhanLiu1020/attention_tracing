@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:06:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2162,
+    "completion_tokens": 199,
+    "total_tokens": 2361,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 242
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Evaluation",
+        "Stale Gold Eval Datasets",
+        "评测数据随时间失效后需重新校准或替换的基准维护问题。"
+      ],
+      [
+        1,
+        "NEST",
+        "Capability Evaluation",
+        "Model Benchmarks",
+        "以标准化任务度量通用模型能力的基准评测。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Product Evaluation",
+        "面向具体产品使用场景和用户任务效果的评测。"
+      ],
+      [
+        3,
+        "NEST",
+        "Capability Evaluation",
+        "Benchmark Saturation",
+        "基准因模型能力提升而失去区分度的饱和问题。"
+      ],
+      [
+        4,
+        "NEST",
+        "Context Engineering",
+        "Simplified Technical English",
+        "通过受控简化英语规范约束模型输出表达。"
+      ],
+      [
+        5,
+        "NEST",
+        "Capability Evaluation",
+        "Intelligence Benchmarks",
+        "衡量模型通用智力水平的标准化基准。"
+      ],
+      [
+        6,
+        "MERGE",
+        "Context Engineering",
+        "Context Compaction",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Evaluation",
+        "LLM Output Evaluation",
+        "面向具体应用任务判断模型输出是否可用的评测。"
+      ]
+    ]
+  }
+}

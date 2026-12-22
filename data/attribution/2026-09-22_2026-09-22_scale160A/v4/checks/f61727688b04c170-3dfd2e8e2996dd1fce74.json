@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 512,
+    "completion_tokens": 81,
+    "total_tokens": 593,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 256
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Neural nets",
+        "Neural nets *will* pour chemicals in breakers (some already do), they do predict the conformation of proteins, they predict the properties of new materials, they also provide driving assistance and help analyze medical images."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "LLMs",
+        "None of these things are based on LLMs."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "unit_id": "2105738978678730767",
+  "at": "2026-12-21T06:50:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1355,
+    "completion_tokens": 174,
+    "total_tokens": 1529,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 203
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "every bug violates some expected behavior that's inferable from reading the repo",
+        "name": "bug localization from repository context",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We do extensive filtering to make sure every bug violates some expected behavior that's inferable from reading the repo.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "models don't",
+        "name": "model bug identification",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "So a human with enough time would certainly identify the bug. But models don't.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "unit_id": "2110378929588752784",
+  "at": "2026-12-21T06:50:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1496,
+    "completion_tokens": 326,
+    "total_tokens": 1822,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 472
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "autoregressive sampling alone",
+        "name": "autoregressive sampling for physical tasks",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "You can't solve real-world physical tasks through autoregressive sampling alone.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "causality",
+        "name": "causal reasoning",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "If we want actual autonomous robotics we have to engineer causality and discrete reasoning back into the loop.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "discrete reasoning",
+        "name": "discrete reasoning",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "If we want actual autonomous robotics we have to engineer causality and discrete reasoning back into the loop.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Aether AI",
+        "name": "Aether AI",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "context",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Biwei and the team at Aether AI is doing exactly the kind of foundational, non-consensus work the field actually needs right now.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:42:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 78,
+    "total_tokens": 587,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Continually learning",
+        "Continually learning might be the only research direction left to allow a startup to disturb the big labs' lead."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "applied compute",
+        "Originally thought that applied compute was yet another enterprise AI slop company, but now I see that they are also chasing the light cone."
+      ]
+    ]
+  }
+}

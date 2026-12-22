@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T13:21:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 486,
+    "completion_tokens": 43,
+    "total_tokens": 529,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 230
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "experiment",
+        0,
+        "dots",
+        "Was testing out dots over the weekend and it figured out how to save me ~$500/yr in recurring charges."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

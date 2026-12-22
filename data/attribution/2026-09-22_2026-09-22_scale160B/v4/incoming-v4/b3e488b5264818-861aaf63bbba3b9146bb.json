@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:05:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1923,
+    "completion_tokens": 77,
+    "total_tokens": 2000,
+    "prompt_tokens_details": {
+      "cached_tokens": 1789
+    },
+    "prompt_cache_hit_tokens": 1789,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "reward maxxing",
+        "name": "Reward Hacking",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Too much competition leads to reward maxxing",
+        "ref": -1
+      }
+    ]
+  }
+}

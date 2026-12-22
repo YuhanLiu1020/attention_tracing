@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2258,
+    "completion_tokens": 308,
+    "total_tokens": 2566,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 466
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Goal-Driven Agent Design",
+        "以目标驱动方式设计智能体运行框架，使改进可回溯到核心原则并形成有用功能。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Holistic Agent Design",
+        "将智能体作为整体系统进行设计，考虑局部设计决策的累积影响。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Harnesses",
+        "First-Principles Agent Design",
+        "从第一性原理出发设计智能体运行框架。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harness Design",
+        "将智能体运行框架设计视为系统问题，关注整体性能超过各部分之和。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Model Harness Co-Design",
+        "联合设计模型与智能体运行框架，使二者协同优化。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Team Speedrun",
+        "通过多智能体团队竞速任务评估团队配置与运行框架。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Orchestration",
+        "Optimal Harness Team Size",
+        "研究多智能体团队规模与运行框架配置的最优性。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Harness Model Co-Training",
+        "联合训练智能体运行框架与模型，以提升人机团队体验。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "Human-Agent Team Environments",
+        "构建用于管理人机团队体验的环境。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Mechanism Design",
+        "多智能体系统中的机制设计问题。"
+      ]
+    ]
+  }
+}

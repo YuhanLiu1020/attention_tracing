@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:03:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1947,
+    "completion_tokens": 102,
+    "total_tokens": 2049,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 667
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "computer multiplier is scale dependent",
+        "name": "Scale-Dependent Compute Multiplier",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Another sketchy thing is that the computer multiplier is scale dependent. For example, some changes show gain at small scale but become irrelevant when you scale up.",
+        "ref": -1
+      }
+    ]
+  }
+}

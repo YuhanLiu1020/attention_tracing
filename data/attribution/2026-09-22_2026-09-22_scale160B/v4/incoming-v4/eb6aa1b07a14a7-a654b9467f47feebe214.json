@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:23:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1977,
+    "completion_tokens": 169,
+    "total_tokens": 2146,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 697
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Mistral Large 4 \"Le Chonk\"",
+        "name": "Mistral Large 4 \"Le Chonk\"",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Mistral Large 4 \"Le Chonk\": 1T params, strongest European model",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "TRL",
+        "name": "TRL",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Another week, another massive model you can train with TRL:",
+        "ref": -1
+      }
+    ]
+  }
+}

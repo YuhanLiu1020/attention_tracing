@@ -1,0 +1,66 @@
+[
+  {
+    "tweet_id": "demo-1",
+    "researcher_id": "A",
+    "author_text": "How does OpenVLA handle reflections?",
+    "created_at": "2026-11-19T08:00:00Z",
+    "collected_at": "2026-11-19T09:00:00Z",
+    "url": "https://example.org/synthetic/demo-1"
+  },
+  {
+    "tweet_id": "demo-2",
+    "researcher_id": "B",
+    "author_text": "I tested OpenVLA under low light.",
+    "created_at": "2026-11-27T08:00:00Z",
+    "collected_at": "2026-11-27T09:00:00Z",
+    "url": "https://example.org/synthetic/demo-2"
+  },
+  {
+    "tweet_id": "demo-3",
+    "researcher_id": "A",
+    "author_text": "What explains OpenVLA errors on transparent objects?",
+    "created_at": "2026-12-03T08:00:00Z",
+    "collected_at": "2026-12-03T09:00:00Z",
+    "url": "https://example.org/synthetic/demo-3"
+  },
+  {
+    "tweet_id": "demo-4",
+    "researcher_id": "C",
+    "author_text": "Does OpenVLA generalize to new grippers?",
+    "created_at": "2026-12-09T08:00:00Z",
+    "collected_at": "2026-12-09T09:00:00Z",
+    "url": "https://example.org/synthetic/demo-4"
+  },
+  {
+    "tweet_id": "demo-5",
+    "researcher_id": "A",
+    "author_text": "How stable is OpenVLA under camera motion?",
+    "created_at": "2026-12-18T08:00:00Z",
+    "collected_at": "2026-12-18T09:00:00Z",
+    "url": "https://example.org/synthetic/demo-5"
+  },
+  {
+    "tweet_id": "demo-6",
+    "researcher_id": "A",
+    "author_text": "I tested OpenVLA with a moving camera.",
+    "created_at": "2026-12-18T08:00:00Z",
+    "collected_at": "2026-12-18T09:00:00Z",
+    "url": "https://example.org/synthetic/demo-6"
+  },
+  {
+    "tweet_id": "demo-7",
+    "researcher_id": "B",
+    "author_text": "We tested OpenVLA in outdoor scenes.",
+    "created_at": "2026-12-19T08:00:00Z",
+    "collected_at": "2026-12-19T09:00:00Z",
+    "url": "https://example.org/synthetic/demo-7"
+  },
+  {
+    "tweet_id": "demo-8",
+    "researcher_id": "C",
+    "author_text": "I tested OpenVLA under a shifted viewpoint.",
+    "created_at": "2026-12-20T08:00:00Z",
+    "collected_at": "2026-12-21T09:00:00Z",
+    "url": "https://example.org/synthetic/demo-8"
+  }
+]

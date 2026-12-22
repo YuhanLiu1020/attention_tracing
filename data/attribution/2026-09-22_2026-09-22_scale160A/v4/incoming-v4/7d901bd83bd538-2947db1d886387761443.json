@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:21:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1985,
+    "completion_tokens": 381,
+    "total_tokens": 2366,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 705
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Haiku 5.5",
+        "name": "Haiku 5.5",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Haiku 5.5 is 20x cheaper than Sonnet 5.5 (for <100k input tok), fast, and great for sub-agent parallelization.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Sonnet 5.5",
+        "name": "Sonnet 5.5",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Haiku 5.5 is 20x cheaper than Sonnet 5.5 (for <100k input tok), fast, and great for sub-agent parallelization.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "sub-agent parallelization",
+        "name": "Sub-Agent Parallelization",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Haiku 5.5 is 20x cheaper than Sonnet 5.5 (for <100k input tok), fast, and great for sub-agent parallelization.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "maps",
+        "name": "maps",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "i've been building maps w/ many Haiku 5.5 sub-agents that stream drawing commands to a shared canvas:",
+        "ref": -1
+      }
+    ]
+  }
+}

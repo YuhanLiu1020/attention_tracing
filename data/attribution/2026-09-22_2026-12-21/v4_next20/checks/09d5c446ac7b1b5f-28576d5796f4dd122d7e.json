@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 457,
+    "completion_tokens": 36,
+    "total_tokens": 493,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 201
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "content filter",
+        "If content filter gets triggered by the eval it should count towards the score to reflect real use case"
+      ]
+    ]
+  }
+}

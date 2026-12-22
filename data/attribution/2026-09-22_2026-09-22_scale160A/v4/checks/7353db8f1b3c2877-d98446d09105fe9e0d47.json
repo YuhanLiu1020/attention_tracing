@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:22:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 510,
+    "completion_tokens": 64,
+    "total_tokens": 574,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 254
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Qwen4 Unsloth GGUFs",
+        "Just got word from Hugging Face that Qwen4 Unsloth GGUFs is the fastest downloaded model in history, with 18M+ downloads in 4 days!"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1970,
+    "completion_tokens": 163,
+    "total_tokens": 2133,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 690
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "execute the actions, particularly in unfamiliar environments",
+        "name": "Action Execution Generalization",
+        "sector": "agents",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The hard part is to actually execute the actions, particularly in unfamiliar environments.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "training on tons of examples",
+        "name": "Training Data",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "LLMs can do that after training on tons of examples of such human-produced scripts.",
+        "ref": -1
+      }
+    ]
+  }
+}

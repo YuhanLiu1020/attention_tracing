@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:08:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1938,
+    "completion_tokens": 248,
+    "total_tokens": 2186,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 658
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "BioEmu2",
+        "name": "BioEmu2",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "BioEmu2 is here: an all-atom biomolecular structure module with MD emulation and time conditional sampling. Has been terrific to be on the team for this journey",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "MD emulation",
+        "name": "MD Emulation",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "an all-atom biomolecular structure module with MD emulation and time conditional sampling",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "time conditional sampling",
+        "name": "Time Conditional Sampling",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "an all-atom biomolecular structure module with MD emulation and time conditional sampling",
+        "ref": -1
+      }
+    ]
+  }
+}

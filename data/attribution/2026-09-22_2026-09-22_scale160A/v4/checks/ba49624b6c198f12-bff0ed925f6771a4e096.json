@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:08:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 506,
+    "completion_tokens": 106,
+    "total_tokens": 612,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 250
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Orchestrator",
+        "Orchestrator is now available on your Pro sub and it will use Hydrogen and Argon to finish a task."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Hydrogen",
+        "Orchestrator is now available on your Pro sub and it will use Hydrogen and Argon to finish a task."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Argon",
+        "This will allow you to finish a task faster and draw down Argon quota more slowly!"
+      ]
+    ]
+  }
+}

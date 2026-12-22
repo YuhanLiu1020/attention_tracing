@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T10:40:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1298,
+    "completion_tokens": 439,
+    "total_tokens": 1737,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 146
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "computer-use agents",
+        "name": "computer-use agents",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Impressive talk at KubeCon on how @hark_labs builds computer-use agents and multi-modal models.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "multi-modal models",
+        "name": "multimodal models",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Impressive talk at KubeCon on how @hark_labs builds computer-use agents and multi-modal models.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "@raydistributed",
+        "name": "Ray",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "@kaihsunchen and Hao Jiang explain how they use @raydistributed  & @kubernetesio together for\n- data processing\n- training\n- evals\n- inference",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "@kubernetesio",
+        "name": "Kubernetes",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "@kaihsunchen and Hao Jiang explain how they use @raydistributed  & @kubernetesio together for\n- data processing\n- training\n- evals\n- inference",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "autoscaling, heterogeneous clusters",
+        "name": "autoscaling on heterogeneous clusters",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "All across autoscaling, heterogeneous clusters.",
+        "ref": -1
+      }
+    ]
+  }
+}

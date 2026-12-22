@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:24:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 500,
+    "completion_tokens": 60,
+    "total_tokens": 560,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 244
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Neon",
+        "Gemini 4 Neon launched 12 days ago. Usage on @OpenRouter grew 524% this week to 3.15T tokens. It's already the #2 model for software implementation."
+      ]
+    ]
+  }
+}

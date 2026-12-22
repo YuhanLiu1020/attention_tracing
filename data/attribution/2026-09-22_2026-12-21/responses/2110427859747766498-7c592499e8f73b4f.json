@@ -1,0 +1,33 @@
+{
+  "unit_id": "2110427859747766498",
+  "at": "2026-12-21T06:50:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1340,
+    "completion_tokens": 79,
+    "total_tokens": 1419,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 316
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Proactive bug fixing benchmarks",
+        "name": "proactive bug fixing benchmarks",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Proactive bug fixing benchmarks still have a lot of signal",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1416,
+    "completion_tokens": 100,
+    "total_tokens": 1516,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 264
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "visible tests",
+        "name": "visible tests",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "it's not harsh, because these are visible tests (i.e., present in the repo at the beginning) and the model is explicitly told that it must never ever break one of them.",
+        "ref": -1
+      }
+    ]
+  }
+}

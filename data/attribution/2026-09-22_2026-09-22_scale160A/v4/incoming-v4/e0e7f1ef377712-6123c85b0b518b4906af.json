@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:02:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2026,
+    "completion_tokens": 245,
+    "total_tokens": 2271,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 746
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RSI",
+        "name": "Recursive Self-Improvement",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I suspect this is a far more important measure of RSI since at some point the models will need to generate their own training data / environments and that is likely to be a far bigger unlock than finding new post training algorithms.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "training data",
+        "name": "Training Data",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "the reality today is that data plays a far more important role",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "post training algorithms",
+        "name": "Post-Training Methods",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "context",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "finding new post training algorithms",
+        "ref": -1
+      }
+    ]
+  }
+}

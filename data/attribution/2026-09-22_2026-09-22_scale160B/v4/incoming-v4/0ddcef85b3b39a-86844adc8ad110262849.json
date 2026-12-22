@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:06:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1986,
+    "completion_tokens": 452,
+    "total_tokens": 2438,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 194
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "Iterative Policy Optimization (IterPO)",
+        "name": "Iterative Policy Optimization (IterPO)",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Sharing our NeurIPS paper on Iterative Policy Optimization (IterPO): batch-online multi-turn RL via approximate policy iteration, using only single-turn RL tools (reward modeling + GRPO) and importantly, no simulator!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "batch-online multi-turn RL",
+        "name": "Batch-Online Multi-Turn RL",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "batch-online multi-turn RL via approximate policy iteration, using only single-turn RL tools (reward modeling + GRPO) and importantly, no simulator!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "approximate policy iteration",
+        "name": "Approximate Policy Iteration",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "batch-online multi-turn RL via approximate policy iteration, using only single-turn RL tools (reward modeling + GRPO) and importantly, no simulator!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "reward modeling",
+        "name": "Reward Modeling",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "using only single-turn RL tools (reward modeling + GRPO)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GRPO",
+        "name": "GRPO",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "using only single-turn RL tools (reward modeling + GRPO)",
+        "ref": -1
+      }
+    ]
+  }
+}

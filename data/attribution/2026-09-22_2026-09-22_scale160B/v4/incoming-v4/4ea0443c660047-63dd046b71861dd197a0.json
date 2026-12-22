@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2010,
+    "completion_tokens": 80,
+    "total_tokens": 2090,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 730
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "models don't",
+        "name": "Bug Detection",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "So a human with enough time would certainly identify the bug. But models don't.",
+        "ref": -1
+      }
+    ]
+  }
+}

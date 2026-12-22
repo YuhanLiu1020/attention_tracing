@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:41:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1341,
+    "completion_tokens": 181,
+    "total_tokens": 1522,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 189
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "appendix-related weaknesses",
+        "name": "appendix-related weaknesses",
+        "sector": "industry",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "This explains a lot of what I'm seeing in ICLR reviews. Recent models focusing a lot on supplementary/appendix material.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "supplementary/appendix material",
+        "name": "supplementary/appendix material",
+        "sector": "industry",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Makes it quite dangerous to put additional side studies there, because suddenly your reviewers will all drill into that, even if your main text is super solid.",
+        "ref": -1
+      }
+    ]
+  }
+}

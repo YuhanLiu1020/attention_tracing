@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:03:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2257,
+    "completion_tokens": 265,
+    "total_tokens": 2522,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 465
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Software Testing",
+        "Operator Unit Testing",
+        "针对算子功能一致性等具体算子行为的单元测试框架与用例。"
+      ],
+      [
+        1,
+        "NEST",
+        "Software Engineering",
+        "Mojo Type System",
+        "Mojo 语言类型系统的整体设计与特性，涵盖依赖类型、内存安全和编译期机制。"
+      ],
+      [
+        2,
+        "NEST",
+        "Mojo Type System",
+        "Dependent Types",
+        "Mojo 类型系统中依赖类型机制的设计与使用。"
+      ],
+      [
+        3,
+        "NEST",
+        "Mojo Type System",
+        "Memory Safety",
+        "Mojo 类型系统提供的内存安全保障机制。"
+      ],
+      [
+        4,
+        "NEST",
+        "Mojo Type System",
+        "Comptime System",
+        "Mojo 编译期计算与元编程机制。"
+      ],
+      [
+        5,
+        "NEST",
+        "ML Systems",
+        "CUDA-Style Code Performance",
+        "底层 C 与 CUDA 风格代码在编译语言中的执行性能表现。"
+      ],
+      [
+        6,
+        "NEST",
+        "ML Systems",
+        "High-Level Abstractions Performance",
+        "高层抽象在编译语言中的执行性能表现。"
+      ],
+      [
+        7,
+        "NEST",
+        "Software Engineering",
+        "Compilation Speed",
+        "编译语言编译过程的速度表现。"
+      ],
+      [
+        8,
+        "NEST",
+        "Software Engineering",
+        "Type System Design",
+        "编程语言类型系统的设计与表达能力。"
+      ],
+      [
+        9,
+        "NEST",
+        "Software Engineering",
+        "Compiler Error Messages",
+        "编译器错误信息的质量与可读性。"
+      ]
+    ]
+  }
+}

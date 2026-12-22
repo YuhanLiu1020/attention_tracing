@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:42:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 514,
+    "completion_tokens": 81,
+    "total_tokens": 595,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 258
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "原生3d理解",
+        "原生3d理解感觉在目前学界有的3d数据量上还是没法和专有的encoder去对比"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Molmo3 Somehow",
+        "Molmo3 Somehow 探索了怎么把3D直接train进VLM里 但还是和SOTA专用模型有差距"
+      ]
+    ]
+  }
+}

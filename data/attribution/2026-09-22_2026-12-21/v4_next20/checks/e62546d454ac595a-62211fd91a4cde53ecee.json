@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 469,
+    "completion_tokens": 36,
+    "total_tokens": 505,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 213
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Pi API",
+        "Now with the Pi API it should be easier than ever to build on them -- try it out!"
+      ]
+    ]
+  }
+}

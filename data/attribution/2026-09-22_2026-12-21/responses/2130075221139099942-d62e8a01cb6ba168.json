@@ -1,0 +1,47 @@
+{
+  "unit_id": "2130075221139099942",
+  "at": "2026-12-21T06:50:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1327,
+    "completion_tokens": 187,
+    "total_tokens": 1514,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 303
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "mini-frontier-lab",
+        "name": "Mini-Frontier-Lab",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Super challenging benchmark: mini-frontier-lab gives agents 50h on 8 H200s to do pre-training, mid-training, SFT, RL and RLHF one after another for a real end-to-end RSI eval!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "end-to-end RSI eval",
+        "name": "end-to-end RSI evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "for a real end-to-end RSI eval!",
+        "ref": -1
+      }
+    ]
+  }
+}

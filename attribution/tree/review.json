@@ -1,0 +1,362 @@
+{
+  "automated theorem proving": [
+    "Theorem Proving",
+    "Automated Theorem Proving",
+    "自动化是子类条件，不等于全部定理证明"
+  ],
+  "general-purpose agent scaling beyond math": [
+    "Agent Orchestration",
+    "General-Purpose Agent Scaling",
+    "跨任务扩展"
+  ],
+  "jailbreaks": [
+    "AI Safety",
+    "Model Jailbreaking",
+    "不与自动化红队测试合并"
+  ],
+  "price per bug": [
+    "Bug Detection",
+    "Bug Detection Cost",
+    "每个缺陷的检测成本"
+  ],
+  "interpolation": [
+    "Learning Generalization",
+    "Model Interpolation",
+    "学习与插值"
+  ],
+  "bug finding in large repositories": [
+    "Bug Detection",
+    "Repository Bug Detection",
+    "保留仓库限定"
+  ],
+  "manual coding": [
+    "Software Engineering",
+    "Manual Coding",
+    "保留手动编码对照"
+  ],
+  "tiny detection and grounding models": [
+    "Spatial Perception",
+    "Lightweight Object Grounding",
+    "感知任务与控制任务分开"
+  ],
+  "ChatGPT and Codex model combination": [
+    "Model Architectures",
+    "Model Integration",
+    "去除厂商和产品前缀"
+  ],
+  "LRM code quality": [
+    "Coding Agents",
+    "LRM Code Quality",
+    "质量问题不能并入模型名"
+  ],
+  "almost resolved": [
+    "Software Testing",
+    "Partial Resolution Metric",
+    "保留评测指标含义"
+  ],
+  "false positives in bug-finding agents": [
+    "Bug Detection",
+    "Bug Detection False Positives",
+    "保留缺陷检测语境"
+  ],
+  "general QA/VQA pairs": [
+    "Training Data",
+    "Question Answering Data",
+    "保留视觉问答数据含义"
+  ],
+  "VLM training for VLA": [
+    "Robot Learning",
+    "VLA Visual Training",
+    "保留面向动作的训练语境"
+  ],
+  "bug identification from repository reading": [
+    "Bug Detection",
+    "Repository Bug Detection",
+    "仓库级识别，未必主动"
+  ],
+  "pre-training and post-training": [
+    "Post-Training Methods",
+    "Training Stage Comparison",
+    "比较预训练和后训练"
+  ],
+  "cognitive consequences of programming": [
+    "Machine Intelligence",
+    "Programming Cognition",
+    "去除非标准表达"
+  ],
+  "scaffold innovation": [
+    "Agent Harnesses",
+    "Agent Scaffolding",
+    "脚手架与运行框架相关但有区别"
+  ],
+  "slow high-level reasoning": [
+    "Reasoning Models",
+    "High-Level Reasoning Latency",
+    "保留延时问题"
+  ],
+  "grounding": [
+    "Machine Intelligence",
+    "Symbol Grounding",
+    "未明确三维空间"
+  ],
+  "general intelligence": [
+    "Machine Intelligence",
+    "General Intelligence",
+    "通用性与机器智能范围不同"
+  ],
+  "open-sourcing": [
+    "Open Research",
+    "Open Source",
+    "释出开源成果"
+  ],
+  "recursive self-improvement with human-in-the-loop": [
+    "Recursive Self-Improvement",
+    "Human-Guided Self-Improvement",
+    "保留人参与这一限制"
+  ],
+  "ROI analysis": [
+    "AI Economics",
+    "ROI Analysis",
+    "与具体 token 回报区分"
+  ],
+  "surfacing specification-permitted but undesirable behaviors": [
+    "Formal Verification",
+    "Specification Loopholes",
+    "规范允许的意外行为"
+  ],
+  "System 0, 1, & 2": [
+    "Embodied Intelligence",
+    "Hierarchical Robot Cognition",
+    "区分不同层次的认知"
+  ],
+  "automation bottleneck displacement": [
+    "AI Economics",
+    "Automation Bottleneck Displacement",
+    "自动化引起的瓶颈转移"
+  ],
+  "capacity spike followed by a glut": [
+    "Compute Infrastructure",
+    "Compute Capacity Oversupply",
+    "供给过剩"
+  ],
+  "proactive bug fixing benchmarks": [
+    "Software Testing",
+    "Bug Fixing Benchmarks",
+    "评测与检测任务分开"
+  ],
+  "alignment techniques keeping pace with model intelligence and training scale": [
+    "Model Alignment",
+    "Alignment Scaling",
+    "保留规模限定"
+  ],
+  "AI-generated infographics": [
+    "Generative Media",
+    "AI-Generated Animation",
+    "媒介类型"
+  ],
+  "empirical decision testing": [
+    "Agent Applications",
+    "Empirical Decision Testing",
+    "任务目标为决策实验"
+  ],
+  "customer data gap in agent experiments": [
+    "Agent Evaluation",
+    "Agent Evaluation Data",
+    "数据不足影响评测"
+  ],
+  "mathematical training transfer": [
+    "Learning Generalization",
+    "Mathematical Skill Transfer",
+    "数学能力迁移"
+  ],
+  "model architecture": [
+    "Model Architectures",
+    "Model Architectures",
+    "规范单复数"
+  ],
+  "mathematical reasoning transfer": [
+    "Learning Generalization",
+    "Mathematical Skill Transfer",
+    "数学能力迁移"
+  ],
+  "active conversational learning": [
+    "Agent Applications",
+    "Conversational Learning",
+    "对话式教育的应用场景"
+  ],
+  "scaling for robotics": [
+    "Robot Learning",
+    "Robotics Scaling",
+    "机器人学习的规模问题"
+  ],
+  "AI capability scaling": [
+    "Scaling Laws",
+    "AI Capability Scaling",
+    "模型能力扩展规律"
+  ],
+  "iterated contact with reality": [
+    "Machine Intelligence",
+    "Real-World Feedback",
+    "反复与现实交互"
+  ],
+  "software engineering": [
+    "Software Engineering",
+    "Software Engineering",
+    "保留工程范围"
+  ],
+  "poor transfer of navigation and 3D papers": [
+    "Learning Generalization",
+    "Spatial Transfer Failure",
+    "保留空间场景限定"
+  ],
+  "GPT coding agents": [
+    "Coding Agents",
+    "GPT Coding Agents",
+    "保留模型系列限定"
+  ],
+  "learning across long-term plasticity and on-the-fly adaptation": [
+    "Continual Learning",
+    "Multi-Timescale Learning",
+    "长短时适应"
+  ],
+  "Real-to-Sim-to-Real with GPT": [
+    "Training Data",
+    "Real-to-Sim-to-Real Data",
+    "去掉模型背景"
+  ],
+  "RLVR": [
+    "Reinforcement Learning",
+    "Verifiable Reward Learning",
+    "保留可验证奖励机制"
+  ],
+  "education AI optimizing for answers over reasoning process": [
+    "Agent Applications",
+    "Educational AI Objectives",
+    "讨论教育工具的优化目标"
+  ],
+  "Unified Cognition": [
+    "Embodied Intelligence",
+    "Unified Robot Cognition",
+    "物理推理应用"
+  ],
+  "OCR and motion planner pipeline": [
+    "Robot Control",
+    "Vision-Based Motion Planning",
+    "识别与运动控制流水线"
+  ],
+  "LLM post-training": [
+    "Post-Training Methods",
+    "LLM Post-Training",
+    "保留语言模型限定"
+  ],
+  "R&D": [
+    "Research Economics",
+    "Research Investment",
+    "科研投入"
+  ],
+  "tiered access to frontier AI": [
+    "AI Governance",
+    "Tiered Model Access",
+    "模型访问权限"
+  ],
+  "rubric scoring": [
+    "Agent Evaluation",
+    "Rubric Scoring",
+    "规范表达"
+  ],
+  "agent scaffolds": [
+    "Agent Harnesses",
+    "Agent Scaffolding",
+    "与脚手架创新归一"
+  ],
+  "subagents": [
+    "Agent Orchestration",
+    "Subagent Orchestration",
+    "子智能体与上下文压缩不同"
+  ],
+  "AI progress": [
+    "Capability Evaluation",
+    "AI Progress Measurement",
+    "能力测量"
+  ],
+  "RoI on token spend": [
+    "AI Economics",
+    "Token Spending ROI",
+    "保留 token 成本限定"
+  ],
+  "multi-agent and context compaction harnesses": [
+    "Agent Harnesses",
+    "Agent Harness Fragility",
+    "原文讨论脆弱性而非压缩算法"
+  ],
+  "System 2 (Astra)": [
+    "Robot Control",
+    "Hierarchical Robot Control",
+    "快慢控制协同"
+  ],
+  "open-source": [
+    "Open Research",
+    "Open Source",
+    "统一连字符"
+  ],
+  "live throws": [
+    "Robot Control",
+    "Live Throw Testing",
+    "实测场景"
+  ],
+  "ECI": [
+    "Capability Evaluation",
+    "ECI Measurement Scale",
+    "保留原文缩写，未证明基准或全称"
+  ],
+  "3D perception in agentic robotics": [
+    "Spatial Perception",
+    "Robotic 3D Perception",
+    "保留机器人语境"
+  ],
+  "3D perception for robot learning": [
+    "Spatial Perception",
+    "Robotic 3D Perception",
+    "保留机器人语境"
+  ],
+  "training and inference": [
+    "ML Systems",
+    "Training Inference Comparison",
+    "系统层的训练推理对照"
+  ],
+  "dense progress rewards": [
+    "Reinforcement Learning",
+    "Dense Progress Rewards",
+    "奖励信号"
+  ],
+  "multimodal models": [
+    "Multimodal Learning",
+    "Multimodal Models",
+    "模型和学习方法区别"
+  ],
+  "custom training": [
+    "ML Systems",
+    "Custom Training",
+    "未证明是后训练"
+  ],
+  "software engineering automation": [
+    "Software Engineering",
+    "Software Engineering Automation",
+    "软件工程自动化不限于编程智能体"
+  ],
+  "bug fixing": [
+    "Software Engineering",
+    "Bug Fixing",
+    "修复与发现区分"
+  ],
+  "real-world bug resolution": [
+    "Software Engineering",
+    "Real-World Bug Resolution",
+    "修复与发现区分"
+  ],
+  "high-frequency System 0 control": [
+    "Robot Control",
+    "High-Frequency Robot Control",
+    "控制频率"
+  ]
+}

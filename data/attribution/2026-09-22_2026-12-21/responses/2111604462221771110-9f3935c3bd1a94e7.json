@@ -1,0 +1,33 @@
+{
+  "unit_id": "2111604462221771110",
+  "at": "2026-12-21T06:50:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1301,
+    "completion_tokens": 92,
+    "total_tokens": 1393,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 277
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI adoption",
+        "name": "AI adoption and SaaS revenue impact",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "SWE employment at SaaS companies has been flat, and revenue has been 100% tracking long-term trends that predate AI.",
+        "ref": -1
+      }
+    ]
+  }
+}

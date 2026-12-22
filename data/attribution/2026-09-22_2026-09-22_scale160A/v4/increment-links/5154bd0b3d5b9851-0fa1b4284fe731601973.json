@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:03:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2191,
+    "completion_tokens": 244,
+    "total_tokens": 2435,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 271
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Information Security",
+        "Untrusted Code Privilege Escalation",
+        "不可信代码在系统中获得高权限或内核级执行权限的提权风险。"
+      ],
+      [
+        1,
+        "NEST",
+        "Software Testing",
+        "Lean Code Safety Testing",
+        "对 Lean 代码执行安全性进行测试并触发安全防护的行为。"
+      ],
+      [
+        2,
+        "NEST",
+        "Model Architectures",
+        "Model Averaging Fallback",
+        "以多个模型输出或权重平均作为回退的机制。"
+      ],
+      [
+        3,
+        "NEST",
+        "Compute Infrastructure",
+        "TPU Day-0 Support",
+        "新模型在 TPU 上发布首日即获得优化支持与生产可用性。"
+      ],
+      [
+        4,
+        "NEST",
+        "Reinforcement Learning",
+        "Score Centering",
+        "强化学习中通过中心化分数稳定训练的方法。"
+      ],
+      [
+        5,
+        "NEST",
+        "Reinforcement Learning",
+        "Score Centering",
+        "强化学习中通过中心化分数稳定训练的方法。"
+      ],
+      [
+        6,
+        "NEST",
+        "Post-Training Methods",
+        "LoRA SFT",
+        "在预训练模型上以 LoRA 适配器进行监督微调。"
+      ],
+      [
+        7,
+        "NEST",
+        "Post-Training Methods",
+        "Supervised Fine-Tuning",
+        "使用标注样本对预训练模型进行监督微调。"
+      ]
+    ]
+  }
+}

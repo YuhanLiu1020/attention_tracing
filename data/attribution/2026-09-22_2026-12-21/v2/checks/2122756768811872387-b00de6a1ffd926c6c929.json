@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T10:42:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 503,
+    "completion_tokens": 66,
+    "total_tokens": 569,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 247
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "supplementary/appendix material",
+        "Recent models focusing a lot on supplementary/appendix material. Makes it quite dangerous to put additional side studies there, because suddenly your reviewers will all drill into that, even if your main text is super solid."
+      ]
+    ]
+  }
+}

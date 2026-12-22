@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2247,
+    "completion_tokens": 225,
+    "total_tokens": 2472,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 327
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Training Data",
+        "Era5 Bias Inheritance",
+        "气象再分析数据偏差向训练数据继承的边界。"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Alignment",
+        "Model Alignment",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "AI Economics",
+        "Model Pricing Reduction",
+        "模型服务价格下调及其经济影响的边界。"
+      ],
+      [
+        3,
+        "NEST",
+        "AI Safety",
+        "Model Organisms",
+        "用于对齐研究与测试的模型生物体边界。"
+      ],
+      [
+        4,
+        "NEST",
+        "Model Architectures",
+        "Monolithic Frontier Models",
+        "拒绝单体前沿模型、转向廉价分布式智能的边界。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Frontier Model Evaluation Incentives",
+        "前沿模型评测激励与行为驱动边界的评估。"
+      ],
+      [
+        6,
+        "NEST",
+        "AI Safety",
+        "Economic Alignment",
+        "多智能体经济风险与安全对齐的边界。"
+      ],
+      [
+        7,
+        "NEST",
+        "AI Safety",
+        "Economic Alignment",
+        "多智能体经济安全对齐的边界。"
+      ],
+      [
+        8,
+        "NEST",
+        "Model Alignment",
+        "Reward Hacking Resistance",
+        "抗奖励黑客的对齐形式化边界。"
+      ],
+      [
+        9,
+        "NEST",
+        "Model Alignment",
+        "Model Alignment",
+        ""
+      ]
+    ]
+  }
+}

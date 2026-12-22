@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1928,
+    "completion_tokens": 80,
+    "total_tokens": 2008,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 648
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Hydrogen is FAST for robotics 🚀",
+        "ref": -1
+      }
+    ]
+  }
+}

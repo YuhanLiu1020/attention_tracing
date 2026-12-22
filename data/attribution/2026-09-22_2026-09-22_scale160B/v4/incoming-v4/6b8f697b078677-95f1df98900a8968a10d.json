@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:06:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2041,
+    "completion_tokens": 409,
+    "total_tokens": 2450,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 249
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "approximate policy iteration",
+        "name": "Approximate Policy Iteration",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The batch-online cycle corresponds naturally to the classical approximate policy iteration algorithm!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "turn-level Q-function",
+        "name": "Turn-Level Q-Function",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "IterPO fits a turn-level Q-function to Monte Carlo returns via supervised reward modeling",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "single-turn GRPO",
+        "name": "Single-Turn GRPO",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "then runs single-turn GRPO with it as the reward model.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "supervised reward modeling",
+        "name": "Supervised Reward Modeling",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "IterPO fits a turn-level Q-function to Monte Carlo returns via supervised reward modeling",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "IterPO",
+        "name": "IterPO",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "In each round, IterPO fits a turn-level Q-function to Monte Carlo returns via supervised reward modeling, then runs single-turn GRPO with it as the reward model.",
+        "ref": -1
+      }
+    ]
+  }
+}

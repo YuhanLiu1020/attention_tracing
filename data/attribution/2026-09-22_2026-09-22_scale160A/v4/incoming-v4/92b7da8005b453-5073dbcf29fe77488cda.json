@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:53:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2000,
+    "completion_tokens": 262,
+    "total_tokens": 2262,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 720
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "x.ai",
+        "name": "x.ai",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "A good evidence is the fact that all the founders of http://x.ai have left.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Neuralink",
+        "name": "Neuralink",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "Many of the Neuralink scientists have also left (Elon put his name as first author of a paper written by them, referring to them as \"the Neuralink team\").",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "SpaceX",
+        "name": "SpaceX",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "Engineers at SpaceX don't have much of a choice, sadly: it's the only game in town. But many are leaving to create their own startup.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:22:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2019,
+    "completion_tokens": 468,
+    "total_tokens": 2487,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 739
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "DeepSeek-V4.1-Flash-1214",
+        "name": "DeepSeek-V4.1-Flash-1214",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "DeepSeek-V4.1-Flash-1214 Unsloth quants are here!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Unsloth quants",
+        "name": "Model Quantization",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "DeepSeek-V4.1-Flash-1214 Unsloth quants are here! Engrams from IQ4_NL to BF16 are provided.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "MXFP8",
+        "name": "MXFP8 Quantization",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "MXFP8 for now only loads in Unsloth",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "UD-Q8_K_XL",
+        "name": "Lossless MXFP8 Quantization",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "UD-Q8_K_XL uses fully lossless MXFP8 whilst UD-Q4_K_XL uses Q8_0 (RMSE 0.0055) so mainline llama.cpp can load it",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "llama.cpp",
+        "name": "llama.cpp",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "UD-Q4_K_XL uses Q8_0 (RMSE 0.0055) so mainline llama.cpp can load it",
+        "ref": -1
+      }
+    ]
+  }
+}

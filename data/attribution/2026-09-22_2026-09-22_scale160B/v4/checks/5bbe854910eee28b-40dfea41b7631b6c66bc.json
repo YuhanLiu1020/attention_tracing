@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:06:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 476,
+    "completion_tokens": 44,
+    "total_tokens": 520,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 220
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "plugins, they are stable api's",
+        "use plugins, they are stable api's, and dont break or anything across updates in 99% of cases"
+      ]
+    ]
+  }
+}

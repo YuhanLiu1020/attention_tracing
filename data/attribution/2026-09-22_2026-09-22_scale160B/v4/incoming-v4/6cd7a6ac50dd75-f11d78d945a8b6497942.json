@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:55:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1980,
+    "completion_tokens": 230,
+    "total_tokens": 2210,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 188
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "PokéAgent Challenge",
+        "name": "PokéAgent Challenge",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "PokéAgent Challenge was accepted to NeurIPS 2026!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "PokéChamp",
+        "name": "PokéChamp",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "starting with PokéChamp, our ICML 2025 Spotlight",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "standardized Pokémon benchmarks for agents",
+        "name": "Standardized Agent Benchmarks",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "This has been a multi-year effort toward standardized Pokémon benchmarks for agents",
+        "ref": -1
+      }
+    ]
+  }
+}

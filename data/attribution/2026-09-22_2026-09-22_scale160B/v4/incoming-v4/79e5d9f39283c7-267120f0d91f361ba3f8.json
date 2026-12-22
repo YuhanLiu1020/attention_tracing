@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:00:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1936,
+    "completion_tokens": 80,
+    "total_tokens": 2016,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 656
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "public benchmarks",
+        "name": "Public Benchmark Worship",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Yeah its all so surprising given the amount of collective worship there is towards public benchmarks",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:01:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1925,
+    "completion_tokens": 86,
+    "total_tokens": 2011,
+    "prompt_tokens_details": {
+      "cached_tokens": 1791
+    },
+    "prompt_cache_hit_tokens": 1791,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "content filter",
+        "name": "Eval Content Filter Triggering",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "If content filter gets triggered by the eval it should count towards the score to reflect real use case",
+        "ref": -1
+      }
+    ]
+  }
+}

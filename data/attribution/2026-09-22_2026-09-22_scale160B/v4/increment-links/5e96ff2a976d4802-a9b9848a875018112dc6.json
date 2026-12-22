@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:06:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1965,
+    "completion_tokens": 37,
+    "total_tokens": 2002,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 173
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Compute Infrastructure",
+        "FP32 Accumulation",
+        "在算力硬件中利用单精度浮点累加单元执行数值计算的能力。"
+      ]
+    ]
+  }
+}

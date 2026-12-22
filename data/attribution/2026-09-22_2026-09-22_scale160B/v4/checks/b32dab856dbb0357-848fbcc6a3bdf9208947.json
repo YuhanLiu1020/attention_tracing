@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T15:07:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 540,
+    "completion_tokens": 82,
+    "total_tokens": 622,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 156
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "TLS 1.3 client",
+        "Axiom has verified OpenSSL's TLS 1.3 client against a spec in under a month."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Axiom",
+        "Axiom has verified OpenSSL's TLS 1.3 client against a spec in under a month."
+      ]
+    ]
+  }
+}

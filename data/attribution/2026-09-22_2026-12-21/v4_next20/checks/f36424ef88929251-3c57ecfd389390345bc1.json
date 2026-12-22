@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T13:21:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 477,
+    "completion_tokens": 53,
+    "total_tokens": 530,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 221
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Diffusion LLM",
+        "I’ve often wanted to pair a smart orchestrator / architect model with a super fast worker model. Diffusion LLM could fill the worker role"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:59:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 492,
+    "completion_tokens": 49,
+    "total_tokens": 541,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 236
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "ready-to-use\" evaluation metrics",
+        "Q: Should I use \"ready-to-use\" evaluation metrics?\n\nA: No.  It's a bad idea in most situations."
+      ]
+    ]
+  }
+}

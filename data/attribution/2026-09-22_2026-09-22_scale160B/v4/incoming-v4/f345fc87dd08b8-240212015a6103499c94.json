@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1965,
+    "completion_tokens": 108,
+    "total_tokens": 2073,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 685
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "DLSS5",
+        "name": "DLSS5",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "So proud that @NVIDIAGeForce DLSS5 has won the 2027 Best of Innovation in Gaming & eSports award at CES, and also is an honoree for Artificial Intelligence as a category.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1939,
+    "completion_tokens": 85,
+    "total_tokens": 2024,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 659
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "heterogeneous chips",
+        "name": "Heterogeneous Chip Scaling",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "We have always known that Modular cannot scale to the complexity of the world’s heterogeneous chips.",
+        "ref": -1
+      }
+    ]
+  }
+}

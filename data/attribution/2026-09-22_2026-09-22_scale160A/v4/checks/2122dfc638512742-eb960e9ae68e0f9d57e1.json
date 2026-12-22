@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T15:09:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 823,
+    "completion_tokens": 458,
+    "total_tokens": 1281,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 439
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "scale",
+        "there are some problems which require scale, hence a gemma / mistral which are quite small dont work"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "gemma",
+        "there are some problems which require scale, hence a gemma / mistral which are quite small dont work"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "mistral",
+        "there are some problems which require scale, hence a gemma / mistral which are quite small dont work"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "kimi",
+        "but you have conveniently left out kimi, which a lot of people self-host and fine-tune to fit their specific use cases purely because frontier models lack the capabilities and for data retention"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "fine-tune",
+        "but you have conveniently left out kimi, which a lot of people self-host and fine-tune to fit their specific use cases purely because frontier models lack the capabilities and for data retention"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "distilled",
+        "also not sure why I'm explaining fine-tuning at all here, just look at it from the lens that sarvam tokenizer has distilled from gemma, changed a few things and and got the best of both worlds (english + code + indic)"
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "tokenizer",
+        "innovate where it requires, if there's a specific tokenizer issue you have solved by training from scratch, show me that and happy to discuss more. From the charts of your older tweets, your tokenizer is at 2.21 while sarvam 105B is at 2.35. Congratulations!"
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "sarvam 105B",
+        "From the charts of your older tweets, your tokenizer is at 2.21 while sarvam 105B is at 2.35. Congratulations!"
+      ],
+      [
+        8,
+        "discuss",
+        0,
+        "IndicBERT v2",
+        "IndicBERT v2 which is missing in that same chart scores <1.8 (likely def <2, calibrated to a common dataset) but if you train a model with this tok, you will pay much higher training and inference cost. How are you not seeing this point?"
+      ]
+    ]
+  }
+}

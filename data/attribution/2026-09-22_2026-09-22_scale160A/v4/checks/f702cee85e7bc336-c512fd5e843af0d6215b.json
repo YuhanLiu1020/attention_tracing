@@ -1,0 +1,61 @@
+{
+  "at": "2026-12-21T16:03:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 624,
+    "completion_tokens": 219,
+    "total_tokens": 843,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 240
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Qwen3-14B",
+        "Off the shelf, Qwen3-14B gave a learning signal on 17% of our prompts."
+      ],
+      [
+        1,
+        "unclear"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "mid-training",
+        "After mid-training on 300B tokens of DNA and text, 42%"
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "FineDNA",
+        "Our recipe for mid-training and post-training on FineDNA is fully open and we hope these lessons on breaking past the distillation ceiling help model builders do the same in new domains!"
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "distillation ceiling",
+        "Our recipe for mid-training and post-training on FineDNA is fully open and we hope these lessons on breaking past the distillation ceiling help model builders do the same in new domains!"
+      ],
+      [
+        5,
+        "discuss",
+        1,
+        "post-training",
+        "Our recipe for mid-training and post-training on FineDNA is fully open and we hope these lessons on breaking past the distillation ceiling help model builders do the same in new domains!"
+      ],
+      [
+        6,
+        "context"
+      ]
+    ]
+  }
+}

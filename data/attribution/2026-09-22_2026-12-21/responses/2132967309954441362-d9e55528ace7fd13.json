@@ -1,0 +1,47 @@
+{
+  "unit_id": "2132967309954441362",
+  "at": "2026-12-21T06:49:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1361,
+    "completion_tokens": 182,
+    "total_tokens": 1543,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 337
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "6.3 Astra",
+        "name": "GPT-6.3 Astra",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "One of our main goals for 6.3 Astra was to combine the best of our ChatGPT and Codex models.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "combine the best of our ChatGPT and Codex models",
+        "name": "ChatGPT-Codex model combination",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "One of our main goals for 6.3 Astra was to combine the best of our ChatGPT and Codex models.",
+        "ref": -1
+      }
+    ]
+  }
+}

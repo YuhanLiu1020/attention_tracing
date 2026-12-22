@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:22:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2014,
+    "completion_tokens": 289,
+    "total_tokens": 2303,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 222
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "implicit curriculum",
+        "name": "Implicit Training Curriculum",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The current LLM stack has an implicit curriculum. But there are many redundant features that make it less effective. And some of these stages ignore the needs of the others.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "explicit curriculum",
+        "name": "Explicit Training Curriculum",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "My proposal has a built-in explicit curriculum that envisions the entire needs, from data to context extension to etc., within one unified framework.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "hybrid pertaining and sft",
+        "name": "Hybrid Pretraining SFT",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "And we almost don’t change the underlying training algorithms of any of these algorithms (maybe except for hybrid pertaining and sft which is a very minor change in masking and loss).",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1983,
+    "completion_tokens": 35,
+    "total_tokens": 2018,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 191
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Harness Dependence",
+        "智能体任务表现对具体运行框架与工具接口的依赖程度。"
+      ]
+    ]
+  }
+}

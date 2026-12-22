@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:22:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1958,
+    "completion_tokens": 346,
+    "total_tokens": 2304,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 678
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Muse Wonder",
+        "name": "Muse Wonder",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Today we are launching Muse Wonder and Muse Wonder Full, our best models yet, with state-of-the-art performance on personal and professional agentic tasks.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Muse Wonder Full",
+        "name": "Muse Wonder Full",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Today we are launching Muse Wonder and Muse Wonder Full, our best models yet, with state-of-the-art performance on personal and professional agentic tasks.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Meta Model API",
+        "name": "Meta Model API",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Muse Wonder is available today in the Meta Model API and Muse Code, and Muse Wonder Full in Muse Code.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Muse Code",
+        "name": "Muse Code",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Muse Wonder is available today in the Meta Model API and Muse Code, and Muse Wonder Full in Muse Code.",
+        "ref": -1
+      }
+    ]
+  }
+}

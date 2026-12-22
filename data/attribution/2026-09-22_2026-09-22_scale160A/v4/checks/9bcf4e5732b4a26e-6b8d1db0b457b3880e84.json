@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:22:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 541,
+    "completion_tokens": 109,
+    "total_tokens": 650,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 157
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "FLOP-matched baseline",
+        "We did run a similar ablation in the paper. The FLOP-matched baseline counts rollouts (35x more data, RLP still ahead)"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "SFT+RLVR recipe",
+        "we also observed the gap holding under the same SFT+RLVR recipe."
+      ],
+      [
+        2,
+        "unclear"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "sparsity",
+        "Also for sparsity, it's just one token per document already."
+      ]
+    ]
+  }
+}

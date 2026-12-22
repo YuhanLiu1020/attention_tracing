@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-21T14:54:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1091,
+    "completion_tokens": 247,
+    "total_tokens": 1338,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 707
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Joint Embedding",
+        "The main distinction is not between JEA and JEPA, but between Joint Embedding (predictive or not) and generative architectures."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "generative architectures",
+        "Given observations x and y (y being available only during training), a generative architectures predicts y from x."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "JEA",
+        "A JEA encodes y as well and minimizes the divergence between the representations of x and y, while preventing collapse:"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "anti-collapse regularizer",
+        "Where R is the anti-collapse regularizer, which may be computed over a batch of samples."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "contrastive method",
+        "At NIPS 1993, I proposed Siamese nets, which was a contrastive method to train JEA."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "Barlow Twins",
+        "In 2021, Stéphane Deny in my group proposed the Barlow Twins redundancy reduction regularizer, which seemed to work at scale."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "world model",
+        "This turns the system into a \"world model\"."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1976,
+    "completion_tokens": 108,
+    "total_tokens": 2084,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 696
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Where is the computer that can clean your house, cook dinner for you, and fix your leaky bathroom?",
+        "name": "General Physical Task Capability",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Where is the computer that can clean your house, cook dinner for you, and fix your leaky bathroom?",
+        "ref": -1
+      }
+    ]
+  }
+}

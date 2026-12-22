@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:08:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1970,
+    "completion_tokens": 177,
+    "total_tokens": 2147,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 690
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "cache hit rate",
+        "name": "Prompt Cache Hit Rate",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We've increased the cache hit rate for Neon in Antigravity again by another 4.5%.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "caching and harness improvements",
+        "name": "Agent Harness Optimization",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "In the last 5 days, we've effectively increased Neon usage on the subscription by close to 75% through caching and harness improvements!",
+        "ref": -1
+      }
+    ]
+  }
+}

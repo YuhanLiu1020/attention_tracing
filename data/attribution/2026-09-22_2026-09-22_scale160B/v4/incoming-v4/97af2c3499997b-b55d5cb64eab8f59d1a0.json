@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:24:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1934,
+    "completion_tokens": 87,
+    "total_tokens": 2021,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 654
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Kling 4.5",
+        "name": "Kling 4.5",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Kling 4.5 is now available through your Nous Portal subscription in Hermes Agent",
+        "ref": -1
+      }
+    ]
+  }
+}

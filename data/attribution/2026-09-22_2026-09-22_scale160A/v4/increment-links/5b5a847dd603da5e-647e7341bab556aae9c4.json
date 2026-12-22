@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1974,
+    "completion_tokens": 31,
+    "total_tokens": 2005,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 182
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Context Engineering",
+        "Query Planning Processing",
+        "面向智能体检索与上下文组织的查询规划与处理机制。"
+      ]
+    ]
+  }
+}

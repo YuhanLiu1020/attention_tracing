@@ -1,0 +1,47 @@
+{
+  "unit_id": "2103238002860515559",
+  "at": "2026-12-21T06:50:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1165,
+    "completion_tokens": 164,
+    "total_tokens": 1329,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 141
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "gradual disempowerment",
+        "name": "gradual disempowerment",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Fixing Claude's writing was pivotal to reducing gradual disempowerment.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude",
+        "name": "Claude",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Lack of understanding made us all cede decision-making to Claude because we couldn't even understand what it's saying.",
+        "ref": -1
+      }
+    ]
+  }
+}

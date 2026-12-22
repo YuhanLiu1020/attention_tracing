@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:41:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1415,
+    "completion_tokens": 292,
+    "total_tokens": 1707,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 263
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ECC",
+        "name": "elliptic curve cryptography",
+        "sector": "safety",
+        "leaf": "cryptography",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "ECC has been broken / weakened. Anything at or below 256 bit should be considered insecure and crackable with very reasonable amounts of compute, making attacks not only theoretically feasible but practical.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "open-source progress",
+        "name": "open-source progress",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We're now seeing trickle of open-source progress towards the results that the labs reached about a month ago. This was inevitable.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "vulnerable wallets",
+        "name": "vulnerable cryptocurrency wallets",
+        "sector": "safety",
+        "leaf": "cryptography",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Meanwhile a lab insider has already siphoned out 19,800 BTC from 396 vulnerable wallets from the 2009-2010 period (dead wallets, inactive for 17 years, which contained earning block mining rewards)",
+        "ref": -1
+      }
+    ]
+  }
+}

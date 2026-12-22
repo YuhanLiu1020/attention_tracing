@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:04:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2163,
+    "completion_tokens": 377,
+    "total_tokens": 2540,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 883
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Reflex",
+        "name": "Reflex",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "📦 Reflex received the Best Paper Award at the RoboLetics 3.0 workshop! We used egocentric vision  to track thrown boxes and coordinate a humanoid’s whole body to catch them in about a second.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "egocentric vision",
+        "name": "Egocentric Vision",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We used egocentric vision  to track thrown boxes and coordinate a humanoid’s whole body to catch them in about a second.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "MolmoAct2",
+        "name": "MolmoAct2",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "🤖 MolmoAct2 also received the Best Paper Award at the TAG (G2A) workshop. It’s an open model that connects spatial reasoning to continuous robot actions for real-world tasks.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "spatial reasoning",
+        "name": "Spatial Reasoning",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It’s an open model that connects spatial reasoning to continuous robot actions for real-world tasks.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T16:06:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 678,
+    "completion_tokens": 83,
+    "total_tokens": 761,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 294
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "gemini-frontend-design",
+        "We built an experimental frontend skill for Gemini 4 Neon to create fast, clean landing pages 🚀"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Gemini 4 Neon",
+        "We built an experimental frontend skill for Gemini 4 Neon to create fast, clean landing pages 🚀"
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

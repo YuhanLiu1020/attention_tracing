@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:05:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1993,
+    "completion_tokens": 305,
+    "total_tokens": 2298,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 713
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Hermes Agent",
+        "name": "Hermes Agent",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Advanced mathematical research with Hermes Agent is as easy as installing a plugin",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Proof Finder plugin",
+        "name": "Proof Finder",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Check it out below or check out the Proof Finder plugin here:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Open Math Problems",
+        "name": "Open Math Problems",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "10 Open Math Problems solved with our CTO @theemozilla's new prover plugin for Hermes Agent.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "project",
+        "surface": "github project",
+        "name": "math-and-science",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Check out the 10 papers and their proofs at the github project here:",
+        "ref": -1
+      }
+    ]
+  }
+}

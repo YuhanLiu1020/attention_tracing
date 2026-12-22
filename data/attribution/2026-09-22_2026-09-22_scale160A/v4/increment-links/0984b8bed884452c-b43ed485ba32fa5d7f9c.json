@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1970,
+    "completion_tokens": 35,
+    "total_tokens": 2005,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 178
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Embodied Intelligence",
+        "Autonomous Driving",
+        "在真实道路环境中融合感知、决策与车辆运动执行的自主驾驶系统。"
+      ]
+    ]
+  }
+}

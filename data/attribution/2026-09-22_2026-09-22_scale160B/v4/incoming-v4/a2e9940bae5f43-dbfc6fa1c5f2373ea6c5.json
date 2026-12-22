@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:10:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2046,
+    "completion_tokens": 392,
+    "total_tokens": 2438,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 766
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "context management",
+        "name": "Context Engineering",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "the obvious reason to use them is context management and specialization",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "specialization",
+        "name": "Agent Specialization",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "the obvious reason to use them is context management and specialization",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "grokbot",
+        "name": "grokbot",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "context",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "In grokbot, all agents share the same tools, skills, everything but the system prompt and routines.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "hermes",
+        "name": "hermes",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "In hermes you can give it very tailored focused sets of tools and skills to work with to suit its species purpose, increasing accuracy and reducing cost",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "pollute the context",
+        "name": "Context Pollution",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Why pollute the context of another agent (reducing accuracy) with all that if its never going to use it (increasing cost)?",
+        "ref": -1
+      }
+    ]
+  }
+}

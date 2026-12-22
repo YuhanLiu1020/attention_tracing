@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:01:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 86,
+    "total_tokens": 595,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "LiteLLM 1.107.0",
+        "If you're using mini-swe-agent, please make sure you didn't update to LiteLLM 1.107.0!  (it's quarantined on pypi, so if you haven't updated in the last 8h, you should be save)"
+      ]
+    ]
+  }
+}

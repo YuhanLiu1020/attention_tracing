@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:21:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 152,
+    "total_tokens": 710,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 174
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Inkling 2 Mini",
+        "We made Inkling 2 Mini finetuning in Unsloth up to 3x faster and use 50% less VRAM!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Unsloth",
+        "We made Inkling 2 Mini finetuning in Unsloth up to 3x faster and use 50% less VRAM!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Gradient checkpointing",
+        "Gradient checkpointing for looped layers - layers 6-17 run 3x forwards - their residuals are now recomputed"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Fused CE",
+        "Fused CE with final logit softcap"
+      ]
+    ]
+  }
+}

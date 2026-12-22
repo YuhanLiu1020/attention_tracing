@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:04:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2238,
+    "completion_tokens": 147,
+    "total_tokens": 2385,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 318
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Auto Mode Approvals",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Orchestration",
+        "Idea Basins",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Swarm Dynamics",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Coordination",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Remote Agents",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Applications",
+        "Agentic Decision Making",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Coding Agents",
+        "Coding Agents",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Coding Agents",
+        "Coding Agents",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Recursive Self-Improvement",
+        "Self-Improving Agents",
+        ""
+      ]
+    ]
+  }
+}

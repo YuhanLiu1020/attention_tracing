@@ -1,0 +1,14 @@
+{
+  "parents": 42,
+  "accepted_parents": 38,
+  "terms": 862,
+  "accepted_terms": 28,
+  "self_anchors": 20,
+  "evidence": 1019,
+  "parent_records": 765,
+  "direct_mentions": 59,
+  "direct_evidence": 60,
+  "anchors": 70,
+  "normalized": 3,
+  "merged_parents": 0
+}

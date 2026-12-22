@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-21T16:06:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 787,
+    "completion_tokens": 287,
+    "total_tokens": 1074,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 403
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 3.8 Flash TTS",
+        "Gemini 3.8 Flash TTS and Flash-Lite TTS are here.🗣️ You can now replicate your voice, design new ones from a prompt and direct every line."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Flash-Lite TTS",
+        "Gemini 3.8 Flash TTS and Flash-Lite TTS are here.🗣️ You can now replicate your voice, design new ones from a prompt and direct every line."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Hume's Voice Design Benchmark",
+        "Gemini ranks #1 on Hume's Voice Design Benchmark and tops Voice Arena in 6 languages."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Voice Arena",
+        "Gemini ranks #1 on Hume's Voice Design Benchmark and tops Voice Arena in 6 languages."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Replicate a voice",
+        "🎙️ Replicate a voice from 30s of audio, or describe one in a sentence"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "design new ones",
+        "You can now replicate your voice, design new ones from a prompt and direct every line."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "Direct line by line",
+        "🎭 Direct line by line: style, <laugh>, <sigh>, |backchannels|, 2-speaker scenes"
+      ]
+    ]
+  }
+}

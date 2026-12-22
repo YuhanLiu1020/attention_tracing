@@ -1,0 +1,82 @@
+{
+  "at": "2026-12-21T15:21:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 615,
+    "completion_tokens": 480,
+    "total_tokens": 1095,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 231
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Unsloth Desktop",
+        "Unsloth Desktop works on Windows, Mac, Linux + NVIDIA, AMD, Intel GPUs, CPUs, ARM64!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "diffusion",
+        "We also support diffusion, video gen + LoRA training, LLM training, RL, decision models, auto compaction, vLLM + SGLang (Windows via WSL), Cloudflared HTTPS, audio, sandboxing + more!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "video gen",
+        "We also support diffusion, video gen + LoRA training, LLM training, RL, decision models, auto compaction, vLLM + SGLang (Windows via WSL), Cloudflared HTTPS, audio, sandboxing + more!"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "LoRA training",
+        "We also support diffusion, video gen + LoRA training, LLM training, RL, decision models, auto compaction, vLLM + SGLang (Windows via WSL), Cloudflared HTTPS, audio, sandboxing + more!"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "LLM training",
+        "We also support diffusion, video gen + LoRA training, LLM training, RL, decision models, auto compaction, vLLM + SGLang (Windows via WSL), Cloudflared HTTPS, audio, sandboxing + more!"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "RL",
+        "We also support diffusion, video gen + LoRA training, LLM training, RL, decision models, auto compaction, vLLM + SGLang (Windows via WSL), Cloudflared HTTPS, audio, sandboxing + more!"
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "auto compaction",
+        "We also support diffusion, video gen + LoRA training, LLM training, RL, decision models, auto compaction, vLLM + SGLang (Windows via WSL), Cloudflared HTTPS, audio, sandboxing + more!"
+      ],
+      [
+        7,
+        "context"
+      ],
+      [
+        8,
+        "context"
+      ],
+      [
+        9,
+        "discuss",
+        0,
+        "audio",
+        "We also support diffusion, video gen + LoRA training, LLM training, RL, decision models, auto compaction, vLLM + SGLang (Windows via WSL), Cloudflared HTTPS, audio, sandboxing + more!"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:07:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2238,
+    "completion_tokens": 154,
+    "total_tokens": 2392,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 318
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Inference Efficiency",
+        "End-to-End Inference Latency",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Model Alignment",
+        "Model Personality",
+        ""
+      ],
+      [
+        2,
+        "MERGE",
+        "Context Engineering",
+        "Context Compaction",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Context Engineering",
+        "Context Pollution",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Information Security",
+        "Computational Security Definitions",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Open Research",
+        "Model-As-A-Service License Clause",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Inference Efficiency",
+        "Output Token Efficiency",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "AI Safety",
+        "Alignment Evaluation",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Robot Learning",
+        "Humanoid Foundation Model",
+        ""
+      ],
+      [
+        9,
+        "MERGE",
+        "Context Engineering",
+        "Context Compaction",
+        ""
+      ]
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2255,
+    "completion_tokens": 276,
+    "total_tokens": 2531,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 335
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Recurrent Depth",
+        "模型内部通过循环复用层或计算步骤增加有效深度的结构机制。"
+      ],
+      [
+        1,
+        "NEST",
+        "Capability Evaluation",
+        "Intelligence Overhang",
+        "模型潜在能力与当前部署或利用程度之间的差距度量。"
+      ],
+      [
+        2,
+        "NEST",
+        "Generative Media",
+        "AI Writing Information Density",
+        "AI 生成文本的信息密度、可读性与表达冗余特征。"
+      ],
+      [
+        3,
+        "NEST",
+        "Machine Intelligence",
+        "Artificial General Intelligence",
+        "通用人工智能的目标、可能性与实现路径。"
+      ],
+      [
+        4,
+        "NEST",
+        "Machine Intelligence",
+        "Artificial General Intelligence",
+        "通用人工智能的目标、可能性与实现路径。"
+      ],
+      [
+        5,
+        "NEST",
+        "Theorem Proving",
+        "AI-Generated Mathematical Proofs",
+        "由 AI 生成的新数学证明及其构造与验证。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "Sensitive Trace Evaluation",
+        "在轨迹含敏感数据时开展智能体评测的方法与隐私约束。"
+      ],
+      [
+        7,
+        "NEST",
+        "AI Economics",
+        "Intelligence Cost Tradeoff",
+        "模型智能水平与使用成本之间的权衡度量。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Applications",
+        "AI Bot Reply Triggering",
+        "社交平台中 AI 机器人回复的触发条件与行为。"
+      ],
+      [
+        9,
+        "NEST",
+        "Model Architectures",
+        "Linear Attention",
+        "以线性复杂度近似注意力并权衡状态规模与推理开销的模型结构。"
+      ]
+    ]
+  }
+}

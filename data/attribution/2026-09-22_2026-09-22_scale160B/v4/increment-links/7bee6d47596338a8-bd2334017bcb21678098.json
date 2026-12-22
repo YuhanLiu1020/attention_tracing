@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:06:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2189,
+    "completion_tokens": 269,
+    "total_tokens": 2458,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 269
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Evaluation",
+        "Harness Benchmarks",
+        "评测智能体运行框架时需区分模型能力与框架贡献的基准方法。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "Model-Harness Entanglement",
+        "模型能力与智能体运行框架效果相互纠缠、难以归因的评测问题。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "RTS Gaming Evaluation",
+        "以即时战略游戏为任务环境的智能体能力评测。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Open-Ended Environment Generality",
+        "在开放式环境（含 roguelike）中检验智能体泛化能力的评测。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Long-Horizon Task Evaluation",
+        "压缩评测周期以评估超出模型发布节奏的长时程任务表现。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Evaluation Workflow Design",
+        "先设计评测流程再看数据并纠正错误的评测工作流方法。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "Custom Annotation Tooling",
+        "为评测数据标注自建专用标注工具的方法。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Evaluation",
+        "Production Trace Sampling",
+        "从生产轨迹中高效采样以供审查的评测数据方法。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Evaluation",
+        "Reweighted Sampling",
+        "用简单重加权采样替代 MCMC 的评测采样方法。"
+      ]
+    ]
+  }
+}

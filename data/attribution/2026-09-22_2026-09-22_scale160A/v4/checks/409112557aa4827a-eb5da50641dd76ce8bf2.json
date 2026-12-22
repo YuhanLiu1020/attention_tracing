@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:55:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 484,
+    "completion_tokens": 39,
+    "total_tokens": 523,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 228
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "pretraining",
+        "The question is what exactly does this pretraining consist of? \nI bet it's not next discrete token prediction."
+      ]
+    ]
+  }
+}

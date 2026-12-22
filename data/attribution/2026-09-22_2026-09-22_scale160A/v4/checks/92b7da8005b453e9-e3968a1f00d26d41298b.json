@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T14:54:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 553,
+    "completion_tokens": 116,
+    "total_tokens": 669,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 169
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "x.ai",
+        "A good evidence is the fact that all the founders of http://x.ai have left."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Neuralink",
+        "Many of the Neuralink scientists have also left (Elon put his name as first author of a paper written by them, referring to them as \"the Neuralink team\")."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "SpaceX",
+        "Engineers at SpaceX don't have much of a choice, sadly: it's the only game in town."
+      ]
+    ]
+  }
+}

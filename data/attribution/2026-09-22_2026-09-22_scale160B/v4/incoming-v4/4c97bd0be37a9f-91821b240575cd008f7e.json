@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:22:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1982,
+    "completion_tokens": 197,
+    "total_tokens": 2179,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 702
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GRPO",
+        "name": "GRPO",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Yes, measured: GRPO Qwen3-4B LoRA 13.7 → 10.5 GiB, Qwen3-8B LoRA 22.2 → 19.4.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "weights dominate rather than logits",
+        "name": "Weight Memory Dominance",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Smaller than the headline because those are bigger models with a 151k vocab, so weights dominate rather than logits.",
+        "ref": -1
+      }
+    ]
+  }
+}

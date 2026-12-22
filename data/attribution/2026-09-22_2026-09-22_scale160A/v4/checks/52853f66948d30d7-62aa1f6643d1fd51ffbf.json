@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 663,
+    "completion_tokens": 64,
+    "total_tokens": 727,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 151
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LRM",
+        "I don't read/write code these days, I only instruct an LRM."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "workflows",
+        "you can develop new workflows around them, workflows that end up being more productive than the old workflows."
+      ]
+    ]
+  }
+}

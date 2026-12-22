@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2290,
+    "completion_tokens": 256,
+    "total_tokens": 2546,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 370
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Applications",
+        "Agentic Tasks",
+        "智能体在长时程编码等具体任务中的自主执行应用。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Harness Cascade",
+        "多个智能体运行框架按级联方式组合以权衡成本与性能。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Harnesses",
+        "Mid-Run Harness Switching",
+        "在单次任务运行中途切换智能体运行框架。"
+      ],
+      [
+        3,
+        "NEST",
+        "Theorem Proving",
+        "Integer Multiplication Algorithms",
+        "整数乘法算法及其复杂度研究。"
+      ],
+      [
+        4,
+        "NEST",
+        "Machine Intelligence",
+        "Inducing Point Methods",
+        "函数空间变分推断中的诱导点近似方法。"
+      ],
+      [
+        5,
+        "NEST",
+        "Machine Intelligence",
+        "Function-Space Variational Inference",
+        "在函数空间进行变分推断的近似方法。"
+      ],
+      [
+        6,
+        "MERGE",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Open Research",
+        "Novel Research Problem Generation",
+        "生成值得研究的新问题与研究方向。"
+      ],
+      [
+        8,
+        "NEST",
+        "Research Economics",
+        "Rushed Product Release Pressure",
+        "产品快速发布压力对研发保守性与创新的影响。"
+      ],
+      [
+        9,
+        "NEST",
+        "Research Economics",
+        "Technical Decision Centralization",
+        "技术决策权集中对人才留存与研发产出的影响。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 507,
+    "completion_tokens": 72,
+    "total_tokens": 579,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 251
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "safe router",
+        "So, just keep the unsafe model's knowledge and use a safe router to steer it toward safe responses."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "unsafe model's knowledge",
+        "So, just keep the unsafe model's knowledge and use a safe router to steer it toward safe responses."
+      ]
+    ]
+  }
+}

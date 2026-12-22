@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:24:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 448,
+    "completion_tokens": 32,
+    "total_tokens": 480,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 192
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "polymorphic inference",
+        "@srivyanamandra @grok what is polymorphic inference"
+      ]
+    ]
+  }
+}

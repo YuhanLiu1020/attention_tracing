@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1977,
+    "completion_tokens": 97,
+    "total_tokens": 2074,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 697
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "intuitive understanding of how the world works",
+        "name": "Intuitive World Understanding",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "That fast learning ability comes from your intuitive understanding of how the world works, which you learn in the first few months of life.",
+        "ref": -1
+      }
+    ]
+  }
+}

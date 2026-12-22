@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T14:53:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 596,
+    "completion_tokens": 145,
+    "total_tokens": 741,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 212
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "agents write ~100% of the code",
+        "3. They largely don't write code anymore, agents write ~100% of the code."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "AI adoption",
+        "4. The bottom line of the companies that employs these engineers and agents (i.e. the terminal purpose of all this code) is typically not budging as a result of AI adoption."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Automating one aspect of a system creates its own friction and moves the bottlenecks elsewhere.",
+        "This is why you have to think in terms of systems. Automating one aspect of a system creates its own friction and moves the bottlenecks elsewhere."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T16:03:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 554,
+    "completion_tokens": 118,
+    "total_tokens": 672,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 170
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "specialised models",
+        "great to see more specialised models for the natural sciences!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "frontier models",
+        "it's pretty clear that frontier models will need to be orders of magnitude cheaper in order to be effective at the large scales needed for science."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "specialised models",
+        "results like these show how specialised models are far better used as tools by the generalist models, rather than trying to cover every single domain of inquiry with \"big blobs of compute\""
+      ]
+    ]
+  }
+}

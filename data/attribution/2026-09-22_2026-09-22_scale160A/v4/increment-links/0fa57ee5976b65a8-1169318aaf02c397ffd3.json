@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2277,
+    "completion_tokens": 302,
+    "total_tokens": 2579,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 357
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Embodied Intelligence",
+        "Embodied Household Manipulation",
+        "具身智能体在家庭环境中完成清洁、烹饪等日常物理操作任务的能力。"
+      ],
+      [
+        1,
+        "NEST",
+        "Embodied Intelligence",
+        "Domestic Robot Capability Gap",
+        "家用机器人在日常家务操作能力上与人类期望之间的差距。"
+      ],
+      [
+        2,
+        "NEST",
+        "Robot Learning",
+        "Sample-Efficient Skill Learning",
+        "机器人以少量交互样本快速获得物理技能的学习能力。"
+      ],
+      [
+        3,
+        "NEST",
+        "Embodied Intelligence",
+        "Physical Task Learning Limitation",
+        "智能体在无法仿真或缺乏真实交互时学习物理任务的局限。"
+      ],
+      [
+        4,
+        "NEST",
+        "Embodied Intelligence",
+        "Autonomous Driving",
+        "自动驾驶系统在真实道路环境中的感知、决策与控制能力。"
+      ],
+      [
+        5,
+        "NEST",
+        "Embodied Intelligence",
+        "Real-World Physical Task Performance",
+        "智能体在真实物理任务中达到动物或人类水平的表现。"
+      ],
+      [
+        6,
+        "NEST",
+        "Embodied Intelligence",
+        "Physical AI",
+        "在物理世界中感知、决策并执行行动的智能系统。"
+      ],
+      [
+        7,
+        "NEST",
+        "Embodied Intelligence",
+        "LLM-Based Physical AI",
+        "以大语言模型为核心驱动物理世界任务执行的智能系统。"
+      ],
+      [
+        8,
+        "NEST",
+        "Machine Intelligence",
+        "Physical Law Intuition",
+        "不依赖显式数学推导而直觉理解物理规律的心智能力。"
+      ],
+      [
+        9,
+        "NEST",
+        "Reinforcement Learning",
+        "Session-Isolated RL Rewards",
+        "将强化学习奖励限制在单个会话内而非跨会话累积的机制。"
+      ]
+    ]
+  }
+}

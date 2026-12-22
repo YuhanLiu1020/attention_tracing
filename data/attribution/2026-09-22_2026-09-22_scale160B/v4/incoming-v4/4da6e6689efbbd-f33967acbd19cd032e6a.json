@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T15:24:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2373,
+    "completion_tokens": 786,
+    "total_tokens": 3159,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1093
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "compute-intensive",
+        "name": "Superhuman AI Training Compute",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "1. that training superhuman AI might not be very compute-intensive: this assumption relies on @Sam_McCandlish's post outlining that \"most\" of anthropic's \"released\" models were trained with less than 1e26 flops of compute.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Opus 5.5",
+        "name": "Opus 5.5",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "It is both plausible and likely that Opus 5.5 is a 1e26flop model trained using data generated from Mythos or other which is a 1e27+ model.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Mythos",
+        "name": "Mythos",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "trained using data generated from Mythos or other which is a 1e27+ model",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL",
+        "name": "Reinforcement Learning",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "2. If one wants to put a pause because RL is a misaligned method, one should propose RL to be paused. But whats being proposed is way broader than the reservation being made",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pause",
+        "name": "AI Training Pause Policy",
+        "sector": "industry",
+        "leaf": "policy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "3. That china will agree to any pause other than: \"US should pause, China should be allowed to catch up because models up to a capability are still evidentially safe\"",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open-weight frontier",
+        "name": "Open-Weight Release Limits",
+        "sector": "industry",
+        "leaf": "policy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "4. The proposed \"setting the initial limit for future releases no higher than the current open-weight frontier\" is not grounded in any basis of argument, its arbitrary and it doesn't make any sense whatsoever",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open-weights models",
+        "name": "Open-Weight Model Safety",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "figure out how to give people open-weights models that can prove a safety bar, where even their abliterated versions are tested to be safe",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "decentralization",
+        "name": "AI Power Decentralization",
+        "sector": "industry",
+        "leaf": "policy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "I think the \"decentralization of power\" section should just be simplified to: \"figure out how to give people open-weights models that can prove a safety bar, where even their abliterated versions are tested to be safe\".",
+        "ref": -1
+      }
+    ]
+  }
+}

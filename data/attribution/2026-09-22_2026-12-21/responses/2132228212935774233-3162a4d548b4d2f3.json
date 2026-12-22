@@ -1,0 +1,89 @@
+{
+  "unit_id": "2132228212935774233",
+  "at": "2026-12-21T06:49:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1181,
+    "completion_tokens": 393,
+    "total_tokens": 1574,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 157
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "train small transformers from scratch",
+        "name": "training small transformers from scratch",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "I frequently have to train small transformers from scratch to check their scaling curves against symbolic learning on a given dataset.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scaling curves against symbolic learning",
+        "name": "scaling curves vs symbolic learning",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "to check their scaling curves against symbolic learning on a given dataset",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Keras + JAX",
+        "name": "Keras + JAX",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "My agents were previously using Keras + JAX on Colab for this",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Keras + MLX",
+        "name": "Keras + MLX",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "today I'm running Keras + MLX directly on my MacBook",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Colab",
+        "name": "Colab",
+        "sector": "infra",
+        "leaf": "compute",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "My agents were previously using Keras + JAX on Colab for this",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "unit_id": "2131043331186872405",
+  "at": "2026-12-21T06:50:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1210,
+    "completion_tokens": 81,
+    "total_tokens": 1291,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 186
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "test time compute",
+        "name": "test-time compute",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "So much test time compute and it doesn't even come close to the best human solution",
+        "ref": -1
+      }
+    ]
+  }
+}

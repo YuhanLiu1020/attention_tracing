@@ -1,0 +1,306 @@
+{
+  "at": "2026-12-21T16:05:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2541,
+    "completion_tokens": 1720,
+    "total_tokens": 4261,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 2413
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        0,
+        true,
+        "保留 AI Economics，排除 AI Governance 的制度与责任划分、Research Economics 的研发投入产出，以及 Inference Efficiency 的推理性能优化。"
+      ],
+      [
+        1,
+        1,
+        true,
+        "保留 AI Governance，排除 AI Safety 的模型行为风险防护、Model Alignment 的训练干预，以及 Information Security 的技术安全。"
+      ],
+      [
+        2,
+        2,
+        true,
+        "保留 AI Safety，排除 AI Governance 的公共监督与政策制度、Model Alignment 的训练对齐，以及 Agent Evaluation 的评测方法。"
+      ],
+      [
+        3,
+        3,
+        true,
+        "保留 Agent Applications，排除 Agent Evaluation 的评测、Agent Orchestration 的多智能体协调，以及 Coding Agents 的代码任务。"
+      ],
+      [
+        4,
+        4,
+        true,
+        "保留 Agent Evaluation，排除 Capability Evaluation 的通用模型能力度量、Software Testing 的软件测试，以及 Agent Applications 的任务应用。"
+      ],
+      [
+        5,
+        5,
+        true,
+        "保留 Agent Harnesses，排除 Agent Orchestration 的多智能体调度、Coding Agents 的代码任务，以及 ML Systems 的运行时框架。"
+      ],
+      [
+        6,
+        6,
+        true,
+        "保留 Agent Orchestration，排除 Agent Harnesses 的单智能体运行框架、Agent Applications 的业务场景，以及 Agent Evaluation 的评测。"
+      ],
+      [
+        7,
+        7,
+        true,
+        "保留 Bug Detection，排除 Software Testing 的测试验证流程、Formal Verification 的逻辑证明，以及 Coding Agents 的代码生成。"
+      ],
+      [
+        8,
+        8,
+        true,
+        "保留 Capability Evaluation，排除 Agent Evaluation 的智能体任务评测、Model Alignment 的对齐评估，以及 Scaling Laws 的规模关系。"
+      ],
+      [
+        9,
+        9,
+        true,
+        "保留 Coding Agents，排除 Software Engineering 的工程流程、Bug Detection 的缺陷发现，以及 Agent Harnesses 的运行框架。"
+      ],
+      [
+        10,
+        10,
+        true,
+        "保留 Compute Infrastructure，排除 Inference Efficiency 的推理优化、ML Systems 的软件运行时，以及 AI Economics 的算力需求经济分析。"
+      ],
+      [
+        11,
+        11,
+        true,
+        "保留 Context Engineering，排除 Agent Memory 之外的 Continual Learning 的跨时间学习、Information Retrieval 的文档检索，以及 Model Architectures 的网络结构。"
+      ],
+      [
+        12,
+        12,
+        true,
+        "保留 Continual Learning，排除 Post-Training Methods 的预训练后优化、Learning Generalization 的泛化迁移，以及 Training Data 的数据采集。"
+      ],
+      [
+        13,
+        13,
+        true,
+        "保留 Edge Computing，排除 Compute Infrastructure 的数据中心算力、Inference Efficiency 的推理优化，以及 Robot Control 的实时运动控制。"
+      ],
+      [
+        14,
+        14,
+        true,
+        "保留 Embodied Intelligence，排除 Robot Control 的实时控制、Robot Learning 的技能学习，以及 Spatial Perception 的空间感知。"
+      ],
+      [
+        15,
+        15,
+        true,
+        "保留 Formal Verification，排除 Software Testing 的测试验证、Theorem Proving 的数学证明，以及 Bug Detection 的缺陷发现。"
+      ],
+      [
+        16,
+        16,
+        true,
+        "保留 Generative Media，排除 Multimodal Learning 的跨模态联合表示、Spatial Perception 的空间理解，以及 Information Retrieval 的检索。"
+      ],
+      [
+        17,
+        17,
+        true,
+        "保留 Inference Efficiency，排除 Test-Time Compute 的推理时搜索、Model Compression 的模型压缩，以及 Compute Infrastructure 的硬件供给。"
+      ],
+      [
+        18,
+        18,
+        true,
+        "保留 Information Security，排除 AI Governance 的访问政策、Model Alignment 的行为对齐，以及 Formal Verification 的逻辑验证。"
+      ],
+      [
+        19,
+        19,
+        true,
+        "保留 Learning Generalization，排除 Continual Learning 的持续学习、Capability Evaluation 的能力度量，以及 Training Data 的数据质量。"
+      ],
+      [
+        20,
+        20,
+        true,
+        "保留 ML Systems，排除 Compute Infrastructure 的硬件集群、Inference Efficiency 的推理优化，以及 Model Architectures 的网络结构。"
+      ],
+      [
+        21,
+        21,
+        true,
+        "保留 Machine Consciousness，排除 Machine Intelligence 的通用智能性质、Mechanistic Interpretability 的单元功能分析，以及 Model Alignment 的行为对齐。"
+      ],
+      [
+        22,
+        22,
+        true,
+        "保留 Machine Intelligence，排除 Machine Consciousness 的主观体验问题、Capability Evaluation 的能力度量，以及 Reasoning Models 的多步推理机制。"
+      ],
+      [
+        23,
+        23,
+        true,
+        "保留 Model Alignment，排除 AI Safety 的风险防护、AI Governance 的制度政策，以及 Post-Training Methods 的训练配方。"
+      ],
+      [
+        24,
+        24,
+        true,
+        "保留 Model Architectures，排除 Model Compression 的压缩量化、ML Systems 的运行时框架，以及 Reasoning Models 的推理机制。"
+      ],
+      [
+        25,
+        25,
+        true,
+        "保留 Model Compression，排除 Inference Efficiency 的推理优化、Post-Training Methods 的训练配方，以及 Model Architectures 的网络结构。"
+      ],
+      [
+        26,
+        26,
+        true,
+        "保留 Multimodal Learning，排除 Generative Media 的内容生成、Spatial Perception 的空间感知，以及 Information Retrieval 的检索。"
+      ],
+      [
+        27,
+        27,
+        true,
+        "保留 Open Research，排除 Research Economics 的研发投入产出、AI Governance 的制度建设，以及 Training Data 的数据质量。"
+      ],
+      [
+        28,
+        28,
+        true,
+        "保留 Post-Training Methods，排除 Continual Learning 的持续学习、Model Alignment 的行为对齐，以及 Reinforcement Learning 的奖励优化。"
+      ],
+      [
+        29,
+        29,
+        true,
+        "保留 Quantum Information，排除 Theoretical Computer Science 的计算复杂性、Information Security 的密码协议，以及 Compute Infrastructure 的算力供给。"
+      ],
+      [
+        30,
+        30,
+        true,
+        "保留 Reasoning Models，排除 Test-Time Compute 的推理时搜索、Capability Evaluation 的能力度量，以及 Model Architectures 的网络结构。"
+      ],
+      [
+        31,
+        31,
+        true,
+        "保留 Recursive Self-Improvement，排除 Continual Learning 的持续学习、Post-Training Methods 的训练配方，以及 Agent Orchestration 的多智能体协调。"
+      ],
+      [
+        32,
+        32,
+        true,
+        "保留 Reinforcement Learning，排除 Post-Training Methods 的训练阶段设计、Learning Generalization 的泛化迁移，以及 Agent Evaluation 的评测。"
+      ],
+      [
+        33,
+        33,
+        true,
+        "保留 Research Economics，排除 AI Economics 的产业投入回报、Open Research 的开放共享，以及 Training Data 的数据采集。"
+      ],
+      [
+        34,
+        34,
+        true,
+        "保留 Robot Control，排除 Robot Learning 的技能学习、Embodied Intelligence 的具身能力，以及 Spatial Perception 的空间感知。"
+      ],
+      [
+        35,
+        35,
+        true,
+        "保留 Robot Learning，排除 Robot Control 的实时控制、Embodied Intelligence 的具身能力，以及 Reinforcement Learning 的通用策略优化。"
+      ],
+      [
+        36,
+        36,
+        true,
+        "保留 Scaling Laws，排除 Capability Evaluation 的能力度量、Compute Infrastructure 的硬件供给，以及 Inference Efficiency 的推理优化。"
+      ],
+      [
+        37,
+        37,
+        true,
+        "保留 Software Engineering，排除 Software Testing 的测试验证、Coding Agents 的代码任务，以及 Bug Detection 的缺陷发现。"
+      ],
+      [
+        38,
+        38,
+        true,
+        "保留 Software Testing，排除 Bug Detection 的缺陷发现、Formal Verification 的逻辑证明，以及 Software Engineering 的工程流程。"
+      ],
+      [
+        39,
+        39,
+        true,
+        "保留 Spatial Perception，排除 Embodied Intelligence 的具身能力、World Models 的环境预测，以及 Robot Control 的实时控制。"
+      ],
+      [
+        40,
+        40,
+        true,
+        "保留 Test-Time Compute，排除 Inference Efficiency 的推理性能优化、Reasoning Models 的推理机制，以及 Reinforcement Learning 的策略学习。"
+      ],
+      [
+        41,
+        41,
+        true,
+        "保留 Theorem Proving，排除 Formal Verification 的系统性质验证、Theoretical Computer Science 的复杂性理论，以及 Reasoning Models 的多步推理。"
+      ],
+      [
+        42,
+        42,
+        true,
+        "保留 Theoretical Computer Science，排除 Formal Verification 的逻辑验证、Theorem Proving 的数学证明，以及 ML Systems 的软件运行时。"
+      ],
+      [
+        43,
+        43,
+        true,
+        "保留 Training Data，排除 Continual Learning 的持续学习、Post-Training Methods 的训练配方，以及 Open Research 的开放共享。"
+      ],
+      [
+        44,
+        44,
+        true,
+        "保留 World Models，排除 Spatial Perception 的空间感知、Embodied Intelligence 的具身能力，以及 Robot Learning 的技能学习。"
+      ],
+      [
+        45,
+        45,
+        true,
+        "保留 Mojo Type System，排除 Software Engineering 的工程流程、Formal Verification 的逻辑验证，以及 Model Architectures 的网络结构。"
+      ],
+      [
+        46,
+        46,
+        true,
+        "保留 Mechanistic Interpretability，排除 Model Alignment 的行为对齐、Capability Evaluation 的能力度量，以及 Machine Consciousness 的主观体验问题。"
+      ],
+      [
+        47,
+        47,
+        true,
+        "保留 Information Retrieval，排除 Information Security 的信息资产安全、Context Engineering 的上下文组织，以及 Generative Media 的内容生成。"
+      ]
+    ]
+  }
+}

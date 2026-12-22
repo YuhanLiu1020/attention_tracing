@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:08:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1961,
+    "completion_tokens": 170,
+    "total_tokens": 2131,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 681
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Dynamic workflows",
+        "name": "Dynamic Workflows",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Dynamic workflows are another extremely used feature internally. Very powerful to give agents the ability to write programs to orchestrate Hydrogen and Carbon.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "swarms",
+        "name": "Agent Swarms",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You don’t even need to /run-workflow, the model should be able to decide similar to swarms.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:09:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 462,
+    "completion_tokens": 37,
+    "total_tokens": 499,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 206
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "session",
+        "用这个配置的机器（1cu）在云端跑，应该同时跑不了几个 session 吧？"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:06:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1995,
+    "completion_tokens": 261,
+    "total_tokens": 2256,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 715
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "WildTrack3D",
+        "name": "WildTrack3D",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "So we build WildTrack3D: a model that tracks any objects in 3D: their position, size and orientation, from ordinary RGB video.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "dataset",
+        "surface": "2M 3D tracking data",
+        "name": "2M 3D tracking data",
+        "sector": "robotics",
+        "leaf": "robot_data",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Try our model and 2M 3D tracking data here: https://weikaih04.github.io/wildtrack3d",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "3D tracking",
+        "name": "3D object tracking",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "3D tracking has not had that moment yet.",
+        "ref": -1
+      }
+    ]
+  }
+}

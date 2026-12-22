@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:40:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1315,
+    "completion_tokens": 77,
+    "total_tokens": 1392,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 163
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "ProgramBench",
+        "name": "ProgramBench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Very excited to see ProgramBench featured in the @stateofai report!",
+        "ref": -1
+      }
+    ]
+  }
+}

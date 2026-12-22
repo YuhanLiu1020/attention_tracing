@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:22:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 478,
+    "completion_tokens": 55,
+    "total_tokens": 533,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 222
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "SQL takes so long",
+        "It would be awesome if you could share more details on why the SQL takes so long (eg the shapes of SQL queries or # of SQL queries)…curious from the database perspective"
+      ]
+    ]
+  }
+}

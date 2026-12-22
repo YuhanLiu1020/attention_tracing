@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:07:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2241,
+    "completion_tokens": 265,
+    "total_tokens": 2506,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 321
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Systems",
+        "多个智能体分工协作完成任务的系统组织方式。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Checkpoint Branching",
+        "智能体在运行中保存与恢复检查点以自主选择分支和探索策略。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Decentralized Agent Voting",
+        "多个智能体通过去中心化投票协调决策与行为。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Behavior Nonstationarity",
+        "智能体行为随时间变化导致优化目标非平稳的协调问题。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Orchestration",
+        "Swarm Behavior",
+        "群体智能体由局部机制与可供性涌现出的集体行为。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Harnesses",
+        "Plugin Customization",
+        "通过插件定制智能体运行框架的界面与功能。"
+      ],
+      [
+        6,
+        "MERGE",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Scaffolding",
+        "围绕模型构建的智能体运行支撑结构与流程。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Nameplate",
+        "智能体会话界面中标识名称的显示组件。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Applications",
+        "Deep Research Skill",
+        "智能体执行深度研究任务的具体技能应用。"
+      ]
+    ]
+  }
+}

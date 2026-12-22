@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T15:23:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 489,
+    "completion_tokens": 85,
+    "total_tokens": 574,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 233
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "anthropic credits",
+        "in my hobby projects when I need to use LLM APIs, I burn through anthropic credits WAY faster than OpenAI credits."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "OpenAI credits",
+        "in my hobby projects when I need to use LLM APIs, I burn through anthropic credits WAY faster than OpenAI credits."
+      ]
+    ]
+  }
+}

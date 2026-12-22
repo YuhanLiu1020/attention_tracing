@@ -1,0 +1,89 @@
+{
+  "unit_id": "2121692776500756963",
+  "at": "2026-12-21T06:49:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1740,
+    "completion_tokens": 424,
+    "total_tokens": 2164,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1740
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "AlphaProof Code",
+        "name": "AlphaProof Code",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "AlphaProof Code agents powered by Gemini 4 Carbon wrote 6.5 million lines of formal security proofs for the Signal protocol at the machine-code level.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Carbon",
+        "name": "Gemini 4 Carbon",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "context",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "AlphaProof Code agents powered by Gemini 4 Carbon wrote 6.5 million lines of formal security proofs for the Signal protocol at the machine-code level.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "specification",
+        "name": "formal specification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The hard part now is specification: deciding precisely what software must guarantee.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "formal verification",
+        "name": "AI-accelerated formal verification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "This new world of AI-accelerated formal methods builds on decades of research from the formal methods community.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Signal protocol",
+        "name": "Signal protocol verification",
+        "sector": "safety",
+        "leaf": "cryptography",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The challenge of verifying Signal’s implementation was posed and approached in a complementary way by the @BeneficialAI foundation.",
+        "ref": -1
+      }
+    ]
+  }
+}

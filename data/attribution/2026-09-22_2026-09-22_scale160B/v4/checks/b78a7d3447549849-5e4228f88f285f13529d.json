@@ -1,0 +1,89 @@
+{
+  "at": "2026-12-21T15:23:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 948,
+    "completion_tokens": 427,
+    "total_tokens": 1375,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 564
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "Together Compiler",
+        "In the span of the seven months since I’ve been working on this project, Together Compiler has transformed from a rule-based, ptx-rewriting system to a fully driven agentic optimizer."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "ML Compiler",
+        "I transitioned my goal to write a generalized, low-level, ML Compiler."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Torch Compile",
+        "I researched the shortcomings of Torch Compile, and what it would mean to build a “PyTorch 3.0”."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "agentic optimization",
+        "However, as AI systems have evolved, I’ve found myself continually questioning the minimal set of primitives needed for agentic optimization."
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "manually tune",
+        "From model architectures, to hardwares, to traffic profiles…. it’s simply not feasible to manually tune each of these regimes, and existing agentic systems were not made to efficiently or thoroughly search this space."
+      ],
+      [
+        5,
+        "discuss",
+        1,
+        "search this space",
+        "From model architectures, to hardwares, to traffic profiles…. it’s simply not feasible to manually tune each of these regimes, and existing agentic systems were not made to efficiently or thoroughly search this space."
+      ],
+      [
+        6,
+        "discuss",
+        1,
+        "Inference is a “polymorphic”, ever-evolving problem",
+        "Inference is a “polymorphic”, ever-evolving problem, and well-researched frameworks must be in place to scale alongside it."
+      ],
+      [
+        7,
+        "discuss",
+        2,
+        "inference primitives of the agentic era",
+        "We believe to have identified fundamental  “inference primitives of the agentic era”, enabling state of the art inference optimization in under 24 hours, on no more than two nodes."
+      ],
+      [
+        8,
+        "discuss",
+        2,
+        "Megakernel baselines",
+        "From existing Megakernel baselines to open source models and arbitrary models, we’ve found our system holds up."
+      ],
+      [
+        9,
+        "context"
+      ],
+      [
+        10,
+        "context"
+      ]
+    ]
+  }
+}

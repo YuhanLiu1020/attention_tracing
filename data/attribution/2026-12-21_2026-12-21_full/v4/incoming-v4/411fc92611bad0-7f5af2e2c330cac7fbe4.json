@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-22T03:25:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1968,
+    "completion_tokens": 100,
+    "total_tokens": 2068,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 688
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AGENTS.md",
+        "name": "AGENTS.md Workflow Preservation",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Our AGENTS.md and my own dev skill now are insistant possible existing workflows are maintained across changes as best as is possible or at least presented as needing extra consideration",
+        "ref": -1
+      }
+    ]
+  }
+}

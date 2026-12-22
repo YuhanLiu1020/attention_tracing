@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 487,
+    "completion_tokens": 32,
+    "total_tokens": 519,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 231
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "long form prose",
+        "They are bad at creating long form prose, especially from a short prompt."
+      ]
+    ]
+  }
+}

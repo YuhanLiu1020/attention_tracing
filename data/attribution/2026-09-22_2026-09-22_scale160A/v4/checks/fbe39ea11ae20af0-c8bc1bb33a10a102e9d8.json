@@ -1,0 +1,93 @@
+{
+  "at": "2026-12-21T15:21:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 790,
+    "completion_tokens": 446,
+    "total_tokens": 1236,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 406
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Gated DeltaNet-2",
+        "Gated DeltaNet-2 gives each job its own gate. An erase gate decides what to forget, and a write gate decides what to store."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "erase gate",
+        "An erase gate decides what to forget, and a write gate decides what to store."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "write gate",
+        "An erase gate decides what to forget, and a write gate decides what to store."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "Mamba-2",
+        "At matched state size: 📈 Beats Mamba-2, Mamba-3, Gated DeltaNet & KDA on multi-key retrieval at every context length (up to +14.6 pts)"
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "Mamba-3",
+        "At matched state size: 📈 Beats Mamba-2, Mamba-3, Gated DeltaNet & KDA on multi-key retrieval at every context length (up to +14.6 pts)"
+      ],
+      [
+        8,
+        "discuss",
+        0,
+        "Gated DeltaNet",
+        "At matched state size: 📈 Beats Mamba-2, Mamba-3, Gated DeltaNet & KDA on multi-key retrieval at every context length (up to +14.6 pts)"
+      ],
+      [
+        9,
+        "discuss",
+        0,
+        "KDA",
+        "At matched state size: 📈 Beats Mamba-2, Mamba-3, Gated DeltaNet & KDA on multi-key retrieval at every context length (up to +14.6 pts)"
+      ],
+      [
+        10,
+        "discuss",
+        0,
+        "multi-key retrieval",
+        "At matched state size: 📈 Beats Mamba-2, Mamba-3, Gated DeltaNet & KDA on multi-key retrieval at every context length (up to +14.6 pts)"
+      ],
+      [
+        11,
+        "discuss",
+        0,
+        "GatedDeltaNet-2",
+        "📄 https://arxiv.org/abs/2605.22791 \n💻 https://github.com/NVlabs/GatedDeltaNet-2"
+      ]
+    ]
+  }
+}

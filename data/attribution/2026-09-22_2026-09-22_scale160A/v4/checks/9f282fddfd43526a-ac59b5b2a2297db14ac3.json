@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:03:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 514,
+    "completion_tokens": 220,
+    "total_tokens": 734,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 258
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "data selection",
+        "Epiplexity helps us understand why certain data leads to better downstream generalization. Now we can use epiplexity directly for data selection, data mixing, curriculum learning, and even purely synthetic data generation!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "data mixing",
+        "Epiplexity helps us understand why certain data leads to better downstream generalization. Now we can use epiplexity directly for data selection, data mixing, curriculum learning, and even purely synthetic data generation!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "curriculum learning",
+        "Epiplexity helps us understand why certain data leads to better downstream generalization. Now we can use epiplexity directly for data selection, data mixing, curriculum learning, and even purely synthetic data generation!"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "synthetic data generation",
+        "Epiplexity helps us understand why certain data leads to better downstream generalization. Now we can use epiplexity directly for data selection, data mixing, curriculum learning, and even purely synthetic data generation!"
+      ]
+    ]
+  }
+}

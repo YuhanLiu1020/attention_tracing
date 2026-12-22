@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1975,
+    "completion_tokens": 35,
+    "total_tokens": 2010,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 183
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Governance",
+        "Superintelligence Regulation",
+        "对超级智能研发与部署进行法律监管和制度约束的治理机制。"
+      ]
+    ]
+  }
+}

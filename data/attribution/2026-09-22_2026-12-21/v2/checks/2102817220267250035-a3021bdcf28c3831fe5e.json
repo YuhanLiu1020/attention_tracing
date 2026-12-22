@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T10:42:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 520,
+    "completion_tokens": 109,
+    "total_tokens": 629,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 520
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "wilddet3d",
+        "Actually our wilddet3d detector is initiated from SAM3 and training with 3d grounding tasks"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "SAM3",
+        "Actually our wilddet3d detector is initiated from SAM3 and training with 3d grounding tasks"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "3d grounding",
+        "Actually our wilddet3d detector is initiated from SAM3 and training with 3d grounding tasks"
+      ]
+    ]
+  }
+}

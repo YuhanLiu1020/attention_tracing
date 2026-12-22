@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:03:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1946,
+    "completion_tokens": 81,
+    "total_tokens": 2027,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 666
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "trace analytics",
+        "name": "Trace Analytics",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Bullish on trace analytics. 2027 timeline is going to be chock full of it",
+        "ref": -1
+      }
+    ]
+  }
+}

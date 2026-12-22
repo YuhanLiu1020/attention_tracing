@@ -1,0 +1,33 @@
+{
+  "summary": {
+    "batch": "8a3731842b464aa30bf8",
+    "posts": 36,
+    "units": 36,
+    "evidence": 6,
+    "issues": 1,
+    "context_gaps": 35
+  },
+  "issues": [
+    {
+      "stage": "extract",
+      "unit": "2134964895905149010",
+      "issue": "invalid_target",
+      "invalid": [
+        {
+          "part": 0,
+          "kind": "topic",
+          "surface": "一致性",
+          "name": "Consistency",
+          "sector": "reasoning",
+          "leaf": "reasoning",
+          "role": "focus",
+          "action": "discuss",
+          "stance": "neutral",
+          "relation": "unknown",
+          "evidence_quote": "一致性是进行 rsi 的前提",
+          "ref": -1
+        }
+      ]
+    }
+  ]
+}

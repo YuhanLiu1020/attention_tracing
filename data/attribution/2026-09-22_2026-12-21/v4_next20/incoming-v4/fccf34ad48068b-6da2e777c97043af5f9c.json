@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T13:17:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2028,
+    "completion_tokens": 475,
+    "total_tokens": 2503,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 748
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Hyenas",
+        "name": "Hyenas",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I had the pleasure of working on the code enrichment technique, guiding agents to infer and reason about cross-procedure program specs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "code enrichment technique",
+        "name": "Code Enrichment",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I had the pleasure of working on the code enrichment technique, guiding agents to infer and reason about cross-procedure program specs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "implicit program specifications",
+        "name": "Implicit Program Specifications",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "How can agents reason about implicit program specifications at repository scale to uncover vulnerabilities?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "cross-procedure program specs",
+        "name": "Cross-Procedure Program Specs",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "guiding agents to infer and reason about cross-procedure program specs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "lab",
+        "surface": "Microsoft FORGE Lab",
+        "name": "Microsoft FORGE Lab",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "Check out Microsoft FORGE Lab’s work on Hyenas, the system powering MDASH!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "MDASH",
+        "name": "MDASH",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "Check out Microsoft FORGE Lab’s work on Hyenas, the system powering MDASH!",
+        "ref": -1
+      }
+    ]
+  }
+}

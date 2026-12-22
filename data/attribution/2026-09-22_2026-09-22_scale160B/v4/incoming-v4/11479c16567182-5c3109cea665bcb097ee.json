@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-21T15:23:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2072,
+    "completion_tokens": 544,
+    "total_tokens": 2616,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 792
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "deep research skill",
+        "name": "deep research skill",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We built an experimental deep research skill for Gemini 4 Neon, turning coding agents into researchers 🚀",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Subagents",
+        "name": "Parallel Subagent Search",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Subagents: parallel search or browser, 8-12 step cap",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Sources",
+        "name": "Primary Source Retrieval",
+        "sector": "agents",
+        "leaf": "retrieval",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Sources: primary filings and PDFs, no search snippets",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "cancel stalled workers",
+        "name": "Stalled Worker Cancellation",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Speed: cancel stalled workers, max 1 follow-up",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "blind evals",
+        "name": "Blind Skill Evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "It's 16 lines, preferred over 90% of the time vs no skill in hundreds of blind evals.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini 4 Neon",
+        "name": "Gemini 4 Neon",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We built an experimental deep research skill for Gemini 4 Neon, turning coding agents into researchers 🚀",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "@antigravity",
+        "name": "@antigravity",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Try it in @antigravity: npx skills add google-gemini/demolab --skill deep-research",
+        "ref": -1
+      }
+    ]
+  }
+}

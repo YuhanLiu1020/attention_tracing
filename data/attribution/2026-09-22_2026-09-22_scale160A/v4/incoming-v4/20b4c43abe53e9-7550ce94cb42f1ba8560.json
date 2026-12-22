@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:21:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1982,
+    "completion_tokens": 453,
+    "total_tokens": 2435,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 702
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Unsloth",
+        "name": "Unsloth",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "New Unsloth release - 1.9x faster decode for Inkling-2-Mini reaching 125 tokens/s on RTX PRO 6000!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Inkling-2-Mini",
+        "name": "Inkling-2-Mini",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "1.9x faster decode for Inkling-2-Mini reaching 125 tokens/s on RTX PRO 6000!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "llama.cpp",
+        "name": "llama.cpp",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We also updated https://huggingface.co/unsloth/Inkling-2-Mini-GGUF with mainline llama.cpp support & fixed KV cache quantization using more VRAM than F16!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "KV cache quantization",
+        "name": "KV Cache Quantization",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "fixed KV cache quantization using more VRAM than F16!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "decode",
+        "name": "Decode Throughput",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "1.9x faster decode for Inkling-2-Mini reaching 125 tokens/s on RTX PRO 6000!",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-22T03:25:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 478,
+    "completion_tokens": 48,
+    "total_tokens": 526,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 222
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LFM3-1.7B",
+        "LFM3-1.7B now runs at 1,353 tokens/s with DFlash2 on M5 max"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:02:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2035,
+    "completion_tokens": 422,
+    "total_tokens": 2457,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 755
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "tooling",
+        "name": "tooling",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We will publish a blog post with all the details and open source the tooling soon!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "minimal Slack clone",
+        "name": "minimal Slack clone",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "we built a minimal Slack clone to act as the message board (similar to Avalon-M1 from @GenReasoning)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "lightweight controller",
+        "name": "lightweight controller",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "we built a lightweight controller to both define the swarm objectives and monitor for failures etc",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "swarm",
+        "name": "Swarm Orchestration",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "the task was defined via a “system prompt” for the swarm, with a brief bit of detail on what we wanted to build, how to communicate / collaborate etc",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "swarm was blind to the eval",
+        "name": "Evaluation Blindness",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Crucially, the swarm was blind to the eval, so all the improvements came directly from the swarm trying to build the best chatbot it could under the constraints :)",
+        "ref": -1
+      }
+    ]
+  }
+}

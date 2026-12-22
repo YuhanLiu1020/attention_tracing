@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T10:42:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 670,
+    "completion_tokens": 130,
+    "total_tokens": 800,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 670
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LRM",
+        "I don't read/write code these days, I only instruct an LRM."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "LRM code quality",
+        "But it's not because I think LRM code quality is perfect, or even good."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "writing code by hand",
+        "All in all, the ROI of writing code by hand is no longer looking good, not because LRMs got perfect but because they're so fast at doing things that you can develop new workflows around them, workflows that end up being more productive than the old workflows."
+      ]
+    ]
+  }
+}

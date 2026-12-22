@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:06:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1969,
+    "completion_tokens": 119,
+    "total_tokens": 2088,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 689
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "evals",
+        "name": "Product Evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "I have been working on evals for years and haven't needed it.  \n\nI also don't see much need for it  in what I do now.  It's helpful for benchmarks, but not product evals (it tends to get in the way there).",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:24:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1977,
+    "completion_tokens": 35,
+    "total_tokens": 2012,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 185
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Persistent Mode",
+        "单智能体在长时运行中保持状态与连续执行的运行模式。"
+      ]
+    ]
+  }
+}

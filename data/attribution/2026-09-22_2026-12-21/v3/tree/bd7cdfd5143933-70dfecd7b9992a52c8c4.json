@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-21T11:33:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1365,
+    "completion_tokens": 147,
+    "total_tokens": 1512,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1365
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Economics",
+        "Training Inference Compute Share"
+      ],
+      [
+        1,
+        "NEST",
+        "Compute Infrastructure",
+        "Compute Demand"
+      ],
+      [
+        2,
+        "NEST",
+        "Edge Computing",
+        "Onboard Compute"
+      ],
+      [
+        3,
+        "NEST",
+        "Learning Generalization",
+        "Low Generalization Approaches"
+      ],
+      [
+        4,
+        "NEST",
+        "Scaling Laws",
+        "Scale-Dependent Efficiency Gains"
+      ],
+      [
+        5,
+        "NEST",
+        "Scaling Laws",
+        "Frontier Training Compute"
+      ],
+      [
+        6,
+        "NEST",
+        "Scaling Laws",
+        "Scalable Methods"
+      ],
+      [
+        7,
+        "NEST",
+        "Scaling Laws",
+        "Data Compute Scaling"
+      ],
+      [
+        8,
+        "NEST",
+        "Scaling Laws",
+        "Scaling Curves"
+      ],
+      [
+        9,
+        "NEST",
+        "Scaling Laws",
+        "Compute Multiplier"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:21:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 494,
+    "completion_tokens": 77,
+    "total_tokens": 571,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 238
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "models have the capacity to write clearly but choose not to",
+        "@Laz4rz the issue is the models have the capacity to write clearly but choose not to."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "AST technical english",
+        "\"Please write all messages in AST technical english with human readable/digestable text\""
+      ]
+    ]
+  }
+}

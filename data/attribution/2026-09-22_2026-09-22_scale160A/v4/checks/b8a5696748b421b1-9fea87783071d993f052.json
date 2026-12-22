@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 531,
+    "completion_tokens": 87,
+    "total_tokens": 618,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 147
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "HybridAgent",
+        "Excited to introduce #HybridAgent!\n\nNew architecture that reasons in latent space and acts through text. Smarter, 2× faster and 3× cheaper than standard LLMs, with fully readable latent thoughts!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "latent space",
+        "New architecture that reasons in latent space and acts through text."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:06:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2173,
+    "completion_tokens": 213,
+    "total_tokens": 2386,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408
+    },
+    "prompt_cache_hit_tokens": 1408,
+    "prompt_cache_miss_tokens": 765
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "BLIP-3D High-res version (1024³)",
+        "name": "BLIP-3D High-res version (1024³)",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "BLIP-3D High-res version (1024³) is out! 🚀",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "unified Text-to-3D, Image-to-3D, and Multi-View-to-3D",
+        "name": "Unified 3D Generation",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Sharper geometry, finer PBR textures — unified Text-to-3D, Image-to-3D, and Multi-View-to-3D.",
+        "ref": -1
+      }
+    ]
+  }
+}

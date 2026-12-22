@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:02:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1941,
+    "completion_tokens": 84,
+    "total_tokens": 2025,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 661
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "equal average",
+        "name": "Equal Average Aggregation",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "It’s an equal average, not an exponential moving average, and with a modified LR.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "unit_id": "2123814042372538852",
+  "at": "2026-12-21T06:50:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1512,
+    "completion_tokens": 260,
+    "total_tokens": 1772,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 488
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "how to smoothly coordinate the work of many agents",
+        "name": "multi-agent coordination",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The big question of the moment is how to smoothly coordinate the work of many agents.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "mirror human organizations and create agents with specific roles",
+        "name": "role-based agent organization",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "One approach that is getting a lot of traction is to mirror human organizations and create agents with specific roles that act as researchers, PMs, testers, etc.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Each agent maintains the context for its role",
+        "name": "per-role context maintenance",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Each agent maintains the context for its role.",
+        "ref": -1
+      }
+    ]
+  }
+}

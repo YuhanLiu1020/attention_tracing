@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T13:17:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1988,
+    "completion_tokens": 319,
+    "total_tokens": 2307,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 708
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "action-native training",
+        "name": "Action-Native Training",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We're again seeing diverse, high quality data and action-native training produce some pretty neat emergent behaviors",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "diverse, high quality data",
+        "name": "Training Data",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We're again seeing diverse, high quality data and action-native training produce some pretty neat emergent behaviors",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "human to robot transfer",
+        "name": "Human-to-Robot Transfer",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "similar to the human to robot transfer we saw last year",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "project",
+        "surface": "pi1",
+        "name": "pi1",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Check out the blog post and tech report for more details!\nBlog post: https://pi.website/blog/pi1",
+        "ref": -1
+      }
+    ]
+  }
+}

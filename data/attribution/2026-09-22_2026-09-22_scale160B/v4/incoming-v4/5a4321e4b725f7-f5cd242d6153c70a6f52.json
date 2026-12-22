@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:01:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1918,
+    "completion_tokens": 219,
+    "total_tokens": 2137,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 254
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "Tb4",
+        "name": "Tb4",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Tb4 isnt a good harness eval.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Eval harnesses on long horizon",
+        "name": "Long-Horizon Agent Harnesses",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Eval harnesses on long horizon.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "tool call overhead bench",
+        "name": "Tool Call Overhead",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Otherwise this is just a tool call overhead bench",
+        "ref": -1
+      }
+    ]
+  }
+}

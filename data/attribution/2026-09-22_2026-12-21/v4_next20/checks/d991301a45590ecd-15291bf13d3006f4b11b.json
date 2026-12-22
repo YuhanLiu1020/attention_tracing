@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T13:21:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 485,
+    "completion_tokens": 42,
+    "total_tokens": 527,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 229
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "eval driven harness design",
+        "Ill be giving a talk in less than an hour on Prime Agent and eval driven harness design"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

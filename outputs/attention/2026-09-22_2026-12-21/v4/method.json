@@ -1,0 +1,20 @@
+{
+  "start": "2026-09-22",
+  "end": "2026-12-20",
+  "mode": "published",
+  "gate": {
+    "min_active": 4,
+    "min_breadth": 2,
+    "min_momentum": 2.0,
+    "min_delta": 0.05,
+    "cooldown": 5,
+    "repeat_multiple": 2.0
+  },
+  "rule": {
+    "min_breadth": 3,
+    "min_momentum": 2.0,
+    "min_strong": 0.3,
+    "cooldown": 5,
+    "repeat_multiple": 2.0
+  }
+}

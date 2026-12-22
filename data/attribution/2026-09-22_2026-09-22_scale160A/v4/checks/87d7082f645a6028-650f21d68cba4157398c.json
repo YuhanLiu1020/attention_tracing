@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T16:03:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 609,
+    "completion_tokens": 269,
+    "total_tokens": 878,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 225
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Mojo🔥 type system",
+        "I'm excited to give a techtalk at OOSPLA/SPLASH programming language conference in Oakland tomorrow, diving into Mojo🔥 type system, incl dependent types, memory safety, and comptime system."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "dependent types",
+        "I'm excited to give a techtalk at OOSPLA/SPLASH programming language conference in Oakland tomorrow, diving into Mojo🔥 type system, incl dependent types, memory safety, and comptime system."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "memory safety",
+        "I'm excited to give a techtalk at OOSPLA/SPLASH programming language conference in Oakland tomorrow, diving into Mojo🔥 type system, incl dependent types, memory safety, and comptime system."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "comptime system",
+        "I'm excited to give a techtalk at OOSPLA/SPLASH programming language conference in Oakland tomorrow, diving into Mojo🔥 type system, incl dependent types, memory safety, and comptime system."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "agentic coding",
+        "Mojo is a step forward in unlocking hardware, and a great target for agentic coding! 🚀"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1890,
+    "completion_tokens": 79,
+    "total_tokens": 1969,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 226
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vLLM",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "If you want to serve DSV41, use vLLM",
+        "ref": -1
+      }
+    ]
+  }
+}

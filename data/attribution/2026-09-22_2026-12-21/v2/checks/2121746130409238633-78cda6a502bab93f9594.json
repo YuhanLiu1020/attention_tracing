@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:42:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 539,
+    "completion_tokens": 113,
+    "total_tokens": 652,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 155
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "interpolate",
+        "Obviously a differentiable curve fitted via SGD can only interpolate. That's true by construction."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "sampling guide",
+        "But if you use this curve as a sampling guide in a search process, then you're doing search, you're no longer interpolating at all."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Theorem proving",
+        "Theorem proving is search."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Reasoning chain generation",
+        "Reasoning chain generation is search."
+      ]
+    ]
+  }
+}

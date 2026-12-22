@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:03:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2295,
+    "completion_tokens": 288,
+    "total_tokens": 2583,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 503
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Reasoning Models",
+        "Discrete Symbol Reasoning",
+        "以离散符号序列操作为推理基底的机制，区别于连续表示或自然语言推理。"
+      ],
+      [
+        1,
+        "NEST",
+        "Reasoning Models",
+        "Discrete Symbol Generation",
+        "生成离散符号序列的生成机制，区别于连续表示生成。"
+      ],
+      [
+        2,
+        "NEST",
+        "Learning Generalization",
+        "Novel Problem Solving",
+        "解决新问题并产生新解法的能力，区别于已有任务上的泛化。"
+      ],
+      [
+        3,
+        "NEST",
+        "Learning Generalization",
+        "Novel Problem Solving",
+        "解决新问题并产生新解法的能力，区别于已有任务上的泛化。"
+      ],
+      [
+        4,
+        "NEST",
+        "Test-Time Compute",
+        "Test-Time Search",
+        "推理时在自然语言程序空间进行搜索的策略。"
+      ],
+      [
+        5,
+        "NEST",
+        "Test-Time Compute",
+        "Test-Time Induction",
+        "推理时预测自然语言程序或推理链的归纳策略。"
+      ],
+      [
+        6,
+        "NEST",
+        "Learning Generalization",
+        "Generalization From RLVR",
+        "经数学与代码可验证奖励强化学习后向其他能力的泛化。"
+      ],
+      [
+        7,
+        "NEST",
+        "Learning Generalization",
+        "Domain Skill Transfer",
+        "通过编程等训练获得的领域技能向一般推理能力的迁移。"
+      ],
+      [
+        8,
+        "NEST",
+        "Learning Generalization",
+        "Far Transfer",
+        "跨远距离领域的技能迁移，区别于相近领域迁移。"
+      ],
+      [
+        9,
+        "NEST",
+        "Learning Generalization",
+        "Near Transfer",
+        "相近领域或任务之间的技能迁移。"
+      ]
+    ]
+  }
+}

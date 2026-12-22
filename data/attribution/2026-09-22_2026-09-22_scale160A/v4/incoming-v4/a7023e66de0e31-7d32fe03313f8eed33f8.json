@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:08:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1958,
+    "completion_tokens": 161,
+    "total_tokens": 2119,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 678
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "intermediate progress",
+        "name": "Intermediate Progress Visibility",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "we are also rolling out a way to see intermediate progress that should land in a couple days.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "the model is able to go for longer",
+        "name": "Long-Horizon Model Execution",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Fair callout as the model is able to go for longer!",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1929,
+    "completion_tokens": 87,
+    "total_tokens": 2016,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 649
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "manage a portfolio of Prime Agents",
+        "name": "Agent Portfolio Management",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "with model factory, one can manage a portfolio of Prime Agents, and they manage the training runs.",
+        "ref": -1
+      }
+    ]
+  }
+}

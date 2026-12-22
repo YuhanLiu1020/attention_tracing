@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:03:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 497,
+    "completion_tokens": 41,
+    "total_tokens": 538,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 241
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "steer them",
+        "the message boards gave us a means to both observe the agents' behaviour and also steer them when they went off course"
+      ]
+    ]
+  }
+}

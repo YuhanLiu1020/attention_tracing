@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:05:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1958,
+    "completion_tokens": 78,
+    "total_tokens": 2036,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 166
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "cracking RSA",
+        "name": "RSA Cryptanalysis",
+        "sector": "safety",
+        "leaf": "cryptography",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "cracking RSA seems in the realm of possibilities given recent advances",
+        "ref": -1
+      }
+    ]
+  }
+}

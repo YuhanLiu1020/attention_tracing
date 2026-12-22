@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1248,
+    "completion_tokens": 100,
+    "total_tokens": 1348,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 224
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude",
+        "name": "Claude",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Fixing Claude's writing was pivotal to reducing gradual disempowerment. Lack of understanding made us all cede decision-making to Claude because we couldn't even understand what it's saying.",
+        "ref": -1
+      }
+    ]
+  }
+}

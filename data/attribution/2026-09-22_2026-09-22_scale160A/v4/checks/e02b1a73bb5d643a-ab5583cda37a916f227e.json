@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:53:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 499,
+    "completion_tokens": 31,
+    "total_tokens": 530,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 243
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "symbolic regression",
+        "That's an inductive bias and/or regularizers that symbolic regression employ."
+      ]
+    ]
+  }
+}

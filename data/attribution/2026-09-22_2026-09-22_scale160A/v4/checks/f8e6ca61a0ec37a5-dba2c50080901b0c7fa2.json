@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:03:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 479,
+    "completion_tokens": 61,
+    "total_tokens": 540,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 223
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "higher refusal rate at higher reasoning effort",
+        "@nrehiew_ Perhaps higher refusal rate at higher reasoning effort?"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "bio tasks",
+        "At least for bio tasks, this gives some more severe kinks"
+      ]
+    ]
+  }
+}

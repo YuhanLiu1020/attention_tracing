@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:10:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1971,
+    "completion_tokens": 240,
+    "total_tokens": 2211,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 691
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Kling",
+        "name": "Kling",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Kling is really unbelievably good, and now super easy to use in Hermes Agent.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Hermes Agent",
+        "name": "Hermes Agent",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Kling is really unbelievably good, and now super easy to use in Hermes Agent.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Kling-4.5-Preview",
+        "name": "Kling-4.5-Preview",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I mean Kling-4.5-Preview lol",
+        "ref": -1
+      }
+    ]
+  }
+}

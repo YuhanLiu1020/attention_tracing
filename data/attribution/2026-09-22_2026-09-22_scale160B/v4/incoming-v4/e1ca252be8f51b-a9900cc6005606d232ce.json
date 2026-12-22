@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:06:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1909,
+    "completion_tokens": 78,
+    "total_tokens": 1987,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 245
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "RecreateAAA",
+        "name": "RecreateAAA",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "With RecreateAAA, turn any video into a playable Three.js game",
+        "ref": -1
+      }
+    ]
+  }
+}

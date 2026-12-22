@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>归因复核 · Attention Tracing</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f3;color:#173238;font:14px/1.56 system-ui,"PingFang SC",sans-serif}main{max-width:1460px;margin:auto;padding:26px 4vw}
+header,nav,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;letter-spacing:1px;font:12px Menlo,monospace;color:#366762}
+h1{font-size:28px;margin:15px 0 2px}p{margin:6px 0;color:#50686d}nav,.row{margin:16px 0}button,input,select{font:inherit;color:inherit;padding:8px 12px;border:1px solid #cbd6d2;border-radius:7px;background:white;max-width:100%}button{cursor:pointer}button.on{background:#135c51;border-color:#135c51;color:white}input{flex:1;min-width:175px}
+.grid{display:grid;grid-template-columns:minmax(290px,36%) 1fr;gap:15px}section,article{border:1px solid #d4dfdb;border-radius:10px;background:white;height:62vh;overflow:auto}
+article{padding:21px}section button{width:100%;text-align:left;border:0;border-radius:0;border-bottom:1px solid #ebefed;padding:12px 16px}section button.active{background:#e4f2ef;border-left:4px solid #126054;padding-left:12px}section button:hover{background:#f2f7f5}small{display:block;color:#60777a;font-size:12px;margin:3px 0}h2{margin:4px 0;font-size:21px;overflow-wrap:anywhere}h3{margin:20px 0 6px;font-size:13px;color:#486661}a{color:#096252;text-decoration:none}a:hover{text-decoration:underline}mark{background:#fbe5a8;color:#173238}blockquote{white-space:pre-wrap;overflow-wrap:anywhere;margin:9px 0;padding:12px;background:#f4f7f6;border-left:3px solid #81a9a2}blockquote.ctx{background:#f6f6f4;border-color:#d9ddd8;color:#5e7072}.warn{color:#a0501c}.tag{display:inline-block;background:#e5f3ee;color:#165648;padding:3px 8px;margin-right:7px;border-radius:4px}footer{margin-top:12px;color:#5d7270;font-size:12px}
+@media(max-width:800px){.grid{grid-template-columns:1fr}section{height:30vh}article{height:auto}}
+</style><main><header><span>ATTENTION TRACING　/　ATTRIBUTION</span><span id="period"></span></header>
+<h1>研究者关注归因复核</h1><p id="intro"></p>
+<nav id="tabs"></nav><div class="row"><input id="q" type="search" aria-label="搜索" placeholder="搜索目标、原词、作者或引文"><select id="person" aria-label="研究者"><option value="">全部研究者</option></select><select id="kind" aria-label="目标类型"><option value="">全部类型</option></select><select id="act" aria-label="行为"><option value="">全部行为</option></select><button id="reset">重置</button><button id="save">导出 JSON</button></div>
+<div class="grid"><section id="list"></section><article id="info"></article></div><footer id="note"></footer></main>
+<script id="db" type="application/json">DATA_HERE</script><script>
+const $=id=>document.getElementById(id),d=JSON.parse($('db').textContent),s=d.stats;
+const kind={topic:"技术主题",problem:"技术问题",model:"模型",company:"公司",product:"产品",project:"项目",paper:"论文",lab:"实验室"},action={mention:"泛提",discuss:"讨论",question:"质疑或提问",experiment:"实验",adopt:"采用",build:"构建"};
+const reasons={personal_action_unconfirmed:"本人行为证据不足",surface_outside_quote:"目标原词不在引文中",quote_not_in_author_part:"原文无法逐字匹配",unverified_entity_alias:"实体别名未确认",context:"背景提及",mention_only:"泛提",unknown_leaf:"分类不匹配",invalid_reference:"指代证据不成立",indirect_reference:"间接指代待复核",weak_evidence:"证据过短",compound_entity:"多个实体未分开",ambiguous_entity:"实体过于宽泛",training_as_noun:"训练一词可能是名词",invitation_not_build:"邀请尝试不能证明构建",benchmark_not_experiment:"提及基准不等于亲测",external_courtesy:"外部寒暄"};
+const units=Object.fromEntries(d.units.map(u=>[u.unit_id,u])),groups={mapping:["通过校验",d.mapping],review:["待复核",d.events.filter(t=>t.verdict==="review")],new:["新主题提名",d.events.filter(t=>t.verdict==="proposed")],other:["背景与泛提",d.events.filter(t=>t.verdict==="excluded")],empty:["未抽出目标",d.empty.map(k=>({unit_id:k,handle:units[k].handle}))],clean:["已清洗",d.clean],all:["全部判断",d.events]};
+let group="mapping",view=[];
+const el=(tag,text,cls="")=>{let x=document.createElement(tag);x.textContent=text;x.className=cls;return x};
+function link(url,text){let a=el("a",text);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a}
+$("period").textContent=d.window.replace("_","　→　")+"　UTC";
+$("intro").textContent=s.authors+" 位作者 · "+s.posts+" 条帖子 · "+s.units+" 个归因单元 · "+s.candidates+" 个待确认概念。黄色标出作者原文中的连续证据。";
+for(let [key,items] of Object.entries(groups)){let b=el("button",items[0]+" "+items[1].length);b.dataset.k=key;b.onclick=()=>{group=key;$("act").value=$("kind").value="";render()};$("tabs").append(b)}
+for(let x of d.people.sort())$("person").add(new Option("@"+x,x));
+for(let [k,v] of Object.entries(kind))$("kind").add(new Option(v,k));
+for(let [k,v] of Object.entries(action))$("act").add(new Option(v,k));
+const reason=t=>(t.reason||"").split(",").map(k=>reasons[k]||k).join(" · ");
+function show(t,button){
+ for(let b of $("list").children)b.classList.toggle("active",b===button);
+ const u=units[t.unit_id],info=$("info");info.replaceChildren();info.scrollTop=0;
+ info.append(el("small","@"+t.handle+"　"+(t.created_at||u?.available_at||"").slice(0,10)+"　UTC"),el("h2",t.canonical||"作者原文"));
+ if(t.kind){info.append(el("span",kind[t.kind],"tag"),el("span",action[t.action],"tag"),el("span",t.role==="focus"?"焦点":"背景","tag"),el("span",t.stance+" · "+t.relation,"tag"));
+ info.append(el("p",(t.layer||"未定")+"  /  "+t.sector+"  /  "+t.leaf),el("small","提取原词　"+t.surface+"　　记录 "+t.event_id))}
+ if(t.reason)info.append(el("p",reason(t),"warn"));
+ if(t.evidence_quote&&t.quote_start===null)info.append(el("small","未通过的引文"),el("blockquote",t.evidence_quote,"ctx"));
+ if(u?.missing.length)info.append(el("p","缺少 "+u.missing.length+" 个引用或回复原文","warn"));
+ if(u?.context.length){info.append(el("h3","CONTEXT　仅供消解指代"));for(let c of u.context){
+ info.append(link(c.url,"@"+c.handle+"　"+(c.relation==="quote"?"被引用":"被回复")+" ↗"),el("blockquote",c.text.slice(0,2400),"ctx"))}}
+ info.append(el("h3","AUTHOR_TEXT　作者本人"));
+ for(let p of (u?.author||[t])){let box=el("blockquote","");let q=t.evidence_quote,body=p.author_text||"";
+ if(q&&p.tweet_id===t.tweet_id&&body.includes(q)){let i=body.indexOf(q);box.append(body.slice(0,i),el("mark",q),body.slice(i+q.length))}else box.textContent=body||"（无正文）";
+ info.append(link(p.url,p.created_at.replace("T"," ").slice(0,19)+" UTC · 原帖 ↗"),box)}
+ if(u)info.append(el("small","对话 "+u.conversation_id+"　单元 "+u.unit_id))
+}
+function render(){
+ for(let b of $("tabs").children)b.className=b.dataset.k===group?"on":"";
+ let term=$("q").value.trim().replace(/^@/,"").toLowerCase();
+ view=groups[group][1].filter(t=>(!$("person").value||t.handle===$("person").value)&&(!$("act").value||t.action===$("act").value)&&(!$("kind").value||t.kind===$("kind").value)&&[t.canonical,t.surface,t.evidence_quote,t.handle,t.leaf,t.sector,t.author_text,reason(t),...(units[t.unit_id]?.author||[]).map(a=>a.author_text)].join(" ").toLowerCase().includes(term));
+ $("list").replaceChildren();$("list").scrollTop=0;$("info").replaceChildren();$("save").disabled=!view.length;
+ for(let t of view){let b=el("button","");b.append(el("small","@"+t.handle+"　"+(kind[t.kind]||"")+"　"+(action[t.action]||"")),el("b",t.canonical||(t.author_text||units[t.unit_id]?.author[0].author_text||"无正文").slice(0,85)),el("small",reason(t)||t.leaf||""));b.onclick=()=>show(t,b);$("list").append(b)}
+ $("note").textContent="当前 "+view.length+" 条。新主题按证据展示，尚未合入正式词表。通过校验只代表满足程序规则，仍需抽样核查语义。";
+ if(view.length)show(view[0],$("list").firstChild);else $("info").textContent="没有符合条件的记录。"
+}
+for(let k of ["q","kind","person","act"])$(k).oninput=render;
+$("reset").onclick=()=>{for(let k of ["q","kind","person","act"])$(k).value="";render()};
+$("save").onclick=()=>{let url=URL.createObjectURL(new Blob([JSON.stringify(view,null,2)],{type:"application/json"})),a=link(url,"");a.download="attribution-"+group+".json";a.click();setTimeout(()=>URL.revokeObjectURL(url),4000)};render()
+</script></html>

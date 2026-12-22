@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:09:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 446,
+    "completion_tokens": 31,
+    "total_tokens": 477,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 190
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "vLLM",
+        "If you want to serve DSV41, use vLLM"
+      ]
+    ]
+  }
+}

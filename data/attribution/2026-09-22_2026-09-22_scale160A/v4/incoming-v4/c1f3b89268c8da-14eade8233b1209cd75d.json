@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:53:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2025,
+    "completion_tokens": 335,
+    "total_tokens": 2360,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 745
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI capex",
+        "name": "AI Capex",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Meanwhile AI capex over the same period has been slightly super-exponential (i.e. the rate of growth itself is increasing).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "super-exponential injection of *external* resources",
+        "name": "External Resource Sustainability",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But super-exponential injection of *external* resources is not sustainable in the long-term.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI progress",
+        "name": "AI Progress Scaling",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Most measures of AI progress closely fit an exponential over the 2023-2026 period.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "close the resource loop",
+        "name": "AI Resource Loop",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "To achieve sustained exponential progress, the AI industry will need to achieve matching exponential profits -- it will need to close the resource loop.",
+        "ref": -1
+      }
+    ]
+  }
+}

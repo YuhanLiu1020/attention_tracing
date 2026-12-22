@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:41:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1309,
+    "completion_tokens": 192,
+    "total_tokens": 1501,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 157
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "ProgramBench",
+        "name": "ProgramBench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Awesome to see ProgramBench and SWE-sweep on this list!  Both are still super unsaturated, less than 20% SoTA on either of them",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "SWE-sweep",
+        "name": "SWE-sweep",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Awesome to see ProgramBench and SWE-sweep on this list!  Both are still super unsaturated, less than 20% SoTA on either of them",
+        "ref": -1
+      }
+    ]
+  }
+}

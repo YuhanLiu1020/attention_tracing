@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:09:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 493,
+    "completion_tokens": 65,
+    "total_tokens": 558,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 237
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "@waymo Ojai",
+        "I took a ride in a @waymo Ojai a couple weeks ago and I agree, the driving was jerky. Braking was rougher, even in easy situations like pulling over at the end of the ride."
+      ]
+    ]
+  }
+}

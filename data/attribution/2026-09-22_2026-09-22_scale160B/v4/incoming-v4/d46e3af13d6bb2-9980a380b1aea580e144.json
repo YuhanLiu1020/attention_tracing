@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:04:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1980,
+    "completion_tokens": 73,
+    "total_tokens": 2053,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 188
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "weight programming",
+        "name": "Weight Programming",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "question",
+        "stance": "unknown",
+        "relation": "unknown",
+        "evidence_quote": "how would you generalize to unseen games with weight programming?",
+        "ref": -1
+      }
+    ]
+  }
+}

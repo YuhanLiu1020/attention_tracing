@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1960,
+    "completion_tokens": 37,
+    "total_tokens": 1997,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 168
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Mid Training",
+        "预训练与后训练之间、用于为强化学习准备模型能力的中间训练阶段。"
+      ]
+    ]
+  }
+}

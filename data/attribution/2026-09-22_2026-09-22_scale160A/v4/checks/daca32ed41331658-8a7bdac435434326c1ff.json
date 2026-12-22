@@ -1,0 +1,64 @@
+{
+  "at": "2026-12-21T15:22:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 751,
+    "completion_tokens": 277,
+    "total_tokens": 1028,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 367
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "FG²-GDN+",
+        "First, let me mention that this work is very similar to FG²-GDN+. The authors need to credit that work more because it is their entire formulation."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "limiting the capability of writing to a channel without erasing it first",
+        "The issue with this work and FG²-GDN+ is that they limiting the capability of writing to a channel without erasing it first."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "GDN-2",
+        "See Table S1 our GDN-2 paper (https://arxiv.org/pdf/2605.22791) for comparisons that show this limitation."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "GDN-2 3B Nemotron 3 Nano style  latent MoE",
+        "we will release a GDN-2 3B Nemotron 3 Nano style  latent MoE trained for 1T tokens with 128k context length very soon. This model beats both KDA and GDN counterparts in internal evaluations."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "KDA",
+        "This model beats both KDA and GDN counterparts in internal evaluations."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "GDN",
+        "This model beats both KDA and GDN counterparts in internal evaluations."
+      ],
+      [
+        6,
+        "unclear"
+      ]
+    ]
+  }
+}

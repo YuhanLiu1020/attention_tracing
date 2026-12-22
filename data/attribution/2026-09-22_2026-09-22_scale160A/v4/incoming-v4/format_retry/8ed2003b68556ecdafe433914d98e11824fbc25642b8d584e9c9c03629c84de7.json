@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:21:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2417,
+    "completion_tokens": 228,
+    "total_tokens": 2645,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 625
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "sector": "infra",
+        "leaf": "compilers",
+        "surface": "megakernels",
+        "name": "Megakernels",
+        "evidence_quote": "TPUs and megakernels are a natural fit.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "sector": "infra",
+        "leaf": "compilers",
+        "surface": "megakernels",
+        "name": "Megakernels",
+        "evidence_quote": "today megakernels help a lot.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "sector": "infra",
+        "leaf": "compilers",
+        "surface": "XLA",
+        "name": "XLA",
+        "evidence_quote": "If XLA becomes much more capable we might not need megakernels but today megakernels help a lot.",
+        "ref": -1
+      }
+    ]
+  }
+}

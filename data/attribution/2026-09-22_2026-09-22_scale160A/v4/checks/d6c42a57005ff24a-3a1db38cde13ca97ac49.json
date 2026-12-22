@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 492,
+    "completion_tokens": 75,
+    "total_tokens": 567,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 236
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "vllm_project",
+        "Just last week, we land AMD Mono Kernels on @vllm_project to push latency even lower."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "AMD Mono Kernels",
+        "Just last week, we land AMD Mono Kernels on @vllm_project to push latency even lower."
+      ]
+    ]
+  }
+}

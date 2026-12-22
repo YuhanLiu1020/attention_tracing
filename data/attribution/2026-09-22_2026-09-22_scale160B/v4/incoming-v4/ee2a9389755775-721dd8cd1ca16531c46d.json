@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1919,
+    "completion_tokens": 81,
+    "total_tokens": 2000,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 255
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "eval",
+        "name": "Agent Evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I ported the eval to verifiers and ran with prime agent + glm 5.3.",
+        "ref": -1
+      }
+    ]
+  }
+}

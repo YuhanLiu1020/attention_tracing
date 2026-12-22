@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:58:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2034,
+    "completion_tokens": 155,
+    "total_tokens": 2189,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 754
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT-6",
+        "name": "GPT-6",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Just a few months later, models like GPT-6 have come so far.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "navigation tasks",
+        "name": "Navigation Tasks",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "most models even the frontier models at the time, struggled with these navigation tasks.",
+        "ref": -1
+      }
+    ]
+  }
+}

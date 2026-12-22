@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 489,
+    "completion_tokens": 64,
+    "total_tokens": 553,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 233
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "neuron",
+        "I'd love to see 1) what is in the negative pole of this neuron"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "maximally activate it",
+        "what an agent can come up with as a sentence to maximally activate it"
+      ]
+    ]
+  }
+}

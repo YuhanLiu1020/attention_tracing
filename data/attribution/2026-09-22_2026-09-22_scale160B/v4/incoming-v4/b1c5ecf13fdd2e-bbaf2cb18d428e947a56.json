@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:22:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1995,
+    "completion_tokens": 360,
+    "total_tokens": 2355,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 715
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "TRL v1.15",
+        "name": "TRL v1.15",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "TRL v1.15 is out. Our biggest optimization ever.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Fused LM head",
+        "name": "Fused LM Head",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Fused LM head, on by default:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "peak VRAM",
+        "name": "Peak VRAM Reduction",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "→ up to 82% less peak VRAM",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "DPO",
+        "name": "DPO",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "DPO 10k → 59k tokens",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GRPO",
+        "name": "GRPO",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "GRPO 29k → 115k",
+        "ref": -1
+      }
+    ]
+  }
+}

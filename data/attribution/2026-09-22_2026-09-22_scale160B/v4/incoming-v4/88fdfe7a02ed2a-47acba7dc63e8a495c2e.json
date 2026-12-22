@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:05:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1985,
+    "completion_tokens": 82,
+    "total_tokens": 2067,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 705
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Argon",
+        "name": "Gemini 4 Argon",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Gemini 4 Argon, our new frontier model.",
+        "ref": -1
+      }
+    ]
+  }
+}

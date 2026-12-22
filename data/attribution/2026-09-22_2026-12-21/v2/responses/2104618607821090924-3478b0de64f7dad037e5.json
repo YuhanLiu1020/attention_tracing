@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:41:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1299,
+    "completion_tokens": 268,
+    "total_tokens": 1567,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 147
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LRM",
+        "name": "large reasoning model",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "LRMs have very different training mechanisms and inference behavior. They have very high latency and perform (unrolled) search in natural language program space at test time.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "very high latency",
+        "name": "high inference latency of reasoning models",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "They have very high latency and perform (unrolled) search in natural language program space at test time.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "(unrolled) search in natural language program space",
+        "name": "test-time search in natural language program space",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "They have very high latency and perform (unrolled) search in natural language program space at test time.",
+        "ref": -1
+      }
+    ]
+  }
+}

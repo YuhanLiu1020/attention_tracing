@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2273,
+    "completion_tokens": 164,
+    "total_tokens": 2437,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 353
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "LLM Text Interface",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "Objective-Driven Architecture",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "AI Safety",
+        "Intrinsic LLM Unsafety",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Tool Use",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Reasoning Models",
+        "Tool-Free Object Size Reasoning",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "AI Safety",
+        "Cyber Bio Resilience",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Peer Pressure",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Swarm Unsafe Behavior",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "MCP Tool Intent Arguments",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Post-Training Methods",
+        "Tool Calling",
+        ""
+      ]
+    ]
+  }
+}

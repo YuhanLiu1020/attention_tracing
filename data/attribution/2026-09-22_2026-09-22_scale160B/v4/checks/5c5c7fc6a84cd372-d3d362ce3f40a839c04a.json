@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:24:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 77,
+    "total_tokens": 586,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "exposure bias",
+        "Teacher forcing is the standard way to train AR models from data but it is known to introduce exposure bias: the model is not trained to use its own predictions for inference."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "sequence-level losses",
+        "To address this, we studied the possibility to design sequence-level losses."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 491,
+    "completion_tokens": 85,
+    "total_tokens": 576,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 235
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "vLLM",
+        "vLLM on TPUv7 (with a slower HBM) still outperforms GB200 throughout the curve"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "throughput per chip",
+        "just look at throughput per chip and vLLM on TPUv7 (with a slower HBM) still outperforms GB200 throughout the curve"
+      ]
+    ]
+  }
+}

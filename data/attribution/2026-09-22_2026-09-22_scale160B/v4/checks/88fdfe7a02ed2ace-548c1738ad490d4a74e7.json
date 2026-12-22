@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:06:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 519,
+    "completion_tokens": 73,
+    "total_tokens": 592,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 135
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Argon",
+        "Gemini 4 Argon, our new frontier model.\n\nUp to 1M output tokens, up from 64K. $2 in / $10 out at launch.\n\nIn testing with trusted partners. Developer access as soon as possible."
+      ]
+    ]
+  }
+}

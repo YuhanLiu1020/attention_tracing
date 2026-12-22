@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:06:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 496,
+    "completion_tokens": 67,
+    "total_tokens": 563,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 240
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "spending on AI",
+        "a leading indicator of just how early we are when it comes to spending on AI"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "compute bottlenecked",
+        "(and we're still heavily compute bottlenecked - do with that information whatever you want :))"
+      ]
+    ]
+  }
+}

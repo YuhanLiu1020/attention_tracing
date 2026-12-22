@@ -1,0 +1,41 @@
+{
+  "version": "v1",
+  "topics": [
+    {
+      "id": "robot_policy",
+      "sector": "具身智能",
+      "name": "视觉语言动作策略",
+      "aliases": ["VLA", "vision-language-action", "vision language action"],
+      "include": "以视觉和语言为输入生成或选择机器人动作，或讨论此类策略的训练、评测与泛化。",
+      "exclude": "只提到机器人新品、硬件或泛指多模态。"
+    },
+    {
+      "id": "robot_data",
+      "sector": "具身智能",
+      "name": "机器人示范数据采集",
+      "aliases": ["teleoperation", "teleop", "in-the-wild robot data", "遥操作采集"],
+      "include": "讨论机器人示范、动作轨迹的获取方式、质量、成本或规模。",
+      "exclude": "只说训练数据，或仅远程操控，没有采集示范的含义。"
+    },
+    {
+      "id": "video_grounding",
+      "sector": "视频理解",
+      "name": "视频时序定位",
+      "aliases": ["temporal grounding", "video moment retrieval", "时序定位"],
+      "include": "根据问题、描述或事件在视频中找出具体时刻或起止区间。",
+      "exclude": "只找整段视频、生成摘要或回答问题，没有时间定位。"
+    },
+    {
+      "id": "video_stream",
+      "sector": "视频理解",
+      "name": "流式视频理解",
+      "aliases": ["streaming video understanding", "online video reasoning"],
+      "include": "模型随视频输入在线更新理解，讨论过去帧、时延或信息保留。",
+      "exclude": "仅视频直播传输、编码压缩或离线处理长视频。"
+    }
+  ],
+  "entities": [
+    {"id": "openvla", "type": "model", "name": "OpenVLA", "aliases": ["Open-VLA"]},
+    {"id": "lerobot", "type": "project", "name": "LeRobot", "aliases": ["huggingface/lerobot"]}
+  ]
+}

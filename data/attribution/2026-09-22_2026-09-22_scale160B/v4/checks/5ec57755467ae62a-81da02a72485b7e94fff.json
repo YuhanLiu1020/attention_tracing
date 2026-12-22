@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T15:24:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 603,
+    "completion_tokens": 85,
+    "total_tokens": 688,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 219
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Neon",
+        "You can now use your Google AI Ultra plan to try Gemini 4 Neon in 7 eligible coding agents @OpenCode, @OpenClaw, Hermes (@NousResearch), @AmpCode, @pidotdev, omp and fx (@Vercel)."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

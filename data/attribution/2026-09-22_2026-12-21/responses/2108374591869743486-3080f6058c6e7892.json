@@ -1,0 +1,33 @@
+{
+  "unit_id": "2108374591869743486",
+  "at": "2026-12-21T06:50:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1201,
+    "completion_tokens": 90,
+    "total_tokens": 1291,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 177
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Constant error rate halving time",
+        "name": "error rate halving time",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Constant error rate halving time on nearly all benchmarks (exact time depends on the benchmark).",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "at": "2026-12-21T13:24:18Z",
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Applications",
+        "Agentic Commerce",
+        "智能体在商业交易中与人类或其他智能体协商、交互并完成交易的应用。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Finite State Machines",
+        "以有限状态机显式建模智能体工作流状态与转移的运行控制机制。"
+      ],
+      [
+        2,
+        "NEST",
+        "Model Architectures",
+        "Symmetry Exploitation",
+        "利用对称性约束模型内部结构与计算路径以提升大规模计算效率。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Harnesses",
+        "Agentic Os",
+        "面向智能体运行的操作系统级环境与接口，区别于单智能体工具调用框架。"
+      ],
+      [
+        4,
+        "NEST",
+        "Information Security",
+        "Linux Exploitation Techniques",
+        "针对 Linux 系统漏洞的利用技术研究，区别于通用信息资产安全保障。"
+      ],
+      [
+        5,
+        "NEST",
+        "Information Security",
+        "Linux Exploitation Techniques",
+        "针对 Linux 系统漏洞的利用构造与攻击技术。"
+      ],
+      [
+        6,
+        "NEST",
+        "Machine Intelligence",
+        "Idea Basin Over-Exploitation",
+        "智能体或研究者过度利用既有想法空间而抑制探索多样性的现象。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Evaluation",
+        "Agent Behavior Nonstationarity",
+        "智能体行为随时间变化导致评测与优化目标不稳定的现象。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Orchestration",
+        "Swarm Behavior",
+        "多智能体通过局部交互与机制约束涌现群体协调行为的模式。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Harnesses",
+        "Persistent Mode",
+        "单智能体在长时运行中保持状态与连续执行的运行模式。"
+      ]
+    ]
+  },
+  "split": [
+    "751a4461afd05b25-cb32829dd5d7e3c27341.json",
+    "b75f803997008638-97519fb26f209610b518.json",
+    "e1ee87a6842d339b-d0ade54e96d78b9169ff.json",
+    "91cc244403ed9412-0b13bb5995481a1ab317.json",
+    "699ba0ba7ad6d3c7-ae96c9729cdb9051540f.json",
+    "f3d5df2aa01387cb-d615f5de0800c28284a8.json",
+    "2c0e0cc989af603f-d28cea43a6f16dd7b89a.json",
+    "97bab08fcbf5ce1f-991aea9cb29d451ee45f.json",
+    "71b9e4cd76b67cc7-13cbdce4667502da849b.json",
+    "b4b047f2b5fa1bf9-477a049387a3ebacacc8.json"
+  ]
+}

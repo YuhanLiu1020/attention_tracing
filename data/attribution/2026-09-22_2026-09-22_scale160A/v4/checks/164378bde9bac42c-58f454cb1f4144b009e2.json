@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:55:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 494,
+    "completion_tokens": 48,
+    "total_tokens": 542,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 238
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LLMs",
+        "I said they are not a path to human-level intelligence. \nEventually, we'll find a new paradigm to do so which will largely replace LLMs"
+      ]
+    ]
+  }
+}

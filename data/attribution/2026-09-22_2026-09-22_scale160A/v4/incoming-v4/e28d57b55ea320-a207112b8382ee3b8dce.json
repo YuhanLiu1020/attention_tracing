@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:02:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1942,
+    "completion_tokens": 106,
+    "total_tokens": 2048,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 662
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Perplexity Teammate",
+        "name": "Perplexity Teammate",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It's been very exciting to see Perplexity Teammate in development. It's really a paradigm for the future, using AI for meaningful work, with persistence and continuity.",
+        "ref": -1
+      }
+    ]
+  }
+}

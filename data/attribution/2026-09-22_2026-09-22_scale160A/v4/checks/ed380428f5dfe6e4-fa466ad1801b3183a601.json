@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:03:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 584,
+    "completion_tokens": 172,
+    "total_tokens": 756,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 200
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "context layer",
+        "I have heard people use context layer and semantic layer interchangeably in LLM circles, so I’m assuming “context layer” is a semantic layer but designed for an LLM to query (so it might also include “memory” about the data or domain)."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "relational data model",
+        "I agree with you re representing the context layer in the relational data model & automating its creation."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "unstructured data analysis",
+        "However I think some parts of the creation have to be done by LLMs, particularly unstructured data analysis + reasoning."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "quality of the context layer",
+        "LLMs can be incorrect, hence the importance of now trying to measure the quality of the context layer."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T14:53:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1264,
+    "completion_tokens": 253,
+    "total_tokens": 1517,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 240
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "recursively self-improving systems",
+        "The real world abounds with recursively self-improving systems, but one in particular deserves attention: Science, modeled as a system (perhaps even as an agent, with goals and resources)."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "AI RSI",
+        "If you want to really understand AI RSI, science should be your reference point."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "research solves the highest-impact, easiest problems first",
+        "In short, the primary cause is that research solves the highest-impact, easiest problems first, and every subsequent problem is either harder or lower-impact."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Science Is Getting Less Bang for Its Buck",
+        "Examples include the 2018 paper by Nielsen and Collison, \"Science Is Getting Less Bang for Its Buck,\" and the 2020 economic paper, \"Are Ideas Getting Harder to Find?\""
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Are Ideas Getting Harder to Find?",
+        "Examples include the 2018 paper by Nielsen and Collison, \"Science Is Getting Less Bang for Its Buck,\" and the 2020 economic paper, \"Are Ideas Getting Harder to Find?\""
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:02:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1982,
+    "completion_tokens": 83,
+    "total_tokens": 2065,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 702
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "mathematical theorem proving ability",
+        "name": "Theorem Proving",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "we have systems in the 99.99th percentile of mathematical theorem proving ability",
+        "ref": -1
+      }
+    ]
+  }
+}

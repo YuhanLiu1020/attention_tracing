@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:05:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1925,
+    "completion_tokens": 157,
+    "total_tokens": 2082,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 645
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "GPU kernel optimization",
+        "name": "GPU Kernel Optimization",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "works for multiple hours on GPU kernel optimization",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "benchmark",
+        "surface": "Frontier Code 2.0",
+        "name": "Frontier Code 2.0",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "does well on closed SWE benchmarks like Frontier Code 2.0 from @cognition",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:05:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1998,
+    "completion_tokens": 37,
+    "total_tokens": 2035,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 206
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Training Data",
+        "Training Data Schedule",
+        "跨预训练到后训练全流程统一规划数据配比与顺序的调度方案。"
+      ]
+    ]
+  }
+}

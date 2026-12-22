@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T15:21:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 546,
+    "completion_tokens": 121,
+    "total_tokens": 667,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 162
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "task tree",
+        "for the largest statement in the proof, the team set up a task tree to coordinate across ~750 agents: tree grew whenever a piece proved too hard for a single agent, ultimately reaching 2,418 tasks up to 10 levels deep."
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "Fable 5.2",
+        "we share this as a case study in scaling multi-agent teams safely, and as evidence that models like Fable 5.2 can solve challenging, long-horizon problems."
+      ]
+    ]
+  }
+}

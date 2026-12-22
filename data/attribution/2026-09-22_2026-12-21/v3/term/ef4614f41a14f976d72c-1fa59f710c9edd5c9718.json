@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:32:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 402,
+    "completion_tokens": 9,
+    "total_tokens": 411,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 146
+  },
+  "decision": {
+    "term": "Formal Code Analysis Agents"
+  }
+}

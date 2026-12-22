@@ -1,0 +1,33 @@
+{
+  "unit_id": "2128569578016133494",
+  "at": "2026-12-21T06:49:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1226,
+    "completion_tokens": 82,
+    "total_tokens": 1308,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 202
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "secp256k1",
+        "name": "secp256k1",
+        "sector": "safety",
+        "leaf": "cryptography",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The problem is secp256k1, not the blockchain.",
+        "ref": -1
+      }
+    ]
+  }
+}

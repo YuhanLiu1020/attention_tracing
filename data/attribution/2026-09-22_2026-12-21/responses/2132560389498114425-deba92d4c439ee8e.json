@@ -1,0 +1,61 @@
+{
+  "unit_id": "2132560389498114425",
+  "at": "2026-12-21T06:49:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1270,
+    "completion_tokens": 244,
+    "total_tokens": 1514,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 246
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "robotics will NOT be bottlenecked by the speed of GPT models",
+        "name": "robotics inference latency bottleneck",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Contrary to conventional wisdom, robotics will NOT be bottlenecked by the speed of GPT models.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT models",
+        "name": "GPT models",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "robotics will NOT be bottlenecked by the speed of GPT models",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "operate computers in real time",
+        "name": "real-time computer operation",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "If models can operate computers in real time, they can operate robots in real time.",
+        "ref": -1
+      }
+    ]
+  }
+}

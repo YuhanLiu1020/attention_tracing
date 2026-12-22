@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:05:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1960,
+    "completion_tokens": 176,
+    "total_tokens": 2136,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 680
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Argon",
+        "name": "Argon",
+        "sector": "agents",
+        "leaf": "agent_harnesses",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "From my experience Argon takes rules much more literal.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "skill and AGENTS.md",
+        "name": "Agent Skill Files",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I also like to use https://github.com/mattpocock/skills/blob/main/skills/productivity/writing-for-agents/SKILL.md for reviewing and updating skill and AGENTS.md",
+        "ref": -1
+      }
+    ]
+  }
+}

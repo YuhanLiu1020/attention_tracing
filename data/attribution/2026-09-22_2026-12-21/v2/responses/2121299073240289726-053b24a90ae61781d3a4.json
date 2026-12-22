@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1281,
+    "completion_tokens": 96,
+    "total_tokens": 1377,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 257
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4",
+        "name": "Gemini 4",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "Gemini 4 announced record scores in their new model card (13.5% !!) for all I know they're the top model right now for this",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1911,
+    "completion_tokens": 71,
+    "total_tokens": 1982,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 247
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "technical report",
+        "name": "technical report",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We just released a technical report on the training of ML4",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 511,
+    "completion_tokens": 72,
+    "total_tokens": 583,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 255
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "reason about object sizes",
+        "Without tools it has to reason about object sizes, which turns out to be more reliable there."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "DIODE",
+        "On DIODE the version with tools is still slightly ahead (76.6 vs 75.5 δ1)."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:03:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2072,
+    "completion_tokens": 129,
+    "total_tokens": 2201,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 280
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "ML Systems",
+        "Locality-Aware Kernels",
+        "面向硬件局部性优化访存与计算调度的内核实现。"
+      ],
+      [
+        1,
+        "NEST",
+        "ML Systems",
+        "Triton Kernel",
+        "用 Triton 编写并优化机器学习工作负载内核的实现。"
+      ],
+      [
+        2,
+        "NEST",
+        "ML Systems",
+        "AMD Mono Kernels",
+        "面向 AMD 平台、以单内核融合方式降低推理延时的内核实现。"
+      ],
+      [
+        3,
+        "NEST",
+        "ML Systems",
+        "TPU Megakernels",
+        "面向 TPU 平台、将多算子融合为大型内核以优化推理的内核实现。"
+      ]
+    ]
+  }
+}

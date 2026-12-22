@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:02:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1934,
+    "completion_tokens": 98,
+    "total_tokens": 2032,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 654
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pre-pre-…-pre-training data",
+        "name": "Pre-Training Data",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Hear me out: pre-pre-…-pre-training data. It mostly looks like Mondrian paintings but much better than natural text.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-21T16:05:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2113,
+    "completion_tokens": 579,
+    "total_tokens": 2692,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 833
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Carbon",
+        "name": "Gemini 4 Carbon",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Carbon is now available in the Gemini API, @GoogleAIStudio, and @Antigravity (Google AI Ultra subscribers).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Carbon",
+        "name": "Gemini 4 Carbon",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I've been using it for past weeks for all my tasks (default is medium effort for me).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Antigravity",
+        "name": "Antigravity",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Here is an example of that using /swarm in @Antigravity: turning 7 public planning PDFs (206 engineering drawings) into an interactive 3D reconstruction of our London Platform 37 office overnight from a single prompt.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open-source vulnerability recall",
+        "name": "Open-Source Vulnerability Recall",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "At Google, teams have already improved open-source vulnerability recall by 25%+ over Argon",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "remote protein homologs",
+        "name": "Remote Protein Homolog Search",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "found 40x more remote protein homologs for AlphaFold 3",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "AlphaFold 3",
+        "name": "AlphaFold 3",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "found 40x more remote protein homologs for AlphaFold 3",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Argon",
+        "name": "Argon",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "improved open-source vulnerability recall by 25%+ over Argon",
+        "ref": -1
+      }
+    ]
+  }
+}

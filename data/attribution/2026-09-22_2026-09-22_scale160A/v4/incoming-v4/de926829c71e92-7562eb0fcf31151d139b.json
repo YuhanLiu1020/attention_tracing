@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:53:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1990,
+    "completion_tokens": 185,
+    "total_tokens": 2175,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 710
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Tesla FSD",
+        "name": "Tesla FSD",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "own",
+        "evidence_quote": "Tesla FSD is rated at Level-2. \nThat's a bit unfair, I'd rate it L-2. 5.\nBut it's nowhere near human performance, even a responsible 20 year old.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Waymo",
+        "name": "Waymo",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Even Waymo and the other robotaxis are Level-4.",
+        "ref": -1
+      }
+    ]
+  }
+}

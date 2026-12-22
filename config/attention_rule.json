@@ -1,0 +1,7 @@
+{
+  "min_breadth": 3,
+  "min_momentum": 2.0,
+  "min_strong": 0.30,
+  "cooldown": 5,
+  "repeat_multiple": 2.0
+}

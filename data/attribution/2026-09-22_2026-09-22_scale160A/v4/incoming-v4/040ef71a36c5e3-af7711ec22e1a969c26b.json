@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:21:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2098,
+    "completion_tokens": 450,
+    "total_tokens": 2548,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 818
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "synthetic generation",
+        "name": "Synthetic Trajectory Generation",
+        "sector": "foundation",
+        "leaf": "synthetic_data",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Also the web doesn't have these trajectories, so we should rely on synthetic generation anyways.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agentic data",
+        "name": "Agentic Training Data",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We got the agentic data we use in posttraining, we can produce the same kind of data for pretraining, with a stronger teacher and at longer context, which is based on a curriculum I will discuss below.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "curriculum",
+        "name": "Data Context Curriculum",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We need to have a curriculum which decides the data and context window jointly.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "context window",
+        "name": "Progressive Context Extension",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "First, we have to extend the context at some point anyway, so we do it progressively inside the same run and bring in the agentic data once the window is big enough to hold it.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "co-designed training",
+        "name": "Co-Designed Training",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "In co-designed training you decide when the model sees what based on the curriculum I described above, so the best data can come late into the training.",
+        "ref": -1
+      }
+    ]
+  }
+}

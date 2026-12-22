@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:23:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2026,
+    "completion_tokens": 415,
+    "total_tokens": 2441,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 746
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "stop gradient",
+        "name": "Stop-Gradient Moment Matching",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "we analyzed what happens if we put a stop gradient on it. This leads to a \"moment matching\" direction which is theoretically principled, but suffers from high variance in practice",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "teacher forcing",
+        "name": "Teacher Forcing",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "teacher forcing remains the de facto training strategy",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "exposure bias",
+        "name": "Exposure Bias",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "on-policy distillation (OPD) is a better way to address exposure bias, but it requires a teacher.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "on-policy distillation (OPD)",
+        "name": "On-Policy Distillation",
+        "sector": "reasoning",
+        "leaf": "distillation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "on-policy distillation (OPD) is a better way to address exposure bias, but it requires a teacher.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "RL",
+        "name": "Reinforcement Learning",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "RL remains the way to perform sequence-level training, but it requires a reward function or model.",
+        "ref": -1
+      }
+    ]
+  }
+}

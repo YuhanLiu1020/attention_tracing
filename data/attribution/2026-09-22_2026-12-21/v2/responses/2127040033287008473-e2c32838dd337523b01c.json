@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1554,
+    "completion_tokens": 97,
+    "total_tokens": 1651,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 402
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI-generated animation",
+        "name": "AI-generated infographics",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "just because you read something in an unsourced AI-generated animation that confirms your biases about humanity before so over, doesn't make it true and unquestionable.",
+        "ref": -1
+      }
+    ]
+  }
+}

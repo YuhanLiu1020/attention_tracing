@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2315,
+    "completion_tokens": 249,
+    "total_tokens": 2564,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 395
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Context Engineering",
+        "Context Tool Abstraction",
+        "上下文工具抽象层在信息传递中的设计与取舍。"
+      ],
+      [
+        1,
+        "NEST",
+        "Context Engineering",
+        "Abstraction Information Loss",
+        "抽象化过程中上下文信号损失及其影响。"
+      ],
+      [
+        2,
+        "NEST",
+        "Context Engineering",
+        "Simplified Control Center Throughput",
+        "简化控制中心抽象对信息吞吐的影响。"
+      ],
+      [
+        3,
+        "NEST",
+        "Context Engineering",
+        "Raw Data Abstraction Tradeoff",
+        "原始数据与抽象表示之间的取舍。"
+      ],
+      [
+        4,
+        "NEST",
+        "Research Economics",
+        "AI Research Labor Economics",
+        "AI 研究人员劳动的边际效用与投入回报。"
+      ],
+      [
+        5,
+        "NEST",
+        "Research Economics",
+        "Research Team Coordination Overhead",
+        "研究团队扩大带来的协调与算力竞争成本。"
+      ],
+      [
+        6,
+        "NEST",
+        "Research Economics",
+        "Frontier Lab Scaling Constraints",
+        "前沿实验室扩张所受的劳动力与资源约束。"
+      ],
+      [
+        7,
+        "NEST",
+        "Research Economics",
+        "Large Organization Research Competitiveness",
+        "大型研究组织相对小型团队的竞争力。"
+      ],
+      [
+        8,
+        "NEST",
+        "Embodied Intelligence",
+        "Spatial Reasoning",
+        "空间推理与连续机器人动作的连接。"
+      ],
+      [
+        9,
+        "NEST",
+        "AI Economics",
+        "Sovereign AI Labs",
+        "主权 AI 实验室的融资与商业模式。"
+      ]
+    ]
+  }
+}

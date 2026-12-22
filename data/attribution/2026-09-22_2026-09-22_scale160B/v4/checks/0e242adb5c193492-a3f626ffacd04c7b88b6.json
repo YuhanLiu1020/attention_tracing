@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:06:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 601,
+    "completion_tokens": 146,
+    "total_tokens": 747,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 217
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Nano Banana 2.1",
+        "Nano Banana 2.1 (`gemini-nano-banana-2.1`) is now available. Outperforming previous Pro model at 4x cheaper price (now $0.034 per image vs $0.134)."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Better in-image text rendering",
+        "🔤 Better in-image text rendering"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Grounded with Google Image Search",
+        "🔍 Grounded with Google Image Search"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "up to 5 characters consistency",
+        "🎭 up to 5 characters consistency + 14 references images"
+      ]
+    ]
+  }
+}

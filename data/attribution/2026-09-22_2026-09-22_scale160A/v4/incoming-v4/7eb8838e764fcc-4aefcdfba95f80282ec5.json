@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2062,
+    "completion_tokens": 228,
+    "total_tokens": 2290,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 782
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "PyTorch",
+        "name": "PyTorch",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Lots of technologies you use every day came from FAIR, starting with PyTorch.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "lab",
+        "surface": "FAIR",
+        "name": "FAIR",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "In 2013, I joined Facebook and created FAIR (while remaining at NYU part time).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "AMI Labs",
+        "name": "AMI Labs",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Then I left Meta to start AMI Labs in early 2026.",
+        "ref": -1
+      }
+    ]
+  }
+}

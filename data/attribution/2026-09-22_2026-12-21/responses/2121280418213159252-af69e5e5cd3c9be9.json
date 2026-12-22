@@ -1,0 +1,103 @@
+{
+  "unit_id": "2121280418213159252",
+  "at": "2026-12-21T06:50:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1240,
+    "completion_tokens": 445,
+    "total_tokens": 1685,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 216
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "paper",
+        "name": "SWE-Sweep paper",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We have some harness ablations in the paper https://swesweep.com/paper (testing with Claude Code, Codex).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude Code",
+        "name": "Claude Code",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "(testing with Claude Code, Codex)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Codex",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "(testing with Claude Code, Codex)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "harness ablations",
+        "name": "harness ablations",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "We have some harness ablations in the paper",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "TTC scaling experiemnts",
+        "name": "test-time compute scaling",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Paper also has some simce TTC scaling experiemnts.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "multiagent scaling",
+        "name": "multi-agent scaling",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "external",
+        "evidence_quote": "also tested some multiagent scaling since then (and obviously that helps, but it's diminishing returns)",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:32:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 7,
+    "total_tokens": 431,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 168
+  },
+  "decision": {
+    "term": "Supplementary Appendix Material"
+  }
+}

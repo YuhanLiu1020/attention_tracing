@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:05:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 512,
+    "completion_tokens": 74,
+    "total_tokens": 586,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 256
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "timestamped preprints",
+        "You can keep updating a preprint, or have a sequence of timestamped preprints."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "open-source repo",
+        "Yes, so have a < 4000-word main paper, an optional appendix, and an open-source repo that agents can probe."
+      ]
+    ]
+  }
+}

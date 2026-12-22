@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1948,
+    "completion_tokens": 86,
+    "total_tokens": 2034,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 668
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "AA coding agent index",
+        "name": "AA coding agent index",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Actually, it’s #1 on AA coding agent index which includes Fable and Astra.",
+        "ref": -1
+      }
+    ]
+  }
+}

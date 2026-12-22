@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:07:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 576,
+    "completion_tokens": 86,
+    "total_tokens": 662,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 192
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "BLIP-3D High-res version (1024³)",
+        "BLIP-3D High-res version (1024³) is out! 🚀\n\nSharper geometry, finer PBR textures — unified Text-to-3D, Image-to-3D, and Multi-View-to-3D."
+      ],
+      [
+        1,
+        "unclear"
+      ]
+    ]
+  }
+}

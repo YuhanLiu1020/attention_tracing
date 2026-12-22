@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:04:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2046,
+    "completion_tokens": 308,
+    "total_tokens": 2354,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 254
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "GG Agents",
+        "name": "GG Agents",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Introducing a new competition: GG Agents",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "continual learning",
+        "name": "Continual Learning",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Generalist Gaming Agents evaluates an agent's ability to play real-time games, leveraging continual learning across private unseen games",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Small open source models",
+        "name": "Small Open Source Models",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Do agents generalize in games? Small open source models definitely do not!",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "benchmark",
+        "surface": "PokeAgent Challenge",
+        "name": "PokeAgent Challenge",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "This competition is the spiritual successor to the 2025 NeurIPS PokeAgent Challenge, but with some new faces.",
+        "ref": -1
+      }
+    ]
+  }
+}

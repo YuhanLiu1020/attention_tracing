@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1965,
+    "completion_tokens": 102,
+    "total_tokens": 2067,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 685
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "compiler",
+        "name": "Compiler Optimization",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The compiler can run for as long or as little as you wish! We’ve found that a single night is enough to observe significant speed ups, ready to be deployed in production the following morning.",
+        "ref": -1
+      }
+    ]
+  }
+}

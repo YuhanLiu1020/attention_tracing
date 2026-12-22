@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:07:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2218,
+    "completion_tokens": 248,
+    "total_tokens": 2466,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 298
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Applications",
+        "Decision Models",
+        "面向数据、强化学习与评测等具体业务场景的决策模型应用。"
+      ],
+      [
+        1,
+        "NEST",
+        "Post-Training Methods",
+        "Post-Training Stack",
+        "后训练阶段中低延迟、可泛化的模型与工具组合基础设施。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Harnesses",
+        "Video Analysis Tool",
+        "智能体通过工具调用对视频内容进行分析的能力。"
+      ],
+      [
+        3,
+        "NEST",
+        "Machine Intelligence",
+        "Human Cognition Expansion",
+        "模型辅助人类扩展概念与推理工具的认知增强。"
+      ],
+      [
+        4,
+        "NEST",
+        "Training Data",
+        "Training Loss Gradient Spikes",
+        "训练过程中损失与梯度范数局部异常的监测。"
+      ],
+      [
+        5,
+        "NEST",
+        "Model Architectures",
+        "Native Multimodal Input",
+        "模型原生支持文本、图像、音频、视频和 PDF 输入。"
+      ],
+      [
+        6,
+        "NEST",
+        "Reinforcement Learning",
+        "RL Incentive Removal",
+        "强化学习中移除异常激励的权衡与过程。"
+      ],
+      [
+        7,
+        "NEST",
+        "Robot Learning",
+        "Action-Native Training",
+        "以动作原生数据训练机器人技能并产生涌现行为。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "Container Isolation",
+        "将智能体运行于独立容器或机器以实现隔离。"
+      ]
+    ]
+  }
+}

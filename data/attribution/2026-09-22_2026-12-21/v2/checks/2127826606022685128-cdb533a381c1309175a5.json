@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T10:42:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 598,
+    "completion_tokens": 130,
+    "total_tokens": 728,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 214
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GPT Image 2+",
+        "Many of you have asked about GPT Image 2+. I loved working on a model with so much warmth, but once the 0-to-1 phase was done, I shifted my focus to RSI."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "GPT Image 2.5",
+        "GPT Image 2.5 was the last model I trained, and its successors are now with another talented team focused on making the experience even better."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "RSI",
+        "I shifted my focus to RSI."
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

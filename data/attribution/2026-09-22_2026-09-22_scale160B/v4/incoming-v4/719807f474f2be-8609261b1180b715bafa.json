@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1936,
+    "completion_tokens": 74,
+    "total_tokens": 2010,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 144
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Our model",
+        "name": "Our model",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Our model is out! Feel free to try it out.",
+        "ref": -1
+      }
+    ]
+  }
+}

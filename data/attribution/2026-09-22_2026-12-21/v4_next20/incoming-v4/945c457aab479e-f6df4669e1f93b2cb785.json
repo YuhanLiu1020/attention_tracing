@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1966,
+    "completion_tokens": 95,
+    "total_tokens": 2061,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 686
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "polynomial time integer factoring",
+        "name": "Polynomial Time Integer Factoring",
+        "sector": "safety",
+        "leaf": "cryptography",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "unknown",
+        "relation": "unknown",
+        "evidence_quote": "Rumor on the timeline that internal LLMs are close to polynomial time integer factoring or another method breaking the foundation of cryptography.",
+        "ref": -1
+      }
+    ]
+  }
+}

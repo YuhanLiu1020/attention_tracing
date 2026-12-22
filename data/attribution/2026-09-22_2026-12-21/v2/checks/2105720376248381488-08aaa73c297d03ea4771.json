@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T10:42:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 529,
+    "completion_tokens": 44,
+    "total_tokens": 573,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 145
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "All bugs are feasible to discover and to fix from reading the repository alone.",
+        "All bugs are feasible to discover and to fix from reading the repository alone."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "unit_id": "2131916758504382625",
+  "at": "2026-12-21T06:49:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1217,
+    "completion_tokens": 307,
+    "total_tokens": 1524,
+    "prompt_tokens_details": {
+      "cached_tokens": 896
+    },
+    "prompt_cache_hit_tokens": 896,
+    "prompt_cache_miss_tokens": 321
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Euclidean tensor geometry",
+        "name": "Euclidean tensor geometry",
+        "sector": "physics",
+        "leaf": "quantum",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The Euclidean tensor geometry stuff is cool -- it's basically distance-weighted entanglement (bits * meters).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "distance-weighted entanglement",
+        "name": "distance-weighted entanglement",
+        "sector": "physics",
+        "leaf": "quantum",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "it's basically distance-weighted entanglement (bits * meters).",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "public-key cryptography is broken and proven impossible",
+        "name": "public-key cryptography breakage",
+        "sector": "safety",
+        "leaf": "cryptography",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "after public-key cryptography is broken and proven impossible",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "entanglement providers",
+        "name": "entanglement-based secure communication",
+        "sector": "safety",
+        "leaf": "cryptography",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "we'll be buying bit-meters of entanglement from our local entanglement providers for secure communication",
+        "ref": -1
+      }
+    ]
+  }
+}

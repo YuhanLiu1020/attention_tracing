@@ -1,0 +1,61 @@
+{
+  "unit_id": "2128590329620439146",
+  "at": "2026-12-21T06:50:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1263,
+    "completion_tokens": 259,
+    "total_tokens": 1522,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 239
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "scores on our SWE-sweep benchmark are still incredibly low",
+        "name": "SWE-sweep benchmark scores",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "scores on our SWE-sweep benchmark are still incredibly low",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Scaling up test-time compute with multi-agent systems",
+        "name": "test-time compute scaling with multi-agent systems",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Scaling up test-time compute with multi-agent systems helps, but not all multi-agents are equally cost efficient",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "not all multi-agents are equally cost efficient",
+        "name": "multi-agent cost efficiency",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "not all multi-agents are equally cost efficient",
+        "ref": -1
+      }
+    ]
+  }
+}

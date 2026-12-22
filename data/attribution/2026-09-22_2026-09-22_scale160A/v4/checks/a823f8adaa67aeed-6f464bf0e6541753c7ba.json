@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T14:55:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 590,
+    "completion_tokens": 81,
+    "total_tokens": 671,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 206
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "imitation learning",
+        "I had an autonomous RC truck drive itself using a ConvNet trained by imitation learning back in 2003"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "semantic segmentation",
+        "Our system was using a ConvNet to do semantic segmentation to identify drivable areas and obstacles so as to plan a trajectory."
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

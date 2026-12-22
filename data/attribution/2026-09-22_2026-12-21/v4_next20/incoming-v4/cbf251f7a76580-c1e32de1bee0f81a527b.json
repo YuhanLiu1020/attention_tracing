@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1928,
+    "completion_tokens": 75,
+    "total_tokens": 2003,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 648
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "prime agent",
+        "name": "prime agent",
+        "sector": "agents",
+        "leaf": "agent_harnesses",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Prime agent is really good at long horizon tasks which includes games",
+        "ref": -1
+      }
+    ]
+  }
+}

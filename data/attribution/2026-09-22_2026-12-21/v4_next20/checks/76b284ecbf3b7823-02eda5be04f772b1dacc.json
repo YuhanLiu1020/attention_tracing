@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T13:21:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 507,
+    "completion_tokens": 44,
+    "total_tokens": 551,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 251
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Crashtral",
+        "Meet Crashtral, our first physics foundation model. Hours of crash simulation, down to seconds."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1941,
+    "completion_tokens": 75,
+    "total_tokens": 2016,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 661
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "product specific evals",
+        "name": "Product-Specific Evaluations",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I mean product specific evals not benchmarks",
+        "ref": -1
+      }
+    ]
+  }
+}

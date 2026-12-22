@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-21T16:03:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 649,
+    "completion_tokens": 168,
+    "total_tokens": 817,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 265
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "TRL",
+        "TRL has day-0 support to post-train Le Chonk on a single node 🤯"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Le Chonk",
+        "TRL has day-0 support to post-train Le Chonk on a single node 🤯"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "LoRA SFT",
+        "LoRA SFT on a 1T-parameter model, training adapters on top of FP8 weights:"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "FP8 weights",
+        "LoRA SFT on a 1T-parameter model, training adapters on top of FP8 weights:"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Expert parallelism + FSDP",
+        "🔀 Expert parallelism + FSDP"
+      ],
+      [
+        5,
+        "context"
+      ]
+    ]
+  }
+}

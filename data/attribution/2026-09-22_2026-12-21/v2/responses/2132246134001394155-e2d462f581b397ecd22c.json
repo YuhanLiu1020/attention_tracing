@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:40:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1269,
+    "completion_tokens": 211,
+    "total_tokens": 1480,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 245
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "dataset",
+        "surface": "synthetic datasets",
+        "name": "synthetic datasets",
+        "sector": "foundation",
+        "leaf": "synthetic_data",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "My own synthetic datasets.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "code datasets",
+        "name": "code datasets",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I'm been mainly working on code datasets, as code is an excellent fit for symbolic learning.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "symbolic learning",
+        "name": "symbolic learning",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "code is an excellent fit for symbolic learning",
+        "ref": -1
+      }
+    ]
+  }
+}

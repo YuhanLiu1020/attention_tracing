@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:09:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1967,
+    "completion_tokens": 381,
+    "total_tokens": 2348,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 687
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "HW plugin system",
+        "name": "Hardware Plugin System",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "On the agenda: our HW plugin system, Qualcomm edge bringup, Arduino UNO Q x Mojo demo, + how you can join our OSS ecosystem.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Qualcomm edge bringup",
+        "name": "Edge Hardware Bringup",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "On the agenda: our HW plugin system, Qualcomm edge bringup, Arduino UNO Q x Mojo demo, + how you can join our OSS ecosystem.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Arduino UNO Q x Mojo demo",
+        "name": "Mojo Embedded Demo",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "On the agenda: our HW plugin system, Qualcomm edge bringup, Arduino UNO Q x Mojo demo, + how you can join our OSS ecosystem.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "OSS ecosystem",
+        "name": "Open Source Ecosystem",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "On the agenda: our HW plugin system, Qualcomm edge bringup, Arduino UNO Q x Mojo demo, + how you can join our OSS ecosystem.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1963,
+    "completion_tokens": 102,
+    "total_tokens": 2065,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 683
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Navier-Stokes problem",
+        "name": "Navier-Stokes problem",
+        "sector": "math",
+        "leaf": "math_reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Read the official statement of the Navier-Stokes problem: OpenAI's work did not dodge the question; it exactly solved it as stated in options C/D.",
+        "ref": -1
+      }
+    ]
+  }
+}

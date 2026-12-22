@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:58:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1988,
+    "completion_tokens": 83,
+    "total_tokens": 2071,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 708
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "evals",
+        "name": "Evaluation Cadence",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Weigh the cost and how saturated the eval is against the business value of catching the error.",
+        "ref": -1
+      }
+    ]
+  }
+}

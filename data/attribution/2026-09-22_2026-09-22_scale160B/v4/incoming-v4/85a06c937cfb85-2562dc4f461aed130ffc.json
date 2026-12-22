@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:23:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2054,
+    "completion_tokens": 488,
+    "total_tokens": 2542,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 774
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI detectors",
+        "name": "AI text detection",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Blog post about a recent weekend project of mine: bypassing AI detectors for language.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "finetuned models",
+        "name": "Fine-tuning for detector evasion",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "I finetuned models to answer with text that classifies as human in popular AI detectors.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "product",
+        "surface": "demo model",
+        "name": "demo model",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "mention",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "For now, you can try the demo model here (note it's a pretty stupid model).",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "topic",
+        "surface": "human-written text",
+        "name": "Human-style fine-tuning",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "mixed",
+        "relation": "own",
+        "evidence_quote": "I found that you can fine-tune an existing model on human-written text with after-the-fact model generated prompts to get the human writing style.",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "problem",
+        "surface": "this made the model way dumber",
+        "name": "Capability degradation from style fine-tuning",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "However, this made the model way dumber.",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "topic",
+        "surface": "interpolate between the base model and human fine-tune",
+        "name": "Model weight interpolation",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "You can interpolate between the base model and human fine-tune to recover performance.",
+        "ref": -1
+      }
+    ]
+  }
+}

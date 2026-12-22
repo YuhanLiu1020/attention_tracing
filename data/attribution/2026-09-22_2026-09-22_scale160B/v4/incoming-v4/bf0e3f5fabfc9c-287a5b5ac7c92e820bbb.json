@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1922,
+    "completion_tokens": 78,
+    "total_tokens": 2000,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 642
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ASI",
+        "name": "ASI Controllability",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Whether or not we can control ASI is heavily up for debate.",
+        "ref": -1
+      }
+    ]
+  }
+}

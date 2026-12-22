@@ -1,0 +1,61 @@
+{
+  "unit_id": "2131101922446991625",
+  "at": "2026-12-21T06:50:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1306,
+    "completion_tokens": 287,
+    "total_tokens": 1593,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 282
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "how to input 3D information into VLMs",
+        "name": "3D input for VLMs",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "One thing we debate when builing Molmo 3 is how to input 3D information into VLMs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "a larger scale, generealized 3d encoder for points, meshes and 3DGS",
+        "name": "generalized 3D encoder",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "And we do need a larger scale, generealized 3d encoder for points, meshes and 3DGS.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Molmo 3",
+        "name": "Molmo 3",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "One thing we debate when builing Molmo 3 is how to input 3D information into VLMs.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 502,
+    "completion_tokens": 68,
+    "total_tokens": 570,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 246
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "native audio and video understanding",
+        "the post is to show how far the model has come with native audio and video understanding."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "edited, augmented and added the commentary track",
+        "It also edited, augmented and added the commentary track to the video."
+      ]
+    ]
+  }
+}

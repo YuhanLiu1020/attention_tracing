@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:06:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2152,
+    "completion_tokens": 272,
+    "total_tokens": 2424,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408
+    },
+    "prompt_cache_hit_tokens": 1408,
+    "prompt_cache_miss_tokens": 744
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Grader not properly sandboxed from model to prevent cheating like overwriting the grader.",
+        "name": "Grader Sandboxing",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "1. Grader not properly sandboxed from model to prevent cheating like overwriting the grader.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Using a neutered harness or harness inappropriate for a model.",
+        "name": "Evaluation Harness Mismatch",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "2. Using a neutered harness or harness inappropriate for a model.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Locked down / constrained internet access to prevent looking up the answer.",
+        "name": "Constrained Internet Access",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "3. Locked down / constrained internet access to prevent looking up the answer.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T14:54:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2204,
+    "completion_tokens": 443,
+    "total_tokens": 2647,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 924
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "p(doom) estimates",
+        "name": "AI Catastrophe Probability Estimates",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "And the p(doom) estimates are all pulled out of their authors' back ends. It makes no sense to attribute a probability to events over which we have complete agency.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "catastrophe scenarios",
+        "name": "AI Catastrophe Scenarios",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The catastrophe scenarios (extinction, employment apocalypse, etc) are totally ridiculous for anyone who understands how thing work in the real world.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "primacy of intelligence",
+        "name": "Intelligence Power Relationship",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The other thing we disagree on is the primacy of intelligence. In the real world, intelligence is not synonymous with power and dominance.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "safety guardrails at inference time",
+        "name": "Inference-Time Safety Guardrails",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I have made detailed technical proposals for AI architectures that can be made safe by satisfying safety guardrails at inference time.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Objective-Driven AI Architecture",
+        "name": "Objective-Driven AI Architecture",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I call it Objective-Driven AI Architecture.",
+        "ref": -1
+      }
+    ]
+  }
+}

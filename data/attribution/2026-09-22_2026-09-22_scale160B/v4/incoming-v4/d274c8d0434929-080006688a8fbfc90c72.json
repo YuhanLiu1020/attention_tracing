@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:58:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1900,
+    "completion_tokens": 87,
+    "total_tokens": 1987,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 236
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "our data and evals favor building things from scratch",
+        "name": "Evaluation Data Bias",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "own",
+        "evidence_quote": "it's almost like our data and evals favor building things from scratch..",
+        "ref": -1
+      }
+    ]
+  }
+}

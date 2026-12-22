@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-22T03:25:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2023,
+    "completion_tokens": 121,
+    "total_tokens": 2144,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 743
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "plugin",
+        "name": "Plugin Architecture",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Our goal for the last 3 months since I announced it was stripping core down to the leannest possible state and making everything that isn't used by a large % of people a plugin - unclear if kanban passes that bar yet - it is already a plugin fwfw, but built in",
+        "ref": -1
+      }
+    ]
+  }
+}

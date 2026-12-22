@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:54:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 511,
+    "completion_tokens": 46,
+    "total_tokens": 557,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 255
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "General Purpose GPUs",
+        "He was instrumental in the emergence of General Purpose GPUs (and CUDA), and the eventual usefulness of those GPGPUs to AI."
+      ]
+    ]
+  }
+}

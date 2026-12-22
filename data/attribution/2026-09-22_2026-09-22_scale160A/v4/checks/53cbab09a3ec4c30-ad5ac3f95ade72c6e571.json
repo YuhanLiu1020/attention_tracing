@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T14:55:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 517,
+    "completion_tokens": 40,
+    "total_tokens": 557,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 261
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "feverish research activities",
+        "But there had been feverish research activities on the topic for years before that."
+      ]
+    ]
+  }
+}

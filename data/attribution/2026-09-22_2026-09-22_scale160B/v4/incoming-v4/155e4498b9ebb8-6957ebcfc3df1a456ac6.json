@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:05:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2122,
+    "completion_tokens": 250,
+    "total_tokens": 2372,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 842
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "experimental frontend skill",
+        "name": "gemini-frontend-design",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We built an experimental frontend skill for Gemini 4 Neon to create fast, clean landing pages 🚀",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Neon",
+        "name": "Gemini 4 Neon",
+        "sector": "other",
+        "leaf": "new",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We built an experimental frontend skill for Gemini 4 Neon to create fast, clean landing pages 🚀",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "project",
+        "surface": "gemini-frontend-design",
+        "name": "gemini-frontend-design",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "npx skills add google-gemini/demolab --skill gemini-frontend-design",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T14:54:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 610,
+    "completion_tokens": 135,
+    "total_tokens": 745,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 226
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "fluid intelligence",
+        "In humans, this is known as fluid intelligence. In modern AI, this is implemented via reasoning chain generation or program generation."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "offline mining of a long buffer of past experiences",
+        "The second one is offline mining of a long buffer of past experiences to extract the reusable abstractions that enable on-the-fly situation modeling."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "storage and retrieval of patterns seen at training time",
+        "Up until late 2024, AI only had the second phase -- no fluid intelligence, only storage and retrieval of patterns seen at training time."
+      ]
+    ]
+  }
+}

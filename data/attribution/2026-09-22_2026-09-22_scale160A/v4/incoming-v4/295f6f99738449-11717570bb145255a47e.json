@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:53:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2053,
+    "completion_tokens": 322,
+    "total_tokens": 2375,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 773
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LLMs",
+        "name": "LLM General Intelligence Limits",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "It won't be based on LLMs, although LLMs will have a role to play (e.g. as a text interface).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "understand the real world and quickly learn new skills",
+        "name": "Real-World Skill Learning",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Where is your AI system that can understand the real world and quickly learn new skills like a house cat?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Level-5 self-driving car",
+        "name": "Level-5 Autonomous Driving",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Where is your Level-5 self-driving car?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "domestic robot",
+        "name": "Domestic Robot Deployment",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Where is your domestic robot?",
+        "ref": -1
+      }
+    ]
+  }
+}

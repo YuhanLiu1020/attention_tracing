@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:02:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1995,
+    "completion_tokens": 83,
+    "total_tokens": 2078,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 715
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Recursive",
+        "name": "Recursive Self-Improvement",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "This would be the most compelling evidence that Recursive is living up to it's name :)",
+        "ref": -1
+      }
+    ]
+  }
+}

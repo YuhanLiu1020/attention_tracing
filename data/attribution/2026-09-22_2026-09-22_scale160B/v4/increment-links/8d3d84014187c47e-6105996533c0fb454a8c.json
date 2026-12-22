@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2304,
+    "completion_tokens": 267,
+    "total_tokens": 2571,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 384
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Safety",
+        "AI Failure Mode Prediction",
+        "预测并阻止模型或智能体潜在失效模式的安全研究。"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Safety",
+        "Bounded Human Oversight",
+        "人类监督在数量与质量受限时由 AI 承担部分对齐检查的机制。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Safety",
+        "AI Oversight",
+        "由 AI 执行检查与平衡工作并评估其能力与对齐风险。"
+      ],
+      [
+        3,
+        "NEST",
+        "Generative Media",
+        "Interactive Systems",
+        "面向交互式系统的生成媒体与多模态扩展。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Goal-Driven Design",
+        "以目标驱动方式设计智能体运行框架并回溯核心原则。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Reputation Systems",
+        "多智能体协作中的声誉记录与信任机制。"
+      ],
+      [
+        6,
+        "NEST",
+        "AI Safety",
+        "Multi-Agent Economic Safety",
+        "多智能体经济交互中的安全与对齐问题。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Applications",
+        "Agentic Workflows",
+        "在明确项目与反馈闭环中运行智能体工作流。"
+      ],
+      [
+        8,
+        "MERGE",
+        "AI Safety",
+        "AI Safety",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Harnesses",
+        "Holistic Agent Design",
+        "将智能体作为整体进行设计并考虑局部决策累积效应。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "original": 291,
+  "clusters": 30,
+  "operations": {
+    "SEED": 13,
+    "NEST": 261,
+    "MERGE": 17
+  },
+  "terms": 285,
+  "parents": 45,
+  "parent_records": 228,
+  "term_records": 310,
+  "evidence": 318,
+  "accepted_parents": 41,
+  "accepted_terms": 15,
+  "promoted_terms": 2,
+  "candidates_reusing": 11,
+  "reviewed": 72,
+  "cost_estimate_usd": 0.09661
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1984,
+    "completion_tokens": 107,
+    "total_tokens": 2091,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 704
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Generative architectures, particularly when they generate discrete symbols, are not the right thing to understand the real world.",
+        "name": "Discrete Symbol Generation",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Generative architectures, particularly when they generate discrete symbols, are not the right thing to understand the real world.",
+        "ref": -1
+      }
+    ]
+  }
+}

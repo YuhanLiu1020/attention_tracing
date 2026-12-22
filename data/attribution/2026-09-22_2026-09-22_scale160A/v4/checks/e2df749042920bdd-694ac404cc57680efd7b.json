@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:03:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 507,
+    "completion_tokens": 69,
+    "total_tokens": 576,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 251
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "TRL",
+        "If you're training with TRL, you should really upgrade to v1.15."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Triton kernel",
+        "Our new Triton kernel scales SFT/RL to >100k tokens on the same GPU 🔥"
+      ]
+    ]
+  }
+}

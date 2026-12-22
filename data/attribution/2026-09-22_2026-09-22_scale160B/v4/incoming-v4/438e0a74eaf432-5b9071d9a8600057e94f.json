@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:55:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1955,
+    "completion_tokens": 173,
+    "total_tokens": 2128,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 163
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "dots",
+        "name": "dots",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Was testing out dots over the weekend and it figured out how to save me ~$500/yr in recurring charges.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "connected to customer service and handled a whole texting convo on my behalf",
+        "name": "Customer Service Automation",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Most impressive part was when it connected to customer service and handled a whole texting convo on my behalf.",
+        "ref": -1
+      }
+    ]
+  }
+}

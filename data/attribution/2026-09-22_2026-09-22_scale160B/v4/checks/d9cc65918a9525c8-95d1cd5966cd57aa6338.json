@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:05:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 487,
+    "completion_tokens": 69,
+    "total_tokens": 556,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 231
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "inference benchmarks",
+        "There are many gotchas in inference benchmarks and I’ve seen so many overclaims."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "inference engine",
+        "Also if you only measure bs=1 that’s not an inference engine that’s a model runner"
+      ]
+    ]
+  }
+}

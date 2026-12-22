@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:22:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 819,
+    "completion_tokens": 451,
+    "total_tokens": 1270,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 435
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Qwen4",
+        "Qwen4 is here and we made someUnsloth Dynamic quants using a similar UD3.1 algo we did for Qwen3.8 & DeepSeek-V4.1!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Dynamic quants",
+        "Qwen4 is here and we made someUnsloth Dynamic quants using a similar UD3.1 algo we did for Qwen3.8 & DeepSeek-V4.1!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "MLX 4bit",
+        "We also extended it to MLX 4bit having 87% lower KLD than generic MLX quants & inline with UD."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "MMLU Pro",
+        "We also did some quick runs of MMLU Pro, MATH500, BFCL, RULER & more"
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "UD-Q4_K_XL",
+        "Unsloth UD3.1 UD-Q4_K_XL scored 95.0% across GSM8K, MATH-500, CRUXEval-O and MMLU-Pro, compared with 95.3% for BF16."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "UD3.1 algo",
+        "Qwen4 is here and we made someUnsloth Dynamic quants using a similar UD3.1 algo we did for Qwen3.8 & DeepSeek-V4.1!"
+      ],
+      [
+        6,
+        "discuss",
+        2,
+        "engram switching",
+        "We ran KLD comparing engram switching from IQ4_NL, Q5_1, Q8_0 and BF16 with 512ctx and longer 32K ctxs and across our 12 eval suite (tool calls, chat, multilingual etc) - they do well!"
+      ],
+      [
+        7,
+        "discuss",
+        2,
+        "KLD",
+        "We ran KLD comparing engram switching from IQ4_NL, Q5_1, Q8_0 and BF16 with 512ctx and longer 32K ctxs and across our 12 eval suite (tool calls, chat, multilingual etc) - they do well!"
+      ]
+    ]
+  }
+}

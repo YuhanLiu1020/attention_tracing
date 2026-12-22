@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T14:55:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 634,
+    "completion_tokens": 146,
+    "total_tokens": 780,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 250
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "open models",
+        "Governments can choose to\n1. Outlaw open models\n2. Ignore open models\n3. Promote the existence of open models."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Anthropic",
+        "Anthropic, Coefficient Giving (formerly Open Philanthropy), and a number of doomer think-tanks and academics they bankroll, are lobbying governments in the US and around to world to outlaw open models, arguing that AI is too dangerous to put in everyone's hands without centralized control."
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "AI sovereignty",
+        "For most of them, it's the only way to AI sovereignty."
+      ]
+    ]
+  }
+}

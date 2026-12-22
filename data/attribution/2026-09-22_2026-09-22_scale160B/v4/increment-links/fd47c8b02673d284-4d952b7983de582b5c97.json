@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:06:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2239,
+    "completion_tokens": 260,
+    "total_tokens": 2499,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 319
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Theorem Proving",
+        "Digital Theorem Provers",
+        "数字定理证明器用于辅助人类验证或构造数学证明，区别于形式化验证系统性质。"
+      ],
+      [
+        1,
+        "NEST",
+        "Theorem Proving",
+        "Generalized Riemann Hypothesis",
+        "围绕广义黎曼猜想的数学命题解释与证明问题。"
+      ],
+      [
+        2,
+        "MERGE",
+        "Formal Verification",
+        "Formal Verification",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Model Architectures",
+        "Finite Precision Matmul Bounds",
+        "有限精度矩阵乘法在数值误差下的计算界与精度分析。"
+      ],
+      [
+        4,
+        "NEST",
+        "Model Architectures",
+        "FP16 Numerical Precision",
+        "半精度浮点数值表示对计算结果与渐近性质的影响。"
+      ],
+      [
+        5,
+        "NEST",
+        "Theorem Proving",
+        "Parity Games",
+        "奇偶博弈求解及其在形式化验证与算法复杂性中的应用。"
+      ],
+      [
+        6,
+        "NEST",
+        "Formal Verification",
+        "Mu-Calculus Model Checking",
+        "μ演算模型检查及其与奇偶博弈求解的等价关系。"
+      ],
+      [
+        7,
+        "NEST",
+        "Theorem Proving",
+        "Factoring Algorithm Complexity Bounds",
+        "整数分解算法的已证明复杂性界与理论分析。"
+      ],
+      [
+        8,
+        "NEST",
+        "Model Compression",
+        "Knowledge Distillation",
+        "通过教师模型输出或表示迁移知识以压缩或训练学生模型。"
+      ]
+    ]
+  }
+}

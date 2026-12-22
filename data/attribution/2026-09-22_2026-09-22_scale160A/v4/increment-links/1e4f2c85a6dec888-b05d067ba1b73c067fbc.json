@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1995,
+    "completion_tokens": 32,
+    "total_tokens": 2027,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 203
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Software Engineering",
+        "AI-Assisted Software Workflows",
+        "AI 辅助的软件开发流程与系统理解实践。"
+      ]
+    ]
+  }
+}

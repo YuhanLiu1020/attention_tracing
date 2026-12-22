@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:09:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2002,
+    "completion_tokens": 218,
+    "total_tokens": 2220,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 722
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vllm_project",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "leaving us unable to develop @vllm_project for Blackwell",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "NVIDIA",
+        "name": "NVIDIA",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "The entire NVIDIA team, led by Jensen, operates like an unstoppable armada.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open intelligence",
+        "name": "Open Intelligence",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "That's how you push open intelligence forward.",
+        "ref": -1
+      }
+    ]
+  }
+}

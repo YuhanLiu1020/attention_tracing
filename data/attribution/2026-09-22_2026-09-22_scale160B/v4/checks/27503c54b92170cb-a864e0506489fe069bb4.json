@@ -1,0 +1,55 @@
+{
+  "at": "2026-12-21T15:24:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 660,
+    "completion_tokens": 128,
+    "total_tokens": 788,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 276
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini API",
+        "We just rolled out mid-conversation system instructions in the Gemini API 🚀"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "mid-conversation system instructions",
+        "We just rolled out mid-conversation system instructions in the Gemini API 🚀"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "system_input step",
+        "We added a new system_input step that allows you to change instructions or add/remove tools at any turn, while earlier turns stay cached."
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "context"
+      ],
+      [
+        6,
+        "context"
+      ]
+    ]
+  }
+}

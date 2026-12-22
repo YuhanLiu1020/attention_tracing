@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:07:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 587,
+    "completion_tokens": 199,
+    "total_tokens": 786,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 203
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "BLIP-3D",
+        "BLIP-3D​ pairs Qwen3-VL + DINOv3 with native 3D flow matching for strong compositional binding (​90% single / 88% pair​, ​66.8%​ human preference)."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "native 3D flow matching",
+        "BLIP-3D​ pairs Qwen3-VL + DINOv3 with native 3D flow matching for strong compositional binding (​90% single / 88% pair​, ​66.8%​ human preference)."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "compositional binding",
+        "BLIP-3D​ pairs Qwen3-VL + DINOv3 with native 3D flow matching for strong compositional binding (​90% single / 88% pair​, ​66.8%​ human preference)."
+      ]
+    ]
+  }
+}

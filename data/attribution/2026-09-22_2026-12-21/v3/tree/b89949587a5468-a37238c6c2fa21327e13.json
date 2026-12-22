@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-21T11:33:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1296,
+    "completion_tokens": 159,
+    "total_tokens": 1455,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1296
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Embodied Intelligence",
+        "Causal Reasoning"
+      ],
+      [
+        1,
+        "MERGE",
+        "Embodied Intelligence",
+        "Embodied Intelligence"
+      ],
+      [
+        2,
+        "NEST",
+        "Robot Control",
+        "Visually Grounded Whole-Body Control"
+      ],
+      [
+        3,
+        "NEST",
+        "Robot Control",
+        "Egocentric Vision Reactive Catching"
+      ],
+      [
+        4,
+        "NEST",
+        "Embodied Intelligence",
+        "Physical Task Hallucination"
+      ],
+      [
+        5,
+        "NEST",
+        "Embodied Intelligence",
+        "Physical Turing Test"
+      ],
+      [
+        6,
+        "NEST",
+        "Robot Control",
+        "Reactive Visuomotor Control"
+      ],
+      [
+        7,
+        "NEST",
+        "Embodied Intelligence",
+        "Moravec Paradox"
+      ],
+      [
+        8,
+        "NEST",
+        "Robot Control",
+        "Whole-Body Humanoid Catching"
+      ],
+      [
+        9,
+        "NEST",
+        "Embodied Intelligence",
+        "Whole-Body Intelligence"
+      ]
+    ]
+  }
+}

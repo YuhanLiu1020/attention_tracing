@@ -1,0 +1,64 @@
+{
+  "at": "2026-12-21T15:22:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1239,
+    "completion_tokens": 251,
+    "total_tokens": 1490,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 855
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        1,
+        "AI operator placement",
+        "A student and I are collaborating on a Quail feature about AI operator placement in a query plan."
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "selectivity estimates",
+        "Yet cost-based placement requires some form of selectivity estimates (which we do not have at the moment)."
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "predicate transfer",
+        "Instead, we keep the AI operators before the joins but transfer predicates based on join keys to the scans of the relations, so we eliminate rows before the AI operators run."
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "common ground with AI",
+        "I'm increasingly convinced that, as educators, we need to teach students in systems courses (e.g., databases) how to establish common ground with AI."
+      ],
+      [
+        5,
+        "discuss",
+        4,
+        "problem statement itself isn't in the literature or the LLM's weights",
+        "I think it's because the problem statement itself isn't in the literature or the LLM's weights, so LLMs have trouble understanding our POVs."
+      ],
+      [
+        6,
+        "discuss",
+        4,
+        "design philosophy",
+        "We will probably write very few solutions ourselves; AI will write them within the design philosophy we establish."
+      ]
+    ]
+  }
+}

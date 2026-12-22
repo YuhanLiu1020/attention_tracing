@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2244,
+    "completion_tokens": 190,
+    "total_tokens": 2434,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 324
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Harness Randomization",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Embodied Intelligence",
+        "Unified Cognition",
+        "面向具身智能体的统一认知能力，整合物理推理、错误恢复与安全监测。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Optimal Harness Team Size",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Orchestration",
+        "Cooperative Multiagent Systems",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harness Memory",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Harnesses",
+        "Harness Model Co-Training",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harness Ablations",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Post-Training Methods",
+        "Exposure Bias",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Post-Training Methods",
+        "Teacher Forcing",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Post-Training Methods",
+        "Exposure Bias",
+        ""
+      ]
+    ]
+  }
+}

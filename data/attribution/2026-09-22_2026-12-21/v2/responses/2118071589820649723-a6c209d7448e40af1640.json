@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:41:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1454,
+    "completion_tokens": 169,
+    "total_tokens": 1623,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 302
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "polymorphic inference",
+        "name": "polymorphic inference",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "@simran_s_arora and I wrote a little blog on our view of polymorphic inference and the implications for our research agenda.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "paper",
+        "surface": "paper",
+        "name": "continual AI inference compiler paper",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Check out the paper for results, details, and a lot more!",
+        "ref": -1
+      }
+    ]
+  }
+}

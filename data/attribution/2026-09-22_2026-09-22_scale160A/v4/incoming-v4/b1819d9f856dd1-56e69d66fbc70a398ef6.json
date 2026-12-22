@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1912,
+    "completion_tokens": 78,
+    "total_tokens": 1990,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 248
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Inkling 2 Small",
+        "name": "Inkling 2 Small",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Inkling 2 Small weights are available now!",
+        "ref": -1
+      }
+    ]
+  }
+}

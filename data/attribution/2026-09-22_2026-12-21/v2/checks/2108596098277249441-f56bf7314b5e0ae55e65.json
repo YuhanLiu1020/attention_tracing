@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:42:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 555,
+    "completion_tokens": 84,
+    "total_tokens": 639,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 171
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AI agents",
+        "Right now, using AI agents still feels very single-player. They do your work, but the results are trapped in isolated chat histories and nothing compounds."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Busabase",
+        "The Busabase team (@Busabase4agent) is launching an open-source (MIT) database and workspace for agents to fix this."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,992 @@
+[
+  {
+    "source_id": "concept:6ede6dd7aa59f870bc93",
+    "source": "empirical decision testing",
+    "target_id": "concept:7ea508fd0e1891a44033",
+    "target": "agent-driven decision acceleration",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/fchollet/status/2129685026321400168",
+    "target_url": "https://x.com/fchollet/status/2129685026321400168"
+  },
+  {
+    "source_id": "concept:ae3fd45904725884f5cd",
+    "source": "agent harness instability in model comparison",
+    "target_id": "concept:f89ac723c61676c071c3",
+    "target": "agent harness dependence",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/klieret/status/2117300436914860451",
+    "target_url": "https://x.com/klieret/status/2123172740043505968"
+  },
+  {
+    "source_id": "concept:f89ac723c61676c071c3",
+    "source": "agent harness dependence",
+    "target_id": "concept:abddc7e12aeb74935ce5",
+    "target": "Agent Harness",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/klieret/status/2123172740043505968",
+    "target_url": "https://x.com/fchollet/status/2119843249980662241"
+  },
+  {
+    "source_id": "concept:f89ac723c61676c071c3",
+    "source": "agent harness dependence",
+    "target_id": "concept:c9962f1917e07ccf4d18",
+    "target": "agent scaffolds",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/klieret/status/2123172740043505968",
+    "target_url": "https://x.com/klieret/status/2117299869975290146"
+  },
+  {
+    "source_id": "concept:8f364ba572b247bb84a0",
+    "source": "per-role agent context",
+    "target_id": "concept:9e558f83b9ec5eb6b64a",
+    "target": "isolated agent chats",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/fchollet/status/2123814042372538852",
+    "target_url": "https://x.com/fchollet/status/2110050795890827756"
+  },
+  {
+    "source_id": "concept:a7b6116acf1e0d6d89a3",
+    "source": "Context Compaction",
+    "target_id": "concept:d6eeec69cb2b82957536",
+    "target": "multi-agent and context compaction harnesses",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/kim__minseon/status/2105452581258756319",
+    "target_url": "https://x.com/klieret/status/2117296771332542700"
+  },
+  {
+    "source_id": "concept:21fc0c97bd4031292ca7",
+    "source": "multi-agent systems",
+    "target_id": "concept:8eea2f7348aa81c2ff8d",
+    "target": "multi-agent coordination",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/klieret/status/2128590329620439146",
+    "target_url": "https://x.com/fchollet/status/2123814042372538852"
+  },
+  {
+    "source_id": "concept:21fc0c97bd4031292ca7",
+    "source": "multi-agent systems",
+    "target_id": "concept:9daf8961f8182d31b524",
+    "target": "multi-agent scaling",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/klieret/status/2128590329620439146",
+    "target_url": "https://x.com/klieret/status/2105684348158746754"
+  },
+  {
+    "source_id": "concept:691f42722ed941034388",
+    "source": "role-based agent organization",
+    "target_id": "concept:8eea2f7348aa81c2ff8d",
+    "target": "multi-agent coordination",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/fchollet/status/2123814042372538852",
+    "target_url": "https://x.com/fchollet/status/2123814042372538852"
+  },
+  {
+    "source_id": "concept:691f42722ed941034388",
+    "source": "role-based agent organization",
+    "target_id": "concept:cb7a3b1ed604c3608a43",
+    "target": "subagents",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/fchollet/status/2123814042372538852",
+    "target_url": "https://x.com/klieret/status/2117299972391735486"
+  },
+  {
+    "source_id": "concept:8eea2f7348aa81c2ff8d",
+    "source": "multi-agent coordination",
+    "target_id": "concept:9daf8961f8182d31b524",
+    "target": "multi-agent scaling",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/fchollet/status/2123814042372538852",
+    "target_url": "https://x.com/klieret/status/2105684348158746754"
+  },
+  {
+    "source_id": "concept:abddc7e12aeb74935ce5",
+    "source": "Agent Harness",
+    "target_id": "concept:c9962f1917e07ccf4d18",
+    "target": "agent scaffolds",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/fchollet/status/2119843249980662241",
+    "target_url": "https://x.com/klieret/status/2117299869975290146"
+  },
+  {
+    "source_id": "concept:0b625ade8eea525b81f7",
+    "source": "coding agents",
+    "target_id": "concept:9df2b7ae262f610c3188",
+    "target": "GPT coding agents",
+    "relation": "CHILD",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/fchollet/status/2108951977904517409",
+    "target_url": "https://x.com/weikaih04/status/2133987964224934259"
+  },
+  {
+    "source_id": "concept:08f33ab7d1fab1a25472",
+    "source": "price per bug",
+    "target_id": "concept:e1e152434d0a32c17163",
+    "target": "evaluation cost efficiency",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/klieret/status/2133606757742281092",
+    "target_url": "https://x.com/klieret/status/2105348153880789179"
+  },
+  {
+    "source_id": "concept:09ab4c64f0f521cbcec3",
+    "source": "bug finding in large repositories",
+    "target_id": "concept:2b826bb58ce636b77f45",
+    "target": "bug identification from repository reading",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/klieret/status/2133593990591287640",
+    "target_url": "https://x.com/klieret/status/2105738978678730767"
+  },
+  {
+    "source_id": "concept:09ab4c64f0f521cbcec3",
+    "source": "bug finding in large repositories",
+    "target_id": "concept:e875043f9df5a468d67a",
+    "target": "repository-only bug discovery and fixing",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/klieret/status/2133593990591287640",
+    "target_url": "https://x.com/klieret/status/2105720376248381488"
+  },
+  {
+    "source_id": "concept:1762539447ac7fe74265",
+    "source": "almost resolved",
+    "target_id": "concept:b09d48d7bf1c7d4ac824",
+    "target": "visible tests",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/klieret/status/2105348156183486860",
+    "target_url": "https://x.com/klieret/status/2105767192935743571"
+  },
+  {
+    "source_id": "concept:5bce80c18d4a60bc9556",
+    "source": "proactive bug fixing benchmarks",
+    "target_id": "concept:84383e9d3a2d36bbdade",
+    "target": "Proactive Bug Detection",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/klieret/status/2110427859747766498",
+    "target_url": "https://x.com/klieret/status/2105670833574465933"
+  },
+  {
+    "source_id": "concept:6a0a7106e9b8a634681c",
+    "source": "regression in existing test set",
+    "target_id": "concept:c9431eac45ec615e8399",
+    "target": "regression test coverage for bug fixes",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/klieret/status/2106064182718206199",
+    "target_url": "https://x.com/klieret/status/2105721221161664862"
+  },
+  {
+    "source_id": "concept:77007795e0e7f5d0bcbb",
+    "source": "real-world bug resolution",
+    "target_id": "concept:e875043f9df5a468d67a",
+    "target": "repository-only bug discovery and fixing",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/klieret/status/2113272881098756165",
+    "target_url": "https://x.com/klieret/status/2105720376248381488"
+  },
+  {
+    "source_id": "concept:278eef87f948b2196d7b",
+    "source": "Transformer Architecture",
+    "target_id": "concept:7c295b7e5ccc6da2a699",
+    "target": "model architecture",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/fchollet/status/2122052008765178241",
+    "target_url": "https://x.com/fchollet/status/2105755200841736376"
+  },
+  {
+    "source_id": "concept:dc865e64e66eacdef399",
+    "source": "LLM",
+    "target_id": "concept:f8ab86beed4a37100fde",
+    "target": "multimodal models",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/fchollet/status/2104600909003330036",
+    "target_url": "https://x.com/robertnishihara/status/2121344038158950830"
+  },
+  {
+    "source_id": "concept:7b8894ec2a692f12f5db",
+    "source": "error rate halving time",
+    "target_id": "concept:890c9509ffff01177bca",
+    "target": "AI capability scaling",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/fchollet/status/2108374591869743486",
+    "target_url": "https://x.com/fchollet/status/2108372703178838202"
+  },
+  {
+    "source_id": "concept:80a6b8298f2003c093f1",
+    "source": "jagged capability frontier",
+    "target_id": "concept:7cec5fc2f033ec1f2e0a",
+    "target": "inefficient low-generalization approaches",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/fchollet/status/2107625225768858076",
+    "target_url": "https://x.com/fchollet/status/2119201339020648849"
+  },
+  {
+    "source_id": "concept:8f7630f7e8cf6697c4c1",
+    "source": "native 3D representation",
+    "target_id": "concept:fdc4c27bcdadab579ccb",
+    "target": "3D input representation for VLMs",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/weikaih04/status/2131101922446991625",
+    "target_url": "https://x.com/weikaih04/status/2131101922446991625"
+  },
+  {
+    "source_id": "concept:a1b2971139045b3be3b0",
+    "source": "generalized 3D encoder",
+    "target_id": "concept:cfb228196b455b0c8ab9",
+    "target": "native 3D understanding in VLMs",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/weikaih04/status/2131101922446991625",
+    "target_url": "https://x.com/weikaih04/status/2131289746278437139"
+  },
+  {
+    "source_id": "concept:baf470dbd34d3bf89a7f",
+    "source": "scalable methods",
+    "target_id": "concept:c652c577cd12317b68af",
+    "target": "data and compute scaling",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/fchollet/status/2119201339020648849",
+    "target_url": "https://x.com/fchollet/status/2119201339020648849"
+  },
+  {
+    "source_id": "concept:c652c577cd12317b68af",
+    "source": "data and compute scaling",
+    "target_id": "concept:dc167f54507380f7c0db",
+    "target": "scaling curves",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/fchollet/status/2119201339020648849",
+    "target_url": "https://x.com/fchollet/status/2132228212935774233"
+  },
+  {
+    "source_id": "concept:c652c577cd12317b68af",
+    "source": "data and compute scaling",
+    "target_id": "concept:ddabad474168ef56ca0c",
+    "target": "compute multiplier",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/fchollet/status/2119201339020648849",
+    "target_url": "https://x.com/kaiyinghou/status/2121478558082101487"
+  },
+  {
+    "source_id": "concept:44a182377aa831650387",
+    "source": "ROI analysis",
+    "target_id": "concept:cd903bd2bd85f6d27a07",
+    "target": "RoI on token spend",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:45:22Z",
+    "source_url": "https://x.com/fchollet/status/2131231578026283418",
+    "target_url": "https://x.com/fchollet/status/2123191344822902818"
+  },
+  {
+    "source_id": "concept:3ccc2e2af3934a04fc52",
+    "source": "open-source progress",
+    "target_id": "concept:e232d8ce5ff1b9093d21",
+    "target": "open-source",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:45:22Z",
+    "source_url": "https://x.com/fchollet/status/2133256861822357820",
+    "target_url": "https://x.com/DrJimFan/status/2120186651741655428"
+  },
+  {
+    "source_id": "concept:40ebba85c6036461cd47",
+    "source": "open-sourcing",
+    "target_id": "concept:e232d8ce5ff1b9093d21",
+    "target": "open-source",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:45:22Z",
+    "source_url": "https://x.com/drfeifei/status/2130364010222797031",
+    "target_url": "https://x.com/DrJimFan/status/2120186651741655428"
+  },
+  {
+    "source_id": "concept:7a6790d9c708de9810ee",
+    "source": "open vision-language model",
+    "target_id": "concept:bdee30526ef45b8fe629",
+    "target": "open VLA release",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:45:22Z",
+    "source_url": "https://x.com/weikaih04/status/2128589344755896759",
+    "target_url": "https://x.com/weikaih04/status/2105113368818487780"
+  },
+  {
+    "source_id": "concept:dc5140afd273044d0ad7",
+    "source": "research transparency",
+    "target_id": "concept:e45e523fbb055925f655",
+    "target": "open science",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:45:22Z",
+    "source_url": "https://x.com/johnschulman2/status/2105716587567497473",
+    "target_url": "https://x.com/drfeifei/status/2132907169934942436"
+  },
+  {
+    "source_id": "concept:c94de3d3bcbcaa362ac2",
+    "source": "tiered access to frontier AI",
+    "target_id": "concept:e02b8f8ae5ee46f317a4",
+    "target": "public oversight of AI models",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:45:22Z",
+    "source_url": "https://x.com/drfeifei/status/2132907169934942436",
+    "target_url": "https://x.com/drfeifei/status/2132907169934942436"
+  },
+  {
+    "source_id": "concept:2539b2a1aba04bda39bc",
+    "source": "MLX backend",
+    "target_id": "concept:39ecb58bd82e7c9f8bbf",
+    "target": "pluggable backend",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2130701155009450433",
+    "target_url": "https://x.com/fchollet/status/2106075605494268394"
+  },
+  {
+    "source_id": "concept:39ecb58bd82e7c9f8bbf",
+    "source": "pluggable backend",
+    "target_id": "concept:94f3939755d8b5a54508",
+    "target": "backend-agnostic implementations",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2106075605494268394",
+    "target_url": "https://x.com/fchollet/status/2106075605494268394"
+  },
+  {
+    "source_id": "concept:325f4fba045d2b171b4c",
+    "source": "onboard compute",
+    "target_id": "concept:df5c71d7fd0fcd92e2c6",
+    "target": "edge deployment",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/DrJimFan/status/2120186651741655428",
+    "target_url": "https://x.com/weikaih04/status/2108098038757773607"
+  },
+  {
+    "source_id": "concept:ca51d61712717f577b92",
+    "source": "edge-cloud hybrid system",
+    "target_id": "concept:df5c71d7fd0fcd92e2c6",
+    "target": "edge deployment",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/weikaih04/status/2108098038757773607",
+    "target_url": "https://x.com/weikaih04/status/2108098038757773607"
+  },
+  {
+    "source_id": "concept:3736bd4b7e49ba15857d",
+    "source": "TernaryDense",
+    "target_id": "concept:4352c8133d0e89e62cf8",
+    "target": "2-bit packing",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2132158212090757612",
+    "target_url": "https://x.com/fchollet/status/2132158212090757612"
+  },
+  {
+    "source_id": "concept:3736bd4b7e49ba15857d",
+    "source": "TernaryDense",
+    "target_id": "concept:5689b8e107d7aaafec05",
+    "target": "ultra-low-bit quantization",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2132158212090757612",
+    "target_url": "https://x.com/fchollet/status/2132158212090757612"
+  },
+  {
+    "source_id": "concept:4352c8133d0e89e62cf8",
+    "source": "2-bit packing",
+    "target_id": "concept:5689b8e107d7aaafec05",
+    "target": "ultra-low-bit quantization",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2132158212090757612",
+    "target_url": "https://x.com/fchollet/status/2132158212090757612"
+  },
+  {
+    "source_id": "concept:3736bd4b7e49ba15857d",
+    "source": "TernaryDense",
+    "target_id": "concept:c7c6984f4560fbcc380d",
+    "target": "GPTQ/AWQ quantization",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2132158212090757612",
+    "target_url": "https://x.com/fchollet/status/2132158212090757612"
+  },
+  {
+    "source_id": "concept:4352c8133d0e89e62cf8",
+    "source": "2-bit packing",
+    "target_id": "concept:c7c6984f4560fbcc380d",
+    "target": "GPTQ/AWQ quantization",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2132158212090757612",
+    "target_url": "https://x.com/fchollet/status/2132158212090757612"
+  },
+  {
+    "source_id": "concept:5689b8e107d7aaafec05",
+    "source": "ultra-low-bit quantization",
+    "target_id": "concept:c7c6984f4560fbcc380d",
+    "target": "GPTQ/AWQ quantization",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2132158212090757612",
+    "target_url": "https://x.com/fchollet/status/2132158212090757612"
+  },
+  {
+    "source_id": "concept:7686bb1739622312d7ac",
+    "source": "BF16 LLM weight redundancy",
+    "target_id": "concept:863bf7e277c2290b4298",
+    "target": "lossless 12-bit quantization from BF16",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/realdanfu/status/2115853247013683308",
+    "target_url": "https://x.com/realdanfu/status/2115853247013683308"
+  },
+  {
+    "source_id": "concept:4874566f539bdf4761e5",
+    "source": "human-AI collaboration in formal verification",
+    "target_id": "concept:b570929821531fcd9b02",
+    "target": "AI-assisted formal methods",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/swarat/status/2120147774205301073",
+    "target_url": "https://x.com/swarat/status/2109712071545737664"
+  },
+  {
+    "source_id": "concept:56a46190697057e106ec",
+    "source": "formal software verification",
+    "target_id": "concept:ad682aa674b23e4f90c1",
+    "target": "formal verification",
+    "relation": "SAME",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/swarat/status/2120147774205301073",
+    "target_url": "https://x.com/swarat/status/2121692776500756963"
+  },
+  {
+    "source_id": "concept:59982a5becf42719e6af",
+    "source": "mu-calculus model checking",
+    "target_id": "concept:ad682aa674b23e4f90c1",
+    "target": "formal verification",
+    "relation": "CHILD",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/swarat/status/2126637897327526174",
+    "target_url": "https://x.com/swarat/status/2121692776500756963"
+  },
+  {
+    "source_id": "concept:a0717618b655bafb4e5c",
+    "source": "OpenSSL TLS 1.3 client verification",
+    "target_id": "concept:ad682aa674b23e4f90c1",
+    "target": "formal verification",
+    "relation": "CHILD",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/swarat/status/2133514206993318068",
+    "target_url": "https://x.com/swarat/status/2121692776500756963"
+  },
+  {
+    "source_id": "concept:a1232d86d39f9f686a99",
+    "source": "specification",
+    "target_id": "concept:ad682aa674b23e4f90c1",
+    "target": "formal verification",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/swarat/status/2121692776500756963",
+    "target_url": "https://x.com/swarat/status/2121692776500756963"
+  },
+  {
+    "source_id": "concept:bd81eb6f134e000b7a74",
+    "source": "Lean specs and proofs",
+    "target_id": "concept:019abd0dcf9d1c90484e",
+    "target": "formal proof assistants",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/swarat/status/2120147774205301073",
+    "target_url": "https://x.com/swarat/status/2109712071545737664"
+  },
+  {
+    "source_id": "concept:ef4614f41a14f976d72c",
+    "source": "agents for formal code analysis",
+    "target_id": "concept:ad682aa674b23e4f90c1",
+    "target": "formal verification",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/swarat/status/2120147774205301073",
+    "target_url": "https://x.com/swarat/status/2121692776500756963"
+  },
+  {
+    "source_id": "concept:fbd2d13647b7e8353718",
+    "source": "separation logic",
+    "target_id": "concept:ad682aa674b23e4f90c1",
+    "target": "formal verification",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/swarat/status/2121692776500756963",
+    "target_url": "https://x.com/swarat/status/2121692776500756963"
+  },
+  {
+    "source_id": "concept:0096d55caebe42d8dbe6",
+    "source": "automated theorem proving",
+    "target_id": "concept:e02608f33732a8dcc992",
+    "target": "theorem proving",
+    "relation": "SAME",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/fchollet/status/2126429852295463382",
+    "target_url": "https://x.com/fchollet/status/2121746130409238633"
+  },
+  {
+    "source_id": "concept:019abd0dcf9d1c90484e",
+    "source": "formal proof assistants",
+    "target_id": "concept:e02608f33732a8dcc992",
+    "target": "theorem proving",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/swarat/status/2109712071545737664",
+    "target_url": "https://x.com/fchollet/status/2121746130409238633"
+  },
+  {
+    "source_id": "concept:4142783ef97b47d50158",
+    "source": "mean-payoff games",
+    "target_id": "concept:43d473b0265468d4b793",
+    "target": "parity games",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/swarat/status/2126637897327526174",
+    "target_url": "https://x.com/swarat/status/2126637897327526174"
+  },
+  {
+    "source_id": "concept:b0ea27cd39c94bda949c",
+    "source": "Euclidean tensor geometry",
+    "target_id": "concept:c266bbf49c3d77b32f76",
+    "target": "distance-weighted entanglement",
+    "relation": "SAME",
+    "checked_at": "2026-12-21T10:45:22Z",
+    "source_url": "https://x.com/johnschulman2/status/2131916758504382625",
+    "target_url": "https://x.com/johnschulman2/status/2131916758504382625"
+  },
+  {
+    "source_id": "concept:1768964408fd3a8ce325",
+    "source": "alignment interventions",
+    "target_id": "concept:6316cf4affca6c34d2e7",
+    "target": "alignment techniques keeping pace with model intelligence and training scale",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/johnschulman2/status/2118528596340039790",
+    "target_url": "https://x.com/johnschulman2/status/2118528596340039790"
+  },
+  {
+    "source_id": "concept:767d23e859a72bd0c8e6",
+    "source": "safety routing",
+    "target_id": "concept:89285bd95d6266b5b2ce",
+    "target": "unsafe models retaining more knowledge",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/kim__minseon/status/2117283567508332962",
+    "target_url": "https://x.com/kim__minseon/status/2117283567508332962"
+  },
+  {
+    "source_id": "concept:2ec0ba9037201ad0aec8",
+    "source": "pre-training and post-training",
+    "target_id": "concept:c5e23a3189dc8a85bb54",
+    "target": "LLM post-training",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2124942035841151448",
+    "target_url": "https://x.com/fchollet/status/2109096597011534242"
+  },
+  {
+    "source_id": "concept:43c596d824fe8f91e4d0",
+    "source": "recursive self-improvement with human-in-the-loop",
+    "target_id": "concept:36b177209f12671c33b0",
+    "target": "Recursive Self-Improvement",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/BoyuanChen0/status/2132903686578032832",
+    "target_url": "https://x.com/fchollet/status/2108617137241911723"
+  },
+  {
+    "source_id": "concept:9fa45e96298bf1237255",
+    "source": "learning across long-term plasticity and on-the-fly adaptation",
+    "target_id": "concept:f2a3150fd695c2abf2d3",
+    "target": "continual learning",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2124212823563845839",
+    "target_url": "https://x.com/kaiyinghou/status/2119001029371187586"
+  },
+  {
+    "source_id": "concept:a35e55340cb483780272",
+    "source": "self-retrospection",
+    "target_id": "concept:87d74427a81507352a5e",
+    "target": "self-verification",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/kim__minseon/status/2105105126973182058",
+    "target_url": "https://x.com/kim__minseon/status/2132528285376499864"
+  },
+  {
+    "source_id": "concept:dbcdb49c5a28cec8be40",
+    "source": "training on code execution and harnesses",
+    "target_id": "concept:762e1bc80ee464b868bb",
+    "target": "symbolic learning",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2106130297150661063",
+    "target_url": "https://x.com/fchollet/status/2132246134001394155"
+  },
+  {
+    "source_id": "concept:e4762d54bf1e9d4bdec2",
+    "source": "offline experience mining",
+    "target_id": "concept:3af3b7314e09308e78d9",
+    "target": "on-the-fly situation modeling",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2124942035841151448",
+    "target_url": "https://x.com/fchollet/status/2124942035841151448"
+  },
+  {
+    "source_id": "concept:0c5dec4b0e65c6f2ed6d",
+    "source": "high inference latency of reasoning models",
+    "target_id": "concept:104eb0ed111038bb73c5",
+    "target": "test-time compute",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2104618607821090924",
+    "target_url": "https://x.com/klieret/status/2131043331186872405"
+  },
+  {
+    "source_id": "concept:0c5dec4b0e65c6f2ed6d",
+    "source": "high inference latency of reasoning models",
+    "target_id": "concept:935118884b581a89362b",
+    "target": "test-time search in natural language program space",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2104618607821090924",
+    "target_url": "https://x.com/fchollet/status/2104618607821090924"
+  },
+  {
+    "source_id": "concept:104eb0ed111038bb73c5",
+    "source": "test-time compute",
+    "target_id": "concept:c64b1117c368fc499b53",
+    "target": "Test-time Compute Scaling",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/klieret/status/2131043331186872405",
+    "target_url": "https://x.com/klieret/status/2105670847847399517"
+  },
+  {
+    "source_id": "concept:2ea5e9a837f2a39a3cf7",
+    "source": "reasoning chain generation",
+    "target_id": "concept:3af3b7314e09308e78d9",
+    "target": "on-the-fly situation modeling",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2121746130409238633",
+    "target_url": "https://x.com/fchollet/status/2124942035841151448"
+  },
+  {
+    "source_id": "concept:2ea5e9a837f2a39a3cf7",
+    "source": "reasoning chain generation",
+    "target_id": "concept:935118884b581a89362b",
+    "target": "test-time search in natural language program space",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2121746130409238633",
+    "target_url": "https://x.com/fchollet/status/2104618607821090924"
+  },
+  {
+    "source_id": "concept:3af3b7314e09308e78d9",
+    "source": "on-the-fly situation modeling",
+    "target_id": "concept:3efe15475cd3fcb6b909",
+    "target": "fluid intelligence",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2124942035841151448",
+    "target_url": "https://x.com/fchollet/status/2105729206273634696"
+  },
+  {
+    "source_id": "concept:3af3b7314e09308e78d9",
+    "source": "on-the-fly situation modeling",
+    "target_id": "concept:9d75ca98668291bc879c",
+    "target": "Inductive reasoning paradigm",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2124942035841151448",
+    "target_url": "https://x.com/fchollet/status/2105729206273634696"
+  },
+  {
+    "source_id": "concept:4dafcc6f877dd14a0c6c",
+    "source": "math and code capability",
+    "target_id": "concept:8c68d9d7c15e24d2f595",
+    "target": "generalization",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2107626212613034064",
+    "target_url": "https://x.com/fchollet/status/2107626212613034064"
+  },
+  {
+    "source_id": "concept:4dafcc6f877dd14a0c6c",
+    "source": "math and code capability",
+    "target_id": "concept:9ed450842cda850d9c5b",
+    "target": "non-generalizing math skill acquisition",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2107626212613034064",
+    "target_url": "https://x.com/fchollet/status/2107898096927858949"
+  },
+  {
+    "source_id": "concept:6849ade3e9899f78bbbf",
+    "source": "near transfer",
+    "target_id": "concept:7c882cbc9ee44b088e1a",
+    "target": "mathematical reasoning transfer",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2108228872659681743",
+    "target_url": "https://x.com/fchollet/status/2107898096927858949"
+  },
+  {
+    "source_id": "concept:6849ade3e9899f78bbbf",
+    "source": "near transfer",
+    "target_id": "concept:7ec6aad5dde8e4a2121c",
+    "target": "general reasoning transfer",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2108228872659681743",
+    "target_url": "https://x.com/fchollet/status/2107997468671852922"
+  },
+  {
+    "source_id": "concept:760cd3f831569db499f3",
+    "source": "discrete reasoning",
+    "target_id": "concept:762e1bc80ee464b868bb",
+    "target": "symbolic learning",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2110378929588752784",
+    "target_url": "https://x.com/fchollet/status/2132246134001394155"
+  },
+  {
+    "source_id": "concept:7c882cbc9ee44b088e1a",
+    "source": "mathematical reasoning transfer",
+    "target_id": "concept:7ec6aad5dde8e4a2121c",
+    "target": "general reasoning transfer",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2107898096927858949",
+    "target_url": "https://x.com/fchollet/status/2107997468671852922"
+  },
+  {
+    "source_id": "concept:881f8701a112c43a338f",
+    "source": "Large Reasoning Models",
+    "target_id": "concept:ad0f0048615e9902ce04",
+    "target": "reasoning effort parameter",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2104598248501699067",
+    "target_url": "https://x.com/klieret/status/2133621725829202237"
+  },
+  {
+    "source_id": "concept:8bc785b3e97dcb8c2da6",
+    "source": "inductive reasoning",
+    "target_id": "concept:9d75ca98668291bc879c",
+    "target": "Inductive reasoning paradigm",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2105755694368723074",
+    "target_url": "https://x.com/fchollet/status/2105729206273634696"
+  },
+  {
+    "source_id": "concept:935118884b581a89362b",
+    "source": "test-time search in natural language program space",
+    "target_id": "concept:cc27343d49b5f4333865",
+    "target": "search-guided sampling",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/fchollet/status/2104618607821090924",
+    "target_url": "https://x.com/fchollet/status/2121746130409238633"
+  },
+  {
+    "source_id": "concept:6019e493db0b56e77c77",
+    "source": "RL training",
+    "target_id": "concept:675f7e316b60b5736f53",
+    "target": "capabilities-focused reinforcement learning",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/kim__minseon/status/2105452581258756319",
+    "target_url": "https://x.com/johnschulman2/status/2118528596340039790"
+  },
+  {
+    "source_id": "concept:6019e493db0b56e77c77",
+    "source": "RL training",
+    "target_id": "concept:a2b1170b90b6e2028665",
+    "target": "RLVR",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:48:01Z",
+    "source_url": "https://x.com/kim__minseon/status/2105452581258756319",
+    "target_url": "https://x.com/fchollet/status/2107625225768858076"
+  },
+  {
+    "source_id": "concept:46e086da077751c44ff0",
+    "source": "visually grounded whole-body control",
+    "target_id": "concept:e3e766d8c6feaceb2886",
+    "target": "visually grounded reactive humanoid control",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/weikaih04/status/2119542118679302197",
+    "target_url": "https://x.com/weikaih04/status/2120898979940446627"
+  },
+  {
+    "source_id": "concept:46e086da077751c44ff0",
+    "source": "visually grounded whole-body control",
+    "target_id": "concept:f5132bbc8b1863371e09",
+    "target": "whole-body humanoid catching",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/weikaih04/status/2119542118679302197",
+    "target_url": "https://x.com/weikaih04/status/2108634210139578624"
+  },
+  {
+    "source_id": "concept:52baadb02e85ac2c4bb6",
+    "source": "egocentric-vision reactive catching",
+    "target_id": "concept:e3e766d8c6feaceb2886",
+    "target": "visually grounded reactive humanoid control",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/weikaih04/status/2120898979940446627",
+    "target_url": "https://x.com/weikaih04/status/2120898979940446627"
+  },
+  {
+    "source_id": "concept:52baadb02e85ac2c4bb6",
+    "source": "egocentric-vision reactive catching",
+    "target_id": "concept:f5132bbc8b1863371e09",
+    "target": "whole-body humanoid catching",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/weikaih04/status/2120898979940446627",
+    "target_url": "https://x.com/weikaih04/status/2108634210139578624"
+  },
+  {
+    "source_id": "concept:e3e766d8c6feaceb2886",
+    "source": "visually grounded reactive humanoid control",
+    "target_id": "concept:f5132bbc8b1863371e09",
+    "target": "whole-body humanoid catching",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/weikaih04/status/2120898979940446627",
+    "target_url": "https://x.com/weikaih04/status/2108634210139578624"
+  },
+  {
+    "source_id": "concept:a29f3a2b321d63cda28b",
+    "source": "closed-loop visuomotor control",
+    "target_id": "concept:350b97a5cdf01e35c33b",
+    "target": "slow high-level reasoning",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/weikaih04/status/2109025561544987098",
+    "target_url": "https://x.com/weikaih04/status/2109025561544987098"
+  },
+  {
+    "source_id": "concept:a29f3a2b321d63cda28b",
+    "source": "closed-loop visuomotor control",
+    "target_id": "concept:d5c902b40c0618ce5688",
+    "target": "high-frequency System 0 control",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/weikaih04/status/2109025561544987098",
+    "target_url": "https://x.com/DrJimFan/status/2134010475092566277"
+  },
+  {
+    "source_id": "concept:f2d60c090b3eab252f2d",
+    "source": "representation learning from RGB-D history",
+    "target_id": "concept:fe4d0e80a1acef3f53d8",
+    "target": "box dynamics inference from delayed partial observations",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/weikaih04/status/2108635417461551602",
+    "target_url": "https://x.com/weikaih04/status/2108635417461551602"
+  },
+  {
+    "source_id": "concept:6d32338738fcfff5b825",
+    "source": "3D perception",
+    "target_id": "concept:902104b3ff1fb4e23038",
+    "target": "egocentric RGB-D perception",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/weikaih04/status/2128589344755896759",
+    "target_url": "https://x.com/weikaih04/status/2108634210139578624"
+  },
+  {
+    "source_id": "concept:76dcac7ea4fba4da705f",
+    "source": "3D object tracking",
+    "target_id": "concept:6d32338738fcfff5b825",
+    "target": "3D perception",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/weikaih04/status/2133202146048753985",
+    "target_url": "https://x.com/weikaih04/status/2128589344755896759"
+  },
+  {
+    "source_id": "concept:eb3a3748c9563f5b9255",
+    "source": "3D perception in agentic robotics",
+    "target_id": "concept:ee14723123200b4d6016",
+    "target": "3D perception for robot learning",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:47:01Z",
+    "source_url": "https://x.com/weikaih04/status/2128589344755896759",
+    "target_url": "https://x.com/weikaih04/status/2119542118679302197"
+  },
+  {
+    "source_id": "concept:0be5b7b7b7e56615e12f",
+    "source": "safeguards",
+    "target_id": "concept:071cf975029949778ec5",
+    "target": "jailbreaks",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:45:22Z",
+    "source_url": "https://x.com/javirandor/status/2120949295818137620",
+    "target_url": "https://x.com/javirandor/status/2120949295818137620"
+  },
+  {
+    "source_id": "concept:10d25c30aa785df874f4",
+    "source": "AI sentience and suffering",
+    "target_id": "concept:16fe5226b947d6746fd0",
+    "target": "Artificial Consciousness",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:45:22Z",
+    "source_url": "https://x.com/fchollet/status/2106471973073363009",
+    "target_url": "https://x.com/fchollet/status/2106547436244304232"
+  },
+  {
+    "source_id": "concept:3279d953743c35091c9b",
+    "source": "elliptic curve cryptography",
+    "target_id": "concept:8d3dcb4e241d32875381",
+    "target": "secp256k1",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:45:22Z",
+    "source_url": "https://x.com/fchollet/status/2129285542634570186",
+    "target_url": "https://x.com/fchollet/status/2128569578016133494"
+  },
+  {
+    "source_id": "concept:071cf975029949778ec5",
+    "source": "jailbreaks",
+    "target_id": "concept:b5b7dafd2a0ee732e560",
+    "target": "automated red teaming",
+    "relation": "RELATED",
+    "checked_at": "2026-12-21T10:45:22Z",
+    "source_url": "https://x.com/javirandor/status/2120949295818137620",
+    "target_url": "https://x.com/javirandor/status/2120949295818137620"
+  }
+]

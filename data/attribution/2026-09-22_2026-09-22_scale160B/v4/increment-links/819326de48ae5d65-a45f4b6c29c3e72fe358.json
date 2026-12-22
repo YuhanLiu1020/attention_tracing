@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1966,
+    "completion_tokens": 22,
+    "total_tokens": 1988,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 174
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "RL Post-Training",
+        ""
+      ]
+    ]
+  }
+}

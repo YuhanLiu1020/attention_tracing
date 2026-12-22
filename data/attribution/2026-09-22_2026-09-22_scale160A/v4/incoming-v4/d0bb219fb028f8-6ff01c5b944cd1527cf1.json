@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:22:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2048,
+    "completion_tokens": 426,
+    "total_tokens": 2474,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 768
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Quail",
+        "name": "Quail",
+        "sector": "agents",
+        "leaf": "retrieval",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "You can now use Quail to query your data in your database, via ADBC or ODBC! E.g., query ClickHouse, Postgres, or SQLite directly with Quail.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ADBC",
+        "name": "ADBC Database Connectivity",
+        "sector": "agents",
+        "leaf": "retrieval",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You can now use Quail to query your data in your database, via ADBC or ODBC!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ODBC",
+        "name": "ODBC Database Connectivity",
+        "sector": "agents",
+        "leaf": "retrieval",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You can now use Quail to query your data in your database, via ADBC or ODBC!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "trace spans",
+        "name": "Trace Span Analysis",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "imagine you have trace spans stored in ClickHouse and want to know: \"Which agent runs got stuck in retry loops, why did they fail, and what broke?\"",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "ADBC driver for DuckDB",
+        "name": "ADBC DuckDB Driver",
+        "sector": "agents",
+        "leaf": "retrieval",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "There is also an ADBC driver for DuckDB!!",
+        "ref": -1
+      }
+    ]
+  }
+}

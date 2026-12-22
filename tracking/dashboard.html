@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Attention Tracing｜全量研究者技术趋势</title>
+<style>
+:root{--ink:#15282c;--body:#33484a;--muted:#52696c;--line:#d5e1df;--accent:#006e63;--light:#e7f4ef;--hot:#b64021;--hint:#fff1e9;--blue:#4164a4}
+*{box-sizing:border-box}html{scroll-padding-top:14px}body{margin:0;color:var(--body);background:white;font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+header,main,footer{max-width:1136px;margin:auto;padding:0 42px}
+header,nav,.row,.legend{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header{justify-content:space-between;min-height:72px;padding-block:14px}
+header b{font-size:18px;color:var(--ink);display:flex;align-items:center;gap:10px}
+.brand{display:inline-flex;align-items:end;gap:3px;height:22px}.brand i{width:5px;background:var(--accent);height:12px}.brand i:nth-child(2){height:21px}.brand i:last-child{height:16px;background:var(--hot)}
+nav{font-size:14px;gap:24px}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3,strong,b,summary{color:var(--ink)}h1,h2,h3{line-height:1.34}
+h1{font-size:38px;margin:8px 0 14px}h2{font-size:27px;margin:6px 0 20px}h3{font-size:19px;margin:25px 0 8px}
+.lead{font-size:18px;max-width:880px}.small,small,figcaption{font-size:13px;color:var(--muted);line-height:1.7}
+.label,.num,code,pre{font-family:"SFMono-Regular",Consolas,monospace}
+.label{color:var(--accent);font-size:13px;font-weight:600}.intro{border-top:2px solid var(--ink);padding:32px 0 24px}
+.scope{display:grid;grid-template-columns:repeat(4,1fr);margin-top:24px;padding:14px 0;border-block:1px solid var(--line);gap:10px}
+.scope div{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}.scope b{font-size:27px;line-height:1.25}.scope span{font-size:14px;color:var(--muted)}
+section{padding:35px 0;border-top:1px solid var(--line)}
+#case{padding-top:5px;border:0}.row{justify-content:space-between;gap:12px}.row h2{margin:4px 0}
+.case-title p{font-size:14px}.seg{display:flex;align-items:center;border:1px solid var(--line);padding:3px;gap:2px;border-radius:6px}
+button,input{font:inherit;accent-color:var(--accent)}button{background:white;border:0;padding:7px 15px;color:var(--muted);cursor:pointer;font-size:14px;line-height:1.5;border-radius:4px;font-weight:600}
+button[aria-pressed=true]{background:var(--ink);color:#fff}button:hover:not([aria-pressed=true]){background:var(--light);color:var(--accent)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.study{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(270px,1fr);gap:30px;align-items:start;margin:21px 0 12px}
+.legend{color:var(--muted);font-size:13px;gap:14px}.legend span{display:inline-flex;align-items:center;gap:6px}.legend i{width:17px;border-top:3px solid var(--accent)}.legend .base{border-color:var(--blue);border-top-style:dashed}.legend .alert{width:9px;height:9px;background:var(--hot);border:0}
+#chart{width:100%;height:218px;display:block;cursor:crosshair}
+.range{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted);padding-left:34px}.range input{min-width:0;flex:1;margin:0;cursor:pointer}.range span{white-space:nowrap}
+.decision{border-left:1px solid var(--line);padding-left:26px;min-height:256px}
+#status{display:inline-block;line-height:1.5;font-weight:700;font-size:14px;padding:3px 9px;background:var(--light);color:var(--accent);border-radius:4px}#status[data-str="1"]{background:var(--hint);color:var(--hot)}
+#share{font-size:32px;color:var(--accent);font-weight:650;line-height:1.4}
+.tests{margin-top:10px}.tests div{display:grid;grid-template-columns:1fr auto 42px;align-items:center;gap:10px;padding:5px 0;border-top:1px solid var(--line);font-size:14px}.tests em{text-align:right;font-style:normal;font-size:13px;color:var(--muted)}.tests em.ok{color:var(--accent);font-weight:600}
+.note{border-left:3px solid var(--accent);padding:10px 16px;margin:16px 0 0;background:#f0f7f5;font-size:15px}.note.warning{border-color:var(--hot);background:var(--hint)}
+details{margin-top:16px;border-top:1px solid var(--line)}summary{cursor:pointer;padding:12px 0;font-weight:600}summary::marker{color:var(--accent)}
+#votes>div{display:grid;grid-template-columns:210px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
+#votes q{display:block;font-family:Georgia,serif;font-size:16px;line-height:1.5}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:30px}.split h3:first-child{margin-top:0}
+.flow{margin:20px 0 0;border-top:1px solid var(--line)}.flow>div{display:grid;grid-template-columns:minmax(156px,22%) minmax(0,1fr);gap:22px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+.flow b{font-size:16px}.flow p{font-size:15px}.flow span{color:var(--accent);padding-right:10px}
+.table{overflow-x:auto;max-width:100%;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;text-align:left}th,td{border-bottom:1px solid var(--line);padding:10px 12px;vertical-align:top}th{color:var(--muted);font-weight:600;background:#f4f7f7;white-space:nowrap}td:first-child{white-space:nowrap;font-weight:600;color:var(--ink)}
+tr.hit{background:var(--hint)}tr.hit td{color:#88371d;font-weight:600}
+.map{min-width:670px}.map td:nth-child(2){font-family:Georgia,serif;font-size:16px;max-width:290px;line-height:1.5}
+.formula{display:grid;grid-template-columns:minmax(170px,1fr) minmax(0,2.2fr);padding:14px 0;gap:18px;border-top:1px solid var(--line)}
+.formula span{font-size:14px;display:block;color:var(--muted)}.formula code{color:var(--accent);font-size:15px}
+pre{background:#eff4f4;padding:16px;font-size:13px;line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:14px}
+footer{font-size:13px;color:var(--muted);padding-block:18px 45px}
+@media(max-width:820px){
+header,main,footer{padding-inline:22px}.study,.split{grid-template-columns:1fr;gap:20px}
+.decision{border:0;padding:0;min-height:0}.scope{grid-template-columns:1fr 1fr}.row h2,h2{font-size:24px}h1{font-size:31px}
+header{gap:9px}nav{gap:14px}.lead{font-size:16px}
+}
+@media(max-width:570px){
+body{font-size:15px}header,main,footer{padding-inline:16px}nav{font-size:13px;gap:12px}
+.intro{padding:22px 0}h1{font-size:27px}.row h2,h2{font-size:21px}.scope b{font-size:22px}.scope span{font-size:13px}.scope div{gap:5px}
+section{padding:26px 0}.flow>div,.formula,#votes>div{grid-template-columns:1fr;gap:4px}
+.legend{gap:12px;font-size:12px}.legend i{width:12px}.range{padding:0}.seg{width:100%}.seg button{flex:1;padding:6px 0;font-size:13px}
+th,td{padding:9px 8px}#chart{height:192px}.decision .row{gap:6px}
+.map,.map tbody,.map tr,.map td{display:block;min-width:0;width:auto}.map thead{display:none}.map tr{padding-block:11px;border-bottom:1px solid var(--line)}.map td{border:none;padding:2px 0}.map td:nth-child(2){max-width:none}
+}
+@media print{
+@page{margin:14mm}body{font-size:11pt}header,main,footer{padding:0}nav,.range,.seg{display:none}.study{grid-template-columns:1.6fr 1fr;gap:16px}section{padding:16px 0}h2,h3{break-after:avoid}.study,.note,.formula,tr,.flow>div{break-inside:avoid}table{font-size:9pt}.map{min-width:0}#chart{height:165px}.decision{padding-left:14px}
+}
+
+main,header,footer{max-width:1240px}
+h1{font-size:30px}.intro{padding:18px 0 12px}.scope{grid-template-columns:repeat(5,1fr);margin-top:14px}
+input,select{border-radius:5px;background:white;font:inherit;font-size:14px;color:var(--ink);border:1px solid #b7cdc8;padding:6px 10px;max-width:100%;min-width:0}
+.row{margin-bottom:8px}.row h3{margin:0}#timeline{padding-top:12px;border:none}.tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.tools>select{max-width:100%}#day{padding:0}
+.tabs{border-bottom:1px solid var(--line);display:flex;gap:16px;padding:7px 0 0;flex-wrap:wrap}
+.tabs a{color:var(--muted);font-size:15px;padding:8px 0;border-bottom:3px solid transparent}
+.tabs a.active{border-color:var(--accent);color:var(--accent);font-weight:650}
+.pick{padding:1px 2px;color:var(--accent);font-weight:600;text-align:left}
+button:disabled{opacity:.45;cursor:default}.table{max-height:520px;overflow:auto}
+th{position:sticky;top:0;z-index:1}table{min-width:680px}tr.chosen{background:var(--light)}
+#feed>article{padding:14px 0;border-bottom:1px solid var(--line)}#feed p{font-size:15px;white-space:pre-wrap}
+#feed small{display:block}.decision{min-height:250px}.tests div{font-size:13px}
+#filters{margin:15px 0}.pill{color:var(--accent);font-size:13px;background:var(--light);padding:4px 9px;border-radius:4px}
+#topic{max-width:320px;width:100%;font-weight:600}.call{background:var(--light);color:var(--accent)}
+#coverage{margin:10px 0}.note{font-size:14px}#facts{max-height:400px;overflow:auto}
+#update{padding-block:8px}#votes{max-height:400px;overflow:auto}
+#feed{max-width:100%;overflow-x:auto}
+@media(max-width:520px){.tabs{gap:10px}.tabs a{font-size:12px}.tools{max-width:100%}}
+@media(max-width:820px){.scope{grid-template-columns:repeat(3,1fr)}.scope div{display:grid;gap:3px}.intro h1{font-size:25px}.tabs{gap:10px}.tabs a{font-size:14px}}
+@media(max-width:520px){.scope b{font-size:20px}.scope span{font-size:12px}.tabs{column-gap:15px;row-gap:0}.tabs a{font-size:13px}.row{gap:7px}#topic{max-width:100%}#feed p{font-size:14px}.seg{width:auto}.seg button{flex:auto;padding:5px 9px}.tools{gap:6px}.study{gap:13px}}
+#overview{padding-top:15px;border:0}#overview h2{font-size:21px;margin:0}
+#heat{max-height:clamp(330px,57vh,625px);overflow:auto;scrollbar-width:thin;position:relative;--first:205px}
+.heatrow{display:grid;grid-template-columns:var(--first) repeat(var(--days),minmax(9px,1fr)) 66px;align-items:center;gap:2px;height:33px;width:max(100%,var(--min));background:white;font-variant-numeric:tabular-nums}
+.heatrow:hover,.heatrow:focus-within{background:#e9f2f0;color:#00786b}
+.heatrow .name,.heatrow .avg{position:sticky;left:0;background:inherit;z-index:1;font-weight:600;padding:4px 10px;text-align:left;letter-spacing:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:24px;font-size:14px;color:inherit}
+.heatrow .avg{right:0;left:auto;font-weight:500;color:var(--muted);text-align:right;padding-inline:4px}
+.heatrow.axis{position:sticky;top:0;z-index:2;color:var(--muted);font-size:12px;background:#eaf2f0}
+.axis .name{font-weight:500}.axis span.tick{white-space:nowrap}
+.heatrow button.cell{height:23px;min-width:0;border:0;padding:0;border-radius:1px;background:var(--shade)}
+.heatrow button.cell:is(:hover,:focus-visible){outline:2px solid #162f34;outline-offset:1px}
+.cell.watch{box-shadow:inset 0 -5px #ef7730}.cell.strong{box-shadow:inset 0 -6px #bd332c}
+.cell.gap,.key.gap{background:repeating-linear-gradient(130deg,white 0 4px,#d2dedb 4px 5px)!important}
+.key{height:10px;width:15px;display:inline-block;border-radius:2px}
+#heatkey,#heatfoot{display:flex;align-items:center;flex-wrap:wrap;gap:7px;font-size:13px;color:var(--muted)}
+#heatfoot{justify-content:space-between;margin-top:9px}
+#heattip{position:fixed;z-index:5;max-width:260px;padding:8px 12px;background:#112f32;color:white;font-size:13px;line-height:1.6;border-radius:4px;pointer-events:none;white-space:pre-line}
+#heatsearch{width:150px}#heatmeta{margin-bottom:8px}#heatkey span{margin-right:5px}
+@media(max-width:700px){#heat{--first:130px}.heatrow .name{font-size:12px;padding-inline:4px}.heatrow .avg{font-size:12px}.heatrow{grid-template-columns:var(--first) repeat(var(--days),minmax(11px,1fr)) 48px}.heatrow button.cell{height:26px}#heatsearch{width:125px}.heatrow.axis .tick{font-size:11px}#heatmode{max-width:165px}}
+</style></head><body>
+<header><b><span class="brand"><i></i><i></i><i></i></span>Attention Tracing</b><span id="period" class="label"></span></header>
+<main>
+<div class="intro">
+<div class="row"><h1>AI 研究者的技术关注趋势</h1><span id="snapshot" class="pill"></span></div>
+<div class="scope" id="scope"></div>
+<div class="small" id="coverage"></div>
+<nav class="tabs"><a href="#overview">全量趋势</a><a href="#timeline">主题详情</a><a href="#events">信号日志</a><a href="#cases">回放与更新</a><a href="#corpus">研究者与帖子</a></nav>
+</div>
+<section id="overview">
+<div class="row"><h2>主题关注热力图</h2><div class="tools">
+<select id="heatmode" aria-label="热力图口径"></select>
+<input id="heatsearch" type="search" placeholder="搜索主题" aria-label="搜索主题">
+<select id="heatsort" aria-label="热力图排序"><option value="mean">按平均份额</option><option value="last">按最新份额</option><option value="alerts">按提醒次数</option><option value="growth">按最新净增</option></select>
+</div></div>
+<div id="heatmeta" class="small"></div>
+<div id="heat" role="region" aria-label="每日主题关注份额"></div>
+<div id="heatfoot"><span id="heatcount"></span><div id="heatkey"></div></div>
+<div id="heattip" role="tooltip" hidden></div>
+</section>
+<section id="timeline" hidden>
+<div class="row">
+<div class="tools"><select id="topic" aria-label="技术主题"></select></div>
+<div class="tools"><div class="seg"><button data-source="pit">历史模拟</button><button data-source="">事后重建</button></div>
+<div class="seg"><button data-width="3">3 天</button><button data-width="7">7 天</button></div><input id="date" type="date" aria-label="截止日期"></div>
+</div>
+<div id="about" class="small"></div>
+<div class="study">
+<figure><div class="legend"><span><i></i>当前份额</span><span><i class="base"></i>此前 14 天基线</span><span><i class="alert" style="background:#b27508"></i>关注提醒</span><span><i class="alert"></i>强信号</span></div>
+<svg id="chart" role="img" aria-label="所选技术主题的每日群体关注份额及基线"></svg>
+<div class="range"><span id="from"></span><input id="day" type="range" min="0" aria-label="截止日"><span id="to"></span></div>
+</figure>
+<div class="decision" aria-live="polite">
+<div class="row"><b id="stamp"></b><span id="status"></span></div>
+<div class="row"><span id="share"></span><small id="baseline"></small></div>
+<div class="small" id="numbers"></div><div id="gates" class="tests"></div><p class="small" id="reason"></p>
+</div></div>
+<details id="proof"><summary id="evhead">胜出证据</summary><div id="votes"></div></details>
+<div class="row"><h3>当日主题排名</h3><select id="order" aria-label="排名依据"><option value="p">群体份额</option><option value="a">关注人数</option><option value="change">净增份额</option><option value="x">动量倍数</option></select></div>
+<div id="rank" class="table"></div>
+<p class="small">动量 = 当前份额 ÷ 基线份额。2 倍表示份额是原来的两倍，不是多了两个人。基线为零时没有可解释的倍数。</p>
+</section>
+<section id="events" hidden><div class="row"><h2>按时间排列的信号</h2><div class="tools"><select id="logmode" aria-label="信号口径"><option value="pit3">历史模拟 · 3 天</option><option value="pit7">历史模拟 · 7 天</option><option value="3">事后重建 · 3 天</option><option value="7">事后重建 · 7 天</option></select><select id="filter"><option value="all">全部决策</option><option value="strong">强信号</option><option value="watch">关注提醒</option><option value="blocked">冷却抑制</option></select></div></div>
+<p id="totalLog"></p><div id="log" class="table"></div><p class="small">本页记录的是门槛决策，未向外部发送消息。末日若标为预览，不计入正式日结。</p></section>
+<section id="cases" hidden>
+<div class="label">真实更新记录</div><h2>从公开时间线到全量库</h2>
+<div id="update"></div>
+<h3>历史模拟 · Agent Orchestration 何时出现提醒？</h3>
+<p>按帖子发表日推进，暂时不看后来的帖子。11 月 9 日，近三天只有一位研究者讨论多智能体编排。10 日，讨论扩展到四人，涉及团队协作、编排和多智能体任务实验。</p>
+<div id="casepit3" class="table"></div>
+<p class="note">11 月 10 日，11.08 至 11.10 的关注份额为 19.33%，对比 10.25 至 11.07 的 3.47%，动量 5.57 倍、净增 15.86 个百分点。普通提醒成立；7 张票中只有 1 张强行为，未达 30%。11 日动量回落到 4.27 倍，处在冷却期；12 日净增跌破 10 个百分点。</p>
+<p class="small">模拟沿用固定的逐条语义判断，按日更新术语，不使用整批最终归属。初始有 50 个锚点，信心不足的 451 条历史候选未归类，可能漏掉新领域。模拟的 90 天有 23 次普通提醒、0 次强信号，不代表当时已实际发送。</p>
+<h3>对照 · 整批归并后回看</h3>
+<p>后两例使用整批归属。在已完成处理的 7,380 帖中，事后重建有 2,007 条技术证据，日序模拟有 1,628 条。归并器和可用词表不同，以下结果不能代表当时能发现的信号。</p>
+<h3>案例一　Training Data：动量很高，为什么没有强信号？</h3>
+<p>10 月 23 日，当前窗为 10.21 至 10.23，基线为 10.07 至 10.20。13 位活跃作者中有 4 人关注。模型把数据污染、覆盖、训练环境及 DNA 分词映射到同一母概念，只有构建训练环境一条强行为。</p>
+<div id="case3" class="table"></div>
+<p class="note"><b>当前份额</b> = (1/1 + 1/9 + 4/6 + 1/2) ÷ 13 = 17.52%。<br><b>基线份额</b> = (1/13 + 1/24 + 1/6 + 1/10) ÷ 38 = 1.014%。动量 17.28 倍，强行为 1/4 = 25%，不到 30%。10.22 已发观察，23 日未再翻倍，普通提醒也被冷却。</p>
+<p class="small">误报风险：@_lewtun 谈的是 DNA 分词器，更接近编码效率。若它实际属于其他主题，移除后强行为可能变成 1/3。应先按原文审查归属，不能根据希望触发的结果反选样本。</p>
+<h3>案例二　Model Compression：第三位作者改变了广度</h3>
+<p>7 天敏感性分析，非主规则。11 月 6 日的当前窗是 10.31 至 11.06，基线为 10.17 至 10.30。11.05 已有强行为，但仅 2 人；11.06 新增量化模型发布讨论，首次过门槛。7 日、8 日仍满足三项，但未再次翻倍。</p>
+<div id="case7" class="table"></div>
+<p class="note"><b>当前份额</b> = (1/14 + 4/6 + 1/10) ÷ 26 = 3.223%。<br><b>基线份额</b> = (1/3 + 1/12) ÷ 38 = 1.096%。动量 2.94 倍，强行为 1/3 = 33.33%。净增仅 2.13 个百分点，未达普通提醒要求，独立的强门槛却已通过。</p>
+<p class="small">漏报风险：3 天窗内 11.02 的蒸馏讨论已经退出，广度不足。7 天窗能捕捉慢扩散，却也更容易把不同事件拼在一起。此例支持跟进量化和蒸馏方向，不证明作者围绕同一产品协同行动。</p>
+<h3>怎样验证这次信号？</h3>
+<p>先核对缺页与上下文，再查引文是否支持动作、同义词是否归对、门槛是否漏掉新方向。固定 40 条实体开发标注中有 5 次漏检、0 次误报；另冻结 61 个待复核样本，尚不能据此估算趋势报警的准确率。两组作者互测用于方法验证，不参与日常报警。</p></section>
+<section id="corpus" hidden>
+<div class="row"><h2>研究者与原帖</h2><div class="seg"><button id="authors">研究者</button><button id="texts">帖子</button></div></div>
+<div class="tools" id="filters"><input type="search" id="query" placeholder="账号、关键词或帖子 ID" aria-label="搜索"><select id="person" aria-label="研究者"></select><select id="focus"><option value="all">全部帖子</option><option value="yes">有技术证据</option><option value="no">无技术证据</option><option value="new">最新一天</option></select><button id="clear">重置</button></div>
+<div class="row"><span id="match" class="small"></span><div class="tools"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div></div>
+<div id="feed"></div></section>
+</main><footer>Attention Tracing · 研究样本的公开行为，不代表全网份额或真实工时。</footer>
+<script>
+const data=FULL_DATA;
+const el=id=>document.getElementById(id), pct=n=>(n*100).toFixed(2)+'%', mult=n=>n==null?'无基线':n.toFixed(2)+'×';
+const all=data.summary,series=data.series,dates=series[3].days.map(r=>r.target_date),chart=el('chart');
+const gate=data.gate;
+const posts=new Map(data.posts.map(p=>[p.id,p]));
+const isPit=m=>m.startsWith('pit'), sourceFacts=m=>isPit(m)?data.pitFacts:data.facts;
+const sourceLabel=m=>isPit(m)?'历史模拟':'事后重建';
+function scope(m,day){
+ const feed=data.posts.filter(p=>p.d.slice(0,10)<=day);
+ const visible=Object.values(sourceFacts(m)).filter(f=>f.available_at.slice(0,10)<=day);
+ el('snapshot').textContent=sourceLabel(m)+' · '+(all.preview&&day===all.day?'盘中预览':'截至 '+day.slice(5));
+ el('period').textContent=dates[0]+' 至 '+day+' UTC';
+ el('scope').replaceChildren();
+ for(const [n,label] of [[all.members,'研究者'],[new Set(feed.map(p=>p.u)).size,'实际发帖'],[feed.length,'本人帖子'],[visible.length,'技术证据'],[new Set(visible.map(f=>f.topic)).size,'母概念']]){
+  const box=add(el('scope'),'div');add(box,'b',n.toLocaleString('en-US'));add(box,'span',label)
+ }
+ el('coverage').textContent='固定样本 160 人，历史分页完整 156 人。'+(isPit(m)?'按 UTC 发帖日逐日归类，跨日对话在作者单元发完后计入。':'按发帖日回看整批最终归属。')+(all.preview&&day===all.day?' 末日仅首屏，尚未日结。':'')+(all.replay&&day===all.day?' 末日完整复演，另有 '+all.pending.length+' 帖待归因。':'');
+}
+function add(parent,tag,text,cls){
+ const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;parent.append(n);return n
+}
+function table(parent,headers,rows){
+ const root=el(parent);root.replaceChildren();
+ if(!rows.length){add(root,'p','此筛选条件下暂无记录。','small');return}
+ const t=add(root,'table'),h=add(add(t,'thead'),'tr'),b=add(t,'tbody');
+ for(const k of headers)add(h,'th',k);
+ for(const cells of rows){const tr=add(b,'tr');if(cells.selected)tr.className='chosen';for(const v of cells){const td=add(tr,'td');if(v instanceof Node)td.append(v);else td.textContent=v}}
+}
+function button(label,fn){let b=document.createElement('button');b.textContent=label;b.className='pick';b.onclick=fn;return b}
+function link(parent,p){
+ const a=add(parent,'a','@'+p.u+' ↗');a.href='https://x.com/'+encodeURIComponent(p.u)+'/status/'+encodeURIComponent(p.id);a.target='_blank';a.rel='noopener noreferrer';
+}
+const labels={discuss:'讨论',question:'提问',experiment:'实验',adopt:'采用',build:'构建'};
+let mode='pit3',selected=dates.length-1,days=[],page=0,who=true;
+function chooseTopic(wanted=el('topic').value){
+ const topics=[...new Set(series[mode].points.filter(p=>p.d<=dates[selected]).map(r=>r.t))].sort();
+ const box=el('topic');
+ if(wanted&&!topics.includes(wanted)&&series[mode].points.some(p=>p.t===wanted))topics.push(wanted);
+ box.replaceChildren(...topics.map(t=>new Option(t,t)));
+ const best=active(mode,dates[selected]).sort((a,b)=>b.p-a.p)[0];
+ box.value=topics.includes(wanted)?wanted:best?.t||topics[0]||'';
+}
+el('date').min=dates[0];el('date').max=all.day;el('day').max=selected;
+el('from').textContent=dates[0].slice(5);el('to').textContent=all.day.slice(5);
+const active=(m,d)=>series[m].points.filter(p=>p.d===d&&p.a);
+function reason(r){
+ if(r.s==='emitted')return '强信号';
+ if(r.s==='suppressed')return '强信号冷却';
+ if(r.w==='emitted')return '关注提醒';
+ if(r.w==='suppressed')return '提醒冷却';
+ return r.st==='warmup'?'预热中':r.x==null?'无基线':'未触发';
+}
+function showPoint(m,r){
+ mode=m;selected=dates.indexOf(r.d);chooseTopic(r.t);
+ location.hash='timeline';route();el('proof').open=true;el('timeline').scrollIntoView();
+}
+function draw(){
+ const w=chart.clientWidth,h=chart.clientHeight;
+ if(w<90||!days.length)return;
+ const scale=Math.max(.1,Math.ceil(10*Math.max(...days.flatMap(r=>[r.p,r.h])))/10);
+ const x=i=>36+(w-47)*i/Math.max(1,dates.length-1),y=v=>h-15-(h-34)*v/scale;
+ const path=k=>days.map((r,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(r[k]).toFixed(1)).join(' ');
+ let svg='';
+ for(let i=0;i<=4;i++){
+  let a=scale*i/4,cy=y(a);
+  svg+='<path stroke="#d7e2e0" d="M36 '+cy+'H'+(w-11)+'"/><text fill="#52696c" font-size="11" x="0" y="'+(cy+4)+'">'+Number((100*a).toFixed(1))+'%</text>';
+ }
+ svg+='<path fill="#e5f3ef" d="'+path('p')+'L'+x(days.length-1)+' '+y(0)+'L36 '+y(0)+'Z"/>';
+ svg+='<path fill="none" stroke="#00786b" stroke-width="2.2" d="'+path('p')+'"/>';
+ svg+='<path fill="none" stroke="#4164a4" stroke-width="1.9" stroke-dasharray="5 4" d="'+path('h')+'"/>';
+ let cx=x(selected),cy=y(days[selected].p);
+ svg+='<path stroke="#536966" stroke-dasharray="3 3" d="M'+cx+' 14 V'+y(0)+'"/><circle cx="'+cx+'" cy="'+cy+'" r="5" fill="#006e63" stroke="white"/>';
+ days.forEach((d,i)=>{
+  if(d.s==='emitted'||d.w==='emitted')svg+='<circle cx="'+x(i)+'" cy="'+y(d.p)+'" r="5" fill="'+(d.s==='emitted'?'#b64021':'#b27508')+'" stroke="white"/>';
+ });
+ chart.innerHTML=svg;
+}
+function render(){
+ scope(mode,dates[selected]);
+ chooseTopic();
+ el('logmode').value=mode;
+ const t=el('topic').value, group=series[mode],date=dates[selected];
+ const byDay=new Map(group.points.filter(r=>r.t===t).map(p=>[p.d,p]));
+ days=dates.slice(0,selected+1).map(d=>byDay.get(d)||{d,t,p:0,a:0,h:0,x:null,r:0,refs:[],days:0,c:0,low:true});
+ const r=days[selected],n=group.days[selected];
+ el('date').value=date;el('day').value=selected;
+ document.querySelectorAll('[data-source]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.source===mode.slice(0,-1)));
+ document.querySelectorAll('[data-width]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.width===mode.slice(-1)));
+ const soFar=group.points.filter(p=>p.d<=date);
+ const emitted=k=>soFar.filter(p=>p[k]==='emitted').length;
+ el('about').textContent=(isPit(mode)?'发帖日模拟 · 当日可用词表':'事后重建 · 整批归并词表')+'　截至 '+date+'　累计关注提醒 '+emitted('w')+' 次 · 强信号 '+emitted('s')+' 次';
+ el('stamp').textContent=date;el('status').textContent=reason(r);el('status').dataset.str=r.s==='emitted'?'1':'0';
+ el('share').textContent=pct(r.p);el('baseline').textContent='基线 '+pct(r.h);
+ el('numbers').textContent=n.current_authors+' 人活跃 · '+r.c+' 个对话 · '+r.days+' 个讨论日'+(r.low?' · 低样本':'');
+ const g=data.rule;
+ const checks=[['广度 ≥ '+g.min_breadth+' 人',r.a+' 人',r.a>=g.min_breadth],['动量 ≥ '+g.min_momentum+' 倍',mult(r.x),r.x>=g.min_momentum],['强行为 ≥ '+g.min_strong*100+'%',r.refs.length?pct(r.r):'无票',r.r>=g.min_strong]];
+ el('gates').innerHTML=checks.map(([k,v,ok])=>'<div><span>'+k+'</span><b>'+v+'</b><em class="'+(ok?'ok':'')+'">'+(ok?'达标':'不足')+'</em></div>').join('');
+ const misses=[];
+ if(n.current_authors<gate.min_active)misses.push('活跃不足 '+gate.min_active+' 人');
+ if(r.a<gate.min_breadth)misses.push('关注不足 '+gate.min_breadth+' 人');
+ if(r.x!=null&&r.x<gate.min_momentum)misses.push('动量不足 '+gate.min_momentum+' 倍');
+ if(r.p-r.h<gate.min_delta)misses.push('净增不足 '+gate.min_delta*100+' 个百分点');
+ el('reason').textContent='净增 '+((r.p-r.h)*100).toFixed(2)+' 个百分点'+(r.previous?' · 上次 '+r.previous:'')+(r.q==='event'?' · 同源跨日评论':r.q==='topic'?' · 多来源跨日讨论':'')+(!r.w&&!r.s&&misses.length?'。普通提醒未达标：'+misses.join('，'):'');
+ el('evhead').textContent=r.refs.length+' 条当前胜出证据 · '+t;
+ const root=el('votes');root.replaceChildren();
+ if(!r.refs.length)root.textContent='这个窗口没有可见的胜出证据。';
+ for(const [id,change,score,total] of r.refs){
+  const f=sourceFacts(mode)[id],p=posts.get(f.tweet_id),row=add(root,'div'),a=add(row,'div'),b=add(row,'div');
+  link(a,p);add(a,'br');add(a,'small',p.d.slice(0,10)+' · '+labels[f.action]+' '+f.action_score+' 分'+(change==='new'?' · 新增':change==='upgrade'?' · 升级':''));
+  add(b,'q',f.evidence_quote);add(b,'small',f.term+' · 个人份额 '+score+'/'+total+' · 单元发完 '+f.available_at)
+ }
+ const k=el('order').value,score=p=>k==='change'?p.p-p.h:p[k]??-1;
+ const rows=active(mode,date).sort((a,b)=>score(b)-score(a)).map(p=>{
+  const c=[button(p.t,()=>showPoint(mode,p)),p.a,p.c,p.days,pct(p.p),pct(p.h),mult(p.x),pct(p.r),reason(p)+(p.low?' · 低样本':'')];c.selected=p.t===t;return c});
+ table('rank',['母概念','人数','对话','天数','份额','基线','动量','强行为','状态'],rows);
+ draw();
+}
+function log(){
+ const m=el('logmode').value,k=el('filter').value,G=series[m];
+ scope(m,all.day);
+ const rows=G.points.filter(p=>k==='strong'?p.s==='emitted':k==='watch'?p.w==='emitted':k==='blocked'?p.s==='suppressed'||p.w==='suppressed':p.s||p.w).reverse();
+ el('totalLog').textContent='全期关注 '+G.watch+' 次 · 强信号 '+G.strong+' 次 · 当前筛选 '+rows.length+' 条';
+ table('log',['日期','主题','结果','人数','动量','强行为','上次发送'],rows.map(r=>[r.d,button(r.t,()=>showPoint(m,r)),reason(r),r.a,mult(r.x),pct(r.r),r.previous||'无']));
+}
+for(const [m,t,start,end] of [['pit3','Agent Orchestration','2026-11-08','2026-11-12'],['3','Training Data','2026-10-20','2026-10-25'],['7','Model Compression','2026-11-03','2026-11-09']]){
+ const rows=series[m].points.filter(r=>r.t===t&&r.d>=start&&r.d<=end);
+ table('case'+m,['UTC 日期','人数','份额','基线','动量','强行为','信号决策'],rows.map(r=>[button(r.d,()=>showPoint(m,r)),r.a,pct(r.p),pct(r.h),mult(r.x),pct(r.r),reason(r)]))
+}
+if(all.batch_posts==null)add(el('update'),'p','当前为历史底库日结，未合并新批次。');
+if(all.batch_posts!=null){
+ add(el('update'),'p',all.day+' · '+(all.preview?'未完结 UTC 日，首屏预览':all.replay?'完整 UTC 日复演':'正式日结')+' · '+all.batch_authors+' 位作者贡献新帖。');
+ const box=add(el('update'),'div',null,'table');box.id='diff';
+ const sim=all.simulation;
+ table('diff',['时点','帖子总数','历史模拟证据','整批证据'],[['更新前',all.posts-all.batch_posts,sim.events-sim.batch_events,all.events-all.batch_events],['新增',all.batch_posts,sim.batch_events,all.batch_events],['更新后',all.posts,sim.events,all.events]]);
+ if(all.replay){
+  add(el('update'),'p',''+all.members+' 人共 '+all.pages+' 页，'+(all.outcomes.crossed_start||0)+' 人越过起点，'+(all.outcomes.timeline_end||0)+' 人翻到末尾。与历史存档核对后，'+(all.batch_posts-all.pending.length)+' 帖沿用已存判断，另有 '+all.pending.length+' 帖待归因，不进入信号。没有推进正式游标。','small');
+  if(all.day==='2026-12-20')add(el('update'),'p','Open Research · 12 月 19 日至 20 日，关注作者从 5 人降到 4 人，活跃分母从 20 人降到 18 人。个人份额重算后，群体份额从 7.38% 升到 8.73%，动量从 1.35 倍升至 1.69 倍，未达到 2 倍门槛。','note');
+ }else add(el('update'),'p','只对新帖进行语义判断，历史证据复验原文后重算份额。','small');
+ if(all.preview && all.day==='2026-12-21'){
+  add(el('update'),'p','历史模拟 · Open Research 从 4 人降到 3 人，活跃作者从 18 人降到 8 人，份额反而从 8.73% 升到 13.13%。动量达到 2.32 倍，但只比基线高 7.47 个百分点，未达 10 个百分点的普通提醒门槛。','note');
+ }
+}
+if(all.pending?.length)el('focus').add(new Option('待归因','pending'));
+for(const p of data.people)el('person').add(new Option('@'+p.handle,p.handle));
+el('person').add(new Option('所有作者',''),0);el('person').value='';
+function corpus(){
+ const facts=new Map(),counts=new Map();
+ for(const f of Object.values(sourceFacts(mode))){
+  if(!facts.has(f.tweet_id))facts.set(f.tweet_id,[]);
+  facts.get(f.tweet_id).push(f);
+ }
+ for(const p of data.posts){
+  if(!counts.has(p.u))counts.set(p.u,[0,0]);
+  const c=counts.get(p.u);c[0]++;c[1]+=facts.get(p.id)?.length||0;
+ }
+ el('authors').setAttribute('aria-pressed',who);el('texts').setAttribute('aria-pressed',!who);
+ el('person').hidden=el('focus').hidden=who;
+ const root=el('feed');root.replaceChildren();
+ const q=el('query').value.toLowerCase().trim().replace(/^@/,''),u=el('person').value,k=el('focus').value;
+ const pending=new Set(all.pending||[]);
+ const items=who?data.people.filter(p=>(p.name+' '+p.handle).toLowerCase().includes(q)).sort((a,b)=>(counts.get(b.handle)?.[0]||0)-(counts.get(a.handle)?.[0]||0)):
+ data.posts.filter(p=>(!u||u===p.u)&&(!q||(p.u+' '+p.text+' '+p.id).toLowerCase().includes(q))&&
+ (k==='all'||k==='new'&&p.d.slice(0,10)===all.day||k==='yes'&&facts.has(p.id)||k==='no'&&!facts.has(p.id)&&!pending.has(p.id)||k==='pending'&&pending.has(p.id)));
+ const pages=Math.max(1,Math.ceil(items.length/20));page=Math.min(page,pages-1);
+ const slice=items.slice(page*20,page*20+20);
+ el('match').textContent=items.length+(who?' 位研究者':' 条帖子');
+ el('page').textContent=(page+1)+' / '+pages;el('prev').disabled=!page;el('next').disabled=page+1===pages;
+ if(who){
+  table('feed',['账号','名称','方向','帖子','技术证据','身份审核','历史分页'],slice.map(p=>{
+   const c=counts.get(p.handle)||[0,0];
+   return [button('@'+p.handle,()=>{el('query').value='';el('person').value=p.handle;el('focus').value='all';who=false;page=0;corpus()}),p.name,p.track,...c,p.status==='approved'?'已核对':'待人工确认',p.coverage==='interrupted'?'部分':'完成']
+  }));
+ }else for(const p of slice){
+   const a=add(root,'article');link(a,p);
+   add(a,'small',p.d+' · '+p.kind+' · ID '+p.id);add(a,'p',p.text);
+   if(pending.has(p.id))add(a,'small','待归因 · 不计票');
+   for(const f of facts.get(p.id)||[])add(a,'small',f.topic+' › '+f.term+' · '+labels[f.action]+' '+f.action_score+' 分 · '+f.evidence_quote)
+ }
+}
+el('prev').onclick=()=>{page--;corpus()};el('next').onclick=()=>{page++;corpus()};
+function reset(){el('query').value=el('person').value='';el('focus').value='all';page=0;corpus()}
+el('texts').onclick=()=>{who=false;reset()};el('authors').onclick=()=>{who=true;reset()};el('clear').onclick=reset;
+for(const k of ['query','person','focus'])el(k).oninput=()=>{page=0;corpus()};
+el('filter').onchange=el('logmode').onchange=log;
+el('order').onchange=el('topic').onchange=render;
+el('date').onchange=()=>{const i=dates.indexOf(el('date').value);if(i>=0)selected=i;render()};
+el('day').oninput=()=>{selected=+el('day').value;render()};
+chart.onclick=e=>{selected=Math.max(0,Math.min(dates.length-1,Math.round((e.clientX-chart.getBoundingClientRect().left-36)*(dates.length-1)/(chart.clientWidth-47))));render()};
+document.querySelectorAll('[data-source]').forEach(b=>b.onclick=()=>{mode=b.dataset.source+mode.slice(-1);render()});
+document.querySelectorAll('[data-width]').forEach(b=>b.onclick=()=>{mode=mode.slice(0,-1)+b.dataset.width;render()});
+const palette=['#e7eeec','#c4e5dd','#83cfc0','#40ac96','#0b806c','#005348'];
+const legend=el('heatkey'), tip=el('heattip');
+add(legend,'span','0');
+for(const c of palette)add(legend,'i',null,'key').style.background=c;
+add(legend,'span','≥ 40%');
+for(const [label,color] of [['关注提醒','#ef7730'],['强信号','#bd332c'],['无活跃作者',null]]){
+ const i=add(legend,'i',null,color?'key':'key gap');if(color)i.style.background=color;
+ add(legend,'span',label);
+}
+for(const o of el('logmode').options)el('heatmode').add(o.cloneNode(true));
+function heatmap(){
+ const grid=el('heat'), g=series[mode], filter=el('heatsearch').value.trim().toLowerCase();
+ const key=el('heatsort').value, byTopic=new Map();
+ for(const p of g.points){
+  if(!byTopic.has(p.t))byTopic.set(p.t,new Map());
+  byTopic.get(p.t).set(p.d,p);
+ }
+ const count=g.days.filter(d=>d.current_authors>0).length;
+ const rows=[];
+ for(const [t,map] of byTopic){
+  if(!t.toLowerCase().includes(filter))continue;
+  const points=[...map.values()], last=map.get(all.day);
+  rows.push({t,map,mean:points.reduce((a,p)=>a+p.p,0)/Math.max(1,count),
+    last:last?.p||0,growth:(last?.p||0)-(last?.h||0),
+    alerts:points.filter(p=>p.w==='emitted'||p.s==='emitted').length});
+ }
+ rows.sort((a,b)=>b[key]-a[key]||b.mean-a.mean||a.t.localeCompare(b.t));
+ grid.replaceChildren();tip.hidden=true;
+ grid.style.setProperty('--days',dates.length);
+ grid.style.setProperty('--min',(dates.length*11+276)+'px');
+ const board=document.createDocumentFragment(), axis=add(board,'div',null,'heatrow axis');
+ add(axis,'span','母概念','name');
+ const step=Math.max(7,Math.ceil(dates.length/8));
+ dates.forEach((d,i)=>{
+  if(i%step===0&&i<dates.length-3)add(axis,'span',d.slice(5).replace('-','/'),'tick').style.gridColumn=(i+2)+' / span 4';
+ });
+ const label=add(axis,'span',({mean:'均值',last:'最新',growth:'净增',alerts:'次数'})[key],'avg');
+ label.style.gridColumn=dates.length+2;
+ for(const row of rows){
+  const line=add(board,'div',null,'heatrow'), name=add(line,'button',row.t,'name');
+  name.title=row.t;name.onclick=()=>showPoint(mode,{d:all.day,t:row.t});
+  dates.forEach((d,i)=>{
+   const p=row.map.get(d), value=p?.p||0, gap=!g.days[i].current_authors;
+   const marker=p?.s==='emitted'?' strong':p?.w==='emitted'?' watch':'';
+   const cell=add(line,'button',null,'cell'+(gap?' gap':marker));
+   cell.style.setProperty('--shade',palette[[0,.05,.10,.20,.40].filter(x=>value>0&&value>=x).length]);
+   const info=row.t+' · '+d+'\n'+(gap?'无活跃作者':pct(value)+' · '+(p?.a||0)+' 人 · '+(p?reason(p):'无票'));
+   cell.setAttribute('aria-label',info);cell.tabIndex=marker?0:-1;
+   cell.onmouseenter=cell.onfocus=()=>{
+    tip.textContent=info;tip.hidden=false;
+    const box=cell.getBoundingClientRect();
+    tip.style.left=Math.max(5,Math.min(innerWidth-tip.offsetWidth-8,box.left))+'px';
+    tip.style.top=(box.top>tip.offsetHeight+10?box.top-tip.offsetHeight-6:box.bottom+6)+'px';
+   };
+   cell.onmouseleave=cell.onblur=()=>tip.hidden=true;
+   cell.onclick=()=>{tip.hidden=true;showPoint(mode,{t:row.t,d})};
+  });
+  add(line,'span',key==='alerts'?row.alerts:(100*row[key]).toFixed(1)+(key==='growth'?' pp':'%'),'avg');
+ }
+ if(!rows.length)add(board,'p','没有匹配的主题。','small');
+ grid.append(board);
+ el('heatmeta').textContent=dates.length+' 天 · '+g.watch+' 次关注提醒 · '+g.strong+' 次强信号'+(all.preview?' · 末日未结算':'');
+ el('heatcount').textContent=rows.length+' / '+byTopic.size+' 个主题';
+ el('heatmode').value=mode;
+}
+el('heatsearch').oninput=el('heatsort').onchange=heatmap;
+el('heatmode').onchange=()=>{mode=el('heatmode').value;route()};
+window.addEventListener('scroll',()=>tip.hidden=true,true);
+function route(){
+ const tabs=[...document.querySelectorAll('.tabs a')];
+ const name=(tabs.find(a=>a.hash===location.hash)||tabs[0]).hash.slice(1);
+ for(const a of tabs){const on=a.hash.slice(1)===name;a.classList.toggle('active',on);el(a.hash.slice(1)).hidden=!on}
+ if(name==='overview'){scope(mode,all.day);heatmap();el('logmode').value=mode}
+ else if(name==='timeline')render();
+ else if(name==='events')log();
+ else {scope(name==='corpus'?mode:'pit3',all.day);if(name==='corpus')corpus()}
+}
+window.addEventListener('hashchange',route);window.addEventListener('resize',draw);route();
+</script></body></html>

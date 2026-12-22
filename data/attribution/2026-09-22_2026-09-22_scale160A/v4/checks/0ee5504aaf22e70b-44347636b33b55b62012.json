@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:03:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 483,
+    "completion_tokens": 69,
+    "total_tokens": 552,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 227
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "PyBot dataset",
+        "Today we're releasing the PyBot dataset with all the traces our agents generated in the swarm."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "swarm dynamics",
+        "At 491B tokens, this is borderline enough data to pretrain swarm dynamics from scratch 😂"
+      ]
+    ]
+  }
+}

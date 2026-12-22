@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:07:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 487,
+    "completion_tokens": 37,
+    "total_tokens": 524,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 231
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "experiment",
+        0,
+        "RoboDLSS",
+        "Trying RoboDLSS on some humanoid traj now!"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

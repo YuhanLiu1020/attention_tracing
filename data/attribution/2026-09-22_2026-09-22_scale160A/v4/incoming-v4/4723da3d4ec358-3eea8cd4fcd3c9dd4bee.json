@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T14:53:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2006,
+    "completion_tokens": 387,
+    "total_tokens": 2393,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 726
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "inductive paradigm",
+        "name": "Inductive Reasoning Paradigm",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Switch from transductive paradigm to inductive paradigm (by far the biggest jump)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Symbolic tool use",
+        "name": "Symbolic Tool Use",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Symbolic tool use, code execution, harnesses",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "code execution",
+        "name": "Code Execution",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Symbolic tool use, code execution, harnesses",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Training models on code execution & harnesses",
+        "name": "Code Execution Training",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Training models on code execution & harnesses, so that they start to encode symbolic behavior",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "symbolic affinity",
+        "name": "Symbolic Affinity",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Current AI systems have the highest degree of symbolic affinity of any AI approach from the past 20 years (aside from symbolic learning itself)",
+        "ref": -1
+      }
+    ]
+  }
+}

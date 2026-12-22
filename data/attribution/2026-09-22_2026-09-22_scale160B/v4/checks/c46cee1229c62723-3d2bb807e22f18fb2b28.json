@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:59:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 456,
+    "completion_tokens": 29,
+    "total_tokens": 485,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 200
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Scaling inference",
+        "Scaling inference is one of the largest burgeoning research areas."
+      ]
+    ]
+  }
+}

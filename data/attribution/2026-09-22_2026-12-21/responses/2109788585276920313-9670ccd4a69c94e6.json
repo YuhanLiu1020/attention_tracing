@@ -1,0 +1,33 @@
+{
+  "unit_id": "2109788585276920313",
+  "at": "2026-12-21T06:50:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1135,
+    "completion_tokens": 70,
+    "total_tokens": 1205,
+    "prompt_tokens_details": {
+      "cached_tokens": 896
+    },
+    "prompt_cache_hit_tokens": 896,
+    "prompt_cache_miss_tokens": 239
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "distillation benchmark",
+        "name": "distillation benchmark",
+        "sector": "reasoning",
+        "leaf": "distillation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "babe new distillation benchmark just dropped",
+        "ref": -1
+      }
+    ]
+  }
+}

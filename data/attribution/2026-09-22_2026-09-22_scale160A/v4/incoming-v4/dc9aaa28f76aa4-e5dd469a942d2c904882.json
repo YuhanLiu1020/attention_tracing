@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1938,
+    "completion_tokens": 104,
+    "total_tokens": 2042,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 146
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "safeguards jailbreaking/red-teaming",
+        "name": "Safeguards Jailbreaking Red-Teaming",
+        "sector": "safety",
+        "leaf": "red_teaming",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "UK AISI has done some of the most useful safeguards jailbreaking/red-teaming for us at @AnthropicAI",
+        "ref": -1
+      }
+    ]
+  }
+}

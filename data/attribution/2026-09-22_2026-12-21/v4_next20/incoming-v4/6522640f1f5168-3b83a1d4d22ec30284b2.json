@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1969,
+    "completion_tokens": 125,
+    "total_tokens": 2094,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 689
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Muse",
+        "name": "Muse",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "today I asked it to contact utilities to make some changes to my account\n\nand it very fluidly got thru the phone bots -> human rep (this took about 4 mins)\n\nat some point they needed to talk directly to me\n\nand it very efficiently and respectfully just dialed me in!",
+        "ref": -1
+      }
+    ]
+  }
+}

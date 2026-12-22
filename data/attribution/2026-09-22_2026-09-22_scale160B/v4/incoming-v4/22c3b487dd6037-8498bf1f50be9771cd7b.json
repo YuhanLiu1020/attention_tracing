@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1908,
+    "completion_tokens": 72,
+    "total_tokens": 1980,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 244
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "your benchmark",
+        "name": "your benchmark",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "can i run my own agents on your benchmark?",
+        "ref": -1
+      }
+    ]
+  }
+}

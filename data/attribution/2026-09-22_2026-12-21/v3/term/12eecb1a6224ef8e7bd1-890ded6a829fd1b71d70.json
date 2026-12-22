@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:32:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 415,
+    "completion_tokens": 10,
+    "total_tokens": 425,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 287
+  },
+  "decision": {
+    "term": "ChatGPT Codex Model Combination"
+  }
+}

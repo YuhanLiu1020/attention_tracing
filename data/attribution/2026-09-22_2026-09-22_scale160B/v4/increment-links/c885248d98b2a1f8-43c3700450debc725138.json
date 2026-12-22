@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:06:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1974,
+    "completion_tokens": 31,
+    "total_tokens": 2005,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 182
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Mixture of Experts",
+        "模型内部采用稀疏专家路由与激活的网络结构。"
+      ]
+    ]
+  }
+}

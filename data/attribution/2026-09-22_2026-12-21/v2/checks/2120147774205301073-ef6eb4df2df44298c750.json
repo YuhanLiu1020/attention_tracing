@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T10:42:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1049,
+    "completion_tokens": 273,
+    "total_tokens": 1322,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 665
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "AlphaProof Code",
+        "This proof was done using AlphaProof Code, our new AI framework for formal specification and verification."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "machine-code-level",
+        "formally verifying a real-world implementation of the #Signal cryptographic protocol at the machine-code level."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "formal software verification",
+        "I started working on formal software verification 20+ years ago as a grad student."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "AI for mathematical reasoning",
+        "Thanks to progress in AI for mathematical reasoning, we don’t have to make that choice any more."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "human-AI collaboration",
+        "AlphaProof Code offers an early glimpse of what such human-AI collaboration could look like, but many other proposals of this nature will emerge."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "preventable code bugs",
+        "Most cyberattacks, including the AI-powered ones recently in the news, happen because of preventable code bugs."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "agents for formal code analysis",
+        "I expect that agents for formal code analysis will eliminate these bugs one category at a time."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "Lean specs and proofs",
+        "We have released all our Lean specs and proofs and plan to work with the open-source community on improving them."
+      ]
+    ]
+  }
+}

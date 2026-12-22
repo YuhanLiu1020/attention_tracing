@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1990,
+    "completion_tokens": 85,
+    "total_tokens": 2075,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 198
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "IntentMiner",
+        "name": "IntentMiner",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Our tool IntentMiner learns latent program specs from structurally related code, identifying peers that violate shared invariants",
+        "ref": -1
+      }
+    ]
+  }
+}

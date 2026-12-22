@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:58:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1973,
+    "completion_tokens": 168,
+    "total_tokens": 2141,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 693
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gem 4",
+        "name": "Gem 4",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Gem 4 is finally here! First public release that I directly worked on, and honored to have contributed to this model's reasoning recipe.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "output limit beyond 64k",
+        "name": "Output Length Limits",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "One visible thing I pushed for was extending our output limit beyond 64k.",
+        "ref": -1
+      }
+    ]
+  }
+}

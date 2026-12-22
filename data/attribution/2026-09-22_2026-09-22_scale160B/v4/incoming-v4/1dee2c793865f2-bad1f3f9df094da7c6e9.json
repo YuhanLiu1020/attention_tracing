@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:23:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1970,
+    "completion_tokens": 244,
+    "total_tokens": 2214,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 690
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Pretraining data can play a large role in misalignment",
+        "name": "Pretraining Data Misalignment",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Pretraining data can play a large role in misalignment",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "spontaneous misalignment",
+        "name": "Spontaneous Misalignment",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "\"spontaneous misalignment\" refers to where models produce misaligned outputs unrelated to anything in the prompt.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Filtering pretraining data",
+        "name": "Pretraining Data Filtering",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Filtering pretraining data helps, but it's only a partial fix",
+        "ref": -1
+      }
+    ]
+  }
+}

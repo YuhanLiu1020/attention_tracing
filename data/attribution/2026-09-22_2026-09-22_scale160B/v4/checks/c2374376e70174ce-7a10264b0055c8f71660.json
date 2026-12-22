@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:06:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 608,
+    "completion_tokens": 185,
+    "total_tokens": 793,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 224
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Erroneous graders",
+        "Eugene did a deep dive into 12 benchmarks and writes about the surprising things he found like:\n\n1. Erroneous graders"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Misconfigured harnesses",
+        "2. Misconfigured harnesses"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Unrealistic specifications",
+        "3. Unrealistic specifications that don’t resemble how people use AI"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Problems with environments",
+        "4. Problems with environments"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "cost per task",
+        "He also makes a good arguments about cost per task and metrics that have been Goodhart-nerfed"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "Goodhart-nerfed",
+        "He also makes a good arguments about cost per task and metrics that have been Goodhart-nerfed"
+      ]
+    ]
+  }
+}

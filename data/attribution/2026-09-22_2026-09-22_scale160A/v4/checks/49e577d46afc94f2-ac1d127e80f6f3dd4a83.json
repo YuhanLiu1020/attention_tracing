@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:08:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 481,
+    "completion_tokens": 42,
+    "total_tokens": 523,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 225
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "prefill is not cheap",
+        "TTFT is also just high because prefill is not cheap :(, it’s not just network transport."
+      ]
+    ]
+  }
+}

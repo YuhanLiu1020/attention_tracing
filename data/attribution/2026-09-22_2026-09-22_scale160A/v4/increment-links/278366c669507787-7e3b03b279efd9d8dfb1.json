@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1967,
+    "completion_tokens": 41,
+    "total_tokens": 2008,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 175
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Spatial Perception",
+        "Gel Sight",
+        "通过视觉语言模型对透明或半透明凝胶状物体进行定位与识别的空间感知任务。"
+      ]
+    ]
+  }
+}

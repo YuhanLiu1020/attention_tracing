@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:53:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2007,
+    "completion_tokens": 369,
+    "total_tokens": 2376,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 215
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Mistral Large 4 (ML4)",
+        "name": "Mistral Large 4 (ML4)",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Today, we are launching a preview of our new model, Mistral Large 4 (ML4), aka le Chonk 🐈.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "multimodal capabilities",
+        "name": "Native Multimodal Training",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "ML4 is a 1T-parameter model with 49B active parameters, trained natively with multimodal capabilities.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL run",
+        "name": "Reinforcement Learning",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "The RL run behind this preview is still in flight and shows no sign of saturation -- we will release a final version before the end of the month along with the weights of the model.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open-weight model",
+        "name": "Open Source",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "It is at the frontier of open models, and by far the strongest open-weight model from the US or Europe.",
+        "ref": -1
+      }
+    ]
+  }
+}

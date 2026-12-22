@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:09:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 458,
+    "completion_tokens": 36,
+    "total_tokens": 494,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 202
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Carbon tasks",
+        "This change actually made Carbon tasks 10% faster too but Neon is going to be faste!"
+      ]
+    ]
+  }
+}

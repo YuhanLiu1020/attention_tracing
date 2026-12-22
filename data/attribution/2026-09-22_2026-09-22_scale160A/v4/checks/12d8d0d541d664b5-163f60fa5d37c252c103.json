@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T14:54:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 532,
+    "completion_tokens": 110,
+    "total_tokens": 642,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 148
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "latent token demand",
+        "There's basically infinite latent token demand across the economy. The only brake is cost."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "RoI on token spend",
+        "How much you're willing to spend on tokens is determined by your RoI on token spend, of which companies are increasingly mindful."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "New models keep increasing the RoI",
+        "New models keep increasing the RoI on existing use cases AND the scope of valid use cases."
+      ]
+    ]
+  }
+}

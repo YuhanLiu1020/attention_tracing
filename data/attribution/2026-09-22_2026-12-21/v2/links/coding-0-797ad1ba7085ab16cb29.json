@@ -1,0 +1,63 @@
+{
+  "at": "2026-12-21T10:47:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1213,
+    "completion_tokens": 77,
+    "total_tokens": 1290,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 189
+  },
+  "decision": {
+    "edges": [
+      [
+        0,
+        3,
+        "CHILD"
+      ],
+      [
+        10,
+        28,
+        "RELATED"
+      ],
+      [
+        11,
+        16,
+        "RELATED"
+      ],
+      [
+        11,
+        29,
+        "RELATED"
+      ],
+      [
+        12,
+        23,
+        "RELATED"
+      ],
+      [
+        13,
+        24,
+        "RELATED"
+      ],
+      [
+        18,
+        21,
+        "RELATED"
+      ],
+      [
+        19,
+        26,
+        "RELATED"
+      ],
+      [
+        20,
+        29,
+        "RELATED"
+      ]
+    ]
+  }
+}

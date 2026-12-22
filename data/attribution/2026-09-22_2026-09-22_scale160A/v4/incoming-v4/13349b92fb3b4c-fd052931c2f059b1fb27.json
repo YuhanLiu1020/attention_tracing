@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1932,
+    "completion_tokens": 103,
+    "total_tokens": 2035,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 652
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "SQL takes so long",
+        "name": "SQL Query Latency",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "It would be awesome if you could share more details on why the SQL takes so long (eg the shapes of SQL queries or # of SQL queries)…curious from the database perspective",
+        "ref": -1
+      }
+    ]
+  }
+}

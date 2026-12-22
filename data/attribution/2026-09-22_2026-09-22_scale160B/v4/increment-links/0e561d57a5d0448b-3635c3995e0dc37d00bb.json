@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1970,
+    "completion_tokens": 42,
+    "total_tokens": 2012,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 178
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Reasoning Models",
+        "Chain-of-Thought Serialization",
+        "将多步推理过程显式序列化为可追加记录以支持学习式搜索的机制。"
+      ]
+    ]
+  }
+}

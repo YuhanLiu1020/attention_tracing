@@ -1,0 +1,33 @@
+{
+  "unit_id": "2118071589820649723",
+  "at": "2026-12-21T06:50:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1371,
+    "completion_tokens": 112,
+    "total_tokens": 1483,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 347
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "polymorphic inference",
+        "name": "polymorphic inference",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We view this as the first step towards building for an increasingly polymorphic future. @simran_s_arora and I wrote a little blog on our view of polymorphic inference and the implications for our research agenda.",
+        "ref": -1
+      }
+    ]
+  }
+}

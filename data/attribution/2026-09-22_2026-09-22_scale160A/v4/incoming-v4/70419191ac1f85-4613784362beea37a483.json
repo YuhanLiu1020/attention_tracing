@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1953,
+    "completion_tokens": 83,
+    "total_tokens": 2036,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 673
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Infomax methods",
+        "name": "Infomax Representation Learning",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Infomax methods, like SVReg, SIGReg, VICReg...",
+        "ref": -1
+      }
+    ]
+  }
+}

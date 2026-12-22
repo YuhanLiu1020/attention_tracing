@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 496,
+    "completion_tokens": 65,
+    "total_tokens": 561,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 240
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini app",
+        "The amount of usage you have on Gemini app is substantially lower than on Antigravity."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Antigravity",
+        "The amount of usage you have on Gemini app is substantially lower than on Antigravity."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 511,
+    "completion_tokens": 93,
+    "total_tokens": 604,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 255
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "hardware virtualization",
+        "It needs to be isolated via hardware virtualization which is  not some band aid but goes a long way in protecting the host."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Compromising the runtime for easier support of polices etc is not a design choice I would make.",
+        "Compromising the runtime for easier support of polices etc is not a design choice I would make."
+      ]
+    ]
+  }
+}

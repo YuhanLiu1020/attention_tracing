@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 512,
+    "completion_tokens": 79,
+    "total_tokens": 591,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 256
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "finite MCMC steps",
+        "Instead of a hard constraint on consistency, finite MCMC steps basically reweights the base model by some function of the expert-prompted base model's distribution."
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "infinite mixing",
+        "With infinite mixing, they'd basically end up back at sampling from the base model."
+      ]
+    ]
+  }
+}

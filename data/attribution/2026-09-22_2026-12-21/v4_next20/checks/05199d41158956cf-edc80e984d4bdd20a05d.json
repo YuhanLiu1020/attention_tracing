@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 456,
+    "completion_tokens": 34,
+    "total_tokens": 490,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 200
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "emergent behaviors",
+        "the more we look at the data the more \"emergent behaviors\" are explained"
+      ]
+    ]
+  }
+}

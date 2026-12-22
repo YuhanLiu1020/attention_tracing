@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1956,
+    "completion_tokens": 94,
+    "total_tokens": 2050,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 676
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Montgomery conjectured sqrt(N) (ln ln ln N)² / ln N",
+        "name": "Montgomery conjecture",
+        "sector": "math",
+        "leaf": "theory",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Apparently Montgomery conjectured sqrt(N) (ln ln ln N)² / ln N .",
+        "ref": -1
+      }
+    ]
+  }
+}

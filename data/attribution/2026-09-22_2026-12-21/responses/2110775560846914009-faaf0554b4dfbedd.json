@@ -1,0 +1,61 @@
+{
+  "unit_id": "2110775560846914009",
+  "at": "2026-12-21T06:50:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1291,
+    "completion_tokens": 235,
+    "total_tokens": 1526,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 267
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Argon",
+        "name": "Gemini 4 Argon",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Argon has a similar performance profile on ARC-AGI-3 as Astra.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Astra",
+        "name": "Astra",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Argon has a similar performance profile on ARC-AGI-3 as Astra.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ARC-AGI-3",
+        "name": "ARC-AGI-3",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Argon has a similar performance profile on ARC-AGI-3 as Astra.",
+        "ref": -1
+      }
+    ]
+  }
+}

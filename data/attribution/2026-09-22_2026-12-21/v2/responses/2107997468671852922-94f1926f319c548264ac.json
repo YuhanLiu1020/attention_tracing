@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T10:41:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1534,
+    "completion_tokens": 332,
+    "total_tokens": 1866,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 382
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "cognitive consequences of programming",
+        "name": "cognitive consequences of programming",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "In the 80s, the \"cognitive consequences of programming\" was a major psychological research focus.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "general reasoning",
+        "name": "general reasoning transfer",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Students who learn programming become highly proficient at algorithmic thinking and coding, but these gains do not transfer to general cognitive tasks or unrelated problem-solving scenarios.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "intensive mathematical training",
+        "name": "mathematical training transfer",
+        "sector": "math",
+        "leaf": "math_reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Similarly, intensive mathematical training improves mathematical deduction and structural mapping, but does not increase an individual's baseline rate of skill acquisition in unrelated fields.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "General intelligence",
+        "name": "general intelligence",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "General intelligence seems to be a fundamental property of the brain rather than a skill you can train.",
+        "ref": -1
+      }
+    ]
+  }
+}

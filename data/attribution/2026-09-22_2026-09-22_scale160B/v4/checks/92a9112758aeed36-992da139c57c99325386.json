@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-21T14:58:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 522,
+    "completion_tokens": 55,
+    "total_tokens": 577,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 138
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "wilddet3d detector",
+        "Actually our wilddet3d detector is initiated from SAM3 and training with 3d grounding tasks"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

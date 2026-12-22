@@ -1,0 +1,61 @@
+{
+  "unit_id": "2109717813871128628",
+  "at": "2026-12-21T06:49:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1292,
+    "completion_tokens": 238,
+    "total_tokens": 1530,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 268
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Grounded Action Models",
+        "name": "Grounded Action Models",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Grounded Action Models code have been released!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "turn your tiny detection / grounding models into SOTA robotic policy",
+        "name": "grounding-to-robotic-policy",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We study how to turn your tiny detection / grounding models into SOTA robotic policy that better than pi0.5:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "pi0.5",
+        "name": "pi0.5",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "better than pi0.5",
+        "ref": -1
+      }
+    ]
+  }
+}

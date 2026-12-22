@@ -1,0 +1,55 @@
+{
+  "at": "2026-12-21T16:06:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 711,
+    "completion_tokens": 164,
+    "total_tokens": 875,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 327
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Carbon",
+        "Gemini 4 Carbon is now available in the Gemini API, @GoogleAIStudio, and @Antigravity (Google AI Ultra subscribers)."
+      ],
+      [
+        1,
+        "adopt",
+        1,
+        "Gemini 4 Carbon",
+        "I've been using it for past weeks for all my tasks (default is medium effort for me)."
+      ],
+      [
+        2,
+        "discuss",
+        2,
+        "Antigravity",
+        "Here is an example of that using /swarm in @Antigravity: turning 7 public planning PDFs (206 engineering drawings) into an interactive 3D reconstruction of our London Platform 37 office overnight from a single prompt."
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "context"
+      ],
+      [
+        5,
+        "context"
+      ],
+      [
+        6,
+        "context"
+      ]
+    ]
+  }
+}

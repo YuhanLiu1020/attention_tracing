@@ -1,0 +1,172 @@
+{
+  "at": "2026-12-22T03:25:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2968,
+    "completion_tokens": 973,
+    "total_tokens": 3941,
+    "prompt_tokens_details": {
+      "cached_tokens": 2304
+    },
+    "prompt_cache_hit_tokens": 2304,
+    "prompt_cache_miss_tokens": 664
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT-Ada",
+        "name": "GPT-Ada",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "GPT-Ada, the model in the @OpenAI Voyager program, made a better one in a weekend.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT-5.2",
+        "name": "GPT-5.2",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "In January, GPT-5.2 and Opus 4.5 couldn’t even make river solvers on their own.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Opus 4.5",
+        "name": "Opus 4.5",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "In January, GPT-5.2 and Opus 4.5 couldn’t even make river solvers on their own.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GPT-6 Astra",
+        "name": "GPT-6 Astra",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "mixed",
+        "relation": "external",
+        "evidence_quote": "In September, GPT-6 Astra could make river solvers but still couldn’t make a half-decent full poker bot.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "bet sizing",
+        "name": "Bet Size Optimization",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The model used that gradient to optimize the bet sizes the bot considers while also converging to the optimal probability of betting, calling, or folding.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI research",
+        "name": "AI Research Automation",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "What surprised me most was the new model’s ability to do interesting, original AI research.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open source",
+        "name": "Open Source",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I want to open source a world-class poker bot with the most generous license possible, so over the next couple weeks I plan to make an equally strong poker bot on my personal account and open-source the code and weights for anyone to learn from and use.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "GTO Wizard v2",
+        "name": "GTO Wizard v2",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Tidal7c beat GTO Wizard v2 by 2.1 bb/100 (95% CI of [+0.2, +3.9]).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "GTO Wizard v3",
+        "name": "GTO Wizard v3",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "H6-Policy beat GTO Wizard v3 by 1.3 bb/100 (95% CI of [+0.1, +2.5]).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "H6-Policy",
+        "name": "H6-Policy",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I then had the model make a policy network (H6-Policy) that imitates H6 as closely as possible and is cheap enough that it can run on CPU.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "GPT-Ada",
+        "name": "GPT-Ada",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "More on the Voyager program and GPT-Ada here:",
+        "ref": -1
+      }
+    ]
+  }
+}

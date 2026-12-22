@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:06:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2206,
+    "completion_tokens": 247,
+    "total_tokens": 2453,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048
+    },
+    "prompt_cache_hit_tokens": 2048,
+    "prompt_cache_miss_tokens": 158
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Robot Learning",
+        "Compositional Skill Learning",
+        "从训练数据或环境中组合构建机器人技能的学习方法。"
+      ],
+      [
+        1,
+        "NEST",
+        "Continual Learning",
+        "Continual Learning",
+        "跨时间持续学习新任务并保留已有能力。"
+      ],
+      [
+        2,
+        "NEST",
+        "Information Security",
+        "Linux Exploitation Techniques",
+        "针对 Linux 系统的漏洞利用与攻击技术。"
+      ],
+      [
+        3,
+        "NEST",
+        "Model Architectures",
+        "Attention Residuals",
+        "在注意力机制中引入残差连接的结构设计。"
+      ],
+      [
+        4,
+        "NEST",
+        "Model Architectures",
+        "Conv4 Branch Mixing",
+        "在分支输出相加前进行卷积混合的结构设计。"
+      ],
+      [
+        5,
+        "NEST",
+        "Post-Training Methods",
+        "On-Policy Distillation",
+        "用教师模型在策略采样上蒸馏学生模型的后训练方法。"
+      ],
+      [
+        6,
+        "NEST",
+        "Reinforcement Learning",
+        "Reinforcement Learning",
+        "通过奖励信号和交互优化策略的学习方法。"
+      ],
+      [
+        7,
+        "NEST",
+        "Post-Training Methods",
+        "On-Policy Distillation",
+        "用教师模型在策略采样上蒸馏学生模型的后训练方法。"
+      ],
+      [
+        8,
+        "NEST",
+        "Reinforcement Learning",
+        "Reinforcement Learning",
+        "通过奖励信号和交互优化策略的学习方法。"
+      ]
+    ]
+  }
+}

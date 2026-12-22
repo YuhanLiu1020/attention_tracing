@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:24:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 73,
+    "total_tokens": 582,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "decoding-aware losses",
+        "So it would be more precise to say we study sequence-level decoding-aware losses!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "teacher forcing",
+        "I agree the sequence-level NLL decomposes into a sum of token-level NLLs for AR models, naturally leading to teacher forcing."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1953,
+    "completion_tokens": 115,
+    "total_tokens": 2068,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 673
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "@waymo Ojai",
+        "name": "Waymo Ojai",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "I took a ride in a @waymo Ojai a couple weeks ago and I agree, the driving was jerky. Braking was rougher, even in easy situations like pulling over at the end of the ride.",
+        "ref": -1
+      }
+    ]
+  }
+}

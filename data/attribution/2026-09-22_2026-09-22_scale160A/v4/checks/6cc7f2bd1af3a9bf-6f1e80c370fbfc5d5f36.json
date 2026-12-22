@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:08:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 472,
+    "completion_tokens": 51,
+    "total_tokens": 523,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 216
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "model needs to check the output",
+        "the moment the model needs to check the output in between, it’s going to require you to break out of the program and wait in the model"
+      ]
+    ]
+  }
+}

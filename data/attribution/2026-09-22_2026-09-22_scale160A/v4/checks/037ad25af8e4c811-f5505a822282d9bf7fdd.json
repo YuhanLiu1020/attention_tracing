@@ -1,0 +1,44 @@
+{
+  "at": "2026-12-21T14:55:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 528,
+    "completion_tokens": 89,
+    "total_tokens": 617,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 144
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Keras",
+        "My agents were previously using Keras + JAX on Colab for this, but today I'm running Keras + MLX directly on my MacBook."
+      ],
+      [
+        3,
+        "adopt",
+        0,
+        "MLX",
+        "today I'm running Keras + MLX directly on my MacBook."
+      ],
+      [
+        4,
+        "context"
+      ]
+    ]
+  }
+}

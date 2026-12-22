@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:07:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 622,
+    "completion_tokens": 111,
+    "total_tokens": 733,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 238
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AI Benchmarks",
+        "I think many people are using AI Benchmarks incorrectly, including as a replacement for product-specific evals."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "product-specific evals",
+        "I think many people are using AI Benchmarks incorrectly, including as a replacement for product-specific evals."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "audit a benchmark",
+        "In this post, we describe how you can quickly audit a benchmark and come to your own conclusions on how to best use them."
+      ]
+    ]
+  }
+}

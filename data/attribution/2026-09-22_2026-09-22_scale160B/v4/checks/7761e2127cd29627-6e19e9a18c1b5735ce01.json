@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:23:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 541,
+    "completion_tokens": 40,
+    "total_tokens": 581,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 157
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "large-scale open-source projects",
+        "Sorry to be a downer, but it’s actually quite harmful for large-scale open-source projects."
+      ]
+    ]
+  }
+}

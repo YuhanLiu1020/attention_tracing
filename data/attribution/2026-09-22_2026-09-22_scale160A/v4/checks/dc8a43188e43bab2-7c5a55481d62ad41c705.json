@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 544,
+    "completion_tokens": 141,
+    "total_tokens": 685,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 160
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "RL is so damn sample inefficient",
+        "Point is: post training is so insanely expensive because RL is so damn sample inefficient."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "post training is so insanely expensive",
+        "Point is: post training is so insanely expensive because RL is so damn sample inefficient."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "RL is so damn sample inefficient",
+        "Point is: post training is so insanely expensive because RL is so damn sample inefficient."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "systems that prove theorems aren't auto-regressive",
+        "And no, the systems that prove theorems aren't auto-regressive."
+      ]
+    ]
+  }
+}

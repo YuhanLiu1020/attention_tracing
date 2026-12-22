@@ -1,0 +1,47 @@
+{
+  "unit_id": "2102438002089927009",
+  "at": "2026-12-21T06:49:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1215,
+    "completion_tokens": 167,
+    "total_tokens": 1382,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 191
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Opus 5.5",
+        "name": "Opus 5.5",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Not only is Opus 5.5 much more token efficient, we've also lowered the costs!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "token efficient",
+        "name": "token efficiency",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Not only is Opus 5.5 much more token efficient, we've also lowered the costs!",
+        "ref": -1
+      }
+    ]
+  }
+}

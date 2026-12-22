@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 448,
+    "completion_tokens": 30,
+    "total_tokens": 478,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 192
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "distill",
+        "Slowly i distill florian’s setup for my own computer"
+      ]
+    ]
+  }
+}

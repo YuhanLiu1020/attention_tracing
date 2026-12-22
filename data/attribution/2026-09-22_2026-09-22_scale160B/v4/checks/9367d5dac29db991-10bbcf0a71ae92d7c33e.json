@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-21T15:25:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 557,
+    "completion_tokens": 108,
+    "total_tokens": 665,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 173
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "DeepSeek Flash",
+        "the new DeepSeek Flash is quite good"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "qwen 4 35b",
+        "qwen 4 35b just dropped - requires I think 24GB local gpu ram though"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "24GB local gpu ram",
+        "requires I think 24GB local gpu ram though"
+      ]
+    ]
+  }
+}

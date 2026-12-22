@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:02:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2227,
+    "completion_tokens": 246,
+    "total_tokens": 2473,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 947
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Carbon-X",
+        "name": "Carbon-X",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We trained a model called Carbon-X on FineDNA and it performs well on specialised tasks like variant effect prediction",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "dataset",
+        "surface": "FineDNA",
+        "name": "FineDNA",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "We trained a model called Carbon-X on FineDNA",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "gpt-6.1-sol",
+        "name": "gpt-6.1-sol",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "If you want something more general, I'd currently suggest gpt-6.1-sol: it was by far the least likely to refuse legitimate requests :)",
+        "ref": -1
+      }
+    ]
+  }
+}

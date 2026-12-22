@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1969,
+    "completion_tokens": 39,
+    "total_tokens": 2008,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 177
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Robot Control",
+        "Replay Re-Query Masking",
+        "机器人控制中在首次回放后再次查询并屏蔽重复查询的机制。"
+      ]
+    ]
+  }
+}

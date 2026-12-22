@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:54:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2221,
+    "completion_tokens": 335,
+    "total_tokens": 2556,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 941
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "abstract representations of natural phenomena",
+        "name": "Abstract State Representations",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Every field of science uses abstract representations of natural phenomena that ignore many details about the underlying state of the system.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "phenomenological models",
+        "name": "Phenomenological Models",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "They have phenomenological models that allow them to predict without going all the way to quantum mechanics.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "computational fluid dynamics",
+        "name": "Computational Fluid Dynamics",
+        "sector": "physics",
+        "leaf": "physics_simulation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "In fact computational fluid dynamics is entirely based on the idea of predicting in abstract representation space, and ignoring/eliminating almost all the information about the actual state of the system.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "entropy",
+        "name": "Entropy",
+        "sector": "physics",
+        "leaf": "physics_simulation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Physicists even have a name for the part of the state information they choose to ignore: entropy.",
+        "ref": -1
+      }
+    ]
+  }
+}

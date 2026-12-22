@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2273,
+    "completion_tokens": 263,
+    "total_tokens": 2536,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 353
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Safety",
+        "Irreversible Action Risk",
+        "数字环境中可能造成不可逆后果的动作风险边界。"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Safety",
+        "High Refusal Rate",
+        "模型因过度拒绝导致任务准确率波动和可用性下降的风险。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Safety",
+        "Loss of Control Risk",
+        "智能体或模型行为偏离人类控制与约束的风险。"
+      ],
+      [
+        3,
+        "NEST",
+        "AI Safety",
+        "AI Existential Risk",
+        "AI 发展可能威胁人类长期存续的风险判断。"
+      ],
+      [
+        4,
+        "NEST",
+        "AI Safety",
+        "Existential Risk",
+        "技术或智能发展对人类长期存续构成的风险。"
+      ],
+      [
+        5,
+        "NEST",
+        "Machine Intelligence",
+        "Intelligence Control Correlation",
+        "智能水平与支配或控制倾向之间相关性的判断。"
+      ],
+      [
+        6,
+        "NEST",
+        "Machine Intelligence",
+        "AI Control Assumption",
+        "关于智能体是否因智能而倾向控制或支配人类的假设。"
+      ],
+      [
+        7,
+        "NEST",
+        "Machine Intelligence",
+        "Bayesian Nonparametrics",
+        "贝叶斯非参数模型与推断方法。"
+      ],
+      [
+        8,
+        "NEST",
+        "Machine Intelligence",
+        "Gaussian Processes",
+        "高斯过程模型及其推断方法。"
+      ],
+      [
+        9,
+        "NEST",
+        "AI Safety",
+        "AI Safety Guardrails",
+        "部署 AI 系统时用于限制风险行为的防护与约束机制。"
+      ]
+    ]
+  }
+}

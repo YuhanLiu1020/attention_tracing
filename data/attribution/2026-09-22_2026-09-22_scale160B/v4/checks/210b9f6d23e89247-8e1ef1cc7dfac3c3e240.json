@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:24:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 573,
+    "completion_tokens": 57,
+    "total_tokens": 630,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 189
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "whole model megakernels",
+        "However, while whole model megakernels are a helpful abstraction, we’ve found that they overcomplicate and are not always an ideal optimization target."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

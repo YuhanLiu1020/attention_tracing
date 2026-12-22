@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:07:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2073,
+    "completion_tokens": 101,
+    "total_tokens": 2174,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 153
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Research Economics",
+        "RD Economic Share",
+        "研发投入占经济总量随时间变化的份额与趋势。"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Economics",
+        "App Store Tax",
+        "应用商店对数字交易收取的平台分成与渠道费用。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Economics",
+        "ARR Reporting",
+        "企业年度经常性收入的统计口径与披露方式。"
+      ],
+      [
+        3,
+        "NEST",
+        "AI Economics",
+        "API Credit Costs",
+        "模型 API 调用按额度计费的使用成本。"
+      ]
+    ]
+  }
+}

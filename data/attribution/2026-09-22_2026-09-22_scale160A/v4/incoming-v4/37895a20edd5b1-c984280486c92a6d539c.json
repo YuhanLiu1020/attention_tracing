@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:54:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2009,
+    "completion_tokens": 328,
+    "total_tokens": 2337,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 729
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "convolutional nets",
+        "name": "Convolutional Neural Networks",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Most of them use a technology I invented (convolutional nets).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Automatic Emergency Braking Systems",
+        "name": "Automatic Emergency Braking",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Automatic Emergency Braking Systems already save millions of lives by reducing frontal collisions by 40%.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "automatic mammography screening",
+        "name": "Automatic Mammography Screening",
+        "sector": "bio",
+        "leaf": "clinical_ai",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Same for automatic mammography screening.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "defective \"world model\"",
+        "name": "World Model Defects",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But given his defective \"world model\" and sense of morality, he is too rich, powerful, and influential for his own good and for ours.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "at": "2026-12-21T15:24:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 680,
+    "completion_tokens": 190,
+    "total_tokens": 870,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 296
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "deep research skill",
+        "We built an experimental deep research skill for Gemini 4 Neon, turning coding agents into researchers 🚀"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Subagents: parallel search or browser, 8-12 step cap",
+        "Subagents: parallel search or browser, 8-12 step cap"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Sources: primary filings and PDFs, no search snippets",
+        "Sources: primary filings and PDFs, no search snippets"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Speed: cancel stalled workers, max 1 follow-up",
+        "Speed: cancel stalled workers, max 1 follow-up"
+      ],
+      [
+        4,
+        "experiment",
+        0,
+        "hundreds of blind evals",
+        "It's 16 lines, preferred over 90% of the time vs no skill in hundreds of blind evals."
+      ],
+      [
+        5,
+        "context"
+      ],
+      [
+        6,
+        "mention"
+      ]
+    ]
+  }
+}

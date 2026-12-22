@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:53:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 554,
+    "completion_tokens": 142,
+    "total_tokens": 696,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 298
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "imitation learning",
+        "Haha, this is way worse performance than a simple ConvNet trained by imitation learning, as several groups demonstrated about 10 years ago."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "autonomous vehicles",
+        "People then immediately fooled into thinking that full autonomous vehicles were just around the corner."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "L5 AV",
+        "There has been progress, but we're still far from L5 AV."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "a car learning to drive in a few hours of practice",
+        "And we're clearly far from a car learning to drive in a few hours of practice like a teenager."
+      ]
+    ]
+  }
+}

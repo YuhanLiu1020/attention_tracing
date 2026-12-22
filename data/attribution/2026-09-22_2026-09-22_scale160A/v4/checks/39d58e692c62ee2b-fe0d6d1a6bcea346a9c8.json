@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:21:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 555,
+    "completion_tokens": 69,
+    "total_tokens": 624,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 171
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "FLA v0.6.0",
+        "Alongside K3.1 comes FLA v0.6.0! 💪\nGrateful to the open-source community for helping bring faster kernels, more backends, and better KDA."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

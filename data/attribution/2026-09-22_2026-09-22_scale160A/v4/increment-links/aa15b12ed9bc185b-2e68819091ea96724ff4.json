@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:04:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1998,
+    "completion_tokens": 71,
+    "total_tokens": 2069,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 206
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Compression",
+        "GGUF Finetuning",
+        "在低内存条件下对量化模型权重进行微调的方法。"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Compression",
+        "SSD RAM Offloading",
+        "将模型权重或优化器状态在 SSD 与 RAM 间卸载以降低显存占用的机制。"
+      ]
+    ]
+  }
+}

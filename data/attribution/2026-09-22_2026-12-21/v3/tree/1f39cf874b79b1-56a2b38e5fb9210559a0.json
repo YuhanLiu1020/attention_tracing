@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-21T11:33:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1310,
+    "completion_tokens": 187,
+    "total_tokens": 1497,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 926
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "MERGE",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement"
+      ],
+      [
+        1,
+        "NEST",
+        "Recursive Self-Improvement",
+        "Model Self-Verification"
+      ],
+      [
+        2,
+        "NEST",
+        "World Models",
+        "Iterated Reality Contact"
+      ],
+      [
+        3,
+        "NEST",
+        "Spatial Perception",
+        "Egocentric RGB-D Perception"
+      ],
+      [
+        4,
+        "NEST",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement Evaluation"
+      ],
+      [
+        5,
+        "NEST",
+        "Training Data",
+        "Real-to-Sim-to-Real GPT"
+      ],
+      [
+        6,
+        "NEST",
+        "Recursive Self-Improvement",
+        "Model Self-Retrospection"
+      ],
+      [
+        7,
+        "NEST",
+        "Spatial Perception",
+        "Egocentric Vision"
+      ],
+      [
+        8,
+        "NEST",
+        "Multimodal Learning",
+        "Real-Time Multimodal Interaction"
+      ],
+      [
+        9,
+        "NEST",
+        "Recursive Self-Improvement",
+        "Recursive Self-Improvement Bottleneck"
+      ]
+    ]
+  }
+}

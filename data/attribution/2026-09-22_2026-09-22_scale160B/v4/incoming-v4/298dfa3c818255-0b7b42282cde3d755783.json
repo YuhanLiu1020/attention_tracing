@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:55:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1967,
+    "completion_tokens": 171,
+    "total_tokens": 2138,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 687
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "AI evals when traces contain sensitive data",
+        "name": "Sensitive Trace Evaluation",
+        "sector": "safety",
+        "leaf": "privacy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Q: How can I do AI evals when traces contain sensitive data?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "redaction and synthetic data",
+        "name": "Trace Redaction Synthetic Data",
+        "sector": "foundation",
+        "leaf": "synthetic_data",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "A: Four approaches: negotiate access to a defined scope, work with authorized experts, redaction and synthetic data.",
+        "ref": -1
+      }
+    ]
+  }
+}

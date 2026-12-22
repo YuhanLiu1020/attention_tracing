@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1962,
+    "completion_tokens": 96,
+    "total_tokens": 2058,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 682
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "evals-skills",
+        "name": "evals-skills",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I recommend grabbing these skills that @sh_reya and I created and at the very least doing an /eval-audit of your existing pipeline.",
+        "ref": -1
+      }
+    ]
+  }
+}

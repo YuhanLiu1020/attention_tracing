@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2225,
+    "completion_tokens": 258,
+    "total_tokens": 2483,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 433
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Generative Media",
+        "Interactive Systems",
+        "面向视觉、视频等生成内容与用户交互的系统。"
+      ],
+      [
+        1,
+        "NEST",
+        "Open Research",
+        "Formal Reviewer Rating System",
+        "对研究评审进行正式评分与比较的机制。"
+      ],
+      [
+        2,
+        "MERGE",
+        "Test-Time Compute",
+        "Test-Time Compute",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Reasoning Models",
+        "Neurosymbolic Reasoning",
+        "结合神经网络与符号推理的模型推理方式。"
+      ],
+      [
+        4,
+        "NEST",
+        "Test-Time Compute",
+        "Test-Time Search",
+        "在推理时通过搜索探索候选答案的策略。"
+      ],
+      [
+        5,
+        "NEST",
+        "Information Security",
+        "Polynomial Time Integer Factoring",
+        "利用模型或算法在多项式时间内分解整数以突破密码学基础。"
+      ],
+      [
+        6,
+        "NEST",
+        "Reasoning Models",
+        "System 1 Fast Model",
+        "以快速直觉式生成完成推理的模型机制。"
+      ],
+      [
+        7,
+        "NEST",
+        "Reasoning Models",
+        "System 2 Slow Reasoning",
+        "以慢速多步推理完成复杂任务的模型机制。"
+      ],
+      [
+        8,
+        "NEST",
+        "Reasoning Models",
+        "Latent Reasoning",
+        "在模型内部表示或权重中进行隐式推理的机制。"
+      ],
+      [
+        9,
+        "NEST",
+        "Machine Intelligence",
+        "Human Cognition Expansion",
+        "利用模型帮助人类扩展概念与推理工具的能力。"
+      ]
+    ]
+  }
+}

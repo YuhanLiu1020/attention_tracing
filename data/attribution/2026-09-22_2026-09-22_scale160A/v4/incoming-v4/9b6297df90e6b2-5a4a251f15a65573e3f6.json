@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-21T14:53:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2024,
+    "completion_tokens": 561,
+    "total_tokens": 2585,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 744
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Keras",
+        "name": "Keras",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "New pluggable backend plan, upcoming MLX and PaddlePaddle backends; new backends are installed as add-on libraries",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pluggable backend",
+        "name": "Pluggable Backend Architecture",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "New pluggable backend plan, upcoming MLX and PaddlePaddle backends; new backends are installed as add-on libraries",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "backend-agnostic implementations",
+        "name": "Backend-Agnostic Operator Implementation",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Reducing number of ops needed to ship new backends; adding backend-agnostic implementations of all secondary ops",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "unit testing",
+        "name": "Operator Unit Testing",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Streamlining unit testing for new ops; a single harness can now test all ops functionality like casting consistency, etc.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "KerasHub",
+        "name": "KerasHub",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Lots of new models available in KerasHub",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "tf-text preprocessing",
+        "name": "tf-text Preprocessing",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Moving KerasHub away from tf-text preprocessing and adopting PyGrain instead",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "PyGrain",
+        "name": "PyGrain",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Moving KerasHub away from tf-text preprocessing and adopting PyGrain instead",
+        "ref": -1
+      }
+    ]
+  }
+}

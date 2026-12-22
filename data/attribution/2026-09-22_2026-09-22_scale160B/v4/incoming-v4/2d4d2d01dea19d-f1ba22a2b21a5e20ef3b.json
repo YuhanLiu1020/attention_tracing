@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:59:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1903,
+    "completion_tokens": 73,
+    "total_tokens": 1976,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 623
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "video gen backbone",
+        "name": "Video Generation Backbone",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Wander which video gen backbone it use?",
+        "ref": -1
+      }
+    ]
+  }
+}

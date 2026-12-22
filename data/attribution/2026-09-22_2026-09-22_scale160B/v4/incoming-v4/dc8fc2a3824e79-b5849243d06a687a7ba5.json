@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1930,
+    "completion_tokens": 85,
+    "total_tokens": 2015,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 650
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "annotations that ensure tests aren't overly specific",
+        "name": "Test Specificity Annotation",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We do have annotations that ensure tests aren't overly specific, see paper",
+        "ref": -1
+      }
+    ]
+  }
+}

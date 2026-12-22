@@ -1,0 +1,169 @@
+{
+  "version": "r2",
+  "entities": [
+    [
+      "company",
+      "OpenAI",
+      "@openai"
+    ],
+    [
+      "company",
+      "Anthropic",
+      "@AnthropicAI"
+    ],
+    [
+      "company",
+      "NVIDIA",
+      "@nvidia",
+      "@NVIDIAAI"
+    ],
+    [
+      "company",
+      "World Labs",
+      "@theworldlabs"
+    ],
+    [
+      "company",
+      "Together AI",
+      "@togethercompute",
+      "Together Compute"
+    ],
+    [
+      "company",
+      "AMD",
+      "@AMD"
+    ],
+    [
+      "company",
+      "Google",
+      "@Google"
+    ],
+    [
+      "project",
+      "SWE-agent",
+      "sweagent"
+    ],
+    [
+      "project",
+      "mini-swe-agent",
+      "minisweagent"
+    ],
+    [
+      "project",
+      "SWE-sweep",
+      "SWEsweep"
+    ],
+    [
+      "project",
+      "vLLM",
+      "@vllm_project"
+    ],
+    [
+      "project",
+      "SGLang",
+      "@sgl_project"
+    ],
+    [
+      "product",
+      "Claude Code",
+      "ClaudeCode"
+    ],
+    [
+      "product",
+      "Codex",
+      "OpenAI Codex"
+    ],
+    [
+      "project",
+      "KerasHub",
+      "Keras Hub"
+    ],
+    [
+      "model",
+      "BLIP-3D",
+      "BLIP3D"
+    ],
+    [
+      "model",
+      "WildTrack3D",
+      "WildTrack 3D"
+    ],
+    [
+      "model",
+      "WildDet3D",
+      "WildDet 3D"
+    ],
+    [
+      "model",
+      "GR00T 2",
+      "GR00T-2"
+    ],
+    [
+      "model",
+      "Molmo 3",
+      "Molmo3"
+    ],
+    [
+      "model",
+      "GPT-6.3",
+      "GPT 6.3"
+    ],
+    [
+      "model",
+      "Opus 5.5",
+      "Claude Opus 5.5"
+    ],
+    [
+      "model",
+      "Gemini 4 Argon"
+    ],
+    [
+      "model",
+      "GPT-6.3 Astra"
+    ],
+    [
+      "topic",
+      "test-time compute scaling",
+      "scaling test-time compute"
+    ],
+    [
+      "topic",
+      "context compaction",
+      "context compression via compaction"
+    ],
+    [
+      "topic",
+      "speculative decoding",
+      "speculative decode"
+    ]
+  ],
+  "promotions": [],
+  "typed_overrides": [
+    {
+      "from": "project",
+      "alias": "WildTrack3D",
+      "to": "model"
+    },
+    {
+      "from": "project",
+      "alias": "WildDet3D",
+      "to": "model"
+    },
+    {
+      "from": "product",
+      "alias": "KerasHub",
+      "to": "project"
+    }
+  ],
+  "ambiguous": [
+    "mini",
+    "LRMs",
+    "VLA",
+    "WAM",
+    "GPT models",
+    "GPT variants",
+    "robotics data engine",
+    "the model",
+    "our model"
+  ]
+}

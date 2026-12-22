@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:22:02Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1952,
+    "completion_tokens": 170,
+    "total_tokens": 2122,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 672
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "optimising model training on clusters",
+        "name": "Cluster Training Optimization",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "the ultra scale book is about optimising model training on clusters",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "data and evals",
+        "name": "Training Data and Evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "the smol book is more focused on the full recipe, especially data and evals, which tend to be left out in most technical content",
+        "ref": -1
+      }
+    ]
+  }
+}

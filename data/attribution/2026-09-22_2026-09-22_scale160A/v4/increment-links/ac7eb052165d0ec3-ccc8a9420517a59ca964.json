@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T16:04:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2074,
+    "completion_tokens": 155,
+    "total_tokens": 2229,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 154
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Applications",
+        "Automated Labs",
+        "智能体在实验室中自主执行实验流程与科研操作的应用。"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Safety",
+        "Automated Red Teaming",
+        "用自动化智能体系统发现模型或系统安全漏洞与越狱行为的评测防护方法。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Safety",
+        "Jailbreak Discovery",
+        "发现可绕过模型安全约束的越狱提示或攻击方式。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Applications",
+        "Automated Research Scientist",
+        "智能体自主承担科研问题提出、实验设计与结论更新的研究任务应用。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Applications",
+        "Automated Research Loop",
+        "智能体在科研中迭代提问、假设、实验与信念更新的闭环流程。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:03:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 541,
+    "completion_tokens": 58,
+    "total_tokens": 599,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 157
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AI agents",
+        "what happens to data analytics once AI agents can do almost all engineering and knowledge work?"
+      ],
+      [
+        1,
+        "discuss",
+        2,
+        "SQL with AI functions",
+        "One idea I briefly discuss is extending SQL with AI functions."
+      ]
+    ]
+  }
+}

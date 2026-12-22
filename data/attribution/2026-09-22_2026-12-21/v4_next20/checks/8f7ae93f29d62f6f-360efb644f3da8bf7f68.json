@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 475,
+    "completion_tokens": 43,
+    "total_tokens": 518,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 219
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "sim-to-sim gap",
+        "We expose and show how to mitigate sim-to-sim gap in our COLM 2026 paper on RL environments."
+      ]
+    ]
+  }
+}

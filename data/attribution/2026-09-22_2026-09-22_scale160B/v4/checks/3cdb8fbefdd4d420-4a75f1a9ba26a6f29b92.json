@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:01:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 464,
+    "completion_tokens": 31,
+    "total_tokens": 495,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 208
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "continual learning",
+        "We are going to need an L0.5 for continual learning"
+      ]
+    ]
+  }
+}

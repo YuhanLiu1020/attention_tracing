@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:40:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1437,
+    "completion_tokens": 244,
+    "total_tokens": 1681,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 285
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Transformers",
+        "name": "Transformers",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Transformers are a generic computing substrate.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "fluid intelligence",
+        "name": "fluid intelligence",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Once upon a time they were trained to be transductive, resulting in zero fluid intelligence, and now they are trained to be inductive, resulting in substantial fluid intelligence.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LRMs",
+        "name": "LRMs",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "LRMs are a *new idea* from 2024, implemented on top of an older computing substrate, which is how things usually go",
+        "ref": -1
+      }
+    ]
+  }
+}

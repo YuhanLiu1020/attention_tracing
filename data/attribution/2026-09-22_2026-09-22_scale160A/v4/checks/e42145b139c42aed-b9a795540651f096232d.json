@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:08:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 519,
+    "completion_tokens": 41,
+    "total_tokens": 560,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 135
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Antigravity",
+        "We shipped a new interface for knowledge work on Antigravity backed by the same agent."
+      ],
+      [
+        1,
+        "unclear"
+      ]
+    ]
+  }
+}

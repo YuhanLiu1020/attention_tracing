@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2290,
+    "completion_tokens": 313,
+    "total_tokens": 2603,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 370
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "BPE Tokenization",
+        "分词器训练与词表切分机制，区别于模型内部网络结构。"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "Gated DeltaNet-2",
+        "带门控的线性注意力状态更新架构，区别于通用 Transformer 结构。"
+      ],
+      [
+        2,
+        "NEST",
+        "Model Architectures",
+        "Erase Gate",
+        "状态更新中控制遗忘的门控机制，区别于写入门控。"
+      ],
+      [
+        3,
+        "NEST",
+        "Model Architectures",
+        "Write Gate",
+        "状态更新中控制写入的门控机制，区别于擦除门控。"
+      ],
+      [
+        4,
+        "NEST",
+        "Model Architectures",
+        "GDN-2 Update Rule",
+        "门控 DeltaNet-2 的状态更新规则，区别于单门控更新。"
+      ],
+      [
+        5,
+        "NEST",
+        "Model Architectures",
+        "Non-Destructive Channel Write",
+        "不先擦除即可写入通道的状态更新能力，区别于破坏性写入。"
+      ],
+      [
+        6,
+        "NEST",
+        "Model Architectures",
+        "Convolutional Neural Networks",
+        "卷积神经网络结构，区别于 Transformer 架构。"
+      ],
+      [
+        7,
+        "NEST",
+        "Model Architectures",
+        "FG2 GDN",
+        "FG²-GDN+ 门控状态更新架构，区别于 Gated DeltaNet-2。"
+      ],
+      [
+        8,
+        "NEST",
+        "Model Architectures",
+        "Write Without Erase Limitation",
+        "限制先擦除再写入的状态更新约束，区别于非破坏性写入。"
+      ],
+      [
+        9,
+        "NEST",
+        "Model Architectures",
+        "Step Norm Growth",
+        "状态更新步长范数增长条件，区别于门控写入机制。"
+      ]
+    ]
+  }
+}

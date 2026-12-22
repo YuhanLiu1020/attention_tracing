@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-22T03:25:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1172,
+    "completion_tokens": 294,
+    "total_tokens": 1466,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 788
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        3,
+        "open AI foundation models",
+        "A diverse choice of AI assistants can only be achieved if there exist high-performance free and open AI foundation models."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "market dominance in AI",
+        "The biggest dangers of market dominance in AI are not the ones you think."
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "proprietary AI assistants",
+        "The main danger of AI today is to let a handful of secretive companies control our citizen's information diet through their proprietary AI assistants."
+      ],
+      [
+        3,
+        "discuss",
+        5,
+        "Nvidia",
+        "Nvidia and HuggingFace have been some of the strongest supporters of open source/open weight foundation models."
+      ],
+      [
+        4,
+        "discuss",
+        5,
+        "HuggingFace",
+        "Nvidia and HuggingFace have been some of the strongest supporters of open source/open weight foundation models."
+      ],
+      [
+        5,
+        "discuss",
+        5,
+        "Anthropic",
+        "Their main opponent has been Anthropic, which lobbies government officials, including members of your own party, to ban open models."
+      ],
+      [
+        6,
+        "discuss",
+        6,
+        "safety",
+        "They claim it's about safety. But it's really about the control of what information and knowledge people are granted access to."
+      ],
+      [
+        7,
+        "build",
+        10,
+        "Project Tapestry",
+        "Earlier this year, I helped launch an international coalition to build and distribute high-performance open source/open weight AI foundation models.\nIt's called Project Tapestry:"
+      ]
+    ]
+  }
+}

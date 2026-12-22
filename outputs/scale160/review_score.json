@@ -1,0 +1,11 @@
+{
+  "total": 61,
+  "reviewed": 0,
+  "signal_sample": {
+    "counts": {},
+    "precision": null,
+    "recall": null
+  },
+  "error_stages": {},
+  "results": []
+}

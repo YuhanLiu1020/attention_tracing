@@ -1,0 +1,33 @@
+{
+  "unit_id": "2134308977169007027",
+  "at": "2026-12-21T06:50:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1242,
+    "completion_tokens": 85,
+    "total_tokens": 1327,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 218
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "compacts automatically at 90% of the context window",
+        "name": "context compaction",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Yup it compacts automatically at 90% of the context window",
+        "ref": -1
+      }
+    ]
+  }
+}

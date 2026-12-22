@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T10:42:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 689,
+    "completion_tokens": 161,
+    "total_tokens": 850,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 305
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Reflex",
+        "Presenting Reflex: Visually Grounded Reactive Humanoid Control at CoRL today! Our work explores  reactive tasks like catching a flying boxes with egocentric-vision from a real Unitee G1"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Visually Grounded Reactive Humanoid Control",
+        "Presenting Reflex: Visually Grounded Reactive Humanoid Control at CoRL today! Our work explores  reactive tasks like catching a flying boxes with egocentric-vision from a real Unitee G1"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "catching a flying boxes with egocentric-vision",
+        "Our work explores  reactive tasks like catching a flying boxes with egocentric-vision from a real Unitee G1"
+      ]
+    ]
+  }
+}

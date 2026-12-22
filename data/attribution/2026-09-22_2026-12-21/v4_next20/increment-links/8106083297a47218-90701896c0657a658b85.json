@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2191,
+    "completion_tokens": 157,
+    "total_tokens": 2348,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 399
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Harnesses",
+        "Long-Horizon Agent Harnesses",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Loop",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Harnesses",
+        "Loop Judge",
+        ""
+      ]
+    ]
+  }
+}

@@ -1,0 +1,2393 @@
+[
+  {
+    "researcher_id": "xid_727974502404083712",
+    "handle": "tensor_rotator",
+    "conversation_id": "2102438002089927009",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "inference_engine",
+    "created_at": "2026-09-22T16:40:55Z",
+    "evidence_events": [
+      "2102438002089927009-1"
+    ],
+    "topic_id": "infra/inference_engine"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2102538074781556785",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "spatial_intelligence",
+    "created_at": "2026-09-22T23:18:34Z",
+    "evidence_events": [
+      "2102538074781556785-2"
+    ],
+    "topic_id": "robotics/spatial_intelligence"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2102538074781556785",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "robot_learning",
+    "created_at": "2026-09-22T23:18:34Z",
+    "evidence_events": [
+      "2102538074781556785-3"
+    ],
+    "topic_id": "robotics/robot_learning"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2102538074781556785",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "multimodal",
+    "created_at": "2026-09-23T17:47:48Z",
+    "evidence_events": [
+      "2102817220267250035-2"
+    ],
+    "topic_id": "foundation/multimodal"
+  },
+  {
+    "researcher_id": "xid_727974502404083712",
+    "handle": "tensor_rotator",
+    "conversation_id": "2103238002860515559",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "ai_safety",
+    "created_at": "2026-09-24T21:39:50Z",
+    "evidence_events": [
+      "2103238002860515559-0"
+    ],
+    "topic_id": "safety/ai_safety"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2103338592672362566",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_automation",
+    "created_at": "2026-09-25T04:19:33Z",
+    "evidence_events": [
+      "2103338592672362566-0"
+    ],
+    "topic_id": "coding/software_automation"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2104598248501699067",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "coding_agents",
+    "created_at": "2026-09-28T15:44:58Z",
+    "evidence_events": [
+      "2104598248501699067-0",
+      "2104598248501699067-1"
+    ],
+    "topic_id": "coding/coding_agents"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2104598248501699067",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "reasoning",
+    "created_at": "2026-09-28T15:55:32Z",
+    "evidence_events": [
+      "2104600909003330036-0",
+      "2104618607821090924-0",
+      "2104618607821090924-1",
+      "2104618607821090924-2"
+    ],
+    "topic_id": "reasoning/reasoning"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2104993851903815978",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "model_evaluation",
+    "created_at": "2026-09-29T17:56:57Z",
+    "evidence_events": [
+      "2104993851903815978-0"
+    ],
+    "topic_id": "foundation/model_evaluation"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2105113368818487780",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "robot_learning",
+    "created_at": "2026-09-30T01:51:52Z",
+    "evidence_events": [
+      "2105113368818487780-1",
+      "2105113368818487780-2",
+      "2105113368818487780-3"
+    ],
+    "topic_id": "robotics/robot_learning"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2105348153880789179",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "model_evaluation",
+    "created_at": "2026-09-30T17:24:50Z",
+    "evidence_events": [
+      "2105348153880789179-0",
+      "2105348153880789179-1"
+    ],
+    "topic_id": "foundation/model_evaluation"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2105348153880789179",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_evaluation",
+    "created_at": "2026-09-30T17:24:50Z",
+    "evidence_events": [
+      "2105348153880789179-2",
+      "2105348153880789179-3"
+    ],
+    "topic_id": "coding/software_evaluation"
+  },
+  {
+    "researcher_id": "xid_1284351286129815553",
+    "handle": "kim__minseon",
+    "conversation_id": "2105452581258756319",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "context_engineering",
+    "created_at": "2026-10-01T00:19:47Z",
+    "evidence_events": [
+      "2105452581258756319-1"
+    ],
+    "topic_id": "agents/context_engineering"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2105670833574465933",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_automation",
+    "created_at": "2026-10-01T14:47:02Z",
+    "evidence_events": [
+      "2105670833574465933-0",
+      "2105670833574465933-1"
+    ],
+    "topic_id": "coding/software_automation"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2105670833574465933",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_evaluation",
+    "created_at": "2026-10-01T14:47:02Z",
+    "evidence_events": [
+      "2105670833574465933-3",
+      "2105738978678730767-0",
+      "2105738978678730767-1"
+    ],
+    "topic_id": "coding/software_evaluation"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2105670842105672101",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "coding_agents",
+    "created_at": "2026-10-01T14:47:06Z",
+    "evidence_events": [
+      "2105670847847399517-1"
+    ],
+    "topic_id": "coding/coding_agents"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2105670842105672101",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "reasoning",
+    "created_at": "2026-10-01T14:47:06Z",
+    "evidence_events": [
+      "2105670847847399517-2"
+    ],
+    "topic_id": "reasoning/reasoning"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2105670833574465933",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "orchestration",
+    "created_at": "2026-10-01T15:40:44Z",
+    "evidence_events": [
+      "2105684348158746754-0",
+      "2105767501716176904-3"
+    ],
+    "topic_id": "agents/orchestration"
+  },
+  {
+    "researcher_id": "xid_1388977636618080256",
+    "handle": "johnschulman2",
+    "conversation_id": "2105698776879100225",
+    "layer": "产业与生态",
+    "sector": "industry",
+    "leaf": "open_source",
+    "created_at": "2026-10-01T17:48:51Z",
+    "evidence_events": [
+      "2105716587567497473-0"
+    ],
+    "topic_id": "industry/open_source"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2105694558751453686",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_evaluation",
+    "created_at": "2026-10-01T18:07:16Z",
+    "evidence_events": [
+      "2105721221161664862-0"
+    ],
+    "topic_id": "coding/software_evaluation"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2105729206273634696",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "reasoning",
+    "created_at": "2026-10-01T18:38:59Z",
+    "evidence_events": [
+      "2105729206273634696-0",
+      "2105729206273634696-1",
+      "2105729206273634696-2",
+      "2105755694368723074-0",
+      "2105756269336482260-0"
+    ],
+    "topic_id": "reasoning/reasoning"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2105720841669693730",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "orchestration",
+    "created_at": "2026-10-01T18:57:33Z",
+    "evidence_events": [
+      "2105733876358238534-2"
+    ],
+    "topic_id": "agents/orchestration"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2105729206273634696",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "pretraining",
+    "created_at": "2026-10-01T20:22:17Z",
+    "evidence_events": [
+      "2105755200841736376-0"
+    ],
+    "topic_id": "foundation/pretraining"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2105729206273634696",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "architectures",
+    "created_at": "2026-10-01T20:22:17Z",
+    "evidence_events": [
+      "2105755200841736376-1"
+    ],
+    "topic_id": "foundation/architectures"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2105729206273634696",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "post_training",
+    "created_at": "2026-10-01T20:25:28Z",
+    "evidence_events": [
+      "2105756000573915489-1",
+      "2106130297150661063-2"
+    ],
+    "topic_id": "reasoning/post_training"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2105670833574465933",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "agent_evaluation",
+    "created_at": "2026-10-01T21:11:10Z",
+    "evidence_events": [
+      "2105767501716176904-4"
+    ],
+    "topic_id": "agents/agent_evaluation"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2105910335391596928",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_evaluation",
+    "created_at": "2026-10-02T16:49:10Z",
+    "evidence_events": [
+      "2106063956171235544-0",
+      "2106064182718206199-0",
+      "2106064182718206199-1"
+    ],
+    "topic_id": "coding/software_evaluation"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2106075605494268394",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "compilers",
+    "created_at": "2026-10-02T17:35:27Z",
+    "evidence_events": [
+      "2106075605494268394-3",
+      "2106075605494268394-4"
+    ],
+    "topic_id": "infra/compilers"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2106075605494268394",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_evaluation",
+    "created_at": "2026-10-02T17:35:27Z",
+    "evidence_events": [
+      "2106075605494268394-5"
+    ],
+    "topic_id": "coding/software_evaluation"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2105729206273634696",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "tool_use",
+    "created_at": "2026-10-02T21:12:47Z",
+    "evidence_events": [
+      "2106130297150661063-1"
+    ],
+    "topic_id": "agents/tool_use"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2106547436244304232",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "interpretability",
+    "created_at": "2026-10-04T00:50:21Z",
+    "evidence_events": [
+      "2106547436244304232-0",
+      "2106547436244304232-1"
+    ],
+    "topic_id": "safety/interpretability"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2106547436244304232",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "ai_safety",
+    "created_at": "2026-10-04T01:01:21Z",
+    "evidence_events": [
+      "2106547436244304232-2"
+    ],
+    "topic_id": "safety/ai_safety"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2107625225768858076",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "reasoning",
+    "created_at": "2026-10-07T00:13:06Z",
+    "evidence_events": [
+      "2107625225768858076-0"
+    ],
+    "topic_id": "reasoning/reasoning"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2107625225768858076",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "reinforcement_learning",
+    "created_at": "2026-10-07T00:13:06Z",
+    "evidence_events": [
+      "2107625225768858076-1"
+    ],
+    "topic_id": "reasoning/reinforcement_learning"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2107625225768858076",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "data_quality",
+    "created_at": "2026-10-07T00:13:06Z",
+    "evidence_events": [
+      "2107625225768858076-2"
+    ],
+    "topic_id": "foundation/data_quality"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2107625225768858076",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "model_evaluation",
+    "created_at": "2026-10-07T00:13:06Z",
+    "evidence_events": [
+      "2107625225768858076-3"
+    ],
+    "topic_id": "foundation/model_evaluation"
+  },
+  {
+    "researcher_id": "xid_1007413134",
+    "handle": "DrJimFan",
+    "conversation_id": "2107842520390701212",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "embodied_agents",
+    "created_at": "2026-10-07T14:36:33Z",
+    "evidence_events": [
+      "2107842520390701212-0",
+      "2107842520390701212-1"
+    ],
+    "topic_id": "robotics/embodied_agents"
+  },
+  {
+    "researcher_id": "xid_25191683",
+    "handle": "robertnishihara",
+    "conversation_id": "2107892685059285383",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "distributed_training",
+    "created_at": "2026-10-07T17:55:53Z",
+    "evidence_events": [
+      "2107892685059285383-2"
+    ],
+    "topic_id": "infra/distributed_training"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2107652032169640356",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "reasoning",
+    "created_at": "2026-10-07T18:17:23Z",
+    "evidence_events": [
+      "2107898096927858949-0",
+      "2107898096927858949-1"
+    ],
+    "topic_id": "reasoning/reasoning"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2107977033083142312",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "spatial_intelligence",
+    "created_at": "2026-10-07T23:31:03Z",
+    "evidence_events": [
+      "2107977033083142312-4"
+    ],
+    "topic_id": "robotics/spatial_intelligence"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2107977033083142312",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "embodied_agents",
+    "created_at": "2026-10-07T23:31:03Z",
+    "evidence_events": [
+      "2107977033083142312-5"
+    ],
+    "topic_id": "robotics/embodied_agents"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2107997468671852922",
+    "layer": "安全、理论与科学",
+    "sector": "math",
+    "leaf": "math_reasoning",
+    "created_at": "2026-10-08T00:52:15Z",
+    "evidence_events": [
+      "2107997468671852922-1"
+    ],
+    "topic_id": "math/math_reasoning"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2107977033083142312",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "edge_deployment",
+    "created_at": "2026-10-08T07:31:53Z",
+    "evidence_events": [
+      "2108098038757773607-0"
+    ],
+    "topic_id": "infra/edge_deployment"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2108310747080208781",
+    "layer": "产业与生态",
+    "sector": "industry",
+    "leaf": "company_strategy",
+    "created_at": "2026-10-08T21:37:07Z",
+    "evidence_events": [
+      "2108310747080208781-0",
+      "2108310747080208781-2"
+    ],
+    "topic_id": "industry/company_strategy"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2108312405638029364",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_evaluation",
+    "created_at": "2026-10-08T21:43:42Z",
+    "evidence_events": [
+      "2108312405638029364-1"
+    ],
+    "topic_id": "coding/software_evaluation"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2108310747080208781",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "scaling_laws",
+    "created_at": "2026-10-09T01:43:18Z",
+    "evidence_events": [
+      "2108372703178838202-0",
+      "2108374591869743486-0"
+    ],
+    "topic_id": "foundation/scaling_laws"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2108310747080208781",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "model_evaluation",
+    "created_at": "2026-10-09T01:43:18Z",
+    "evidence_events": [
+      "2108372703178838202-1"
+    ],
+    "topic_id": "foundation/model_evaluation"
+  },
+  {
+    "researcher_id": "xid_967770969279352837",
+    "handle": "WeiLiu99",
+    "conversation_id": "2108589659353940341",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "spatial_intelligence",
+    "created_at": "2026-10-09T16:05:25Z",
+    "evidence_events": [
+      "2108589659353940341-1"
+    ],
+    "topic_id": "robotics/spatial_intelligence"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2108617137241911723",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "scaling_laws",
+    "created_at": "2026-10-09T17:54:36Z",
+    "evidence_events": [
+      "2108617137241911723-1",
+      "2108617137241911723-2"
+    ],
+    "topic_id": "foundation/scaling_laws"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2108634210139578624",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "robot_learning",
+    "created_at": "2026-10-09T19:07:14Z",
+    "evidence_events": [
+      "2108635417461551602-2",
+      "2108635417461551602-3",
+      "2108635417461551602-4",
+      "2109025561544987098-0",
+      "2109025561544987098-1"
+    ],
+    "topic_id": "robotics/robot_learning"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2108951977904517409",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "reasoning",
+    "created_at": "2026-10-10T16:05:08Z",
+    "evidence_events": [
+      "2108951977904517409-0"
+    ],
+    "topic_id": "reasoning/reasoning"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2108951977904517409",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "coding_agents",
+    "created_at": "2026-10-10T16:05:08Z",
+    "evidence_events": [
+      "2108951977904517409-1"
+    ],
+    "topic_id": "coding/coding_agents"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2109096597011534242",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "post_training",
+    "created_at": "2026-10-11T01:39:48Z",
+    "evidence_events": [
+      "2109096597011534242-0"
+    ],
+    "topic_id": "reasoning/post_training"
+  },
+  {
+    "researcher_id": "xid_45724845",
+    "handle": "swarat",
+    "conversation_id": "2109712071545737664",
+    "layer": "安全、理论与科学",
+    "sector": "math",
+    "leaf": "formal_verification",
+    "created_at": "2026-10-12T18:25:29Z",
+    "evidence_events": [
+      "2109712071545737664-1"
+    ],
+    "topic_id": "math/formal_verification"
+  },
+  {
+    "researcher_id": "xid_45724845",
+    "handle": "swarat",
+    "conversation_id": "2109712071545737664",
+    "layer": "安全、理论与科学",
+    "sector": "math",
+    "leaf": "theorem_proving",
+    "created_at": "2026-10-12T18:25:29Z",
+    "evidence_events": [
+      "2109712071545737664-2",
+      "2110071635277447242-0"
+    ],
+    "topic_id": "math/theorem_proving"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2109717813871128628",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "robot_learning",
+    "created_at": "2026-10-12T18:48:18Z",
+    "evidence_events": [
+      "2109717813871128628-1"
+    ],
+    "topic_id": "robotics/robot_learning"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2110050795890827756",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "context_engineering",
+    "created_at": "2026-10-13T16:51:27Z",
+    "evidence_events": [
+      "2110050795890827756-0"
+    ],
+    "topic_id": "agents/context_engineering"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2110378929588752784",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "robot_learning",
+    "created_at": "2026-10-14T14:35:20Z",
+    "evidence_events": [
+      "2110378929588752784-0"
+    ],
+    "topic_id": "robotics/robot_learning"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2110378929588752784",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "reasoning",
+    "created_at": "2026-10-14T14:35:20Z",
+    "evidence_events": [
+      "2110378929588752784-1",
+      "2110378929588752784-2"
+    ],
+    "topic_id": "reasoning/reasoning"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2110427859747766498",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_evaluation",
+    "created_at": "2026-10-14T17:49:46Z",
+    "evidence_events": [
+      "2110427859747766498-0"
+    ],
+    "topic_id": "coding/software_evaluation"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2110453882476446010",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_evaluation",
+    "created_at": "2026-10-14T19:33:10Z",
+    "evidence_events": [
+      "2110453882476446010-1"
+    ],
+    "topic_id": "coding/software_evaluation"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2110806828435362258",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "agent_evaluation",
+    "created_at": "2026-10-15T19:49:07Z",
+    "evidence_events": [
+      "2110820284387438823-0"
+    ],
+    "topic_id": "agents/agent_evaluation"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2110806828435362258",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "embodied_agents",
+    "created_at": "2026-10-15T19:49:07Z",
+    "evidence_events": [
+      "2110820284387438823-1"
+    ],
+    "topic_id": "robotics/embodied_agents"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2111507711653564543",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_automation",
+    "created_at": "2026-10-17T17:20:43Z",
+    "evidence_events": [
+      "2111507711653564543-0"
+    ],
+    "topic_id": "coding/software_automation"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2111507711653564543",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "coding_agents",
+    "created_at": "2026-10-17T17:20:43Z",
+    "evidence_events": [
+      "2111507711653564543-2"
+    ],
+    "topic_id": "coding/coding_agents"
+  },
+  {
+    "researcher_id": "xid_1052831027662589952",
+    "handle": "javirandor",
+    "conversation_id": "2112263875550966206",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "red_teaming",
+    "created_at": "2026-10-19T19:25:26Z",
+    "evidence_events": [
+      "2112263875550966206-0"
+    ],
+    "topic_id": "safety/red_teaming"
+  },
+  {
+    "researcher_id": "xid_1052831027662589952",
+    "handle": "javirandor",
+    "conversation_id": "2112556219772879011",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "ai_safety",
+    "created_at": "2026-10-20T14:47:06Z",
+    "evidence_events": [
+      "2112556219772879011-0"
+    ],
+    "topic_id": "safety/ai_safety"
+  },
+  {
+    "researcher_id": "xid_1007413134",
+    "handle": "DrJimFan",
+    "conversation_id": "2112597587987689912",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "robot_data",
+    "created_at": "2026-10-20T17:31:29Z",
+    "evidence_events": [
+      "2112597587987689912-2"
+    ],
+    "topic_id": "robotics/robot_data"
+  },
+  {
+    "researcher_id": "xid_1007413134",
+    "handle": "DrJimFan",
+    "conversation_id": "2112597587987689912",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "reinforcement_learning",
+    "created_at": "2026-10-20T17:31:29Z",
+    "evidence_events": [
+      "2112597587987689912-3"
+    ],
+    "topic_id": "reasoning/reinforcement_learning"
+  },
+  {
+    "researcher_id": "xid_1007413134",
+    "handle": "DrJimFan",
+    "conversation_id": "2112597587987689912",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "model_evaluation",
+    "created_at": "2026-10-20T17:31:29Z",
+    "evidence_events": [
+      "2112597587987689912-4"
+    ],
+    "topic_id": "foundation/model_evaluation"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2113272881098756165",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_evaluation",
+    "created_at": "2026-10-22T14:14:52Z",
+    "evidence_events": [
+      "2113272881098756165-2",
+      "2113272881098756165-7",
+      "2113290947584749853-0"
+    ],
+    "topic_id": "coding/software_evaluation"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2113275299995771373",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "data_quality",
+    "created_at": "2026-10-22T15:27:50Z",
+    "evidence_events": [
+      "2113291246475313526-0"
+    ],
+    "topic_id": "foundation/data_quality"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2113275299995771373",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "model_evaluation",
+    "created_at": "2026-10-22T15:27:50Z",
+    "evidence_events": [
+      "2113291246475313526-1"
+    ],
+    "topic_id": "foundation/model_evaluation"
+  },
+  {
+    "researcher_id": "xid_1173687463790829568",
+    "handle": "realdanfu",
+    "conversation_id": "2113709574654148873",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "inference_engine",
+    "created_at": "2026-10-23T19:10:08Z",
+    "evidence_events": [
+      "2113709574654148873-0",
+      "2113709574654148873-2"
+    ],
+    "topic_id": "infra/inference_engine"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2115096322894147910",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_evaluation",
+    "created_at": "2026-10-27T15:00:34Z",
+    "evidence_events": [
+      "2115096322894147910-0"
+    ],
+    "topic_id": "coding/software_evaluation"
+  },
+  {
+    "researcher_id": "xid_1052831027662589952",
+    "handle": "javirandor",
+    "conversation_id": "2114801063698067593",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "red_teaming",
+    "created_at": "2026-10-27T16:34:29Z",
+    "evidence_events": [
+      "2115119956325273866-0",
+      "2115119956325273866-1"
+    ],
+    "topic_id": "safety/red_teaming"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2115459098749628579",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_evaluation",
+    "created_at": "2026-10-28T15:02:07Z",
+    "evidence_events": [
+      "2115459098749628579-0",
+      "2115459098749628579-1"
+    ],
+    "topic_id": "coding/software_evaluation"
+  },
+  {
+    "researcher_id": "xid_130745589",
+    "handle": "drfeifei",
+    "conversation_id": "2116200072664973431",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "robot_learning",
+    "created_at": "2026-10-30T16:06:29Z",
+    "evidence_events": [
+      "2116200072664973431-1"
+    ],
+    "topic_id": "robotics/robot_learning"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2117248897131454702",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "orchestration",
+    "created_at": "2026-11-02T16:44:22Z",
+    "evidence_events": [
+      "2117296771332542700-1",
+      "2117299972391735486-1"
+    ],
+    "topic_id": "agents/orchestration"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2117248897131454702",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "agent_evaluation",
+    "created_at": "2026-11-02T16:44:22Z",
+    "evidence_events": [
+      "2117296771332542700-2",
+      "2117299869975290146-1",
+      "2117300436914860451-1"
+    ],
+    "topic_id": "agents/agent_evaluation"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2117248897131454702",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "context_engineering",
+    "created_at": "2026-11-02T16:57:05Z",
+    "evidence_events": [
+      "2117299972391735486-0"
+    ],
+    "topic_id": "agents/context_engineering"
+  },
+  {
+    "researcher_id": "xid_1173687463790829568",
+    "handle": "realdanfu",
+    "conversation_id": "2118071565028130919",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "inference_engine",
+    "created_at": "2026-11-04T20:03:07Z",
+    "evidence_events": [
+      "2118071565028130919-2"
+    ],
+    "topic_id": "infra/inference_engine"
+  },
+  {
+    "researcher_id": "xid_1173687463790829568",
+    "handle": "realdanfu",
+    "conversation_id": "2118071574398140720",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "inference_engine",
+    "created_at": "2026-11-04T20:03:13Z",
+    "evidence_events": [
+      "2118071589820649723-0"
+    ],
+    "topic_id": "infra/inference_engine"
+  },
+  {
+    "researcher_id": "xid_1007413134",
+    "handle": "DrJimFan",
+    "conversation_id": "2118380813498892301",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "embodied_agents",
+    "created_at": "2026-11-05T16:31:58Z",
+    "evidence_events": [
+      "2118380813498892301-1"
+    ],
+    "topic_id": "robotics/embodied_agents"
+  },
+  {
+    "researcher_id": "xid_1388977636618080256",
+    "handle": "johnschulman2",
+    "conversation_id": "2118528596340039790",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "ai_safety",
+    "created_at": "2026-11-06T02:19:12Z",
+    "evidence_events": [
+      "2118528596340039790-1"
+    ],
+    "topic_id": "safety/ai_safety"
+  },
+  {
+    "researcher_id": "xid_1388977636618080256",
+    "handle": "johnschulman2",
+    "conversation_id": "2118528596340039790",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "reinforcement_learning",
+    "created_at": "2026-11-06T02:19:12Z",
+    "evidence_events": [
+      "2118528596340039790-2"
+    ],
+    "topic_id": "reasoning/reinforcement_learning"
+  },
+  {
+    "researcher_id": "xid_1388977636618080256",
+    "handle": "johnschulman2",
+    "conversation_id": "2118528596340039790",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "alignment",
+    "created_at": "2026-11-06T02:19:12Z",
+    "evidence_events": [
+      "2118528596340039790-3",
+      "2118528596340039790-4"
+    ],
+    "topic_id": "reasoning/alignment"
+  },
+  {
+    "researcher_id": "xid_1644250154990542848",
+    "handle": "kaiyinghou",
+    "conversation_id": "2119001029371187586",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "post_training",
+    "created_at": "2026-11-07T09:36:29Z",
+    "evidence_events": [
+      "2119001029371187586-0"
+    ],
+    "topic_id": "reasoning/post_training"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2119201339020648849",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "scaling_laws",
+    "created_at": "2026-11-07T22:52:26Z",
+    "evidence_events": [
+      "2119201339020648849-0"
+    ],
+    "topic_id": "foundation/scaling_laws"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2119201339020648849",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "model_evaluation",
+    "created_at": "2026-11-07T22:52:26Z",
+    "evidence_events": [
+      "2119201339020648849-1"
+    ],
+    "topic_id": "foundation/model_evaluation"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2119542118679302197",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "robot_learning",
+    "created_at": "2026-11-08T21:26:34Z",
+    "evidence_events": [
+      "2119542118679302197-2",
+      "2119542118679302197-5"
+    ],
+    "topic_id": "robotics/robot_learning"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2119843249980662241",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "agent_evaluation",
+    "created_at": "2026-11-09T17:23:10Z",
+    "evidence_events": [
+      "2119843249980662241-1"
+    ],
+    "topic_id": "agents/agent_evaluation"
+  },
+  {
+    "researcher_id": "xid_45724845",
+    "handle": "swarat",
+    "conversation_id": "2120147774205301073",
+    "layer": "安全、理论与科学",
+    "sector": "math",
+    "leaf": "formal_verification",
+    "created_at": "2026-11-10T13:33:14Z",
+    "evidence_events": [
+      "2120147774205301073-3",
+      "2120147774205301073-4",
+      "2120147774205301073-5"
+    ],
+    "topic_id": "math/formal_verification"
+  },
+  {
+    "researcher_id": "xid_1007413134",
+    "handle": "DrJimFan",
+    "conversation_id": "2120186651741655428",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "robot_learning",
+    "created_at": "2026-11-10T16:07:43Z",
+    "evidence_events": [
+      "2120186651741655428-1"
+    ],
+    "topic_id": "robotics/robot_learning"
+  },
+  {
+    "researcher_id": "xid_1007413134",
+    "handle": "DrJimFan",
+    "conversation_id": "2120186651741655428",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "embodied_agents",
+    "created_at": "2026-11-10T16:07:43Z",
+    "evidence_events": [
+      "2120186651741655428-3"
+    ],
+    "topic_id": "robotics/embodied_agents"
+  },
+  {
+    "researcher_id": "xid_45724845",
+    "handle": "swarat",
+    "conversation_id": "2120187226462076990",
+    "layer": "安全、理论与科学",
+    "sector": "math",
+    "leaf": "formal_verification",
+    "created_at": "2026-11-10T16:49:48Z",
+    "evidence_events": [
+      "2120197240925110463-0",
+      "2120197240925110463-1"
+    ],
+    "topic_id": "math/formal_verification"
+  },
+  {
+    "researcher_id": "xid_1173687463790829568",
+    "handle": "realdanfu",
+    "conversation_id": "2120228852010283203",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "compilers",
+    "created_at": "2026-11-10T18:55:24Z",
+    "evidence_events": [
+      "2120228852010283203-0"
+    ],
+    "topic_id": "infra/compilers"
+  },
+  {
+    "researcher_id": "xid_952696452173594625",
+    "handle": "lm_zheng",
+    "conversation_id": "2120364413735895510",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "inference_engine",
+    "created_at": "2026-11-11T03:54:05Z",
+    "evidence_events": [
+      "2120364413735895510-1"
+    ],
+    "topic_id": "infra/inference_engine"
+  },
+  {
+    "researcher_id": "xid_952696452173594625",
+    "handle": "lm_zheng",
+    "conversation_id": "2120623203618058404",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "compilers",
+    "created_at": "2026-11-11T21:02:25Z",
+    "evidence_events": [
+      "2120623203618058404-2"
+    ],
+    "topic_id": "infra/compilers"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2120898979940446627",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "embodied_agents",
+    "created_at": "2026-11-12T15:18:15Z",
+    "evidence_events": [
+      "2120898979940446627-1"
+    ],
+    "topic_id": "robotics/embodied_agents"
+  },
+  {
+    "researcher_id": "xid_1052831027662589952",
+    "handle": "javirandor",
+    "conversation_id": "2120949295818137620",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "red_teaming",
+    "created_at": "2026-11-12T18:38:12Z",
+    "evidence_events": [
+      "2120949295818137620-0",
+      "2120949295818137620-1"
+    ],
+    "topic_id": "safety/red_teaming"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2121273075362906406",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_evaluation",
+    "created_at": "2026-11-13T16:33:57Z",
+    "evidence_events": [
+      "2121280418213159252-3"
+    ],
+    "topic_id": "coding/software_evaluation"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2121273075362906406",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "reasoning",
+    "created_at": "2026-11-13T16:33:57Z",
+    "evidence_events": [
+      "2121280418213159252-4"
+    ],
+    "topic_id": "reasoning/reasoning"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2121273075362906406",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "orchestration",
+    "created_at": "2026-11-13T16:33:57Z",
+    "evidence_events": [
+      "2121280418213159252-5"
+    ],
+    "topic_id": "agents/orchestration"
+  },
+  {
+    "researcher_id": "xid_1644250154990542848",
+    "handle": "kaiyinghou",
+    "conversation_id": "2121372437472587819",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "scaling_laws",
+    "created_at": "2026-11-14T05:41:18Z",
+    "evidence_events": [
+      "2121478558082101487-0",
+      "2121478558082101487-1"
+    ],
+    "topic_id": "foundation/scaling_laws"
+  },
+  {
+    "researcher_id": "xid_45724845",
+    "handle": "swarat",
+    "conversation_id": "2121692776500756963",
+    "layer": "安全、理论与科学",
+    "sector": "math",
+    "leaf": "formal_verification",
+    "created_at": "2026-11-14T19:52:31Z",
+    "evidence_events": [
+      "2121692776500756963-2"
+    ],
+    "topic_id": "math/formal_verification"
+  },
+  {
+    "researcher_id": "xid_45724845",
+    "handle": "swarat",
+    "conversation_id": "2121692776500756963",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "ai_safety",
+    "created_at": "2026-11-14T21:16:12Z",
+    "evidence_events": [
+      "2121713835555889354-0"
+    ],
+    "topic_id": "safety/ai_safety"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2121686381789634765",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "reasoning",
+    "created_at": "2026-11-14T23:24:32Z",
+    "evidence_events": [
+      "2121746130409238633-0",
+      "2121746130409238633-1",
+      "2122052008765178241-3"
+    ],
+    "topic_id": "reasoning/reasoning"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2121686381789634765",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "architectures",
+    "created_at": "2026-11-15T19:39:59Z",
+    "evidence_events": [
+      "2122052008765178241-0"
+    ],
+    "topic_id": "foundation/architectures"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2121686381789634765",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "pretraining",
+    "created_at": "2026-11-15T19:39:59Z",
+    "evidence_events": [
+      "2122052008765178241-1",
+      "2122052008765178241-2"
+    ],
+    "topic_id": "foundation/pretraining"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2122143382369960244",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "multimodal",
+    "created_at": "2026-11-16T01:43:04Z",
+    "evidence_events": [
+      "2122143382369960244-0"
+    ],
+    "topic_id": "foundation/multimodal"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2122143382369960244",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "data_quality",
+    "created_at": "2026-11-16T01:43:04Z",
+    "evidence_events": [
+      "2122143382369960244-1"
+    ],
+    "topic_id": "foundation/data_quality"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2122143382369960244",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "ai_safety",
+    "created_at": "2026-11-16T01:43:04Z",
+    "evidence_events": [
+      "2122143382369960244-2"
+    ],
+    "topic_id": "safety/ai_safety"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2122443987835629764",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "robot_data",
+    "created_at": "2026-11-16T21:37:34Z",
+    "evidence_events": [
+      "2122443987835629764-1"
+    ],
+    "topic_id": "robotics/robot_data"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2122443987835629764",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "robot_learning",
+    "created_at": "2026-11-16T21:37:34Z",
+    "evidence_events": [
+      "2122443987835629764-2",
+      "2122443987835629764-3",
+      "2122506549042315445-0"
+    ],
+    "topic_id": "robotics/robot_learning"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2122757786975269037",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_evaluation",
+    "created_at": "2026-11-17T18:24:30Z",
+    "evidence_events": [
+      "2122757786975269037-1"
+    ],
+    "topic_id": "coding/software_evaluation"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2123172740043505968",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_evaluation",
+    "created_at": "2026-11-18T21:53:22Z",
+    "evidence_events": [
+      "2123172740043505968-1"
+    ],
+    "topic_id": "coding/software_evaluation"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2123172740043505968",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "inference_engine",
+    "created_at": "2026-11-18T21:53:22Z",
+    "evidence_events": [
+      "2123172740043505968-2"
+    ],
+    "topic_id": "infra/inference_engine"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2123191344822902818",
+    "layer": "产业与生态",
+    "sector": "industry",
+    "leaf": "commercialization",
+    "created_at": "2026-11-18T23:07:18Z",
+    "evidence_events": [
+      "2123191344822902818-0",
+      "2123191344822902818-1"
+    ],
+    "topic_id": "industry/commercialization"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2123814042372538852",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "orchestration",
+    "created_at": "2026-11-20T16:21:40Z",
+    "evidence_events": [
+      "2123814042372538852-0",
+      "2123814042372538852-1"
+    ],
+    "topic_id": "agents/orchestration"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2123814042372538852",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "context_engineering",
+    "created_at": "2026-11-20T16:21:40Z",
+    "evidence_events": [
+      "2123814042372538852-2"
+    ],
+    "topic_id": "agents/context_engineering"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2123898321647571442",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "scaling_laws",
+    "created_at": "2026-11-20T21:56:34Z",
+    "evidence_events": [
+      "2123898321647571442-2"
+    ],
+    "topic_id": "foundation/scaling_laws"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2124246742644461569",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "datacenters",
+    "created_at": "2026-11-21T21:01:04Z",
+    "evidence_events": [
+      "2124246742644461569-0",
+      "2124311350558281766-0",
+      "2124311350558281766-1",
+      "2124311350558281766-2"
+    ],
+    "topic_id": "infra/datacenters"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2124246742644461569",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "chips",
+    "created_at": "2026-11-21T21:01:04Z",
+    "evidence_events": [
+      "2124246742644461569-1",
+      "2124246742644461569-2"
+    ],
+    "topic_id": "infra/chips"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2124246742644461569",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "scaling_laws",
+    "created_at": "2026-11-21T21:01:04Z",
+    "evidence_events": [
+      "2124246742644461569-3"
+    ],
+    "topic_id": "foundation/scaling_laws"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2124246742644461569",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "inference_engine",
+    "created_at": "2026-11-21T21:01:04Z",
+    "evidence_events": [
+      "2124246742644461569-4"
+    ],
+    "topic_id": "infra/inference_engine"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2124926345948148042",
+    "layer": "安全、理论与科学",
+    "sector": "physics",
+    "leaf": "quantum",
+    "created_at": "2026-11-23T18:01:34Z",
+    "evidence_events": [
+      "2124926345948148042-0"
+    ],
+    "topic_id": "physics/quantum"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2124926345948148042",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "orchestration",
+    "created_at": "2026-11-23T18:01:34Z",
+    "evidence_events": [
+      "2124926345948148042-1"
+    ],
+    "topic_id": "agents/orchestration"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2124942035841151448",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "reasoning",
+    "created_at": "2026-11-23T19:03:55Z",
+    "evidence_events": [
+      "2124942035841151448-0",
+      "2124942035841151448-2"
+    ],
+    "topic_id": "reasoning/reasoning"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2124942035841151448",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "post_training",
+    "created_at": "2026-11-23T19:03:55Z",
+    "evidence_events": [
+      "2124942035841151448-1"
+    ],
+    "topic_id": "reasoning/post_training"
+  },
+  {
+    "researcher_id": "xid_1052831027662589952",
+    "handle": "javirandor",
+    "conversation_id": "2125266557786034410",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "ai_safety",
+    "created_at": "2026-11-24T16:33:27Z",
+    "evidence_events": [
+      "2125266557786034410-1"
+    ],
+    "topic_id": "safety/ai_safety"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2126429852295463382",
+    "layer": "安全、理论与科学",
+    "sector": "math",
+    "leaf": "theorem_proving",
+    "created_at": "2026-11-27T21:35:58Z",
+    "evidence_events": [
+      "2126429852295463382-0"
+    ],
+    "topic_id": "math/theorem_proving"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2126429852295463382",
+    "layer": "安全、理论与科学",
+    "sector": "math",
+    "leaf": "math_reasoning",
+    "created_at": "2026-11-27T22:36:38Z",
+    "evidence_events": [
+      "2126445120933581192-0"
+    ],
+    "topic_id": "math/math_reasoning"
+  },
+  {
+    "researcher_id": "xid_1388977636618080256",
+    "handle": "johnschulman2",
+    "conversation_id": "2126507795642187855",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "ai_safety",
+    "created_at": "2026-11-28T03:46:12Z",
+    "evidence_events": [
+      "2126523024795115995-0"
+    ],
+    "topic_id": "safety/ai_safety"
+  },
+  {
+    "researcher_id": "xid_1388977636618080256",
+    "handle": "johnschulman2",
+    "conversation_id": "2126507795642187855",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "post_training",
+    "created_at": "2026-11-28T03:46:12Z",
+    "evidence_events": [
+      "2126523024795115995-1"
+    ],
+    "topic_id": "reasoning/post_training"
+  },
+  {
+    "researcher_id": "xid_45724845",
+    "handle": "swarat",
+    "conversation_id": "2126637897327526174",
+    "layer": "安全、理论与科学",
+    "sector": "math",
+    "leaf": "theory",
+    "created_at": "2026-11-28T11:22:40Z",
+    "evidence_events": [
+      "2126637897327526174-1",
+      "2126637897327526174-2"
+    ],
+    "topic_id": "math/theory"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2127517058871251283",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "ai_safety",
+    "created_at": "2026-11-30T21:36:08Z",
+    "evidence_events": [
+      "2127517058871251283-0",
+      "2127517058871251283-1"
+    ],
+    "topic_id": "safety/ai_safety"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2128435582850457855",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "cryptography",
+    "created_at": "2026-12-03T19:18:28Z",
+    "evidence_events": [
+      "2128569578016133494-0"
+    ],
+    "topic_id": "safety/cryptography"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2128589344755896759",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "multimodal",
+    "created_at": "2026-12-03T20:37:01Z",
+    "evidence_events": [
+      "2128589344755896759-0",
+      "2128589344755896759-2"
+    ],
+    "topic_id": "foundation/multimodal"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2128590329620439146",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_evaluation",
+    "created_at": "2026-12-03T20:40:56Z",
+    "evidence_events": [
+      "2128590329620439146-0"
+    ],
+    "topic_id": "coding/software_evaluation"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2128590329620439146",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "orchestration",
+    "created_at": "2026-12-03T20:40:56Z",
+    "evidence_events": [
+      "2128590329620439146-1",
+      "2128590329620439146-2"
+    ],
+    "topic_id": "agents/orchestration"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2128915936073957815",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "distributed_training",
+    "created_at": "2026-12-04T18:14:47Z",
+    "evidence_events": [
+      "2128915936073957815-1",
+      "2128915936073957815-3"
+    ],
+    "topic_id": "infra/distributed_training"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2128915936073957815",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "inference_engine",
+    "created_at": "2026-12-04T18:14:47Z",
+    "evidence_events": [
+      "2128915936073957815-2"
+    ],
+    "topic_id": "infra/inference_engine"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2128915936073957815",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "compilers",
+    "created_at": "2026-12-04T18:23:21Z",
+    "evidence_events": [
+      "2128915936073957815-4"
+    ],
+    "topic_id": "infra/compilers"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2129013126947647811",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "spatial_intelligence",
+    "created_at": "2026-12-05T00:40:59Z",
+    "evidence_events": [
+      "2129013126947647811-0",
+      "2129013126947647811-1"
+    ],
+    "topic_id": "robotics/spatial_intelligence"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2129285542634570186",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "cryptography",
+    "created_at": "2026-12-05T18:43:28Z",
+    "evidence_events": [
+      "2129285542634570186-0",
+      "2129285542634570186-1"
+    ],
+    "topic_id": "safety/cryptography"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2129285542634570186",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "cybersecurity",
+    "created_at": "2026-12-05T21:11:36Z",
+    "evidence_events": [
+      "2129322822388625829-0"
+    ],
+    "topic_id": "safety/cybersecurity"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2130019932410933746",
+    "layer": "智能体与应用",
+    "sector": "creative",
+    "leaf": "image_generation",
+    "created_at": "2026-12-07T19:21:40Z",
+    "evidence_events": [
+      "2130019932410933746-1"
+    ],
+    "topic_id": "creative/image_generation"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2130075221139099942",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "agent_evaluation",
+    "created_at": "2026-12-07T23:01:22Z",
+    "evidence_events": [
+      "2130075221139099942-1"
+    ],
+    "topic_id": "agents/agent_evaluation"
+  },
+  {
+    "researcher_id": "xid_130745589",
+    "handle": "drfeifei",
+    "conversation_id": "2130364010222797031",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "world_models",
+    "created_at": "2026-12-08T18:08:54Z",
+    "evidence_events": [
+      "2130364010222797031-1"
+    ],
+    "topic_id": "robotics/world_models"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2130863292121776415",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "robot_learning",
+    "created_at": "2026-12-10T06:46:55Z",
+    "evidence_events": [
+      "2130917157177631138-1"
+    ],
+    "topic_id": "robotics/robot_learning"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2131043331186872405",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "reasoning",
+    "created_at": "2026-12-10T15:08:17Z",
+    "evidence_events": [
+      "2131043331186872405-0"
+    ],
+    "topic_id": "reasoning/reasoning"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2131101922446991625",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "multimodal",
+    "created_at": "2026-12-10T19:01:06Z",
+    "evidence_events": [
+      "2131101922446991625-0",
+      "2131289746278437139-1"
+    ],
+    "topic_id": "foundation/multimodal"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2131101922446991625",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "architectures",
+    "created_at": "2026-12-10T19:01:06Z",
+    "evidence_events": [
+      "2131101922446991625-1",
+      "2131289045045272894-0"
+    ],
+    "topic_id": "foundation/architectures"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2131231578026283418",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "datacenters",
+    "created_at": "2026-12-11T03:36:19Z",
+    "evidence_events": [
+      "2131231578026283418-0"
+    ],
+    "topic_id": "infra/datacenters"
+  },
+  {
+    "researcher_id": "xid_1388977636618080256",
+    "handle": "johnschulman2",
+    "conversation_id": "2131916758504382625",
+    "layer": "安全、理论与科学",
+    "sector": "physics",
+    "leaf": "quantum",
+    "created_at": "2026-12-13T00:58:58Z",
+    "evidence_events": [
+      "2131916758504382625-0",
+      "2131916758504382625-1"
+    ],
+    "topic_id": "physics/quantum"
+  },
+  {
+    "researcher_id": "xid_1388977636618080256",
+    "handle": "johnschulman2",
+    "conversation_id": "2131916758504382625",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "cryptography",
+    "created_at": "2026-12-13T06:05:08Z",
+    "evidence_events": [
+      "2131916758504382625-2",
+      "2131916758504382625-3"
+    ],
+    "topic_id": "safety/cryptography"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2132158212090757612",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "inference_engine",
+    "created_at": "2026-12-13T16:58:26Z",
+    "evidence_events": [
+      "2132158212090757612-1"
+    ],
+    "topic_id": "infra/inference_engine"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2132228212935774233",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "scaling_laws",
+    "created_at": "2026-12-13T21:36:35Z",
+    "evidence_events": [
+      "2132228212935774233-1"
+    ],
+    "topic_id": "foundation/scaling_laws"
+  },
+  {
+    "researcher_id": "xid_68746721",
+    "handle": "fchollet",
+    "conversation_id": "2132228212935774233",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "data_quality",
+    "created_at": "2026-12-13T22:47:48Z",
+    "evidence_events": [
+      "2132246134001394155-1"
+    ],
+    "topic_id": "foundation/data_quality"
+  },
+  {
+    "researcher_id": "xid_1355227492655587328",
+    "handle": "BoyuanChen0",
+    "conversation_id": "2132560389498114425",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "robot_learning",
+    "created_at": "2026-12-14T19:36:32Z",
+    "evidence_events": [
+      "2132560389498114425-0",
+      "2132581698315616458-0"
+    ],
+    "topic_id": "robotics/robot_learning"
+  },
+  {
+    "researcher_id": "xid_1355227492655587328",
+    "handle": "BoyuanChen0",
+    "conversation_id": "2132560389498114425",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "tool_use",
+    "created_at": "2026-12-14T19:36:32Z",
+    "evidence_events": [
+      "2132560389498114425-2"
+    ],
+    "topic_id": "agents/tool_use"
+  },
+  {
+    "researcher_id": "xid_1355227492655587328",
+    "handle": "BoyuanChen0",
+    "conversation_id": "2132560389498114425",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "spatial_intelligence",
+    "created_at": "2026-12-14T20:24:16Z",
+    "evidence_events": [
+      "2132572400239939740-0"
+    ],
+    "topic_id": "robotics/spatial_intelligence"
+  },
+  {
+    "researcher_id": "xid_1355227492655587328",
+    "handle": "BoyuanChen0",
+    "conversation_id": "2132560389498114425",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "robot_data",
+    "created_at": "2026-12-15T01:31:38Z",
+    "evidence_events": [
+      "2132649754350018778-0"
+    ],
+    "topic_id": "robotics/robot_data"
+  },
+  {
+    "researcher_id": "xid_727974502404083712",
+    "handle": "tensor_rotator",
+    "conversation_id": "2132885824597532695",
+    "layer": "产业与生态",
+    "sector": "industry",
+    "leaf": "commercialization",
+    "created_at": "2026-12-15T17:40:38Z",
+    "evidence_events": [
+      "2132893608328208740-0"
+    ],
+    "topic_id": "industry/commercialization"
+  },
+  {
+    "researcher_id": "xid_727974502404083712",
+    "handle": "tensor_rotator",
+    "conversation_id": "2132885824597532695",
+    "layer": "产业与生态",
+    "sector": "industry",
+    "leaf": "company_strategy",
+    "created_at": "2026-12-15T17:41:30Z",
+    "evidence_events": [
+      "2132893608328208740-2"
+    ],
+    "topic_id": "industry/company_strategy"
+  },
+  {
+    "researcher_id": "xid_130745589",
+    "handle": "drfeifei",
+    "conversation_id": "2132898744165392806",
+    "layer": "产业与生态",
+    "sector": "industry",
+    "leaf": "policy",
+    "created_at": "2026-12-15T18:34:31Z",
+    "evidence_events": [
+      "2132898744165392806-0",
+      "2132898744165392806-1"
+    ],
+    "topic_id": "industry/policy"
+  },
+  {
+    "researcher_id": "xid_130745589",
+    "handle": "drfeifei",
+    "conversation_id": "2132898744165392806",
+    "layer": "安全、理论与科学",
+    "sector": "safety",
+    "leaf": "ai_safety",
+    "created_at": "2026-12-15T18:34:31Z",
+    "evidence_events": [
+      "2132898744165392806-2"
+    ],
+    "topic_id": "safety/ai_safety"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2133202146048753985",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "spatial_intelligence",
+    "created_at": "2026-12-16T14:06:39Z",
+    "evidence_events": [
+      "2133202146048753985-1"
+    ],
+    "topic_id": "robotics/spatial_intelligence"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2133593990591287640",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_evaluation",
+    "created_at": "2026-12-17T16:03:42Z",
+    "evidence_events": [
+      "2133593990591287640-2",
+      "2133606757742281092-0"
+    ],
+    "topic_id": "coding/software_evaluation"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2133296831878647825",
+    "layer": "模型与算法",
+    "sector": "foundation",
+    "leaf": "model_evaluation",
+    "created_at": "2026-12-17T16:09:20Z",
+    "evidence_events": [
+      "2133595408941064698-0",
+      "2133595408941064698-1"
+    ],
+    "topic_id": "foundation/model_evaluation"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2133621725829202237",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "reasoning",
+    "created_at": "2026-12-17T17:53:54Z",
+    "evidence_events": [
+      "2133621725829202237-1"
+    ],
+    "topic_id": "reasoning/reasoning"
+  },
+  {
+    "researcher_id": "xid_1173687463790829568",
+    "handle": "realdanfu",
+    "conversation_id": "2133818893668175892",
+    "layer": "基础设施与系统",
+    "sector": "infra",
+    "leaf": "inference_engine",
+    "created_at": "2026-12-18T06:57:23Z",
+    "evidence_events": [
+      "2133818893668175892-0",
+      "2133818893668175892-1"
+    ],
+    "topic_id": "infra/inference_engine"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2133966463459287078",
+    "layer": "模型与算法",
+    "sector": "reasoning",
+    "leaf": "reasoning",
+    "created_at": "2026-12-18T16:43:46Z",
+    "evidence_events": [
+      "2133966463459287078-1"
+    ],
+    "topic_id": "reasoning/reasoning"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2133966463459287078",
+    "layer": "智能体与应用",
+    "sector": "coding",
+    "leaf": "software_automation",
+    "created_at": "2026-12-18T16:43:46Z",
+    "evidence_events": [
+      "2133966463459287078-2"
+    ],
+    "topic_id": "coding/software_automation"
+  },
+  {
+    "researcher_id": "xid_1697425833445715968",
+    "handle": "weikaih04",
+    "conversation_id": "2133987964224934259",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "world_models",
+    "created_at": "2026-12-18T18:09:12Z",
+    "evidence_events": [
+      "2133987964224934259-1",
+      "2133987964224934259-3"
+    ],
+    "topic_id": "robotics/world_models"
+  },
+  {
+    "researcher_id": "xid_1007413134",
+    "handle": "DrJimFan",
+    "conversation_id": "2134010475092566277",
+    "layer": "安全、理论与科学",
+    "sector": "robotics",
+    "leaf": "embodied_agents",
+    "created_at": "2026-12-18T19:38:39Z",
+    "evidence_events": [
+      "2134010475092566277-1",
+      "2134010475092566277-2"
+    ],
+    "topic_id": "robotics/embodied_agents"
+  },
+  {
+    "researcher_id": "xid_1388792248100442112",
+    "handle": "klieret",
+    "conversation_id": "2134125920944632151",
+    "layer": "智能体与应用",
+    "sector": "agents",
+    "leaf": "context_engineering",
+    "created_at": "2026-12-19T15:24:48Z",
+    "evidence_events": [
+      "2134308977169007027-0"
+    ],
+    "topic_id": "agents/context_engineering"
+  }
+]

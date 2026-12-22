@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:09:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1949,
+    "completion_tokens": 253,
+    "total_tokens": 2202,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 669
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Mojo",
+        "name": "Mojo",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "A huge update with Mojo and MAX making substantial steps in terms of capability and features, all in just 6 weeks from 26.7.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "MAX",
+        "name": "MAX",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "A huge update with Mojo and MAX making substantial steps in terms of capability and features, all in just 6 weeks from 26.7.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Open software platforms",
+        "name": "Open Software Platforms",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We all deserve Open software platforms, and I love building with our many contributors and developers.",
+        "ref": -1
+      }
+    ]
+  }
+}

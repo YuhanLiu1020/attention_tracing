@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1911,
+    "completion_tokens": 82,
+    "total_tokens": 1993,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 631
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Real time voice and real time gaming",
+        "name": "Real-Time Interaction",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Real time voice and real time gaming are the same underlying intelligence problem",
+        "ref": -1
+      }
+    ]
+  }
+}

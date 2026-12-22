@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2242,
+    "completion_tokens": 313,
+    "total_tokens": 2555,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048
+    },
+    "prompt_cache_hit_tokens": 2048,
+    "prompt_cache_miss_tokens": 194
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Embodied Intelligence",
+        "Robotic AI",
+        "面向真实物理环境、融合感知认知与行动的机器人智能系统，区别于实时运动控制机制。"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Governance",
+        "AI Decision Explainability",
+        "面向业务决策场景的 AI 决策可解释性与信任建立，区别于模型行为安全防护。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Applications",
+        "AI Agents for Biology",
+        "智能体在生物学研究任务中的应用，区别于智能体评测方法。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Applications",
+        "Agentic AI",
+        "智能体在具体业务与研究场景中的任务应用，区别于智能体评测与运行框架。"
+      ],
+      [
+        4,
+        "NEST",
+        "Embodied Intelligence",
+        "Physical AI",
+        "面向真实物理世界的具身智能系统，区别于实时运动控制机制。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "AI Evaluation",
+        "对 AI 系统任务表现的评测方法与可比性，区别于通用模型能力度量。"
+      ],
+      [
+        6,
+        "NEST",
+        "AI Governance",
+        "AI Safety Policy",
+        "AI 安全相关的政策与治理制度，区别于模型行为风险监测与训练对齐。"
+      ],
+      [
+        7,
+        "NEST",
+        "AI Economics",
+        "AI Compute Demand",
+        "AI 算力基础设施的市场需求与投入，区别于模型能力度量。"
+      ],
+      [
+        8,
+        "NEST",
+        "ML Systems",
+        "AI Operator Placement",
+        "查询计划中 AI 算子的放置与执行优化，区别于模型压缩与量化。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Applications",
+        "Human-AI Common Ground",
+        "人机协作中共同语境与意图对齐的任务应用，区别于智能体评测方法。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-21T16:06:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 663,
+    "completion_tokens": 190,
+    "total_tokens": 853,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 279
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Genie 4",
+        "Genie 4 is the first model we launched on the new Live Interactions API, bringing native WebRTC (with ephemeral tokens) and WebSocket support directly to Interactions and Gemini API."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Live Interactions API",
+        "Genie 4 is the first model we launched on the new Live Interactions API, bringing native WebRTC (with ephemeral tokens) and WebSocket support directly to Interactions and Gemini API."
+      ],
+      [
+        2,
+        "build",
+        1,
+        "Interactions API",
+        "When we started building the Interactions API, one of our main goals was making sure standard API calls and real-time and long running sessions share one consistent interface."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Gemini API",
+        "bringing native WebRTC (with ephemeral tokens) and WebSocket support directly to Interactions and Gemini API."
+      ],
+      [
+        4,
+        "unclear"
+      ]
+    ]
+  }
+}

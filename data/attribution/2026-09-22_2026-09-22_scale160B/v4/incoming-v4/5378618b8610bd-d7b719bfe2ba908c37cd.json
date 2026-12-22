@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:06:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2164,
+    "completion_tokens": 389,
+    "total_tokens": 2553,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 884
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "MCP",
+        "name": "MCP",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "There is a lot that is possible.  MCP is not a dead end at all.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "session history",
+        "name": "Session History Sharing",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "the best middle ground is to allow the user to opt in into sending you session history which allows you to see at least some data.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "codex",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "For coding agents like codex, you can create a plugin that lets people send session history somewhere.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "synthetic data",
+        "name": "Synthetic Data",
+        "sector": "foundation",
+        "leaf": "synthetic_data",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "trying to simulate or reproduce their issues with synthetic data or inputs",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "Evals",
+        "name": "LLM Evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "I forgot I have a blog post for this 🤣 (and most other Evals questions)",
+        "ref": -1
+      }
+    ]
+  }
+}

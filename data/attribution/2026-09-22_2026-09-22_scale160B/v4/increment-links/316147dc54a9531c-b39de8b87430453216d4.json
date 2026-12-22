@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1964,
+    "completion_tokens": 40,
+    "total_tokens": 2004,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 172
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Fused LM Head",
+        "将语言模型输出投影头与相邻计算融合以改变生成计算路径的模型结构优化。"
+      ]
+    ]
+  }
+}

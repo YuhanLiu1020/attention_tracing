@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T16:05:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1994,
+    "completion_tokens": 284,
+    "total_tokens": 2278,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 714
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "if an AI lab can't get their supporting software (sandboxes, etc) to work they risk leaking IP (including model weights), reputational damage, and loss of customer trust.",
+        "name": "AI Lab Sandbox Security",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "if an AI lab can't get their supporting software (sandboxes, etc) to work they risk leaking IP (including model weights), reputational damage, and loss of customer trust.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "free markets will get us far!",
+        "name": "Market-Driven AI Safety",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "free markets will get us far!",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "make the models themselves safe, aligned, and monitorable",
+        "name": "Model Alignment",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "and make the models themselves safe, aligned, and monitorable",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,386 @@
+[
+  {
+    "name": "Open Source",
+    "canonical_key": "opensource",
+    "concept_id": "source-inc-c80d01b9bc9fa0128c5001df",
+    "term": "Open Source",
+    "standard": "Open Source",
+    "parent": "Open Research",
+    "term_id": "term:b5ff14480dd47f34e3db",
+    "events": [
+      {
+        "event_id": "inc-c80d01b9bc9fa0128c5001df",
+        "researcher_id": "xid_48008938",
+        "handle": "ylecun",
+        "conversation_id": "2134926606841860117",
+        "tweet_id": "2135013752055439590",
+        "created_at": "2026-12-21T14:05:19Z",
+        "available_at": "2026-12-21T14:05:19Z",
+        "url": "https://x.com/ylecun/status/2135013752055439590",
+        "surface": "modèles ouverts",
+        "evidence_quote": "Elles interdiraient la distribution de modèles ouverts.",
+        "action": "discuss",
+        "kind": "topic"
+      }
+    ],
+    "operation": "MERGE",
+    "proposal": [
+      "MERGE",
+      "Open Research",
+      "Open Source"
+    ],
+    "retrieved": [
+      {
+        "name": "Information Security"
+      },
+      {
+        "name": "AI-Assisted Formal Methods"
+      },
+      {
+        "name": "Speculative Decoding"
+      },
+      {
+        "name": "Polymorphic Inference"
+      },
+      {
+        "name": "Training Data"
+      },
+      {
+        "name": "Learning Generalization"
+      },
+      {
+        "name": "Open Source"
+      }
+    ],
+    "term_source": "new_batch",
+    "cluster": "179507e8ebaff3ef-d92d72e6d21f317dab9b",
+    "why": "",
+    "extracted_at": "2026-12-21T17:02:08Z",
+    "linked_at": "2026-12-21T17:02:10Z",
+    "previous_parent": "Open Research",
+    "previous_standard": "Open Source",
+    "previous_term_id": "prior-opensource",
+    "is_self_anchor": false,
+    "parent_id": "parent:c75faa1b1d51fbb45b4f"
+  },
+  {
+    "name": "AI Regulation",
+    "canonical_key": "airegulation",
+    "concept_id": "source-inc-157c8766544447f7c9fc47d3",
+    "term": "AI Regulation",
+    "standard": "AI Regulation",
+    "parent": "AI Governance",
+    "term_id": "term:574e50209470ae015c12",
+    "events": [
+      {
+        "event_id": "inc-157c8766544447f7c9fc47d3",
+        "researcher_id": "xid_48008938",
+        "handle": "ylecun",
+        "conversation_id": "2134926606841860117",
+        "tweet_id": "2135013752055439590",
+        "created_at": "2026-12-21T14:05:19Z",
+        "available_at": "2026-12-21T14:05:19Z",
+        "url": "https://x.com/ylecun/status/2135013752055439590",
+        "surface": "regulations",
+        "evidence_quote": "Le type de regulations que propose Amthropic ne serviront qu'à asseoir leur position dominante et leur contrôle de l'accès à l'information et à la connaissance.",
+        "action": "discuss",
+        "kind": "topic"
+      }
+    ],
+    "operation": "NEST",
+    "proposal": [
+      "NEST",
+      "AI Governance",
+      "AI Regulation"
+    ],
+    "retrieved": [
+      {
+        "name": "Information Security"
+      },
+      {
+        "name": "AI-Assisted Formal Methods"
+      },
+      {
+        "name": "Speculative Decoding"
+      },
+      {
+        "name": "Polymorphic Inference"
+      },
+      {
+        "name": "Training Data"
+      },
+      {
+        "name": "Learning Generalization"
+      },
+      {
+        "name": "Open Source"
+      }
+    ],
+    "term_source": "new_batch",
+    "cluster": "179507e8ebaff3ef-d92d72e6d21f317dab9b",
+    "why": "",
+    "extracted_at": "2026-12-21T17:02:08Z",
+    "linked_at": "2026-12-21T17:02:10Z",
+    "previous_parent": "AI Governance",
+    "previous_standard": "AI Regulation",
+    "previous_term_id": "prior-airegulation",
+    "is_self_anchor": false,
+    "parent_id": "parent:3b70c0f3bdd6d764c6ca"
+  },
+  {
+    "name": "Value Network Gradient",
+    "canonical_key": "valuenetworkgradient",
+    "concept_id": "source-inc-40b7e98eb6be775a51dd0c4a",
+    "term": "Value Network Gradient",
+    "standard": "Value Network Gradient",
+    "parent": "Reinforcement Learning",
+    "term_id": "term:ab513aa61f93e81251be",
+    "events": [
+      {
+        "event_id": "inc-40b7e98eb6be775a51dd0c4a",
+        "researcher_id": "xid_825088493764407298",
+        "handle": "polynoamial",
+        "conversation_id": "2135017304492564807",
+        "tweet_id": "2135017304492564807",
+        "created_at": "2026-12-21T14:19:26Z",
+        "available_at": "2026-12-21T14:19:26Z",
+        "url": "https://x.com/polynoamial/status/2135017304492564807",
+        "surface": "value network",
+        "evidence_quote": "It realized the value network, which estimates how much the bot expects to win from a given situation, can also tell it how that estimate changes as you change the bet size.",
+        "action": "discuss",
+        "kind": "topic"
+      }
+    ],
+    "operation": "NEST",
+    "proposal": [
+      "NEST",
+      "Reinforcement Learning",
+      "Value Network Gradient"
+    ],
+    "retrieved": [
+      {
+        "name": "Open Source"
+      },
+      {
+        "name": "AI-Assisted Formal Methods"
+      },
+      {
+        "name": "Open Research"
+      },
+      {
+        "name": "Test-Time Compute Scaling"
+      },
+      {
+        "name": "Large Reasoning Models"
+      },
+      {
+        "name": "AI Safety"
+      },
+      {
+        "name": "Test-Time Compute"
+      }
+    ],
+    "term_source": "new_batch",
+    "cluster": "179507e8ebaff3ef-d92d72e6d21f317dab9b",
+    "why": "",
+    "extracted_at": "2026-12-21T17:02:09Z",
+    "linked_at": "2026-12-21T17:02:10Z",
+    "previous_parent": "Reinforcement Learning",
+    "previous_standard": "Value Network Gradient",
+    "previous_term_id": "prior-valuenetworkgradient",
+    "is_self_anchor": false,
+    "parent_id": "parent:f85d2769bba3ba882414"
+  },
+  {
+    "name": "AI Research Automation",
+    "canonical_key": "airesearchautomation",
+    "concept_id": "source-inc-b7bb3b2d4507905d3df6b4df",
+    "term": "AI Research Automation",
+    "standard": "AI Research Automation",
+    "parent": "Agent Applications",
+    "term_id": "term:7602ddafec194ec03f38",
+    "events": [
+      {
+        "event_id": "inc-b7bb3b2d4507905d3df6b4df",
+        "researcher_id": "xid_825088493764407298",
+        "handle": "polynoamial",
+        "conversation_id": "2135017304492564807",
+        "tweet_id": "2135017304492564807",
+        "created_at": "2026-12-21T14:19:26Z",
+        "available_at": "2026-12-21T14:19:26Z",
+        "url": "https://x.com/polynoamial/status/2135017304492564807",
+        "surface": "AI research",
+        "evidence_quote": "What surprised me most was the new model’s ability to do interesting, original AI research.",
+        "action": "discuss",
+        "kind": "topic"
+      }
+    ],
+    "operation": "NEST",
+    "proposal": [
+      "NEST",
+      "Agent Applications",
+      "AI Research Automation"
+    ],
+    "retrieved": [
+      {
+        "name": "Open Source"
+      },
+      {
+        "name": "AI-Assisted Formal Methods"
+      },
+      {
+        "name": "Open Research"
+      },
+      {
+        "name": "Test-Time Compute Scaling"
+      },
+      {
+        "name": "Large Reasoning Models"
+      },
+      {
+        "name": "AI Safety"
+      },
+      {
+        "name": "Test-Time Compute"
+      }
+    ],
+    "term_source": "new_batch",
+    "cluster": "179507e8ebaff3ef-d92d72e6d21f317dab9b",
+    "why": "",
+    "extracted_at": "2026-12-21T17:02:09Z",
+    "linked_at": "2026-12-21T17:02:10Z",
+    "previous_parent": "Agent Applications",
+    "previous_standard": "AI Research Automation",
+    "previous_term_id": "prior-airesearchautomation",
+    "is_self_anchor": false,
+    "parent_id": "parent:e603ebae9c68a33f56af"
+  },
+  {
+    "name": "Open Source",
+    "canonical_key": "opensource",
+    "concept_id": "source-inc-606fb85d09ca604458bb7804",
+    "term": "Open Source",
+    "standard": "Open Source",
+    "parent": "Open Research",
+    "term_id": "term:b5ff14480dd47f34e3db",
+    "events": [
+      {
+        "event_id": "inc-606fb85d09ca604458bb7804",
+        "researcher_id": "xid_825088493764407298",
+        "handle": "polynoamial",
+        "conversation_id": "2135017304492564807",
+        "tweet_id": "2135017304492564807",
+        "created_at": "2026-12-21T14:19:26Z",
+        "available_at": "2026-12-21T14:19:26Z",
+        "url": "https://x.com/polynoamial/status/2135017304492564807",
+        "surface": "open source",
+        "evidence_quote": "I want to open source a world-class poker bot with the most generous license possible, so over the next couple weeks I plan to make an equally strong poker bot on my personal account and open-source the code and weights for anyone to learn from and use.",
+        "action": "discuss",
+        "kind": "topic"
+      }
+    ],
+    "operation": "MERGE",
+    "proposal": [
+      "MERGE",
+      "Open Research",
+      "Open Source"
+    ],
+    "retrieved": [
+      {
+        "name": "Open Source"
+      },
+      {
+        "name": "AI-Assisted Formal Methods"
+      },
+      {
+        "name": "Open Research"
+      },
+      {
+        "name": "Test-Time Compute Scaling"
+      },
+      {
+        "name": "Large Reasoning Models"
+      },
+      {
+        "name": "AI Safety"
+      },
+      {
+        "name": "Test-Time Compute"
+      }
+    ],
+    "term_source": "new_batch",
+    "cluster": "179507e8ebaff3ef-d92d72e6d21f317dab9b",
+    "why": "",
+    "extracted_at": "2026-12-21T17:02:09Z",
+    "linked_at": "2026-12-21T17:02:10Z",
+    "previous_parent": "Open Research",
+    "previous_standard": "Open Source",
+    "previous_term_id": "prior-opensource",
+    "is_self_anchor": false,
+    "parent_id": "parent:c75faa1b1d51fbb45b4f"
+  },
+  {
+    "name": "Computer Use",
+    "canonical_key": "computeruse",
+    "concept_id": "source-inc-3cdbcea3a2b822326d0d7298",
+    "term": "Computer Use",
+    "standard": "Computer Use",
+    "parent": "Agent Applications",
+    "term_id": "term:2193cd66a2f6d723f054",
+    "events": [
+      {
+        "event_id": "inc-3cdbcea3a2b822326d0d7298",
+        "researcher_id": "xid_1365020011123773442",
+        "handle": "Teknium",
+        "conversation_id": "2135031562483994852",
+        "tweet_id": "2135035525962871034",
+        "created_at": "2026-12-21T15:31:51Z",
+        "available_at": "2026-12-21T15:31:51Z",
+        "url": "https://x.com/Teknium/status/2135035525962871034",
+        "surface": "Computer Use",
+        "evidence_quote": "First we independently sped up Hermes' Computer Use abilities in some cases as much as 3x and reduced cost on average by ~25%.",
+        "action": "discuss",
+        "kind": "topic"
+      }
+    ],
+    "operation": "NEST",
+    "proposal": [
+      "NEST",
+      "Agent Applications",
+      "Computer Use"
+    ],
+    "retrieved": [
+      {
+        "name": "Test-Time Compute Scaling"
+      },
+      {
+        "name": "Test-Time Compute"
+      },
+      {
+        "name": "AI-Assisted Formal Methods"
+      },
+      {
+        "name": "Post-Training Methods"
+      },
+      {
+        "name": "Speculative Decoding"
+      },
+      {
+        "name": "Robot Control"
+      },
+      {
+        "name": "Robot Learning"
+      }
+    ],
+    "term_source": "new_batch",
+    "cluster": "179507e8ebaff3ef-d92d72e6d21f317dab9b",
+    "why": "",
+    "extracted_at": "2026-12-21T17:02:09Z",
+    "linked_at": "2026-12-21T17:02:10Z",
+    "previous_parent": "Agent Applications",
+    "previous_standard": "Computer Use",
+    "previous_term_id": "prior-computeruse",
+    "is_self_anchor": false,
+    "parent_id": "parent:e603ebae9c68a33f56af"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:06:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1955,
+    "completion_tokens": 263,
+    "total_tokens": 2218,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 675
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "compression_bench",
+        "name": "compression_bench",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "compression_bench contains 10 tasks like that.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "lossless (!) compression of wikipedia, Qwen weights, Beethoven's symphonies",
+        "name": "Lossless Compression",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Try to create a lossless (!) compression of wikipedia, Qwen weights, Beethoven's symphonies etc.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "On datasets like Wikipedia, LMs can’t even catch up to the best known solution.",
+        "name": "Language Model Compression Limits",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "On datasets like Wikipedia, LMs can’t even catch up to the best known solution.",
+        "ref": -1
+      }
+    ]
+  }
+}

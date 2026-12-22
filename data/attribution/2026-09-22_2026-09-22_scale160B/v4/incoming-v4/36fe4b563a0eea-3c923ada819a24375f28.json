@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:09:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1998,
+    "completion_tokens": 253,
+    "total_tokens": 2251,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 718
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "dataset",
+        "surface": "geostationary satellite mosaic",
+        "name": "SatWeave",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We also released the geostationary satellite mosaic behind PARDIG and WeatherNext 3, called SatWeave.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "geostationary satellite mosaic",
+        "name": "Geostationary Satellite Mosaic",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "This is AFAICT the only easily accessible geostationary mosaic that is high resolution and includes all the channels.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "open access",
+        "name": "Open Access Datasets",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "The datasets are open access, and we are super excited for feedback!",
+        "ref": -1
+      }
+    ]
+  }
+}

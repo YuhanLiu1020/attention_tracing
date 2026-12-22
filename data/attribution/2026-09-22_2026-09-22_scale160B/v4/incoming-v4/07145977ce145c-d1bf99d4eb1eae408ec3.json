@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:00:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1965,
+    "completion_tokens": 273,
+    "total_tokens": 2238,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 685
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vLLM",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "FWIW, vLLM is moving in the same direction. We've put a lot of work into isolating model-specific code, and it works really nicely now.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "isolating model-specific code",
+        "name": "Model-Specific Code Isolation",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We've put a lot of work into isolating model-specific code, and it works really nicely now.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "moving more of the stack to Rust",
+        "name": "Rust Inference Stack Migration",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We've also been considering moving more of the stack to Rust, and your work makes a strong case for it!",
+        "ref": -1
+      }
+    ]
+  }
+}

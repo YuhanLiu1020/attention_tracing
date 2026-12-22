@@ -1,0 +1,47 @@
+{
+  "unit_id": "2124212823563845839",
+  "at": "2026-12-21T06:49:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1204,
+    "completion_tokens": 226,
+    "total_tokens": 1430,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 180
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "current stack (Transformer + gradient descent & token-space reasoning chain generation)",
+        "name": "Transformer + gradient descent + token-space reasoning chain generation",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "the current stack (Transformer + gradient descent & token-space reasoning chain generation) is not even in the top 50% most efficient.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "learning (for both time scales: long-term plasticity / pretraining & on-the-fly adaptation / reasoning)",
+        "name": "learning efficiency across pretraining and on-the-fly adaptation",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "there is a vast, extremely diverse space of possible approaches to learning (for both time scales: long-term plasticity / pretraining & on-the-fly adaptation / reasoning)",
+        "ref": -1
+      }
+    ]
+  }
+}

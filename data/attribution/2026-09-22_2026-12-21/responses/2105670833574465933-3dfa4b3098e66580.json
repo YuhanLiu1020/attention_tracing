@@ -1,0 +1,75 @@
+{
+  "unit_id": "2105670833574465933",
+  "at": "2026-12-21T06:50:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1199,
+    "completion_tokens": 332,
+    "total_tokens": 1531,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 175
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "discover & fix bugs if you don't tell them what went wrong",
+        "name": "proactive bug discovery",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Can LMs discover & fix bugs if you don't tell them what went wrong?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "proactively maintain a repo",
+        "name": "proactive repository maintenance",
+        "sector": "coding",
+        "leaf": "software_automation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "To proactively maintain a repo, agents need to find problems before users do.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "SWE-sweep",
+        "name": "SWE-sweep",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "SWE-sweep benchmarks this on 100 repos, 22 languages, 4k real bugs (numpy, php interpreter, lean kernel).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Top models get <5%",
+        "name": "proactive bug discovery performance",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Top models get <5%.",
+        "ref": -1
+      }
+    ]
+  }
+}

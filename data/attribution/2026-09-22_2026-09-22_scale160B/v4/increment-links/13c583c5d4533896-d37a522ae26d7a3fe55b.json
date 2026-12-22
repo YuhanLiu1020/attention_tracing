@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T16:07:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2072,
+    "completion_tokens": 131,
+    "total_tokens": 2203,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 152
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Theorem Proving",
+        "Millennium Prize Problems",
+        "数学中千禧年大奖难题的求解与证明进展。"
+      ],
+      [
+        1,
+        "NEST",
+        "Formal Verification",
+        "Finite Multiset Type",
+        "形式化系统中基于商类型构造的有限多重集类型。"
+      ],
+      [
+        2,
+        "NEST",
+        "Formal Verification",
+        "Quotient Types",
+        "形式化系统中通过等价关系构造的商类型。"
+      ],
+      [
+        3,
+        "NEST",
+        "Software Engineering",
+        "Standard Library",
+        "编程语言标准库的使用与依赖选择。"
+      ],
+      [
+        4,
+        "NEST",
+        "Formal Verification",
+        "Polynomial Sorting",
+        "形式化系统中多项式对象的排序操作。"
+      ]
+    ]
+  }
+}

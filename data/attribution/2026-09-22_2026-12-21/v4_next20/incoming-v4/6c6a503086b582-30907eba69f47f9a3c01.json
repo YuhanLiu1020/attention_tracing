@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1934,
+    "completion_tokens": 84,
+    "total_tokens": 2018,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 654
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agentic monitor",
+        "name": "Agentic Monitoring",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "we'd like to get to a place where the agentic monitor also goes through the same monitoring stack",
+        "ref": -1
+      }
+    ]
+  }
+}

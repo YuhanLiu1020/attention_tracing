@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:07:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 452,
+    "completion_tokens": 36,
+    "total_tokens": 488,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 196
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LLM judge",
+        "This is the right way to build a LLM judge.  Very few people do this!"
+      ]
+    ]
+  }
+}

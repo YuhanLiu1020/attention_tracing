@@ -1,0 +1,75 @@
+{
+  "unit_id": "2105348153880789179",
+  "at": "2026-12-21T06:50:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1221,
+    "completion_tokens": 311,
+    "total_tokens": 1532,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 197
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Evaluating on frontier benchmarks has never been more expensive",
+        "name": "frontier benchmark evaluation cost",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Evaluating on frontier benchmarks has never been more expensive.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "tasks per dollar",
+        "name": "cost-efficiency evaluation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Here's a ranking that looks at tasks per dollar instead",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "ProgramBench tasks are extremely hard",
+        "name": "ProgramBench task difficulty",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "ProgramBench tasks are extremely hard (even the best models solve < 10/200)",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "almost resolved",
+        "name": "almost resolved metric",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "this plot shows \"almost resolved\", which requires >= 95% of unit tests to pass",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:21:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2031,
+    "completion_tokens": 167,
+    "total_tokens": 2198,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 751
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Paperclip Datasets",
+        "name": "Paperclip Datasets",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Very excited to introduce Paperclip Datasets!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "dataset",
+        "surface": "largest dataset of 20k half-life human measurements",
+        "name": "Paperclip Half-Life Dataset",
+        "sector": "bio",
+        "leaf": "drug_discovery",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "As example, we release the largest dataset of 20k half-life human measurements curated from 2400+ drugs💊",
+        "ref": -1
+      }
+    ]
+  }
+}

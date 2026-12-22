@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 499,
+    "completion_tokens": 79,
+    "total_tokens": 578,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 243
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "hardware virtualization",
+        "Reiterating that the bare minimum now is hardware virtualization. Anything else \"policy filtering\" etc is orthogonal and can be added on top."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "untrusted code",
+        "No amount of higher level stuff protects you if untrusted code gets to root or worse ring 0."
+      ]
+    ]
+  }
+}

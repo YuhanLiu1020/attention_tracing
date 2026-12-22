@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:09:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 484,
+    "completion_tokens": 49,
+    "total_tokens": 533,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 228
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "compaction",
+        "The number of messages per compaction is directly proportional to the complexity of the messages. If you ask for harder tasks, expect a compaction there if it takes many hours."
+      ]
+    ]
+  }
+}

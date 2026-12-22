@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:58:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1918,
+    "completion_tokens": 73,
+    "total_tokens": 1991,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 254
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "jupyter",
+        "name": "Jupyter Notebook",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Not adding jupyter back! Way too slow overhead",
+        "ref": -1
+      }
+    ]
+  }
+}

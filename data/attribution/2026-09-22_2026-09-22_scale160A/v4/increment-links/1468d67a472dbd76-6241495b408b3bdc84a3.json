@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:04:06Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2231,
+    "completion_tokens": 239,
+    "total_tokens": 2470,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 311
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Applications",
+        "Specialist Models As Tools",
+        "通用智能体将专用模型作为工具调用而非自行覆盖所有领域的任务模式。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Swarms",
+        "大量智能体并行分工协作完成系统构建的群体组织方式。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Orchestration",
+        "Model Swarm Review",
+        "由多个模型智能体并行审查代码的群体评审方式。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Orchestration",
+        "Dynamic Workflows",
+        "智能体在运行时动态生成并编排子任务或程序的工作流机制。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Orchestration",
+        "Dynamic Workflows",
+        "智能体在运行时动态生成并编排子任务或程序的工作流机制。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Swarms",
+        "大量智能体并行分工协作完成系统构建的群体组织方式。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Harnesses",
+        "Agent Harnesses",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Orchestration",
+        "Swarm Dynamics",
+        "研究多智能体群体行为与协作动态的数据集与分析方法。"
+      ]
+    ]
+  }
+}

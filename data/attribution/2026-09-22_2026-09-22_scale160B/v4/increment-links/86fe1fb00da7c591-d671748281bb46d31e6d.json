@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1968,
+    "completion_tokens": 37,
+    "total_tokens": 2005,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 176
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Training Data",
+        "CRUD Delete Coverage",
+        "训练数据中针对 CRUD 删除操作覆盖不足的采集与补足问题。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:05:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2009,
+    "completion_tokens": 42,
+    "total_tokens": 2051,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 217
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Training Data",
+        "SFT Data Mixing",
+        "在预训练或持续训练阶段将监督微调数据与其他数据源混合配比的数据组织方法。"
+      ]
+    ]
+  }
+}

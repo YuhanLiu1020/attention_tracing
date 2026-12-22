@@ -1,0 +1,108 @@
+[
+  {
+    "node_id": "term:b5ff14480dd47f34e3db",
+    "name": "Open Source",
+    "parent_id": "parent:c75faa1b1d51fbb45b4f",
+    "parent": "Open Research",
+    "cn": "开放研究",
+    "terms": 1,
+    "sources": 2,
+    "authors": 2,
+    "conversations": 2,
+    "records": 2,
+    "evidence": 2,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": "2026-12-21T14:19:26Z",
+    "handles": [
+      "polynoamial",
+      "ylecun"
+    ],
+    "canonical_key": "opensource",
+    "is_self_anchor": false
+  },
+  {
+    "node_id": "term:574e50209470ae015c12",
+    "name": "AI Regulation",
+    "parent_id": "parent:3b70c0f3bdd6d764c6ca",
+    "parent": "AI Governance",
+    "cn": "人工智能治理",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "parent_pending",
+    "threshold_at": null,
+    "handles": [
+      "ylecun"
+    ],
+    "canonical_key": "airegulation",
+    "is_self_anchor": false
+  },
+  {
+    "node_id": "term:7602ddafec194ec03f38",
+    "name": "AI Research Automation",
+    "parent_id": "parent:e603ebae9c68a33f56af",
+    "parent": "Agent Applications",
+    "cn": "智能体应用",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "parent_pending",
+    "threshold_at": null,
+    "handles": [
+      "polynoamial"
+    ],
+    "canonical_key": "airesearchautomation",
+    "is_self_anchor": false
+  },
+  {
+    "node_id": "term:2193cd66a2f6d723f054",
+    "name": "Computer Use",
+    "parent_id": "parent:e603ebae9c68a33f56af",
+    "parent": "Agent Applications",
+    "cn": "智能体应用",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "parent_pending",
+    "threshold_at": null,
+    "handles": [
+      "Teknium"
+    ],
+    "canonical_key": "computeruse",
+    "is_self_anchor": false
+  },
+  {
+    "node_id": "term:ab513aa61f93e81251be",
+    "name": "Value Network Gradient",
+    "parent_id": "parent:f85d2769bba3ba882414",
+    "parent": "Reinforcement Learning",
+    "cn": "强化学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "parent_pending",
+    "threshold_at": null,
+    "handles": [
+      "polynoamial"
+    ],
+    "canonical_key": "valuenetworkgradient",
+    "is_self_anchor": false
+  }
+]

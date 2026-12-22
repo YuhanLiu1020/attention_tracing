@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "targets"
+  ],
+  "properties": {
+    "targets": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "part",
+          "kind",
+          "role",
+          "action",
+          "stance",
+          "relation",
+          "sector",
+          "leaf",
+          "surface",
+          "name",
+          "evidence_quote",
+          "ref"
+        ],
+        "properties": {
+          "part": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "topic",
+              "problem",
+              "product",
+              "company",
+              "model",
+              "project",
+              "lab",
+              "paper"
+            ]
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "focus",
+              "context"
+            ]
+          },
+          "action": {
+            "type": "string",
+            "enum": [
+              "mention",
+              "discuss",
+              "question",
+              "experiment",
+              "adopt",
+              "build"
+            ]
+          },
+          "stance": {
+            "type": "string",
+            "enum": [
+              "neutral",
+              "positive",
+              "critical",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "relation": {
+            "type": "string",
+            "enum": [
+              "own",
+              "external",
+              "unknown"
+            ]
+          },
+          "sector": {
+            "type": "string",
+            "enum": [
+              "infra",
+              "foundation",
+              "reasoning",
+              "agents",
+              "coding",
+              "creative",
+              "safety",
+              "math",
+              "bio",
+              "physics",
+              "robotics",
+              "industry",
+              "other"
+            ]
+          },
+          "leaf": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "surface": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "evidence_quote": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 600
+          },
+          "ref": {
+            "type": "integer",
+            "minimum": -1
+          }
+        }
+      }
+    }
+  }
+}

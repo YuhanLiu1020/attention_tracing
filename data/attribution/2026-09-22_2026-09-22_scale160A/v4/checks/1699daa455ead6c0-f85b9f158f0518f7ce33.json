@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 498,
+    "completion_tokens": 63,
+    "total_tokens": 561,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 242
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "conditional flow matching",
+        "Devo uses conditional flow matching to learn how cells change its states, conditioned on time, perturbation and tissue context."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "modeling cellular dynamics",
+        "Very excited about this approach to modeling cellular dynamics!"
+      ]
+    ]
+  }
+}

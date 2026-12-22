@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:53:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1929,
+    "completion_tokens": 300,
+    "total_tokens": 2229,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 649
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "LLM post-training experiments",
+        "name": "Post-Training Methods",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "I've been having a lot of fun trying a wide range of LLM post-training experiments using KerasHub + JAX + TPUs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "KerasHub",
+        "name": "KerasHub",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "context",
+        "action": "adopt",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "using KerasHub + JAX + TPUs",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "JAX",
+        "name": "JAX",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "context",
+        "action": "adopt",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "using KerasHub + JAX + TPUs",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "TPUs",
+        "name": "TPU Training",
+        "sector": "infra",
+        "leaf": "chips",
+        "role": "context",
+        "action": "adopt",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "using KerasHub + JAX + TPUs",
+        "ref": -1
+      }
+    ]
+  }
+}

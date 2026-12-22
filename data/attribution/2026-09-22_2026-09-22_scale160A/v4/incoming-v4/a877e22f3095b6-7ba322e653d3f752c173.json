@@ -1,0 +1,144 @@
+{
+  "at": "2026-12-21T16:02:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2113,
+    "completion_tokens": 703,
+    "total_tokens": 2816,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 833
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "dataset",
+        "surface": "FineDNA",
+        "name": "FineDNA",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Happy to share 🧬 FineDNA, a multi-stage dataset to teach LLMs the meaning of life:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "multi-stage dataset",
+        "name": "Multi-Stage Training Data",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "FineDNA, a multi-stage dataset to teach LLMs the meaning of life:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Mid-training",
+        "name": "Mid-Training",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Mid-training: 300B+ tokens of genomic sequences, papers and web pages mixing DNA and text.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "SFT",
+        "name": "Supervised Fine-Tuning",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "SFT: 200k samples spanning DNA computation, sequence analysis, and variant effect prediction.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RLVR",
+        "name": "RLVR",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "RLVR: 100k calibrated samples to augment SFT and unlock hard-to-learn capabilities like localising a strand of DNA within a huge sequence.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "deterministic verifiers",
+        "name": "Deterministic Verifiers",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Grounded in real DNA sequences with deterministic verifiers to prevent hallucinations.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "hallucinations",
+        "name": "LLM Hallucinations",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Grounded in real DNA sequences with deterministic verifiers to prevent hallucinations.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "DNA understanding tasks",
+        "name": "DNA Understanding",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Models trained on FineDNA can \"chat with DNA\" and match the performance of frontier models on DNA understanding tasks.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "carbon",
+        "name": "carbon",
+        "sector": "bio",
+        "leaf": "life_sciences",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Code: https://github.com/huggingface/carbon",
+        "ref": -1
+      }
+    ]
+  }
+}

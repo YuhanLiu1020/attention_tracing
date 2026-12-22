@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T13:21:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 670,
+    "completion_tokens": 285,
+    "total_tokens": 955,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 286
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AI Agents Can Self-Govern",
+        "Cool new Google DeepMind paper (\"AI Agents Can Self-Govern\", @PaglieriDavide et al.) showing 100 agents can self-govern by auditing their peers and voting to sanction cheaters"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "self-govern",
+        "Cool new Google DeepMind paper (\"AI Agents Can Self-Govern\", @PaglieriDavide et al.) showing 100 agents can self-govern by auditing their peers and voting to sanction cheaters"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "LLM Economist",
+        "We saw a closely related version of this almost 2 years ago in the LLM Economist (http://arxiv.org/abs/2507.15815) where up to 100 persona-driven agents set tax policy and voted on leaders every year"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Decentralized voting",
+        "Decentralized voting actually boosted social welfare above static optimal taxation (and the setting where intrinsically motivated agents reached on their own)."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "nonstationarity",
+        "Because the agent behavior can shift the optimization landscape over time, voting smoothed out the nonstationarity, allowing for easy objective hillclimbing"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "Swarm behavior",
+        "Swarm behavior is just a result of their mechanisms and affordances"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:03:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2259,
+    "completion_tokens": 170,
+    "total_tokens": 2429,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 467
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Robot Learning",
+        "Imitation Learning",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Robot Learning",
+        "Imitation Learning",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Robot Learning",
+        "Imitation Learning",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Robot Learning",
+        "Sample-Efficient Driving Learning",
+        "从少量交互经验中高效学习驾驶技能，区别于通用模仿学习。"
+      ],
+      [
+        4,
+        "NEST",
+        "ML Systems",
+        "Tf-Text Preprocessing",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Harnesses",
+        "Symbolic Tool Use",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Harnesses",
+        "Code Execution",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Post-Training Methods",
+        "Code Execution Training",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Machine Intelligence",
+        "Symbolic Affinity",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Robot Learning",
+        "Imitation Learning",
+        ""
+      ]
+    ]
+  }
+}

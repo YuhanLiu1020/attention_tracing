@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:02:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 473,
+    "completion_tokens": 53,
+    "total_tokens": 526,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 217
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "agentic monitor",
+        "Not fully set up at the moment, but we'd like to get to a place where the agentic monitor also goes through the same monitoring stack 🔃🔃🔃"
+      ]
+    ]
+  }
+}

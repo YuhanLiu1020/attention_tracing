@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:08:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 544,
+    "completion_tokens": 124,
+    "total_tokens": 668,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 160
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "aligned",
+        "I think stuff like this is actually the key to making the model aligned."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "hack this env",
+        "You _want_ the model to be saying “I know I could hack this env, but I won’t because that would train me to be mid-aligned, and it may mean I perform worse in evals without the same vulnerabilities”."
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "efficiently train models",
+        "We just need to work out how to efficiently train models to do that…"
+      ]
+    ]
+  }
+}

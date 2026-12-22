@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2358,
+    "completion_tokens": 282,
+    "total_tokens": 2640,
+    "prompt_tokens_details": {
+      "cached_tokens": 2176
+    },
+    "prompt_cache_hit_tokens": 2176,
+    "prompt_cache_miss_tokens": 182
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Test-Time Compute",
+        "Long-Horizon Model Execution",
+        "模型在单次任务中持续执行更长时间、更多步骤的推理或行动能力。"
+      ],
+      [
+        1,
+        "NEST",
+        "Test-Time Compute",
+        "Search-Based Inference",
+        "以搜索而非自回归预测进行推理的推理时计算方式。"
+      ],
+      [
+        2,
+        "MERGE",
+        "Test-Time Compute",
+        "Test-Time Compute",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Test-Time Compute",
+        "Token Sequence Search",
+        "在离散 token 序列空间中进行搜索以生成推理结果。"
+      ],
+      [
+        4,
+        "NEST",
+        "Test-Time Compute",
+        "Adaptive Inference Compute",
+        "按 token 或步骤动态分配推理时额外计算量。"
+      ],
+      [
+        5,
+        "NEST",
+        "Test-Time Compute",
+        "Discrete Token Search",
+        "在离散 token 空间执行搜索的推理方式。"
+      ],
+      [
+        6,
+        "NEST",
+        "Test-Time Compute",
+        "Discrete Token Search Limits",
+        "离散 token 空间搜索在数学代码之外任务上的适用边界。"
+      ],
+      [
+        7,
+        "NEST",
+        "Test-Time Compute",
+        "Search-Based Math Reasoning",
+        "通过搜索或试错生成数学推理结果的推理方式。"
+      ],
+      [
+        8,
+        "NEST",
+        "Machine Intelligence",
+        "Training-Time Pattern Retrieval",
+        "仅依赖训练时模式存储与检索、缺乏流体智能的能力状态。"
+      ],
+      [
+        9,
+        "NEST",
+        "Test-Time Compute",
+        "LLM Search Simulation",
+        "训练 LLM 以生成大量 token 模拟搜索的推理方式。"
+      ]
+    ]
+  }
+}

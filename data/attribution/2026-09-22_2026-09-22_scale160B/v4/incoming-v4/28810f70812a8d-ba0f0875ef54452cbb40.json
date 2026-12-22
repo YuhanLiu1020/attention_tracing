@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:23:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1926,
+    "completion_tokens": 153,
+    "total_tokens": 2079,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 646
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Fil-C",
+        "name": "Fil-C",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "At this point why isn't it commonplace to build an entire server stack with Fil-C?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agent",
+        "name": "Coding Agents",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Surely an agent can whip distros together and some startup could sell support for it.",
+        "ref": -1
+      }
+    ]
+  }
+}

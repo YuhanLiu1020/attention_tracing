@@ -1,0 +1,33 @@
+{
+  "unit_id": "2122506549042315445",
+  "at": "2026-12-21T06:49:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1262,
+    "completion_tokens": 91,
+    "total_tokens": 1353,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 238
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "success rate is around 50ish according our tests",
+        "name": "robot box catching reliability",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "success rate is around 50ish according our tests, but vary depands on different distance",
+        "ref": -1
+      }
+    ]
+  }
+}

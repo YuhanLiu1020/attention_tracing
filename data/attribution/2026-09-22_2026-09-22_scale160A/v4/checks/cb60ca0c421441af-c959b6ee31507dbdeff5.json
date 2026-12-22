@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:22:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 729,
+    "completion_tokens": 198,
+    "total_tokens": 927,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 345
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "co-designed training",
+        "But in co-designed training those fast experiments are how you decide what goes into the next pretraining mix."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "posttraining",
+        "Right now the insights stay in posttraining and get retaught on top of every new base model we want to train."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "data mixes",
+        "You can fail fast on pretraining choices too, on small models. That's already how data mixes are being picked."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "SFT",
+        "Tens of teams can keep iterating on SFT in parallel and failing fast."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "pretraining curriculum",
+        "So I am suggesting we should make the pretraining curriculum based on this data."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "data",
+        "SFT is the same next-token loss as pretraining, so what those teams are really tuning is data."
+      ]
+    ]
+  }
+}

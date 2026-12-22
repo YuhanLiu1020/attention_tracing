@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1969,
+    "completion_tokens": 37,
+    "total_tokens": 2006,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 177
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Robot Control",
+        "L5 Autonomous Driving",
+        "面向完全无人驾驶的端到端自主行驶能力，区别于实时运动控制机制。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:22:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 837,
+    "completion_tokens": 357,
+    "total_tokens": 1194,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 453
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "channel-wise decay",
+        "both KDA and GDN-2 are slower than GDN due to the channel-wise decay."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "FlashInfer",
+        "First one is by our own cudnn team which is now available as part of FlashInfer (https://docs.flashinfer.ai/generated/flashinfer.gdn2_prefill.chunk_gated_delta_rule2.html)."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Flash-GDN2",
+        "The second one is Flash-GDN2 (https://arxiv.org/abs/2612.14177v1) which reports 3 to 6x over the original Triton kernels on B200."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "GDN-2",
+        "both KDA and GDN-2 are slower than GDN due to the channel-wise decay."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "GDN",
+        "both KDA and GDN-2 are slower than GDN due to the channel-wise decay."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "KDA",
+        "both KDA and GDN-2 are slower than GDN due to the channel-wise decay."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "decoupled erase and write",
+        "But I'd also say that decoupled erase and write start to matter once keys compete for the same state and at 4k pretraining sequences there's very little interference to resolve."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "token-matched or wall-clock matched",
+        "One small thing worth checking is whether the comparison was token-matched or wall-clock matched, because at matched wall-clock the faster layer sees more tokens and that alone can move loss a bit at small scale."
+      ]
+    ]
+  }
+}

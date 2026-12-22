@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:02:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1925,
+    "completion_tokens": 106,
+    "total_tokens": 2031,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 645
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "peak data for pretraining webtext",
+        "name": "Pretraining Webtext Data",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "We may have reached peak data for pretraining webtext, but there's still plenty of gold to be mined if you know where to look and are stubborn enough to go digging",
+        "ref": -1
+      }
+    ]
+  }
+}

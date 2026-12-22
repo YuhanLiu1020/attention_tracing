@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 541,
+    "completion_tokens": 94,
+    "total_tokens": 635,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 157
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "1D parameters",
+        "I'm curious whether you've tried this in a setup that includes 1D parameters like norms and biases. It looks like the current work deliberately leaves them out."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "weight decay",
+        "Once they're included, you need a second optimizer such as Lion or AdamW to handle them, and AdamW in particular is quite sensitive to weight decay changes."
+      ]
+    ]
+  }
+}

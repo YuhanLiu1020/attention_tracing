@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:08:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1991,
+    "completion_tokens": 206,
+    "total_tokens": 2197,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 711
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Codex Cloud",
+        "name": "Codex Cloud",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "• Codex Cloud: Code from anywhere",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Dots",
+        "name": "Dots",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "• Dots: Always-on agents",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "persistent computers for agents",
+        "name": "Persistent Agent Computers",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I’ve long been bullish on persistent computers for agents.",
+        "ref": -1
+      }
+    ]
+  }
+}

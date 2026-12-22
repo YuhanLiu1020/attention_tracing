@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1953,
+    "completion_tokens": 94,
+    "total_tokens": 2047,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 673
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "alignment work",
+        "name": "Model Alignment",
+        "sector": "reasoning",
+        "leaf": "alignment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I’m bullish on @EricSteinb et al doing alignment work that informs how frontier models are trained, given his team’s experience training LLMs.",
+        "ref": -1
+      }
+    ]
+  }
+}

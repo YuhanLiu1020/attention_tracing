@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2391,
+    "completion_tokens": 166,
+    "total_tokens": 2557,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 471
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Mid-Training Recipes",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "Real-World Agent Evaluation",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Applications",
+        "Research Replication Agents",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Orchestration",
+        "Rule-Based Chatbot Construction",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Evaluation Blindness",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Harnesses",
+        "Harness-Specific LoRA Adapters",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Generative Media",
+        "Diffusion Model Training",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Generative Media",
+        "Video Generation Training",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Post-Training Methods",
+        "LoRA Training",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Post-Training Methods",
+        "LLM Training",
+        ""
+      ]
+    ]
+  }
+}

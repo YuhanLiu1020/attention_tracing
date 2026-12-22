@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:07:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2222,
+    "completion_tokens": 283,
+    "total_tokens": 2505,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 302
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Formal Verification",
+        "Proof-Assistant Compilers",
+        "将证明助手嵌入编译器以在编译期检查程序证明的系统。"
+      ],
+      [
+        1,
+        "NEST",
+        "Formal Verification",
+        "Proof-Carrying Memory Safety",
+        "随指针或数据携带证明以验证内存安全性质的方法。"
+      ],
+      [
+        2,
+        "NEST",
+        "Theorem Proving",
+        "Proof Explanation Gap",
+        "大模型生成数学证明后向人类解释证明的困难。"
+      ],
+      [
+        3,
+        "NEST",
+        "Theorem Proving",
+        "Lean Proof Idioms",
+        "Lean 证明中过度依赖惯用写法的问题。"
+      ],
+      [
+        4,
+        "NEST",
+        "Formal Verification",
+        "TLS 1.3 Client Verification",
+        "对 TLS 1.3 客户端实现按规范进行形式化验证。"
+      ],
+      [
+        5,
+        "NEST",
+        "Model Architectures",
+        "Activation Function Dead Neurons",
+        "激活函数导致神经元在训练中死亡的现象。"
+      ],
+      [
+        6,
+        "NEST",
+        "Model Architectures",
+        "Swiglu Activation",
+        "SwiGLU 激活函数的结构与行为。"
+      ],
+      [
+        7,
+        "NEST",
+        "Model Architectures",
+        "Linear Near Origin Activation",
+        "激活函数在原点附近保持线性以避免退化。"
+      ],
+      [
+        8,
+        "NEST",
+        "Theorem Proving",
+        "Sortedness Enforcement",
+        "在唯一性证明中强制有序性作为关键条件。"
+      ],
+      [
+        9,
+        "NEST",
+        "Theorem Proving",
+        "Constructive Proofs",
+        "Lean 对构造性证明的偏好与限制。"
+      ]
+    ]
+  }
+}

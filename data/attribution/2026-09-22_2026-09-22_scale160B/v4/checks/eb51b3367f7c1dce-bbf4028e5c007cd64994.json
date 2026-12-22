@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:06:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 704,
+    "completion_tokens": 143,
+    "total_tokens": 847,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 192
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "strongly poly-time linear programming",
+        "Hidden inside OpenAI's recent paper on strongly poly-time linear programming are poly-time algorithms for mean-payoff and parity games."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "parity games",
+        "Hidden inside OpenAI's recent paper on strongly poly-time linear programming are poly-time algorithms for mean-payoff and parity games."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "model-checking the mu-calculus",
+        "In particular, model-checking the mu-calculus (modal logic with arbitrarily nested least and greatest fixpoint operators -- includes all reasonable temporal logics as fragments) amounts to parity game solving."
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

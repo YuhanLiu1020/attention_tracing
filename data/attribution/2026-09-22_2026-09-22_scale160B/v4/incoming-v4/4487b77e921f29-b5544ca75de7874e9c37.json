@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:06:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2136,
+    "completion_tokens": 177,
+    "total_tokens": 2313,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408
+    },
+    "prompt_cache_hit_tokens": 1408,
+    "prompt_cache_miss_tokens": 728
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Evals-Industrial Complex",
+        "name": "Benchmark Incentive Distortion",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "@xeophon describes the Evals-Industrial Complex:  benchmark creators and related parties sell data/services and engage in extensive marketing around benchmarks.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "benchmark",
+        "name": "Benchmark Incentive Analysis",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Doing 10 minutes of homework when looking at a benchmark to understand incentives goes a long way",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T10:42:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 586,
+    "completion_tokens": 42,
+    "total_tokens": 628,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 202
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "automated theorem proving",
+        "I appreciate automated theorem proving probably more than the average person, but the below is ridiculously ignorant -- pure engagement farming."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T13:17:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2026,
+    "completion_tokens": 169,
+    "total_tokens": 2195,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 746
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "CVEs",
+        "name": "Vulnerability Disclosure",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "You should hopefully know from the flood of CVEs that we and also Anthropic are being assigned.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "security release pages",
+        "name": "Browser Security Releases",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "There is actually a true \"race to the top\" happening deep in like the security release pages of software like Firefox and Chrome right now",
+        "ref": -1
+      }
+    ]
+  }
+}

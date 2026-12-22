@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T15:10:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 507,
+    "completion_tokens": 81,
+    "total_tokens": 588,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 251
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "CDC (content defined chunking)",
+        "Xet uses CDC (content defined chunking) which minimizes cross image deduplication to an insane amount."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Xet",
+        "Xet uses CDC (content defined chunking) which minimizes cross image deduplication to an insane amount."
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-21T15:21:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 535,
+    "completion_tokens": 109,
+    "total_tokens": 644,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 151
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Claude Opus 5.5",
+        "Some people have noticed that we've added Claude Opus 5.5 and Sonnet 5.5 for all paid users of Antigravity."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Sonnet 5.5",
+        "Some people have noticed that we've added Claude Opus 5.5 and Sonnet 5.5 for all paid users of Antigravity."
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "mention"
+      ]
+    ]
+  }
+}

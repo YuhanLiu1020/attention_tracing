@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:08:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1930,
+    "completion_tokens": 242,
+    "total_tokens": 2172,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 650
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "Bug Bunt Bench",
+        "name": "Bug Bunt Bench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Insane jump from Argon to Carbon on Bug Bunt Bench using Antigravity CLI.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Antigravity CLI",
+        "name": "Antigravity CLI",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Insane jump from Argon to Carbon on Bug Bunt Bench using Antigravity CLI.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini models",
+        "name": "Gemini models",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Crazy how fast we are moving and how much more cost efficient the Gemini models are for the capability!",
+        "ref": -1
+      }
+    ]
+  }
+}

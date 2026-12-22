@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:00:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2117,
+    "completion_tokens": 252,
+    "total_tokens": 2369,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 197
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "red-teaming",
+        "name": "AI Red Teaming",
+        "sector": "safety",
+        "leaf": "red_teaming",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Now we're using a similar approach for red-teaming to find and fix infra vulnerabilities.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "infra vulnerabilities",
+        "name": "Infrastructure Vulnerability Discovery",
+        "sector": "safety",
+        "leaf": "cybersecurity",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Now we're using a similar approach for red-teaming to find and fix infra vulnerabilities.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Navier-Stokes Millennium Prize problem",
+        "name": "Navier-Stokes Millennium Prize Problem",
+        "sector": "math",
+        "leaf": "math_reasoning",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Last month a large team of agents used over 100 billion tokens to resolve the Navier-Stokes Millennium Prize problem.",
+        "ref": -1
+      }
+    ]
+  }
+}

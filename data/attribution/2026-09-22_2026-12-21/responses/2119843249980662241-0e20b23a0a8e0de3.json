@@ -1,0 +1,61 @@
+{
+  "unit_id": "2119843249980662241",
+  "at": "2026-12-21T06:50:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1326,
+    "completion_tokens": 238,
+    "total_tokens": 1564,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 302
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "autonomous businesses",
+        "name": "autonomous business operation",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Sam and his team are working on a super exciting idea: autonomous businesses.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "real-world eval",
+        "name": "real-world agent evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Acquiring distressed or stagnant SaaS apps and handing the keys to an agent harness is the ultimate real-world eval.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "P&L as the objective function",
+        "name": "P&L objective function",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Just P&L as the objective function and the market as the feedback signal.",
+        "ref": -1
+      }
+    ]
+  }
+}

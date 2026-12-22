@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:24:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1929,
+    "completion_tokens": 97,
+    "total_tokens": 2026,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 649
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "removing crazy incentives in RL",
+        "name": "RL incentive removal",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "when this started we were far from hitting diminishing returns on removing crazy incentives in RL, the hard tradeoffs come after the obvious wins are achieved",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:08:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1993,
+    "completion_tokens": 275,
+    "total_tokens": 2268,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 713
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "DeepSeek-V4.1-Flash",
+        "name": "DeepSeek-V4.1-Flash",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "So glad to see a third party serving DeepSeek-V4.1-Flash with vLLM and reproducing our results!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vLLM",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Regardless, vLLM is the full-fledged serving engine that takes care of the heavy lifting.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Engram RDMA fetch bottleneck",
+        "name": "Engram RDMA fetch bottleneck",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Also love how the blog identifies DeepInfer's Engram RDMA fetch bottleneck, which we've observed and taken seriously as well.",
+        "ref": -1
+      }
+    ]
+  }
+}

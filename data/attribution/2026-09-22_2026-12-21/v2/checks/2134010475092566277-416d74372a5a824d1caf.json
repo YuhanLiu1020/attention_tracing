@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T10:42:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 637,
+    "completion_tokens": 182,
+    "total_tokens": 819,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SuperSonic",
+        "Meet SuperSonic, a single humanoid foundation model that simply works out of the box, zero-shot, in the wild."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "whole-body intelligence",
+        "SuperSonic gives frontier LLM agents a new faculty: whole-body intelligence."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "System 2 (Astra)",
+        "We share our recipes for bridging System 2 (Astra) and high-frequency System 0 control."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "high-frequency System 0 control",
+        "We share our recipes for bridging System 2 (Astra) and high-frequency System 0 control."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "System 0, 1, & 2",
+        "The boundaries between System 0, 1, & 2 will get increasingly blurry."
+      ]
+    ]
+  }
+}

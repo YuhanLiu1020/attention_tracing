@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 458,
+    "completion_tokens": 32,
+    "total_tokens": 490,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 202
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "overfitting",
+        "Ask yourself: How do I apply classical ML knowledge to help avoid overfitting?"
+      ]
+    ]
+  }
+}

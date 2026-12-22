@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:04:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2238,
+    "completion_tokens": 212,
+    "total_tokens": 2450,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 318
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "ML Systems",
+        "GDN-2 Kernel",
+        "针对特定模型算子实现的内核优化与正确性修正。"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Compression",
+        "Engram Switching",
+        "在量化表示之间切换模型嵌入或记忆表并评估质量损失。"
+      ],
+      [
+        2,
+        "NEST",
+        "Inference Efficiency",
+        "SSD Cache Hit Rate",
+        "推理缓存命中率对延迟与吞吐收益的度量。"
+      ],
+      [
+        3,
+        "MERGE",
+        "Inference Efficiency",
+        "Inference Efficiency",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Inference Efficiency",
+        "Cache Hit Rate",
+        "推理缓存命中率对延迟与吞吐收益的度量。"
+      ],
+      [
+        5,
+        "NEST",
+        "Inference Efficiency",
+        "Token Routing",
+        "推理时按 token 路由到专家或子模块的计算开销与机制。"
+      ],
+      [
+        6,
+        "NEST",
+        "Inference Efficiency",
+        "Replay Token Overhead",
+        "推理中重放历史 token 带来的额外计算开销。"
+      ],
+      [
+        7,
+        "NEST",
+        "Inference Efficiency",
+        "Per-Chip Throughput",
+        "单芯片推理吞吐量的比较与优化。"
+      ]
+    ]
+  }
+}

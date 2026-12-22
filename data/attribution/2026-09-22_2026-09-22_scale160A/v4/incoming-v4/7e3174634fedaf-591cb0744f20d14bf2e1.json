@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1972,
+    "completion_tokens": 96,
+    "total_tokens": 2068,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 692
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "tool use",
+        "name": "LLM Tool Use",
+        "sector": "agents",
+        "leaf": "tool_use",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The use of tools by LLMs (which was inaugurated by some of my colleagues at FAIR with \"toolformer\") improved a hell of a lot.",
+        "ref": -1
+      }
+    ]
+  }
+}

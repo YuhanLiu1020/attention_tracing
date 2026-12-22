@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-21T15:10:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 606,
+    "completion_tokens": 126,
+    "total_tokens": 732,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 222
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Nemotron 4 Lighting",
+        "The Nemotron and Mistral teams worked together to jointly define and pretrain the Nemotron 4 Lighting and Super base models."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Nemotron 4 Super",
+        "The Nemotron and Mistral teams worked together to jointly define and pretrain the Nemotron 4 Lighting and Super base models."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Nemochonks",
+        "Mistral then posttrained these base models to make the Nemochonks."
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "context"
+      ]
+    ]
+  }
+}

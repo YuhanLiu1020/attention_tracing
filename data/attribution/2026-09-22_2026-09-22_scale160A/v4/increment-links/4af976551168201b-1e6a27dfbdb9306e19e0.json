@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:04:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2039,
+    "completion_tokens": 126,
+    "total_tokens": 2165,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 247
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Machine Intelligence",
+        "Solomonoff Induction",
+        "以通用先验和贝叶斯预测刻画归纳偏置的理论框架。"
+      ],
+      [
+        1,
+        "NEST",
+        "Embodied Intelligence",
+        "Sensory Grounding",
+        "智能体通过感知输入与物理或环境信号建立语义联系。"
+      ],
+      [
+        2,
+        "NEST",
+        "Model Architectures",
+        "Convolutional Neural Networks",
+        "以局部卷积和权重共享处理网格结构数据的神经网络结构。"
+      ],
+      [
+        3,
+        "NEST",
+        "Training Data",
+        "Hybrid DNA Tokenizer",
+        "面向 DNA 序列的混合分词方法，以更少 token 编码遗传序列。"
+      ]
+    ]
+  }
+}

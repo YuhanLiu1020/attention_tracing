@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:01:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2120,
+    "completion_tokens": 353,
+    "total_tokens": 2473,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 840
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "benchmarks",
+        "name": "Benchmark Brittleness",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Benchmarks don't come with disclaimers, and people don't realize how brittle they can be.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "benchmark results are consumed for decision making at face value",
+        "name": "Benchmark Result Misuse",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Unlike OSS software, benchmark results are consumed for decision making at face value.  They are currently used like Yelp or a credit score, and less like a informative dataset you can analyze",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "the large dissonance between the marketing of benchmarks and what they really measure",
+        "name": "Benchmark Marketing Gap",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The biggest problem is the large dissonance between the marketing of benchmarks and what they really measure.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open source software",
+        "name": "Open Source",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "There is a false equivalence being made between open source software and AI benchmarks.",
+        "ref": -1
+      }
+    ]
+  }
+}

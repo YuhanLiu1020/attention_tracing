@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:03:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 572,
+    "completion_tokens": 109,
+    "total_tokens": 681,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 188
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "PyBot",
+        "Our new field report takes a deep dive into how we built PyBot, covering:"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "swarm with 1,000 agents",
+        "How do you, like practically, run a swarm with 1,000 agents?"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "steering swarms",
+        "steering swarms on open-ended tasks"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "measuring idea basins",
+        "measuring idea basins to encourage diversity"
+      ]
+    ]
+  }
+}

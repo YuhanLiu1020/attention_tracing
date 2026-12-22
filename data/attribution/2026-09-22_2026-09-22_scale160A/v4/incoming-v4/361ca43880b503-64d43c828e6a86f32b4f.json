@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T14:54:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2008,
+    "completion_tokens": 644,
+    "total_tokens": 2652,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 728
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Anthropic",
+        "name": "Anthropic",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "Anthropic is an information black hole.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Bell Labs",
+        "name": "Bell Labs",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Bell Labs was publishing its research.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "AT&T",
+        "name": "AT&T",
+        "sector": "industry",
+        "leaf": "policy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "until 1984 AT&T wslas a regulated monopoly and had to license its technology on a non-discriminatory basis.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "lab",
+        "surface": "Meta-FAIR",
+        "name": "Meta-FAIR",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "external",
+        "evidence_quote": "the closest things to Bell Labs were Meta-FAIR, DeepMind-Foundations, and parts of Google Research. \nBut they all started clamming up and working on shorter-term projects.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "lab",
+        "surface": "DeepMind-Foundations",
+        "name": "DeepMind-Foundations",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "external",
+        "evidence_quote": "the closest things to Bell Labs were Meta-FAIR, DeepMind-Foundations, and parts of Google Research. \nBut they all started clamming up and working on shorter-term projects.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "lab",
+        "surface": "Google Research",
+        "name": "Google Research",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "external",
+        "evidence_quote": "the closest things to Bell Labs were Meta-FAIR, DeepMind-Foundations, and parts of Google Research. \nBut they all started clamming up and working on shorter-term projects.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "lab",
+        "surface": "Microsoft Research",
+        "name": "Microsoft Research",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "Microsoft Research when through this a few years earlier.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "publishing its research",
+        "name": "Open Research",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Bell Labs was publishing its research. \nAnthropic is an information black hole.",
+        "ref": -1
+      }
+    ]
+  }
+}

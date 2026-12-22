@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:04:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1969,
+    "completion_tokens": 177,
+    "total_tokens": 2146,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 689
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "task specific product evals",
+        "name": "Task-Specific Product Evals",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "people should always treat someone else’s evals with a grain of salt, and instead create their own task specific product evals",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "top line benchmark numbers",
+        "name": "Top-Line Benchmark Decision Making",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Right now too much decision making is happening by normies by looking at top line benchmark numbers",
+        "ref": -1
+      }
+    ]
+  }
+}

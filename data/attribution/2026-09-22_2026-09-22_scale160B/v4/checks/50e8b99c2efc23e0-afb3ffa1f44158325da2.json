@@ -1,0 +1,63 @@
+{
+  "at": "2026-12-21T16:06:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 732,
+    "completion_tokens": 130,
+    "total_tokens": 862,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 348
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini 4 Argon",
+        "Gemini 4 Argon is now live in the Gemini API and @GoogleAIStudio 🎉 What it has done at Google so far:"
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "SGLang",
+        "2.9x the throughput increases in SGLang for Gemma 4"
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "ADK",
+        "Improved session creation in ADK by 40%"
+      ],
+      [
+        5,
+        "context"
+      ],
+      [
+        6,
+        "context"
+      ],
+      [
+        7,
+        "context"
+      ],
+      [
+        8,
+        "context"
+      ]
+    ]
+  }
+}

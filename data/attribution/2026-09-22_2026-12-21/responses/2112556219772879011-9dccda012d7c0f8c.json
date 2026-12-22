@@ -1,0 +1,61 @@
+{
+  "unit_id": "2112556219772879011",
+  "at": "2026-12-21T06:50:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1210,
+    "completion_tokens": 248,
+    "total_tokens": 1458,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 186
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "assess the safety of each conversation in context",
+        "name": "in-context safety self-assessment",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Turns out you can just ask Claude to assess the safety of each conversation in context.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Claude",
+        "name": "Claude",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Turns out you can just ask Claude to assess the safety of each conversation in context.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "prompted classifier",
+        "name": "prompted classifier",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "It catches most of what a prompted classifier does, generalizes to unseen harms, and improves as models do.",
+        "ref": -1
+      }
+    ]
+  }
+}

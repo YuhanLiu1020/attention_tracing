@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T14:53:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 574,
+    "completion_tokens": 120,
+    "total_tokens": 694,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 318
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        2,
+        "imitation learning",
+        "The networks in those car demos were trained by imitation learning. The same method is used to train those humanoid robots, which is why they need insane amounts of human demonstration data."
+      ],
+      [
+        1,
+        "discuss",
+        2,
+        "human demonstration data",
+        "The same method is used to train those humanoid robots, which is why they need insane amounts of human demonstration data."
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "L5 autonomous vehicles",
+        "We are 10 years later and we still don't have L5 autonomous vehicles."
+      ]
+    ]
+  }
+}

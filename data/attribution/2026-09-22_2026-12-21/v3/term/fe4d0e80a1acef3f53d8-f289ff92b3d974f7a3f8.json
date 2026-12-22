@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:33:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 422,
+    "completion_tokens": 7,
+    "total_tokens": 429,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 166
+  },
+  "decision": {
+    "term": "Box Dynamics Inference"
+  }
+}

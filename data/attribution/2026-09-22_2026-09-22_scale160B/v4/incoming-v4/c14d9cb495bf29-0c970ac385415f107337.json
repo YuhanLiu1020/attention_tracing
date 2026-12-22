@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1901,
+    "completion_tokens": 72,
+    "total_tokens": 1973,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 237
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Pretraining",
+        "name": "Model Pretraining",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Pretraining sets the ceiling of the model.",
+        "ref": -1
+      }
+    ]
+  }
+}

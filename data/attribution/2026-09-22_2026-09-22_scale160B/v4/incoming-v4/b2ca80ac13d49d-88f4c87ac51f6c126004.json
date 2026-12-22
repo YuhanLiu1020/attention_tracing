@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:24:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2076,
+    "completion_tokens": 527,
+    "total_tokens": 2603,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 796
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini Transcribe 1",
+        "name": "Gemini Transcribe 1",
+        "sector": "creative",
+        "leaf": "audio_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini Transcribe 1 supports up to 8 hours per batch file across 93 languages, and is a drop-in for the 3.5 model",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini Transcribe Live 1",
+        "name": "Gemini Transcribe Live 1",
+        "sector": "creative",
+        "leaf": "audio_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We shipped Gemini Transcribe 1 and Gemini Transcribe Live 1 yesterday, both come with a free tier in Gemini API.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Multi-speaker call notes",
+        "name": "Multi-Speaker Transcription",
+        "sector": "creative",
+        "leaf": "audio_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Multi-speaker call notes: separate up to 8 speakers from one mixed track on recordings under 15 minutes",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Domain-heavy transcription",
+        "name": "Domain-Specific Transcription",
+        "sector": "creative",
+        "leaf": "audio_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Domain-heavy transcription: pass up to 1,000 custom terms so medical, legal, or internal jargon spells right",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Phone-line voice agents",
+        "name": "Phone-Line Voice Agents",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Phone-line voice agents: stream noisy 8 kHz calls over the Live API and capture alphanumeric order codes cleanly",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Smart mode",
+        "name": "Self-Correction Resolution",
+        "sector": "creative",
+        "leaf": "audio_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Voice notes and dictation: turn on Smart mode to resolve mid-sentence self-corrections into clean text",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1894,
+    "completion_tokens": 76,
+    "total_tokens": 1970,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 614
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "distill",
+        "name": "Model Distillation",
+        "sector": "reasoning",
+        "leaf": "distillation",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "Slowly i distill florian’s setup for my own computer",
+        "ref": -1
+      }
+    ]
+  }
+}

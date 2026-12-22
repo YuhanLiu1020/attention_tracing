@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:03:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 849,
+    "completion_tokens": 315,
+    "total_tokens": 1164,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 465
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "the harness controls the agent loop, so the trainer never sees the exact tokens the model produced",
+        "the harness controls the agent loop, so the trainer never sees the exact tokens the model produced"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "training the model with RL inside the harnesses themselves",
+        "training the model with RL inside the harnesses themselves"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "LFM2.5-2.6B",
+        "Training LFM2.5-2.6B across four harnesses took it from 42% → 54% on held-out tasks, with gains in every harness and 31% fewer tool calls on tasks it already solved"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Mini-SWE-Agent",
+        "before any training, LFM2.5-2.6B solved 62% of tasks in Mini-SWE-Agent but only 33% in Claude Code"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Claude Code",
+        "before any training, LFM2.5-2.6B solved 62% of tasks in Mini-SWE-Agent but only 33% in Claude Code"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "OpenEnv",
+        "a capture proxy in OpenEnv that records tokens + logprobs from harnesses"
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "TRL",
+        "TRL's super fast async GRPO trainer"
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "OpenCode",
+        "Training in OpenCode alone mostly improved ... OpenCode"
+      ]
+    ]
+  }
+}

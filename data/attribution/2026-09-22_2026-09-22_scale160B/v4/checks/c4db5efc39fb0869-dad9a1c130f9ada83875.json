@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:09:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 473,
+    "completion_tokens": 40,
+    "total_tokens": 513,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 217
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "dot",
+        "目前 dot 发出来就纯粹还是个玩具，我认为 sam 放出来是让大家免费给他 dogfooding 的。"
+      ]
+    ]
+  }
+}

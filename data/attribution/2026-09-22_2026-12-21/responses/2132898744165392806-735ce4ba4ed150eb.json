@@ -1,0 +1,61 @@
+{
+  "unit_id": "2132898744165392806",
+  "at": "2026-12-21T06:49:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1356,
+    "completion_tokens": 263,
+    "total_tokens": 1619,
+    "prompt_tokens_details": {
+      "cached_tokens": 896
+    },
+    "prompt_cache_hit_tokens": 896,
+    "prompt_cache_miss_tokens": 460
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "tiered access to frontier technology",
+        "name": "tiered access to frontier AI",
+        "sector": "industry",
+        "leaf": "policy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I believe there must be a broader strategy that balances between private development and public oversight of AI models that offers tiered access to frontier technology to create a strong public lane for researchers and stakeholders outside of the big labs",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "public oversight of AI models",
+        "name": "public oversight of AI models",
+        "sector": "industry",
+        "leaf": "policy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "a broader strategy that balances between private development and public oversight of AI models",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "safety and security concerns",
+        "name": "AI safety and security governance",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "governing and addressing the safety and security concerns of this powerful technology",
+        "ref": -1
+      }
+    ]
+  }
+}

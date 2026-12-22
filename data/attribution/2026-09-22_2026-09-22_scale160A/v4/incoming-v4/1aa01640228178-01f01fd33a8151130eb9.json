@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:22:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1996,
+    "completion_tokens": 164,
+    "total_tokens": 2160,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 716
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "molmo3",
+        "name": "molmo3",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "The team prepared the first version of the code primarily geared for finetuning!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "3d and spatial capabilities",
+        "name": "3D Spatial Capabilities",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "have a try on finetuning and building on top of our 3d and spatial capabilities!",
+        "ref": -1
+      }
+    ]
+  }
+}

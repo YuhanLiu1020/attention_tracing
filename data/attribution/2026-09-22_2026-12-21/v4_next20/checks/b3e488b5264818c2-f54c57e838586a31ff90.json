@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:31Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 449,
+    "completion_tokens": 28,
+    "total_tokens": 477,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 193
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "reward maxxing",
+        "Too much competition leads to reward maxxing"
+      ]
+    ]
+  }
+}

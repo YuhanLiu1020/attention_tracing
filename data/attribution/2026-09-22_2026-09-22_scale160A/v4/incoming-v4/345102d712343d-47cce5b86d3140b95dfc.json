@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:54:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1933,
+    "completion_tokens": 76,
+    "total_tokens": 2009,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 653
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL",
+        "name": "Reinforcement Learning",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Arguably, evolution is a form of RL.",
+        "ref": -1
+      }
+    ]
+  }
+}

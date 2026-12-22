@@ -1,0 +1,95 @@
+{
+  "at": "2026-12-21T15:24:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 936,
+    "completion_tokens": 630,
+    "total_tokens": 1566,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 552
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Inkling-2-Mini",
+        "I asked Gemini 4 Neon in @antigravity to optimize @thinkymachines Inkling-2-Mini serving on my old M2 Ultra Mac Studio."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Gemini 4 Neon",
+        "I asked Gemini 4 Neon in @antigravity to optimize @thinkymachines Inkling-2-Mini serving on my old M2 Ultra Mac Studio."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "MLX",
+        "From a single prompt, it ran experiments overnight and hit 140-180 tok/s on decoding delivering 7x the decode speed of stock MLX and >2.2x oMLX + MTP."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "oMLX",
+        "From a single prompt, it ran experiments overnight and hit 140-180 tok/s on decoding delivering 7x the decode speed of stock MLX and >2.2x oMLX + MTP."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Ollama",
+        "I wanted to run a local model this weekend, but stock engines / Ollama gave me ~25-35 tok/s for the new looped model, which felt barely usable."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "In-register lossless bit-shift dequantization",
+        "In-register lossless bit-shift dequantization for NVFP4/MXFP8 via 128-bit loads — completely bypassing the lack of FP4/FP8 hardware on M2 Ultra (fast enough to beat standard MLX even without MTP)."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "lack of FP4/FP8 hardware",
+        "In-register lossless bit-shift dequantization for NVFP4/MXFP8 via 128-bit loads — completely bypassing the lack of FP4/FP8 hardware on M2 Ultra (fast enough to beat standard MLX even without MTP)."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "4-queue LPT (Longest-Processing-Time) indirect MoE scheduling",
+        "4-queue LPT (Longest-Processing-Time) indirect MoE scheduling with double-buffered threadgroup SRAM to eliminate expert load-imbalance tail latency during looped-MoE verification."
+      ],
+      [
+        8,
+        "discuss",
+        0,
+        "expert load-imbalance tail latency",
+        "4-queue LPT (Longest-Processing-Time) indirect MoE scheduling with double-buffered threadgroup SRAM to eliminate expert load-imbalance tail latency during looped-MoE verification."
+      ],
+      [
+        9,
+        "discuss",
+        0,
+        "End-to-end native Metal speculative decoding (DFlash 2)",
+        "End-to-end native Metal speculative decoding (DFlash 2) with zero Python/CPU roundtrips per step, verified against a locked numerical correctness suite."
+      ],
+      [
+        10,
+        "discuss",
+        0,
+        "custom Metal & C++ kernels",
+        "Neon ran dozens of optimization iterations and wrote ~20k lines of custom Metal & C++ kernels from scratch to push the old hardware to its limit."
+      ]
+    ]
+  }
+}

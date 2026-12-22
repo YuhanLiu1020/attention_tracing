@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:07:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2296,
+    "completion_tokens": 251,
+    "total_tokens": 2547,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 376
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Open Research",
+        "Open Source Models",
+        "开放模型权重与代码的公开共享及可复现发布。"
+      ],
+      [
+        1,
+        "NEST",
+        "Open Research",
+        "Release Transparency",
+        "模型发布过程、限制与决策信息的公开透明。"
+      ],
+      [
+        2,
+        "NEST",
+        "Formal Verification",
+        "Formal Goal Specification",
+        "用形式化规范明确目标并约束系统行为。"
+      ],
+      [
+        3,
+        "NEST",
+        "Open Research",
+        "Open Models",
+        "开放模型权重的公开可用与共享。"
+      ],
+      [
+        4,
+        "NEST",
+        "AI Safety",
+        "Goal Guarding",
+        "对智能体目标保持与偏离行为的监测和防护。"
+      ],
+      [
+        5,
+        "NEST",
+        "Open Research",
+        "Open-Weight Release Limits",
+        "开放权重模型发布范围与限制的设定。"
+      ],
+      [
+        6,
+        "NEST",
+        "AI Safety",
+        "Open-Weight Model Safety",
+        "开放权重模型及其变体的安全评估与防护。"
+      ],
+      [
+        7,
+        "NEST",
+        "Open Research",
+        "Open Weights Release",
+        "开放权重模型的发布策略与范围。"
+      ],
+      [
+        8,
+        "NEST",
+        "AI Safety",
+        "Abliterated Model Safety Testing",
+        "对消融对齐变体模型的安全测试与评估。"
+      ],
+      [
+        9,
+        "NEST",
+        "Model Compression",
+        "Lossless Compression",
+        "对模型权重与数据实现无损压缩。"
+      ]
+    ]
+  }
+}

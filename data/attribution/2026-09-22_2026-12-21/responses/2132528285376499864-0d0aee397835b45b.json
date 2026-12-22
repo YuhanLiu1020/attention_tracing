@@ -1,0 +1,47 @@
+{
+  "unit_id": "2132528285376499864",
+  "at": "2026-12-21T06:50:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1350,
+    "completion_tokens": 172,
+    "total_tokens": 1522,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 326
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Self-verification",
+        "name": "self-verification",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Self-verification is very important capability for RSI.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "benchmark to evaluate how reliably models can audit their work in RSI loops",
+        "name": "Scalable Worlds RSI self-audit benchmark",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Scalable Worlds built the first benchmark to evaluate how reliably models can audit their work in RSI loops.",
+        "ref": -1
+      }
+    ]
+  }
+}

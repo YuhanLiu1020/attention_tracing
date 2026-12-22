@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1334,
+    "completion_tokens": 119,
+    "total_tokens": 1453,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 182
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "a model",
+        "name": "Opus 5.5",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It's been a while since I've been this excited about a model, it writes better, it writes smarter, it writes shorter, and it's a pleasure to talk to. Bust most important of all, it codes well. It's a good model, sir.",
+        "ref": 0
+      }
+    ]
+  }
+}

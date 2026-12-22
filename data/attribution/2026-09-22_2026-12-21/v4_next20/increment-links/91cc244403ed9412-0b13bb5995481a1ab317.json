@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:24:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1970,
+    "completion_tokens": 38,
+    "total_tokens": 2008,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 178
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Harnesses",
+        "Agentic OS",
+        "面向智能体运行的操作系统级环境与接口，区别于单智能体工具调用框架。"
+      ]
+    ]
+  }
+}

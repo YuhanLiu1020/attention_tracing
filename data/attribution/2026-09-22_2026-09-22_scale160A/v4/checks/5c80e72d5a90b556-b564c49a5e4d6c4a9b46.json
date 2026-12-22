@@ -1,0 +1,64 @@
+{
+  "at": "2026-12-21T16:03:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 817,
+    "completion_tokens": 381,
+    "total_tokens": 1198,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 433
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "pairwise LLM comparisons",
+        "Common convention is to (1) use pairwise LLM comparisons for accuracy (e.g., \"does call A show more commitment to buy than call B?\"), since cosine similarity on off-the-shelf embeddings misses nuanced criteria, and (2) use small LLMs, so it's cheap at scale."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "pointwise",
+        "Surprisingly, we find that just asking the small LLM to score each record and sorting (a \"pointwise\" approach) is just as accurate (if not more) on a few business-oriented top-k tasks, and up to 13x faster in our experiments."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "cosine similarity on off-the-shelf embeddings",
+        "Common convention is to (1) use pairwise LLM comparisons for accuracy (e.g., \"does call A show more commitment to buy than call B?\"), since cosine similarity on off-the-shelf embeddings misses nuanced criteria, and (2) use small LLMs, so it's cheap at scale."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "swap the order of the two records in the prompt",
+        "Interestingly, if you swap the order of the two records in the prompt, many small LLMs pick a different record!"
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "Qwen3-0.6B",
+        "Qwen3-0.6B basically never picks the same one; bigger models are more consistent, but even the best one we tried (Jev) still flips on a whopping 12% of pairs in one dataset!"
+      ],
+      [
+        5,
+        "discuss",
+        1,
+        "Jev",
+        "bigger models are more consistent, but even the best one we tried (Jev) still flips on a whopping 12% of pairs in one dataset!"
+      ],
+      [
+        6,
+        "context"
+      ]
+    ]
+  }
+}

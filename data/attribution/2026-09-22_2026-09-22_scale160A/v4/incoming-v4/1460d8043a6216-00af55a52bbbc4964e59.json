@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2023,
+    "completion_tokens": 81,
+    "total_tokens": 2104,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 743
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "context window",
+        "name": "Context Window",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We’ve double the context window, hope we can get more of your usage share now 🙂",
+        "ref": -1
+      }
+    ]
+  }
+}

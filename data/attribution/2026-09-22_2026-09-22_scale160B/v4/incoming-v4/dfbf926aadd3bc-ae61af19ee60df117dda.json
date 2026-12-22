@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1922,
+    "completion_tokens": 82,
+    "total_tokens": 2004,
+    "prompt_tokens_details": {
+      "cached_tokens": 1788
+    },
+    "prompt_cache_hit_tokens": 1788,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vLLM",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "vLLM is all you need to reproduce DeepSeek’s performance.",
+        "ref": -1
+      }
+    ]
+  }
+}

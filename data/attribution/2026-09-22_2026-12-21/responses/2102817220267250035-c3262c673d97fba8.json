@@ -1,0 +1,75 @@
+{
+  "unit_id": "2102817220267250035",
+  "at": "2026-12-21T06:50:18Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1216,
+    "completion_tokens": 299,
+    "total_tokens": 1515,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 192
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "SAM3",
+        "name": "SAM3",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "our wilddet3d detector is initiated from SAM3",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "wilddet3d",
+        "name": "wilddet3d",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "build",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "our wilddet3d detector is initiated from SAM3 and training with 3d grounding tasks",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "3d grounding tasks",
+        "name": "3D grounding",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "training with 3d grounding tasks",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "sam2act",
+        "name": "sam2act",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "for SAM + Policy you might refer to a prev work from our group: https://sam2act.github.io/",
+        "ref": -1
+      }
+    ]
+  }
+}

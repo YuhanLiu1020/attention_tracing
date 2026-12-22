@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:23:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 454,
+    "completion_tokens": 37,
+    "total_tokens": 491,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 198
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "Claude",
+        "@BlancheMinerva qq: do we actually know what deliberate harm or hacking was done with Claude?"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,310 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>研究者关注归因与回放 · V2</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:auto;padding:24px clamp(16px,5%,60px) 72px;max-width:940px;color:#182c33;
+font:16px/1.8 system-ui,sans-serif;overflow-wrap:anywhere}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:14px;border-bottom:1px solid #cbdadb;padding-bottom:12px}
+a{color:#006e63;text-underline-offset:3px}a:hover{color:#954815}
+h1,h2,h3{line-height:1.4}h1{font-size:28px}h2{margin-top:36px;font-size:21px}
+code,pre{background:#f2f5f6;font-size:14px}code{padding:2px 3px}pre{padding:14px;overflow:auto}
+pre code{padding:0}table{display:block;overflow-x:auto;border-collapse:collapse}
+td,th{padding:7px 12px;text-align:left;border:1px solid #d8e1e3}th{background:#f2f5f6;white-space:nowrap}
+section{display:none}section:target{display:block}section:target~article{display:none}
+section pre{white-space:pre-wrap;tab-size:4}
+</style><body><nav>
+<a href="../interview.html#case">项目首页</a>
+<a href="../interview.html#case">160 人实验</a>
+<a href="../interview.html#dynamics">计算方法</a>
+<a href="../interview.html#attribution">归因</a>
+<a href="../outputs/scale160/index.html">趋势看板</a>
+</nav>
+<section id="file-0"><p><a href="#">返回文档</a></p><h2>attribution/dev_labels.tsv</h2><pre>tweet_id	name	kind	action
+2102817220267250035	WildDet3D	model	discuss
+2105336278699180278	ProgramBench	benchmark	discuss
+2105348156183486860	ProgramBench	benchmark	discuss
+2105670833574465933	SWE-sweep	benchmark	discuss
+2105670852922802271	SWE-sweep	benchmark	-
+2105733876358238534	Claude Code	product	-
+2105767501716176904	Claude Code	product	experiment
+2105767501716176904	Codex	product	experiment
+2106116057622856137	SGLang	project	-
+2109096597011534242	JAX	project	-
+2109096597011534242	KerasHub	project	-
+2110050795890827756	Claude Code	product	-
+2110756584611516512	Gakku	product	discuss
+2110889410615234942	SGLang	project	discuss
+2111128797181567466	ASPIRE	project	discuss
+2112578975268814924	ProgramBench	benchmark	-
+2112597587987689912	Flora	model	build
+2115096322894147910	ProgramBench	benchmark	discuss
+2115096326643830988	ProgramBench	benchmark	-
+2120364413735895510	SGLang	project	adopt
+2121273075362906406	DeepSeek 4.1 flash max	model	experiment
+2123898321647571442	NVIDIA	company	discuss
+2123898321647571442	Claude Code	product	-
+2125266557786034410	Siren	project	discuss
+2127826606022685128	GPT Image 2.5	model	build
+2128589344755896759	WildDet3D	model	-
+2128915000324714919	JAX	project	discuss
+2129830610885878130	SGLang v1.0	project	-
+2130364010222797031	Atlas	model	build
+2130701155009450433	Keras	project	discuss
+2130729152181645548	Nscale	company	discuss
+2131505248628027721	GPT-6.3	model	build
+2132228212935774233	Keras	project	adopt
+2132228212935774233	MLX	project	adopt
+2132484177106747633	Claude Code	product	-
+2132521173002940853	SWE-sweep	benchmark	-
+2133202146048753985	WildTrack3D	model	build
+2133202159550288015	WildTrack3D	model	-
+2133621725829202237	Gemini 4 Neon	model	discuss
+2133987964224934259	WildTrack3D-2M	dataset	build
+</pre></section>
+<section id="file-1"><p><a href="#">返回文档</a></p><h2>attribution/rules_v2.json</h2><pre>{
+  &quot;version&quot;: &quot;r3&quot;,
+  &quot;entities&quot;: [
+    [
+      &quot;benchmark&quot;,
+      &quot;ProgramBench&quot;
+    ],
+    [
+      &quot;benchmark&quot;,
+      &quot;SWE-sweep&quot;
+    ],
+    [
+      &quot;benchmark&quot;,
+      &quot;SWE-bench&quot;
+    ],
+    [
+      &quot;benchmark&quot;,
+      &quot;ARC-AGI-1&quot;,
+      &quot;ARC 1&quot;
+    ],
+    [
+      &quot;benchmark&quot;,
+      &quot;ARC-AGI-2&quot;,
+      &quot;ARC 2&quot;
+    ],
+    [
+      &quot;benchmark&quot;,
+      &quot;ARC-AGI-3&quot;,
+      &quot;ARC 3&quot;
+    ],
+    [
+      &quot;product&quot;,
+      &quot;Claude Code&quot;
+    ],
+    [
+      &quot;product&quot;,
+      &quot;Codex&quot;
+    ],
+    [
+      &quot;product&quot;,
+      &quot;Together Compiler&quot;
+    ],
+    [
+      &quot;project&quot;,
+      &quot;SGLang&quot;,
+      &quot;@sgl_project&quot;
+    ],
+    [
+      &quot;project&quot;,
+      &quot;KerasHub&quot;
+    ],
+    [
+      &quot;model&quot;,
+      &quot;BLIP-3D&quot;
+    ],
+    [
+      &quot;model&quot;,
+      &quot;WildTrack3D&quot;
+    ],
+    [
+      &quot;model&quot;,
+      &quot;Claude Haiku 5.5&quot;,
+      &quot;Haiku 5.5&quot;
+    ],
+    [
+      &quot;model&quot;,
+      &quot;GPT-6.3 Astra&quot;,
+      &quot;6.3 Astra&quot;,
+      &quot;Astra 6.3&quot;
+    ],
+    [
+      &quot;model&quot;,
+      &quot;Flora&quot;
+    ],
+    [
+      &quot;company&quot;,
+      &quot;Applied Compute&quot;
+    ],
+    [
+      &quot;project&quot;,
+      &quot;LiteLLM 1.107.0&quot;
+    ],
+    [
+      &quot;project&quot;,
+      &quot;JAX&quot;
+    ]
+  ],
+  &quot;ambiguous&quot;: [
+    &quot;training data&quot;,
+    &quot;synthetic datasets&quot;,
+    &quot;leak-free benchmark&quot;,
+    &quot;1.92M training-ready assets&quot;,
+    &quot;leaderboard&quot;,
+    &quot;bug-finding benchmark&quot;,
+    &quot;harder version&quot;,
+    &quot;agentic framework&quot;,
+    &quot;simulation engine&quot;,
+    &quot;annotation engine&quot;,
+    &quot;ARC-AGI-(n+1)&quot;,
+    &quot;GPT Image 2+&quot;,
+    &quot;Neon&quot;,
+    &quot;the paper&quot;,
+    &quot;benchmark&quot;,
+    &quot;dataset&quot;,
+    &quot;the model&quot;,
+    &quot;code&quot;,
+    &quot;model&quot;,
+    &quot;the next version&quot;,
+    &quot;Molmo3 Somehow&quot;,
+    &quot;GOT&quot;
+  ],
+  &quot;concepts&quot;: [
+    [
+      &quot;reasoning/reasoning&quot;,
+      &quot;Large Reasoning Models&quot;,
+      &quot;Large Reasoning Model&quot;,
+      &quot;LRM&quot;,
+      &quot;LRMs&quot;
+    ],
+    [
+      &quot;infra/inference_engine&quot;,
+      &quot;Speculative Decoding&quot;,
+      &quot;speculative decode&quot;
+    ],
+    [
+      &quot;coding/software_evaluation&quot;,
+      &quot;Proactive Bug Detection&quot;,
+      &quot;proactive bug discovery&quot;,
+      &quot;proactive bug finding&quot;,
+      &quot;proactive bug detection before user reports&quot;,
+      &quot;proactive bug discovery without failure information&quot;
+    ],
+    [
+      &quot;agents/context_engineering&quot;,
+      &quot;Context Compaction&quot;,
+      &quot;context compression via compaction&quot;
+    ],
+    [
+      &quot;reasoning/reasoning&quot;,
+      &quot;Test-time Compute Scaling&quot;,
+      &quot;scaling test-time compute&quot;
+    ],
+    [
+      &quot;reasoning/reasoning&quot;,
+      &quot;Recursive Self-Improvement&quot;,
+      &quot;AI recursive self-improvement&quot;,
+      &quot;RSI&quot;,
+      &quot;recursively self-improving systems&quot;
+    ],
+    [
+      &quot;foundation/architectures&quot;,
+      &quot;Transformer Architecture&quot;,
+      &quot;Transformers&quot;
+    ],
+    [
+      &quot;safety/ai_safety&quot;,
+      &quot;Artificial Consciousness&quot;,
+      &quot;machine consciousness&quot;
+    ],
+    [
+      &quot;infra/inference_engine&quot;,
+      &quot;Polymorphic Inference&quot;,
+      &quot;polymorphic inference workloads&quot;
+    ],
+    [
+      &quot;math/formal_verification&quot;,
+      &quot;AI-assisted formal methods&quot;,
+      &quot;AI-accelerated formal methods&quot;,
+      &quot;AI-aided formal methods&quot;
+    ],
+    [
+      &quot;agents/orchestration&quot;,
+      &quot;Agent Harness&quot;,
+      &quot;agent harness research&quot;
+    ],
+    [
+      &quot;robotics/spatial_intelligence&quot;,
+      &quot;3D Grounding&quot;
+    ],
+    [
+      &quot;reasoning/reasoning&quot;,
+      &quot;Inductive reasoning paradigm&quot;,
+      &quot;inductive paradigm&quot;
+    ]
+  ],
+  &quot;effective_at&quot;: &quot;2026-12-21T11:03:34Z&quot;
+}
+</pre></section>
+<article><h1>研究者关注归因与回放 · V2</h1>
+<p><a href="../outputs/attribution/2026-09-22_2026-12-21/v2/index.html">复核页</a> · <a href="../outputs/attribution/2026-09-22_2026-12-21/v2/published/report.html">逐日回放</a> · <a href="#file-0" title="attribution/dev_labels.tsv">开发回归用例</a> · <a href="#file-1" title="attribution/rules_v2.json">规则与词表</a></p>
+<p>本轮固定 20 位开发组作者，678 条公开发言，596 个单元，UTC 发帖日从 2026-09-22 到 2026-12-20。验证作者与测试作者未用于本轮修改。旧版及主库原样保留，V2 读写同一窗口各自的 v2 子目录。使用 Python 3.10 以上版本，在项目根目录运行。</p>
+<pre><code class="language-sh">python3 -B -m attribution.iterate
+python3 -B -m unittest discover -s tests -v
+</code></pre>
+<p>上述命令利用现有缓存构建，离线运行。变更提示词或单元后，通过以下命令补齐 DeepSeek 缓存。要求当前窗口已有第一版的 units.json、all_decisions.json、mapping.json 与采集主库。新窗口先按照 <a href="../interview.html#attribution">V1 说明</a> 完成准备、初筛和构建。不要把测试作者加入开发窗口。切换窗口使用 ATTR_WINDOW。</p>
+<pre><code class="language-sh">python3 -B -m attribution.iterate --online --budget 5
+</code></pre>
+<p>在线运行从 DEEPSEEK_API_KEY 或终端隐藏输入读取密钥。预算沿用该窗口的累计估算，含第一版、失败重试和解释，按现有代码的单价参数估计，实际以供应商为准。不要并发启动同一窗口的写入，不要公开提交缓存。离线时缺归因或关系判断缓存会中止，缺解释则仍输出原文和计算结果。</p>
+<h2>归因怎么迭代</h2>
+<ol>
+<li>second.py 和 recheck.txt 重新看所有单元，含第一版的空结果。Schema 继承 schema.json，另加 benchmark、dataset，单元最多 12 个目标。</li>
+<li>adjudicate.py 补入第一版遗漏风险较高的目标。第二次复核只看作者各段和候选名称、类别，看不到外部上下文和初判行为。拒绝缺项、重复编号、非法动作。可用 python3 -B -m attribution.adjudicate --split 拆小失败批次。</li>
+<li>refine.py 重新核对主库。原句只在作者自己的一个段落里逐字匹配。段号错位时允许唯一精确重定位，修复引文时保留原候选。仅靠被引用者的叙述不证明本人行为。明确的讨论在本人实践证据不足时可降为 discuss。复核分歧、无专名、缺少对应技术证据、技术组合未拆开等进入待审。动作强度只用于选代表证据。</li>
+<li>concepts.py 用技术方向和规范名生成 concept_id。topic 和 problem 可指向同一概念。实体按类别和名称独立生成 ID，保留版本。词典明确确认的别名可以跨叶节点归一。其余按赛道每批最多 40 个提出 SAME、CHILD、RELATED 关系，未匹配保留独立候选。跨批可能漏配，模型建议不会自动合并。确认后修改 rules_v2.json 的 concepts 或 entities 并更新 version、effective_at，再重跑。新增词条需记录完整规范名、同义词和技术方向。模糊别名进入 ambiguous。</li>
+<li>release_gate 在生成关系建议后做最后检查。抽查发现论文和项目共用同一发布引文、缺乏评测证据、无技术锚点等 11 条，转入复核。过滤后不再显示失效关系。词典只在本版生效，历史 published 回放使用当前词表。</li>
+</ol>
+<h2>数据与复核</h2>
+<p>SQLite 位于 data/attribution/2026-09-22_2026-12-21/v2/attribution.sqlite。对应 JSON 与页面在 outputs/attribution/同一窗口/v2。页面展开跨作者关注、概念词表、关系建议和版本对比。搜索支持规范概念和原词。</p>
+<table>
+<thead>
+<tr>
+<th>表或视图</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>decisions、mapping</td>
+<td>704 个判断，441 个通过，去重为 433 条细粒度焦点。original_kind、original_action、judge、changes、raw_candidate、verification 保留判定路径。extracted_at 取语义复核、候选抽取和本版规则生效时间的最大值，原始模型时间在 raw_candidate.at</td>
+</tr>
+<tr>
+<td>registry、concept_aliases</td>
+<td>实体与已确认概念别名。注册表只记录规则已知对象</td>
+</tr>
+<tr>
+<td>concept_registry</td>
+<td>按具体概念汇总已确认 active、待复核 review 与候选 candidate。作者数和原始变体便于复核。状态在全窗口计算，不当作历史筛选条件</td>
+</tr>
+<tr>
+<td>relation_candidates</td>
+<td>提议关系和两端证据。模型将自动定理证明与定理证明建议为同义，范围不同，继续分开</td>
+</tr>
+<tr>
+<td>focus_mapping</td>
+<td>每人、每对话、每维度、每对象只记一次。first_at 为首次可见证据的发帖时间，evidence_at 为代表证据发帖时间，evidence_events 指向全部底层判断</td>
+</tr>
+<tr>
+<td>topic_mapping、concept_mapping、entity_mapping</td>
+<td>上表三个视图，分别是技术方向、具体概念和具名实体。方向只从通过校验的技术行汇总。7 条新主题提名仅在概念层参与观察。三个维度不能相加</td>
+</tr>
+</tbody>
+</table>
+<p>40 个定向开发用例含 26 个实体焦点、14 个排除项，按帖子、实体类别、规范名和动作核对。V1 匹配 21 项，V2 首次复核后匹配 35 项，修正时误将他人构建归于本人的 Siren 标签已改为讨论。完成迭代后匹配 40 项。用例和另外抽查的 24 条都参与了调参。它们不衡量整体准确率或漏报率。下一轮应在未使用的 10 位验证作者中，先按原帖独立标注焦点、背景、动作、同义对及无目标，再计算准确率、召回率、同义合并精度与误合并率。最终 10 位测试作者单独保留。</p>
+<h2>SQL 与解释分工</h2>
+<p>sql/focus_v2.sql 按截止日过滤可见证据，再按对话去重。sql/attention_v2.sql 使用 7 天滚动窗口，作者个人份额为某对象的去重记录数除以本人同维度总记录数。Share 是本周该维度活跃作者个人份额的等权均值。Breadth 是关注该对象的人数。Baseline 是此前连续四个不重叠周份额的均值，Momentum 是当前份额减基线。作者沉默会改变分母，结果不代表全部 20 人的比例。</p>
+<p>analysis/pilot.py 从第一天逐日推到窗口结束。前 34 天积累基线，要求前四周每周都有该维度观测，本周至少 4 个活跃作者。具体对象至少 2 人和 2 个对话，方向至少 3 人和 3 个对话。人数高于前四周均值至少 1.5，份额提高至少 3 个百分点，至少一人未标明自有，7 天冷却。unknown 不能视为已证实的第三方背书。阈值为本轮探索设置。方向只列入 watch.json，具体对象输出 signals.json。LLM 只在触发后总结跟进理由和风险，不能更改数值或触发条件。原文和 URL 来自数据库。</p>
+<p>published 按 UTC 发帖日和完整线程可用时间进行回顾。observed 额外要求输入已采集、归因已复核。该批数据为事后补采，后者在历史窗口内为零。长线程结束前可能暂时漏掉早期证据。历史名单、词典及模型均为本轮版本，无法还原当时真实在线告警。此次没有注册定时任务或对外推送。</p>
+</article></body></html>

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2242,
+    "completion_tokens": 261,
+    "total_tokens": 2503,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 322
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Context Engineering",
+        "Agent Memory",
+        "智能体跨交互保存、更新和检索记忆的机制。"
+      ],
+      [
+        1,
+        "NEST",
+        "Inference Efficiency",
+        "Memory Access Reduction",
+        "通过分块等方式减少推理过程中的内存访问开销。"
+      ],
+      [
+        2,
+        "NEST",
+        "Theorem Proving",
+        "Formalized Proof",
+        "在证明助手中形式化并验证数学命题的证明。"
+      ],
+      [
+        3,
+        "NEST",
+        "Theorem Proving",
+        "Formalized Proof",
+        "在证明助手中形式化并验证数学命题的证明。"
+      ],
+      [
+        4,
+        "NEST",
+        "Context Engineering",
+        "Agent Memory",
+        "智能体跨交互保存、更新和检索记忆的机制。"
+      ],
+      [
+        5,
+        "NEST",
+        "Context Engineering",
+        "Agent Memory",
+        "智能体跨交互保存、更新和检索记忆的机制。"
+      ],
+      [
+        6,
+        "NEST",
+        "Theorem Proving",
+        "Proof Search",
+        "数学命题证明的搜索与构造过程。"
+      ],
+      [
+        7,
+        "NEST",
+        "Formal Verification",
+        "Parametric Metaprogramming",
+        "通过参数化元编程在类型层面约束程序行为。"
+      ],
+      [
+        8,
+        "NEST",
+        "Formal Verification",
+        "Dependent Types",
+        "用依赖类型表达并检查程序中的值相关约束。"
+      ],
+      [
+        9,
+        "NEST",
+        "Formal Verification",
+        "Static Memory Safety",
+        "在编译期静态保证内存访问安全。"
+      ]
+    ]
+  }
+}

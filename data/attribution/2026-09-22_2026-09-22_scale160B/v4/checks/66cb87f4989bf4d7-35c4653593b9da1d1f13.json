@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:58:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 507,
+    "completion_tokens": 62,
+    "total_tokens": 569,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 251
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "synthetic data",
+        "Q: What is the best approach for generating synthetic data?\n\nA: Define the kinds of requests you need to test. Generate combinations of those details first, then turn them into queries and run them through your application."
+      ]
+    ]
+  }
+}

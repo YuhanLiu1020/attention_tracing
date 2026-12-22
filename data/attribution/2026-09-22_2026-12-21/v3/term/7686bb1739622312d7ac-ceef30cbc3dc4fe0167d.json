@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:31:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 269,
+    "completion_tokens": 6,
+    "total_tokens": 275,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 141
+  },
+  "decision": {
+    "term": "Model Compression"
+  }
+}

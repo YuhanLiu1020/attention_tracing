@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T10:42:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 587,
+    "completion_tokens": 44,
+    "total_tokens": 631,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 203
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "GPT-6",
+        "Just a few months later, models like GPT-6 have come so far."
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

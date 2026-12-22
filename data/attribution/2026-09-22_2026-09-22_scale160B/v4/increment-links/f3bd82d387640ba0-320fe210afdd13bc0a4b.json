@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2298,
+    "completion_tokens": 277,
+    "total_tokens": 2575,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 378
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Economics",
+        "AI Spending",
+        "AI 支出作为 AI 投入与市场需求的早期经济指标。"
+      ],
+      [
+        1,
+        "NEST",
+        "Reinforcement Learning",
+        "Human Baseline Initialization",
+        "在强化学习探索前以人类基线初始化策略空间。"
+      ],
+      [
+        2,
+        "NEST",
+        "Software Engineering",
+        "AI-Native Query Engines",
+        "以 AI 原生方式构建查询引擎的软件工程实践。"
+      ],
+      [
+        3,
+        "NEST",
+        "AI Governance",
+        "AI Development Pacing",
+        "通过制度性节奏控制限制 AI 研发与部署速度。"
+      ],
+      [
+        4,
+        "NEST",
+        "AI Governance",
+        "Frontier Model Waiting Period",
+        "对能力显著提升的前沿模型设置强制等待期。"
+      ],
+      [
+        5,
+        "NEST",
+        "Recursive Self-Improvement",
+        "AI Automation Loop",
+        "AI 自动化改进自身能力并可能加速失控的迭代循环。"
+      ],
+      [
+        6,
+        "NEST",
+        "Capability Evaluation",
+        "Human Performance Ceiling",
+        "以人类表现作为能力上限参照的评估判断。"
+      ],
+      [
+        7,
+        "NEST",
+        "Training Data",
+        "Human Data Imitation",
+        "模型因训练于人类数据而只能模仿或插值人类表现。"
+      ],
+      [
+        8,
+        "NEST",
+        "Training Data",
+        "AI-Generated Training Data",
+        "使用 AI 生成内容作为训练数据的采集与质量问题。"
+      ],
+      [
+        9,
+        "NEST",
+        "Software Engineering",
+        "Performance Optimization",
+        "对软件或系统运行性能进行优化的工作。"
+      ]
+    ]
+  }
+}

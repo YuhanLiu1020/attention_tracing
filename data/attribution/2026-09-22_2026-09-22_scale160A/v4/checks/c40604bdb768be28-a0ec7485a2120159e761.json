@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:22:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 522,
+    "completion_tokens": 46,
+    "total_tokens": 568,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 138
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Qwen 3.5",
+        "Although I'd like to mention that the amazing Qwen 3.5 is based on GDN."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

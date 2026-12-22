@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2417,
+    "completion_tokens": 90,
+    "total_tokens": 2507,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 625
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "sector": "safety",
+        "leaf": "interpretability",
+        "surface": "superposition",
+        "name": "Superposition Interpretability",
+        "evidence_quote": "Imo the Colorado neuron is a bad example of superposition, because it exposes an actual misunderstanding / spurious connection of the model.",
+        "ref": -1
+      }
+    ]
+  }
+}

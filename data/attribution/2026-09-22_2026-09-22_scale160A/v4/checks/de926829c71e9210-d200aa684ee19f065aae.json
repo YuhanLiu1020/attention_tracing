@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T14:53:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 530,
+    "completion_tokens": 70,
+    "total_tokens": 600,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 274
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Tesla FSD",
+        "Tesla FSD is rated at Level-2. \nThat's a bit unfair, I'd rate it L-2. 5.\nBut it's nowhere near human performance, even a responsible 20 year old."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

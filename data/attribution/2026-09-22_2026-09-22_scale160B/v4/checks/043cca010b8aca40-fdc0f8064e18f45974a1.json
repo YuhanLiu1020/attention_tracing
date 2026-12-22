@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:07:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 559,
+    "completion_tokens": 135,
+    "total_tokens": 694,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 175
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "BLIP-3D",
+        "Introducing BLIP-3D: a fully open unified native 3D generator achieving open-source SOTA across Image-to-3D, Text-to-3D, and Multi-view-to-3D — released with weights, training code, 1.92M training-ready assets."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Unified 3D generation",
+        "Unified 3D generation requires both."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "1.92M training-ready assets",
+        "released with weights, training code, 1.92M training-ready assets."
+      ]
+    ]
+  }
+}

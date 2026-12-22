@@ -1,0 +1,83 @@
+{
+  "at": "2026-12-22T03:25:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1629,
+    "completion_tokens": 349,
+    "total_tokens": 1978,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 349
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GPT-Ada",
+        "GPT-Ada, the model in the @OpenAI Voyager program, made a better one in a weekend."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "bet sizes",
+        "The model used that gradient to optimize the bet sizes the bot considers while also converging to the optimal probability of betting, calling, or folding."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "AI research",
+        "I think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "open source",
+        "I want to open source a world-class poker bot with the most generous license possible, so over the next couple weeks I plan to make an equally strong poker bot on my personal account and open-source the code and weights for anyone to learn from and use."
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "GTO Wizard v2",
+        "Tidal7c beat GTO Wizard v2 by 2.1 bb/100 (95% CI of [+0.2, +3.9])."
+      ],
+      [
+        8,
+        "discuss",
+        0,
+        "GTO Wizard v3",
+        "H6-Policy beat GTO Wizard v3 by 1.3 bb/100 (95% CI of [+0.1, +2.5])."
+      ],
+      [
+        9,
+        "discuss",
+        0,
+        "H6-Policy",
+        "I then had the model make a policy network (H6-Policy) that imitates H6 as closely as possible and is cheap enough that it can run on CPU."
+      ],
+      [
+        10,
+        "mention"
+      ]
+    ]
+  }
+}

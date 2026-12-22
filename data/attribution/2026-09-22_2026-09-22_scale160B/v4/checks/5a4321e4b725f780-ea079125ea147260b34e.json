@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:02:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 497,
+    "completion_tokens": 69,
+    "total_tokens": 566,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 241
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Tb4",
+        "Tb4 isnt a good harness eval."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "long horizon",
+        "Eval harnesses on long horizon."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "tool call overhead",
+        "Otherwise this is just a tool call overhead bench"
+      ]
+    ]
+  }
+}

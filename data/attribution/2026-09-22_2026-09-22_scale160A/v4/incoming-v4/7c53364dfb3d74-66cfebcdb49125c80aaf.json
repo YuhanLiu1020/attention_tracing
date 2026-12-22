@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1952,
+    "completion_tokens": 240,
+    "total_tokens": 2192,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 672
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "autonomous businesses",
+        "name": "Autonomous Businesses",
+        "sector": "agents",
+        "leaf": "agent_applications",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Sam and his team are working on a super exciting idea: autonomous businesses.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agent harness",
+        "name": "Agent Harnesses",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Acquiring distressed or stagnant SaaS apps and handing the keys to an agent harness is the ultimate real-world eval.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "real-world eval",
+        "name": "Agent Evaluation",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Acquiring distressed or stagnant SaaS apps and handing the keys to an agent harness is the ultimate real-world eval.",
+        "ref": -1
+      }
+    ]
+  }
+}

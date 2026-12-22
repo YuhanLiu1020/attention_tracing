@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 76,
+    "total_tokens": 634,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 174
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "routing",
+        "so routing is one small batched matmul (26 ms at 1M on an H100)."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "replayed tokens",
+        "But I assume the actual cost is the extra pass you need over the question and replayed tokens which can add up pretty quickly."
+      ]
+    ]
+  }
+}

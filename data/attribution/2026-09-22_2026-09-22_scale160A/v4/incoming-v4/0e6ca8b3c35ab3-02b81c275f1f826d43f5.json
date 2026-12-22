@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:53:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2045,
+    "completion_tokens": 292,
+    "total_tokens": 2337,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 765
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "self-supervised learning",
+        "name": "Self-Supervised Learning",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "A generalisation theory that applies to self-supervised learning scenarios:",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "regret curve",
+        "name": "Labeled Sample Regret",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "assume X is zero, what can you say about the regret curve for the task, i.e. the area under the curve of task error vs number of labeled samples.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "optimal number of unlabeled samples n and labelled samples per task m",
+        "name": "Unlabeled Labeled Sample Allocation",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "assume you want to be good at K tasks, what is the optimal number of unlabeled samples n and labelled samples per task m that minimize the cost (nX+mKY) to reach a given error rate on all tasks.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:08:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1988,
+    "completion_tokens": 336,
+    "total_tokens": 2324,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 708
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "TPU inference megakernel",
+        "name": "TPU inference megakernel",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "First TPU inference megakernel I know of, and it is open source today!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Kimi K3",
+        "name": "Kimi K3",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "a single Pallas kernel running all of Kimi K3 at 709 tok/s",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Pallas kernel",
+        "name": "Pallas kernel",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "a single Pallas kernel running all of Kimi K3 at 709 tok/s",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "TPUs beating GPUs on decode",
+        "name": "TPU GPU decode comparison",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "I did not see TPUs beating GPUs on decode any time soon, until @woosuk_k and the cracked team pulled it off",
+        "ref": -1
+      }
+    ]
+  }
+}

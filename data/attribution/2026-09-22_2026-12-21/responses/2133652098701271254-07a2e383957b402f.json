@@ -1,0 +1,33 @@
+{
+  "unit_id": "2133652098701271254",
+  "at": "2026-12-21T06:49:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1237,
+    "completion_tokens": 87,
+    "total_tokens": 1324,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 213
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "real-time multimodal interaction",
+        "name": "Inkling Interaction",
+        "sector": "creative",
+        "leaf": "realtime_interaction",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We've made a lot of progress on real-time multimodal interaction. Try it out now in the playground.",
+        "ref": -1
+      }
+    ]
+  }
+}

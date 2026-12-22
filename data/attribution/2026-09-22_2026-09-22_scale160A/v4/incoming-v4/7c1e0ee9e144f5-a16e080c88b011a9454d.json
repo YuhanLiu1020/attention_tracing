@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:02:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1945,
+    "completion_tokens": 92,
+    "total_tokens": 2037,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 665
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "LLMs suck at writing",
+        "name": "LLM writing quality",
+        "sector": "creative",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Interesting that math is feeling conquered, yet LLMs suck at writing, when chat is what attracted popularity and investment in the first place.",
+        "ref": -1
+      }
+    ]
+  }
+}

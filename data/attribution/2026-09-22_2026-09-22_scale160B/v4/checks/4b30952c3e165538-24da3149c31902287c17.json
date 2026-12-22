@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-21T15:25:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 567,
+    "completion_tokens": 161,
+    "total_tokens": 728,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 183
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "activation function",
+        "They activate on plenty of tokens the whole time they're dying. Also the same thing happened in tests with SwiGLU. I didn't try SITU-GLU but it should be the same. You need a an activation function that's linear near the origin to avoid it, or else square experts, NorMuon, etc."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "SwiGLU",
+        "Also the same thing happened in tests with SwiGLU."
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "linear near the origin",
+        "You need a an activation function that's linear near the origin to avoid it, or else square experts, NorMuon, etc."
+      ],
+      [
+        4,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "at": "2026-12-21T15:23:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2463,
+    "completion_tokens": 930,
+    "total_tokens": 3393,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1183
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Beam 2",
+        "name": "Beam 2",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "on held-out splits extracted from their own training corpus, Beam 2 beats its own scaling law prediction by 3.4× (code), 10.8× (English web), 18.2× (wiki)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "wide residual",
+        "name": "Wide Residual Streams",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "they use a wide residual (4 norm pinned parallel streams), like an L2 adaptation of mHC (👀 nGPT)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "MuonH",
+        "name": "MuonH Optimizer",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "they replace AdamC with MuonH (hyperball, i.e. matrix frob norm kept fixed), and they apply it to every 2d weight matrix (router included), exception being embeddings and lm head (Adam with each row's norm fixed)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "loss spikes",
+        "name": "Training Loss Spikes",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "this heavily reduced loss spikes (63 -> 0) and grad norm spikes (25 -> 1)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "clipping activation gradients",
+        "name": "Activation Gradient Clipping",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "one more stability trick: clipping activation gradients. threshold comes from a scaling law fitted over model size and tpp",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "exact quantile balancing",
+        "name": "Exact Quantile Balancing",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "they use the exact quantile balancing (exact as in each expert's bias is set directly to the value that would have perfectly balanced the previous batch) - 4 rounds of 256-bin distributed radix histograms",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "fuzzy dedup",
+        "name": "Fuzzy Deduplication",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "i.e. fuzzy dedup is not enough, models memorize near leftover duplicates, it's the same issue i flagged with Amazon Ergo",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "cross model comparison plots",
+        "name": "Cross-Model Benchmark Comparability",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "they also have a nice analysis that quantifies precisely why some of the recent cross model comparison plots (without a common dataset/method/format) should be looked at strictly as trends (abs values should be somewhat ignored)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "goodput",
+        "name": "Training Goodput",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "goodput rose from 76.9% to 92.4 - the agentic era is upon us! :)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open weight ai labs",
+        "name": "Open-Weight AI Labs",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "glad to see more open weight ai labs in the West!",
+        "ref": -1
+      }
+    ]
+  }
+}

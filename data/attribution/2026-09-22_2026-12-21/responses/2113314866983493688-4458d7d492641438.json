@@ -1,0 +1,61 @@
+{
+  "unit_id": "2113314866983493688",
+  "at": "2026-12-21T06:50:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1499,
+    "completion_tokens": 287,
+    "total_tokens": 1786,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 475
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "1M token context training",
+        "name": "long-context training",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "If you’re interested in the low-level algorithmic and systems details of how to scale training to 1M-token context, read this post from our team.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "SkyRL",
+        "name": "SkyRL",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "If you’re interested in the low-level algorithmic and systems details of how to scale training to 1M-token context, read this post from our team.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GLM 5.3 Flash",
+        "name": "GLM 5.3 Flash",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "If you’re interested in the low-level algorithmic and systems details of how to scale training to 1M-token context, read this post from our team.",
+        "ref": -1
+      }
+    ]
+  }
+}

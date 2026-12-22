@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1965,
+    "completion_tokens": 96,
+    "total_tokens": 2061,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 685
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "codex",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "以前周限额度到 0% 之后能继续白嫖直到执行结束为止， 但是送了这个额度之后 0% 继续执行会继续消耗？",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:24:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 599,
+    "completion_tokens": 172,
+    "total_tokens": 771,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 215
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "stop gradient",
+        "we analyzed what happens if we put a stop gradient on it. This leads to a \"moment matching\" direction which is theoretically principled, but suffers from high variance in practice"
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "teacher forcing",
+        "teacher forcing remains the de facto training strategy"
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "exposure bias",
+        "on-policy distillation (OPD) is a better way to address exposure bias, but it requires a teacher."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "on-policy distillation",
+        "on-policy distillation (OPD) is a better way to address exposure bias, but it requires a teacher."
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "RL",
+        "RL remains the way to perform sequence-level training, but it requires a reward function or model."
+      ]
+    ]
+  }
+}

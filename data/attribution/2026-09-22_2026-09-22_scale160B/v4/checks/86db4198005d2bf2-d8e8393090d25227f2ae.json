@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-21T15:06:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 590,
+    "completion_tokens": 129,
+    "total_tokens": 719,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 206
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "post trained",
+        "The best agents will be post trained to use these tools and the previous version of models will be able to be prompt tuned for the behavior."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "memory",
+        "The tasks themselves need to push for the optimal behavior to require different types of memory."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "compaction",
+        "Otherwise you may just conclude that compaction is all you need"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "vector lookup",
+        "~Once you have to grep, it is probably best to have a vector lookup"
+      ]
+    ]
+  }
+}

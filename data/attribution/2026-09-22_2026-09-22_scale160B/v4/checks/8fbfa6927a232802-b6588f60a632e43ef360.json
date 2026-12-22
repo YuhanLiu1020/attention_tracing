@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:24:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 486,
+    "completion_tokens": 36,
+    "total_tokens": 522,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 230
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "information-theoretic lower bound",
+        "Is there an information-theoretic lower bound on how many bits it takes to encode intelligence?"
+      ]
+    ]
+  }
+}

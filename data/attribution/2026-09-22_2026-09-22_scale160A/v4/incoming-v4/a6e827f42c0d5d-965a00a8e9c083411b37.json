@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1929,
+    "completion_tokens": 206,
+    "total_tokens": 2135,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 649
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "JAX",
+        "name": "JAX",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Anthropic was built on JAX (for a long time they were the #1 JAX user by compute spend)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Transformer architecture",
+        "name": "Transformer Architecture",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "on the Transformer architecture",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open publishing",
+        "name": "Open Research",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "on a decade of open publishing",
+        "ref": -1
+      }
+    ]
+  }
+}

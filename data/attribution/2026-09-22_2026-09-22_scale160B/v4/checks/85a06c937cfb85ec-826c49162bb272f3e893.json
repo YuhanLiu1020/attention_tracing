@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:23:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 634,
+    "completion_tokens": 202,
+    "total_tokens": 836,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 250
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AI detectors",
+        "Blog post about a recent weekend project of mine: bypassing AI detectors for language. I finetuned models to answer with text that classifies as human in popular AI detectors."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "finetuned models",
+        "I finetuned models to answer with text that classifies as human in popular AI detectors."
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "demo model",
+        "For now, you can try the demo model here (note it's a pretty stupid model)."
+      ],
+      [
+        3,
+        "discuss",
+        2,
+        "fine-tune an existing model on human-written text",
+        "I found that you can fine-tune an existing model on human-written text with after-the-fact model generated prompts to get the human writing style."
+      ],
+      [
+        4,
+        "discuss",
+        2,
+        "interpolate between the base model and human fine-tune",
+        "You can interpolate between the base model and human fine-tune to recover performance."
+      ]
+    ]
+  }
+}

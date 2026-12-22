@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:21:35Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 501,
+    "completion_tokens": 44,
+    "total_tokens": 545,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 245
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "replayssm",
+        "another deep dive into replayssm from @tri_dao's team, the new details are pure gold."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-21T15:24:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 565,
+    "completion_tokens": 166,
+    "total_tokens": 731,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 181
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Nano Banana 3",
+        "Nano Banana 3 can do promptable visual perception. It handles image generation, 2D segmentation, depth, and 3D surface normals as pixel-aligned PNGs."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "promptable visual perception",
+        "Nano Banana 3 can do promptable visual perception."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "2D segmentation",
+        "It handles image generation, 2D segmentation, depth, and 3D surface normals as pixel-aligned PNGs."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "3D surface normals",
+        "It handles image generation, 2D segmentation, depth, and 3D surface normals as pixel-aligned PNGs."
+      ],
+      [
+        4,
+        "context"
+      ]
+    ]
+  }
+}

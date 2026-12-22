@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:21:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 538,
+    "completion_tokens": 116,
+    "total_tokens": 654,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 154
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Fisher-R1",
+        "Fisher-R1 is an oral at #NeurIPS2026 (top 112 of >30K submissions)! 🚀"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "P-Bench",
+        "We also introduce P-Bench to evaluate hypothesis-testing ability https://arxiv.org/abs/2608.07437"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "RL post-trained",
+        "We RL post-trained LLMs to be better at statistical reasoning + inference, which are critical for agentic science."
+      ]
+    ]
+  }
+}

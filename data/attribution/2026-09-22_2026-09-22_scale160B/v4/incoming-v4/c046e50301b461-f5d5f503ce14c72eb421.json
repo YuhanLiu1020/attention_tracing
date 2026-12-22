@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:06:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1982,
+    "completion_tokens": 172,
+    "total_tokens": 2154,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 190
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "LLMs can prove insane mathematical results but are bad at explaining the proofs to people",
+        "name": "Proof Explanation Gap",
+        "sector": "math",
+        "leaf": "math_reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "LLMs can prove insane mathematical results but are bad at explaining the proofs to people.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "expand our cognition",
+        "name": "Human Cognition Expansion",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Models should be trained to help us develop the concepts and reasoning tools to expand our cognition.",
+        "ref": -1
+      }
+    ]
+  }
+}

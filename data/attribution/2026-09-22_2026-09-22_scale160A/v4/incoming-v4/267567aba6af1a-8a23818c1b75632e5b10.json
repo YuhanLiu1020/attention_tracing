@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:08:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1959,
+    "completion_tokens": 248,
+    "total_tokens": 2207,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 679
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Crosvm",
+        "name": "Crosvm",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Crosvm - parent for both firecracker and clh (cloud-hypervisor) was intentionally slim and focused on hardware virtualization.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "clh",
+        "name": "cloud-hypervisor",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Clh now is extensible.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "MicroVMs",
+        "name": "MicroVM Boot Latency",
+        "sector": "infra",
+        "leaf": "edge_deployment",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "But the \"micro\" in MicroVMs comes from less footprint of both the guest and emulated devices and less legacy code -> faster boot",
+        "ref": -1
+      }
+    ]
+  }
+}

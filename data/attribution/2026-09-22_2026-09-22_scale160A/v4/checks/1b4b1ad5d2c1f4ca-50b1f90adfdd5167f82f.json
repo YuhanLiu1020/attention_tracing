@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:22:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 601,
+    "completion_tokens": 168,
+    "total_tokens": 769,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 217
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GDN layers",
+        "The GDN layers are the difference, since the state is one fixed-size matrix that gets overwritten every token, so a fork has to copy it before writing to it."
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "rewind",
+        "What you actually lose though is rewind. You can pop tokens off a KV cache but you can't un-apply them from a GDN state."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "vLLM",
+        "Both vLLM and SGLang handle this already with checkpoints in the radix tree or on a block grid."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "SGLang",
+        "Both vLLM and SGLang handle this already with checkpoints in the radix tree or on a block grid."
+      ]
+    ]
+  }
+}

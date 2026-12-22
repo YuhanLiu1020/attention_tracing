@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:04:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1996,
+    "completion_tokens": 64,
+    "total_tokens": 2060,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 204
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Test-Time Compute",
+        "Tree Search",
+        "推理时通过树状搜索扩展候选路径以提升答案质量的策略。"
+      ],
+      [
+        1,
+        "NEST",
+        "Capability Evaluation",
+        "Automatic Verifiability",
+        "以任务结果可自动验证的程度衡量模型能力边界的评估条件。"
+      ]
+    ]
+  }
+}

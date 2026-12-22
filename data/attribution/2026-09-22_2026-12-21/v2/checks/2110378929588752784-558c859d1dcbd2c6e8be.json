@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-21T10:42:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 560,
+    "completion_tokens": 126,
+    "total_tokens": 686,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 176
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "autoregressive sampling",
+        "You can't solve real-world physical tasks through autoregressive sampling alone."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "hallucination",
+        "The physical world is entirely unforgiving to hallucination or approximate pattern matching."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "causality",
+        "If we want actual autonomous robotics we have to engineer causality and discrete reasoning back into the loop."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "discrete reasoning",
+        "If we want actual autonomous robotics we have to engineer causality and discrete reasoning back into the loop."
+      ],
+      [
+        4,
+        "context"
+      ]
+    ]
+  }
+}

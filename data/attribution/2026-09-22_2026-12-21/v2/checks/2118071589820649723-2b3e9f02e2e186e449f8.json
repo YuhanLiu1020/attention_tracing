@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T10:42:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 609,
+    "completion_tokens": 67,
+    "total_tokens": 676,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 225
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "polymorphic inference",
+        "We view this as the first step towards building for an increasingly polymorphic future. @simran_s_arora and I wrote a little blog on our view of polymorphic inference and the implications for our research agenda."
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

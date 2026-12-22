@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:53:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1990,
+    "completion_tokens": 303,
+    "total_tokens": 2293,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 710
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Isolated chats",
+        "name": "Isolated Agent Chats",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Isolated chats are suboptimal in team environments because they lack the context of what the team already discussed and decided.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Kylon app",
+        "name": "Kylon app",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The Kylon app fixes this by running Claude Code and Codex in a shared, multiplayer environment.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Claude Code",
+        "name": "Claude Code",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "running Claude Code and Codex in a shared, multiplayer environment",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Codex",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "running Claude Code and Codex in a shared, multiplayer environment",
+        "ref": -1
+      }
+    ]
+  }
+}

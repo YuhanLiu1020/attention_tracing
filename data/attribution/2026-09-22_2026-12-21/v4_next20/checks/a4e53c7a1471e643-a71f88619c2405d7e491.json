@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:21:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 471,
+    "completion_tokens": 82,
+    "total_tokens": 553,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 215
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "harnesses",
+        "More evidence everyday that models maximize broad benchmark scores, but harnesses close the last 1% of tail risk for your specific task"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "benchmark scores",
+        "More evidence everyday that models maximize broad benchmark scores, but harnesses close the last 1% of tail risk for your specific task"
+      ]
+    ]
+  }
+}

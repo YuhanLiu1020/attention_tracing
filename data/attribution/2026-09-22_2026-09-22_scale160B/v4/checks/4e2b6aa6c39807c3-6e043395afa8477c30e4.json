@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:58:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 528,
+    "completion_tokens": 104,
+    "total_tokens": 632,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 144
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "automated evaluators",
+        "Q: Should I build automated evaluators for every failure mode I find?\n\nA: No.  Different types of evaluators have different costs (code vs. LLM judge), which you need to weigh before building an eval."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "LLM judge",
+        "Different types of evaluators have different costs (code vs. LLM judge), which you need to weigh before building an eval."
+      ]
+    ]
+  }
+}

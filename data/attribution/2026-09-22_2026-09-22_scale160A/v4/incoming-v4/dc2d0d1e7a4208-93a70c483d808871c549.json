@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:08:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1993,
+    "completion_tokens": 269,
+    "total_tokens": 2262,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 713
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "vLLM",
+        "name": "vLLM",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We're betting on what accumulates in vLLM: model quirks, feature interactions, fixes and tests, and more importantly, the context from every new workload, issue, PR, user report.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "AIS",
+        "name": "AIS",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "So here comes AIS. The Inferact way to learn from that context and keep improving vLLM and itself.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "agents optimizing inference engines",
+        "name": "Agent Inference Engine Optimization",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "It's not surprising anymore to see agents optimizing inference engines or building ad hoc ones and claiming wins.",
+        "ref": -1
+      }
+    ]
+  }
+}

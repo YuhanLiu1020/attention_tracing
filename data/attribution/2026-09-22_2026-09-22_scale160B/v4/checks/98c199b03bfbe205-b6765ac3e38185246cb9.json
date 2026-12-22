@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:07:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 502,
+    "completion_tokens": 78,
+    "total_tokens": 580,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 246
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "benchmarks",
+        "Many benchmarks are slop-coded.  For software, slop coding might be ok b/c you can produce a useful artifact \n\nI’m less sure about benchmarks.  The output of a benchmark is usually a score purporting to represent “the truth” and aggressively marketed to normies"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "unit_id": "2128589344755896759",
+  "at": "2026-12-21T06:49:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1434,
+    "completion_tokens": 438,
+    "total_tokens": 1872,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 410
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "3D perception capability itself underneath is underexplored",
+        "name": "3D perception in open VLMs",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But the 3D perception capability itself underneath is underexplored.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Molmo 3",
+        "name": "Molmo 3",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Molmo 3 studies how to bring 3D perception into a fully open VLM: depth, surface normals, multi-view, 3D boxes and spatial reasoning in one model, with weights, data and code all released.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "3D grounding capabilities",
+        "name": "3D grounding",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Happy to have worked with the team on its 3D grounding capabilities, building on our previous work, WildDet3D",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "WildDet3D",
+        "name": "WildDet3D",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "building on our previous work, WildDet3D",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Qwen",
+        "name": "Qwen",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "context",
+        "action": "mention",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "Without it, open-source models like Qwen can't climb the ladder, because all you get is zero reward on every rollout.",
+        "ref": -1
+      }
+    ]
+  }
+}

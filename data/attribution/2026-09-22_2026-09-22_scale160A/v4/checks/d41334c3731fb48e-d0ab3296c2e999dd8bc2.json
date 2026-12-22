@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-21T15:21:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 528,
+    "completion_tokens": 85,
+    "total_tokens": 613,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 144
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Qwen4 27B",
+        "there will soon be smaller distilled \"open-sourced\" models like Qwen4 27B based on this release."
+      ],
+      [
+        1,
+        "unclear"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "frontier-level performance",
+        "And it's important to have more players with frontier-level performance, even if their flagship models are not released."
+      ]
+    ]
+  }
+}

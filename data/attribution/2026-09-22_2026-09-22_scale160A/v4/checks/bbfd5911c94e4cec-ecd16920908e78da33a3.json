@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:53:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 487,
+    "completion_tokens": 62,
+    "total_tokens": 549,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 231
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "CoT",
+        "Auto-regressive prediction, stochastic or not, does not constitute a search. \nA search/optimization involves examining multiple configurations and evaluating them in order to find a good one. \nNo such thing in CoT."
+      ]
+    ]
+  }
+}

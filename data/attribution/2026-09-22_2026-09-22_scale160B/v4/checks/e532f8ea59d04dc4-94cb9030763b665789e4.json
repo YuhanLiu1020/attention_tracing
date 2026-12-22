@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:02:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 705,
+    "completion_tokens": 183,
+    "total_tokens": 888,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 321
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AutomationBench",
+        "AutomationBench: \"[forces the models to] describe their request bodies in prose rather than in JSON Schema\" 😅"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "OfficeQA Pro v2",
+        "OfficeQA Pro v2:  the grader uses a regex and Python-based extraction, which results in rejecting many valid answers."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "grader",
+        "He also fixed a number issues with the grader, which when combined with the above result in a near saturation of the benchmark!"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "answer key",
+        "Additionally, there is evidence of models using web access to retrieve the answer key from HuggingFace (receipts are in the post)."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "private evals",
+        "Better yet, you should rely on your own private evals."
+      ]
+    ]
+  }
+}

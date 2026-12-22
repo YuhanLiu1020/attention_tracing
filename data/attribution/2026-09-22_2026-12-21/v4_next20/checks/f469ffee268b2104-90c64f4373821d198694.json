@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 591,
+    "completion_tokens": 35,
+    "total_tokens": 626,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 207
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SWE automation",
+        "There are massive parallels between the automation in this book and the SWE automation of today"
+      ]
+    ]
+  }
+}

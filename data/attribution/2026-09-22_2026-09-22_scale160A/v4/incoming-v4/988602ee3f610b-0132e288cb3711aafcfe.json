@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:21:22Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2040,
+    "completion_tokens": 292,
+    "total_tokens": 2332,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 760
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Evidence API",
+        "name": "Evidence API",
+        "sector": "agents",
+        "leaf": "retrieval",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "That’s now possible with Evidence API!",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "product",
+        "surface": "Evidence API",
+        "name": "Evidence API",
+        "sector": "agents",
+        "leaf": "retrieval",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Fantastic job by @kevinywu and @gxl_ai building the Evidence API!",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Jev-style model",
+        "name": "Jev-style model",
+        "sector": "agents",
+        "leaf": "retrieval",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It combines #paperclip with a new Jev-style model trained to extract relevant evidence in lightning speed.",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "product",
+        "surface": "Evidence API",
+        "name": "Evidence API",
+        "sector": "agents",
+        "leaf": "retrieval",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The Evidence API is free to use.",
+        "ref": -1
+      }
+    ]
+  }
+}

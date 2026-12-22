@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:08:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 598,
+    "completion_tokens": 131,
+    "total_tokens": 729,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 214
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        1,
+        "DeepSeek-V4.1-Flash",
+        "Our DeepSeek-V4.1-Flash benchmarks use real input distributions, realistic expert routing, and the same serving configurations validated on @SemiAnalysis_  AgentX."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "inference benchmarks",
+        "It's easy to make inference benchmarks look impressive with random inputs and idealized expert routing. The harder part is making those numbers hold up on real workloads."
+      ],
+      [
+        2,
+        "discuss",
+        3,
+        "Synthetic benchmarks",
+        "Synthetic benchmarks have their place, but let's be clear about what they actually measure."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 491,
+    "completion_tokens": 76,
+    "total_tokens": 567,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 235
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "vLLM",
+        "very excited to support such a powerful open-source model in vLLM."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Kimi-K3.1-Pro",
+        "Here is the recipe https://recipes.vllm.ai/moonshotai/Kimi-K3.1-Pro, Give it a try!"
+      ]
+    ]
+  }
+}

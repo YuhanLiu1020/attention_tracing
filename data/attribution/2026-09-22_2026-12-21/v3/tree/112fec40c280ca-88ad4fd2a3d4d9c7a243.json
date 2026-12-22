@@ -1,0 +1,72 @@
+{
+  "at": "2026-12-21T11:33:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1254,
+    "completion_tokens": 140,
+    "total_tokens": 1394,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 870
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Static Input-Output Programs"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "ChatGPT Codex Model Combination"
+      ],
+      [
+        2,
+        "NEST",
+        "Spatial Perception",
+        "Symbol Grounding"
+      ],
+      [
+        3,
+        "NEST",
+        "Learning Generalization",
+        "Transductive Inductive Paradigm Shift"
+      ],
+      [
+        4,
+        "NEST",
+        "Model Architectures",
+        "Looped Language Models"
+      ],
+      [
+        5,
+        "NEST",
+        "ML Systems",
+        "Graph Neural Libraries"
+      ],
+      [
+        6,
+        "MERGE",
+        "Model Architectures",
+        "Model Architecture"
+      ],
+      [
+        7,
+        "NEST",
+        "Model Architectures",
+        "Output Token Limit"
+      ],
+      [
+        8,
+        "NEST",
+        "Model Architectures",
+        "Large Language Models"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:06:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 580,
+    "completion_tokens": 147,
+    "total_tokens": 727,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 196
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "mini model",
+        "mini model is out.\n27B looping MoE, 3B active.\nfits on a 32GB memory machine."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Qwen 3.8 27B",
+        "Evals are roughly as good as Qwen 3.8 27B."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "looping MoE",
+        "27B looping MoE, 3B active."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "75 tok/s decode",
+        "On my DGX Spark, got it to run roughly at 75 tok/s decode so far (my agents are actively trying to make it go faster)."
+      ]
+    ]
+  }
+}

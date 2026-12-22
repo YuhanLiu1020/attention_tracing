@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T10:42:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 520,
+    "completion_tokens": 96,
+    "total_tokens": 616,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 520
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "LRMs",
+        "LRMs have very different training mechanisms and inference behavior."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "very high latency",
+        "They have very high latency and perform (unrolled) search in natural language program space at test time."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "search in natural language program space",
+        "They have very high latency and perform (unrolled) search in natural language program space at test time."
+      ]
+    ]
+  }
+}

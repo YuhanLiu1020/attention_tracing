@@ -1,0 +1,33 @@
+{
+  "unit_id": "2133606757742281092",
+  "at": "2026-12-21T06:49:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1198,
+    "completion_tokens": 90,
+    "total_tokens": 1288,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 174
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Price per but",
+        "name": "price per bug",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Price per but isn't a good metric because then you could beat it by solving exactly one bug for incredibly cheap, ignoring all others",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:01:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 698,
+    "completion_tokens": 168,
+    "total_tokens": 866,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 314
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        1,
+        "benchmark quality",
+        "benchmark quality is abysmal"
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "Graders not setup correctly",
+        "Graders not setup correctly"
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "Harnesses and environments",
+        "Harnesses and environments that are slop coded and not really testing what you think they are"
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "tool call",
+        "Dumb tests like running in a half specified environment that doesn’t return feedback or errors if a tool call is made incorrectly so agent can’t even correct itself"
+      ],
+      [
+        4,
+        "discuss",
+        1,
+        "incorrect assertions",
+        "Straight up incorrect assertions"
+      ],
+      [
+        5,
+        "discuss",
+        1,
+        "tools",
+        "Not giving agents sensible tools in the first place or not using the APIs properly"
+      ]
+    ]
+  }
+}

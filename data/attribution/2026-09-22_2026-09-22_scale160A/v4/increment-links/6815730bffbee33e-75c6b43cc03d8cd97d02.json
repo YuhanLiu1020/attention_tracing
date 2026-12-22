@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:03:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2256,
+    "completion_tokens": 161,
+    "total_tokens": 2417,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 464
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Capability Evaluation",
+        "LLM Writing Quality",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Machine Intelligence",
+        "LLM General Intelligence Limits",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Machine Intelligence",
+        "LLM Human-Level Intelligence",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Applications",
+        "Neural Network Applications",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Machine Intelligence",
+        "Large Language Models",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Machine Intelligence",
+        "Base LLMs",
+        ""
+      ],
+      [
+        6,
+        "MERGE",
+        "Model Architectures",
+        "Model Architectures",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Model Architectures",
+        "Continuous Diffusion Language Models",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Model Architectures",
+        "Diffusion Language Model Introspection",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Capability Evaluation",
+        "LLM Writing Quality",
+        ""
+      ]
+    ]
+  }
+}

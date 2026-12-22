@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:08:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1951,
+    "completion_tokens": 94,
+    "total_tokens": 2045,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 671
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "swarms of 100s of agents",
+        "name": "Agent Swarms",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "We have folks using swarms of 100s of agents to build large systems and products from scratch with a single prompt.",
+        "ref": -1
+      }
+    ]
+  }
+}

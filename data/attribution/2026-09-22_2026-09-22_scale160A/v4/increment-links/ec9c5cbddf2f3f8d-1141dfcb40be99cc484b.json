@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1980,
+    "completion_tokens": 35,
+    "total_tokens": 2015,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 188
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Robot Control",
+        "Jammed Video Control Signals",
+        "视频与控制信号受干扰时仍能自动识别目标的感知控制机制。"
+      ]
+    ]
+  }
+}

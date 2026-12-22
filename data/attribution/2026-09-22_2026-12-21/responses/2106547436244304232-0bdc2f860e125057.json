@@ -1,0 +1,61 @@
+{
+  "unit_id": "2106547436244304232",
+  "at": "2026-12-21T06:50:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1391,
+    "completion_tokens": 322,
+    "total_tokens": 1713,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 239
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "consciousness arises from a computational substrate",
+        "name": "machine consciousness",
+        "sector": "safety",
+        "leaf": "interpretability",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Arguing that \"consciousness arises from a computational substrate, and since AI models are computation, they are likely conscious,\" is as meaningless as arguing that \"living creatures are made of atoms, and since this rock is made of atoms, it is likely alive.\"",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "information integration, interoception, temporal binding, embodiment",
+        "name": "consciousness indicators",
+        "sector": "safety",
+        "leaf": "interpretability",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Likewise a static input-output program that has *none* of the properties we associate with conscious beings (e.g. information integration, interoception, temporal binding, embodiment, etc.) has no more reason to be presumed conscious than a rock has to be presumed alive.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "creating artificial consciousness",
+        "name": "artificial consciousness research",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Also, to be clear, creating artificial consciousness should *not* be a goal of AI research.",
+        "ref": -1
+      }
+    ]
+  }
+}

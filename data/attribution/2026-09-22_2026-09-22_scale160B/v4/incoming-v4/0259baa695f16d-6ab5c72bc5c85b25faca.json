@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:04:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1939,
+    "completion_tokens": 233,
+    "total_tokens": 2172,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 659
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Genie 4",
+        "name": "Genie 4",
+        "sector": "creative",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "You can now play Genie 4 in Project Genie!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Project Genie",
+        "name": "Project Genie",
+        "sector": "creative",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "You can now play Genie 4 in Project Genie!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Gemini agent harness",
+        "name": "Agent Harnesses",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Genie now has a Gemini agent harness which helps you create amazing worlds, remix existing ones and prompt events to keep things exciting",
+        "ref": -1
+      }
+    ]
+  }
+}

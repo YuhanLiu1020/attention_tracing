@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2282,
+    "completion_tokens": 197,
+    "total_tokens": 2479,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 362
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Spatial Perception",
+        "Semantic Segmentation",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Spatial Perception",
+        "Metric Scale Estimation",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Spatial Perception",
+        "Metric Depth Scale Bias",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Spatial Perception",
+        "Camera Height Estimation",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Generative Media",
+        "Audio Commentary Generation",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Generative Media",
+        "Automated Video Editing",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Multimodal Learning",
+        "Native Audio Video Understanding",
+        "跨模态原生音视频联合理解与推理，区别于生成式媒体合成。"
+      ],
+      [
+        7,
+        "NEST",
+        "Generative Media",
+        "Video Editing Augmentation",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Multimodal Learning",
+        "Video Analysis Augmentation",
+        "对视频内容进行分析并增强处理，区别于纯生成式视频合成。"
+      ],
+      [
+        9,
+        "NEST",
+        "Robot Learning",
+        "Synthetic Trajectory Generation",
+        ""
+      ]
+    ]
+  }
+}

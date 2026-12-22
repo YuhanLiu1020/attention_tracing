@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 513,
+    "completion_tokens": 57,
+    "total_tokens": 570,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 257
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Chain-of-Thought",
+        "CoT = learned search, serialized onto an append-only tape."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "dead branches",
+        "Append-only: when backtracking, dead branches stay in context."
+      ]
+    ]
+  }
+}

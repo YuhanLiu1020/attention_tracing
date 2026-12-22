@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:55:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1990,
+    "completion_tokens": 72,
+    "total_tokens": 2062,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 710
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Luna",
+        "name": "Luna",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Luna just explores more and also edits more.",
+        "ref": -1
+      }
+    ]
+  }
+}

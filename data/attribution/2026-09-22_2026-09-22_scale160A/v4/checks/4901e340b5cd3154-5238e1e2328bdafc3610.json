@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-21T15:22:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1355,
+    "completion_tokens": 374,
+    "total_tokens": 1729,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 971
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Testo-3B",
+        "Today I noticed a new model release, Testo-3B from Pleias which is an early checkpoint with 3B parameters and 70B training tokens."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Gated DeltaNet (GDN)",
+        "36 of the 48 layers are Gated DeltaNet (GDN), the other 12 are normal attention, every 4th layer."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "KV cache",
+        "Only those 12 have a KV cache. At 32k context this is roughly about 0.9 GB instead of the 3.6 GB with attention in every layer, and the GDN state is 11 MB and stays 11 MB because state size is constant."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "agentic work",
+        "How does this connect to my earlier comment regarding suitability for agentic work ? well, we all know that agentic work is long-horizon by nature."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "positional embedding",
+        "First, they seem to be following the Qwen3.5 3-to-1 layout but unlike Qwen, the attention layers have no positional embedding at all, no RoPE."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "Sliding Window Attention (SWA)",
+        "The last part that I want to discuss, which is not part of this blog, is what happens if you used Sliding Window Attention (SWA) instead of GDN layers."
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "hybrid",
+        "Second, in their 24 scaling runs from 350M to 3B, the hybrid had lower loss than full attention in every run, and at 3B full attention needed about a third more training tokens to reach the same loss."
+      ]
+    ]
+  }
+}

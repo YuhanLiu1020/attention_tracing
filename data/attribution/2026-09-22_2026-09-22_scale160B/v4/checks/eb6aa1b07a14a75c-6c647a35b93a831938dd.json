@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:23:29Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 536,
+    "completion_tokens": 83,
+    "total_tokens": 619,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 152
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Mistral Large 4 \"Le Chonk\"",
+        "Another week, another massive model you can train with TRL:\nMistral Large 4 \"Le Chonk\": 1T params, strongest European model"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "TRL",
+        "Another week, another massive model you can train with TRL:"
+      ]
+    ]
+  }
+}

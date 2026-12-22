@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:04:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2180,
+    "completion_tokens": 211,
+    "total_tokens": 2391,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 260
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Formal Verification",
+        "Automatic Correctness Verification",
+        "自动判定系统或程序输出是否正确的验证机制。"
+      ],
+      [
+        1,
+        "MERGE",
+        "Reasoning Models",
+        "Reasoning Models",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Theorem Proving",
+        "Automatic Proof Verification",
+        "对数学证明进行自动正确性检查的机制。"
+      ],
+      [
+        3,
+        "NEST",
+        "Reasoning Models",
+        "Latent Space Reasoning",
+        "在模型隐空间中进行搜索与推理的机制。"
+      ],
+      [
+        4,
+        "NEST",
+        "Reasoning Models",
+        "Token Space Reasoning",
+        "在离散词元序列中进行搜索与推理的机制。"
+      ],
+      [
+        5,
+        "NEST",
+        "Theorem Proving",
+        "Search Backtracking Verification",
+        "数学证明生成中的搜索、回溯与验证过程。"
+      ],
+      [
+        6,
+        "NEST",
+        "Reasoning Models",
+        "Depth Width Tradeoff",
+        "推理模型深度与宽度之间的能力权衡。"
+      ],
+      [
+        7,
+        "NEST",
+        "Test-Time Compute",
+        "Thinking Budget",
+        "推理时分配给思考过程的计算预算。"
+      ],
+      [
+        8,
+        "MERGE",
+        "Machine Intelligence",
+        "Fluid Intelligence",
+        ""
+      ]
+    ]
+  }
+}

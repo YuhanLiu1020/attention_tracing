@@ -1,0 +1,61 @@
+{
+  "unit_id": "2133621725829202237",
+  "at": "2026-12-21T06:50:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1208,
+    "completion_tokens": 226,
+    "total_tokens": 1434,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 184
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Neon",
+        "name": "Gemini 4 Neon",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gemini 4 Neon with xhigh effort is No 2 in our ranking!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "effort parameter",
+        "name": "reasoning effort scaling",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Very good scaling with effort parameter",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "SWE-sweep leaderboard",
+        "name": "SWE-sweep leaderboard",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "One more update to the SWE-sweep leaderboard",
+        "ref": -1
+      }
+    ]
+  }
+}

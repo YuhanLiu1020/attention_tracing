@@ -1,0 +1,77 @@
+{
+  "at": "2026-12-21T10:42:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 728,
+    "completion_tokens": 201,
+    "total_tokens": 929,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 344
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AlphaProof Code",
+        "A (somewhat improved) version of the AlphaProof Code paper is now on arXiv: https://arxiv.org/abs/2612.26424."
+      ],
+      [
+        1,
+        "unclear"
+      ],
+      [
+        2,
+        "unclear"
+      ],
+      [
+        3,
+        "unclear"
+      ],
+      [
+        4,
+        "unclear"
+      ],
+      [
+        5,
+        "unclear"
+      ],
+      [
+        6,
+        "unclear"
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "ProofLib",
+        "More details on ProofLib, our learned proof-automation library"
+      ],
+      [
+        8,
+        "discuss",
+        0,
+        "AlphaProof Code paper",
+        "A (somewhat improved) version of the AlphaProof Code paper is now on arXiv: https://arxiv.org/abs/2612.26424."
+      ],
+      [
+        9,
+        "discuss",
+        0,
+        "Concrete-security forms of our computational security definitions",
+        "Concrete-security forms of our computational security definitions"
+      ],
+      [
+        10,
+        "discuss",
+        0,
+        "bug-finding results",
+        "Many more bug-finding results"
+      ]
+    ]
+  }
+}

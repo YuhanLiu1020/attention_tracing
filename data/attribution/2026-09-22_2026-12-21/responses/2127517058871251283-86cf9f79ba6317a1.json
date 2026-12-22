@@ -1,0 +1,47 @@
+{
+  "unit_id": "2127517058871251283",
+  "at": "2026-12-21T06:50:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1167,
+    "completion_tokens": 169,
+    "total_tokens": 1336,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 143
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "propaganda techniques have perfected the exploitation of the exact same bugs",
+        "name": "cognitive vulnerability exploitation",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Over decades, propaganda techniques have perfected the exploitation of the exact same bugs. They never get patched.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI will take over that optimization work",
+        "name": "AI-driven persuasion optimization",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Now AI will take over that optimization work.",
+        "ref": -1
+      }
+    ]
+  }
+}

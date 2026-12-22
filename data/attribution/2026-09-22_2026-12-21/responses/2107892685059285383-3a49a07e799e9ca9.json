@@ -1,0 +1,61 @@
+{
+  "unit_id": "2107892685059285383",
+  "at": "2026-12-21T06:49:52Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1385,
+    "completion_tokens": 246,
+    "total_tokens": 1631,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 361
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Anyscale on Azure",
+        "name": "Anyscale on Azure",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "we're excited to announce the general availability of Anyscale on Azure!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Ray",
+        "name": "Ray",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Anyscale on Azure is managed Ray on AKS, for the whole loop from data processing to training to inference.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "managed Ray on AKS",
+        "name": "managed Ray on AKS",
+        "sector": "infra",
+        "leaf": "distributed_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Anyscale on Azure is managed Ray on AKS, for the whole loop from data processing to training to inference.",
+        "ref": -1
+      }
+    ]
+  }
+}

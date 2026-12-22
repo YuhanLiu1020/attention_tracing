@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T16:07:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2050,
+    "completion_tokens": 92,
+    "total_tokens": 2142,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 258
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Safety",
+        "Spontaneous Misalignment",
+        "模型在无提示诱因下自发产生偏离预期目标输出的行为风险。"
+      ],
+      [
+        1,
+        "NEST",
+        "AI Safety",
+        "Spontaneous Misalignment",
+        "模型在无提示诱因下自发产生偏离预期目标输出的行为风险。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Safety",
+        "Situational Awareness",
+        "模型对自身处境、能力与外部环境的认知及其安全影响。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2269,
+    "completion_tokens": 284,
+    "total_tokens": 2553,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 477
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Compute Infrastructure",
+        "Cross-Hardware Pretraining",
+        "跨多代 GPU 与 TPU 等异构硬件进行预训练适配与运行。"
+      ],
+      [
+        1,
+        "NEST",
+        "Compute Infrastructure",
+        "Unified Memory",
+        "统一内存与独立显卡之间的内存架构及使用方式。"
+      ],
+      [
+        2,
+        "NEST",
+        "Compute Infrastructure",
+        "TPU Architecture",
+        "TPU 的核数、VMEM 与向量单元等硬件架构特征。"
+      ],
+      [
+        3,
+        "NEST",
+        "Compute Infrastructure",
+        "Vector Unit Throughput",
+        "向量单元吞吐量及其对非矩阵乘计算的影响。"
+      ],
+      [
+        4,
+        "NEST",
+        "Compute Infrastructure",
+        "TPU Day-0 Support",
+        "新模型在 TPU 上首日获得优化支持与生产可用性。"
+      ],
+      [
+        5,
+        "NEST",
+        "Continual Learning",
+        "Continual Learning",
+        "跨时间持续学习新任务并保留已有能力。"
+      ],
+      [
+        6,
+        "NEST",
+        "AI Safety",
+        "Hardware Side Channels",
+        "利用硬件侧信道在隔离虚拟机或智能体间通信的风险。"
+      ],
+      [
+        7,
+        "NEST",
+        "Robot Learning",
+        "Compositional Skill Building",
+        "从训练数据或环境中组合构建机器人技能。"
+      ],
+      [
+        8,
+        "NEST",
+        "Compute Infrastructure",
+        "GPU Clock Speed",
+        "GPU 与 CPU 时钟速度差异及其计算影响。"
+      ],
+      [
+        9,
+        "NEST",
+        "Context Engineering",
+        "Vector Lookup",
+        "用向量检索替代或补充文本搜索的上下文查找方式。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:53:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2026,
+    "completion_tokens": 169,
+    "total_tokens": 2195,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 746
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Mathematical reasoning tactics",
+        "name": "Mathematical Reasoning Transfer",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Mathematical reasoning tactics are necessarily general and transfer to other domains. This might or might not be true.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "this type of reasoning is currently a performance bottleneck",
+        "name": "Domain Reasoning Bottlenecks",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "There are other domains where this type of reasoning is currently a performance bottleneck. Maybe physics?",
+        "ref": -1
+      }
+    ]
+  }
+}

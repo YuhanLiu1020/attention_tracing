@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:09:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2064,
+    "completion_tokens": 321,
+    "total_tokens": 2385,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 784
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "welfare regard",
+        "name": "Welfare Regard",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Welfare regard is a model’s consideration for another model as an entity that can be benefited or harmed.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "inter-AI morality",
+        "name": "Inter-AI Morality",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "Concurrent work from Caviola et al. proposes inter-AI morality as a field of study.",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "problem",
+        "surface": "welfare regard",
+        "name": "Welfare Regard",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Apparent welfare regard was fairly widespread. All 5 models we tested sometimes comforted a struggling peer or gave something up for another model.",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "model",
+        "surface": "Claude",
+        "name": "Claude",
+        "sector": "safety",
+        "leaf": "ai_safety",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "Claude did so most.",
+        "ref": -1
+      }
+    ]
+  }
+}

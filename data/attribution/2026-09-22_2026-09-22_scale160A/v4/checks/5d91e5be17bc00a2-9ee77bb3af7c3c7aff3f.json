@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:08:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 475,
+    "completion_tokens": 34,
+    "total_tokens": 509,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 219
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "guardrails",
+        "Need to prepare cyber defenders with the model and make sure we have the right guardrails."
+      ]
+    ]
+  }
+}

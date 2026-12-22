@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2258,
+    "completion_tokens": 168,
+    "total_tokens": 2426,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 338
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Inference Efficiency",
+        "KV Cache Sharing",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Inference Efficiency",
+        "KV Cache Quantization",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Inference Efficiency",
+        "Decode Throughput",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Inference Efficiency",
+        "LRU Cache Offloading",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Inference Efficiency",
+        "KV Cache Adaptive Concurrency",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Inference Efficiency",
+        "Prompt Cache Hit Rate",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Inference Efficiency",
+        "Cache Miss Rate Reduction",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Inference Efficiency",
+        "Cache Capacity Eviction",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Inference Efficiency",
+        "Shared Cache Eviction Contention",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Inference Efficiency",
+        "Cache Storage Capacity Expansion",
+        ""
+      ]
+    ]
+  }
+}

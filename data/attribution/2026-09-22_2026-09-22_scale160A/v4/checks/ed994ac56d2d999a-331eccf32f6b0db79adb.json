@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:22:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 500,
+    "completion_tokens": 46,
+    "total_tokens": 546,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 244
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Molmo 3",
+        "Molmo 3 can see in 3D, and it's Open weight, Open data for the community!"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

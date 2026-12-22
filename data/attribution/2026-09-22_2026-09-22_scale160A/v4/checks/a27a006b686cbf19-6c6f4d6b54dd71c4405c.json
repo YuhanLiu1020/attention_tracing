@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T14:54:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 531,
+    "completion_tokens": 62,
+    "total_tokens": 593,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 147
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Tesla S with FSD",
+        "I own a Tesla S with FSD. It's rated Level 2 (not 5 like any human with a driver's license). I keep my eyes on the road."
+      ],
+      [
+        1,
+        "unclear"
+      ]
+    ]
+  }
+}

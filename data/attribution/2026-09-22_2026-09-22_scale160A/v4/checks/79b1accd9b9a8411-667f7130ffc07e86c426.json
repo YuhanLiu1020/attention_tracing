@@ -1,0 +1,85 @@
+{
+  "at": "2026-12-21T16:03:32Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 662,
+    "completion_tokens": 284,
+    "total_tokens": 946,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 278
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "AsyncGRPOTrainer",
+        "TRL now ships AsyncGRPOTrainer: a disaggregated GRPO trainer we built from scratch for agentic RL 🔥"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "disaggregated GRPO trainer",
+        "TRL now ships AsyncGRPOTrainer: a disaggregated GRPO trainer we built from scratch for agentic RL 🔥"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "agentic RL",
+        "TRL now ships AsyncGRPOTrainer: a disaggregated GRPO trainer we built from scratch for agentic RL 🔥"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "score centering",
+        "score centering"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "in-flight weight updates over NCCL",
+        "in-flight weight updates over NCCL"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "dynamic filtering of zero-advantage groups",
+        "dynamic filtering of zero-advantage groups"
+      ],
+      [
+        6,
+        "discuss",
+        0,
+        "tree packing",
+        "tree packing, ~ 3x faster than sequence packing"
+      ],
+      [
+        7,
+        "discuss",
+        0,
+        "sequence packing",
+        "tree packing, ~ 3x faster than sequence packing"
+      ],
+      [
+        8,
+        "discuss",
+        0,
+        "concurrency that adapts to vLLM's KV cache",
+        "concurrency that adapts to vLLM's KV cache"
+      ],
+      [
+        9,
+        "context"
+      ]
+    ]
+  }
+}

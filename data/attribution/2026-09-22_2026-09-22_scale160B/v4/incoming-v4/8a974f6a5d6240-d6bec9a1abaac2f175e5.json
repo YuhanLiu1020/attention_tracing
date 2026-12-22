@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:02:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1917,
+    "completion_tokens": 80,
+    "total_tokens": 1997,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Cooperative multiagent",
+        "name": "Cooperative Multiagent Systems",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Cooperative multiagent is largely single agent from macro perspective imo",
+        "ref": -1
+      }
+    ]
+  }
+}

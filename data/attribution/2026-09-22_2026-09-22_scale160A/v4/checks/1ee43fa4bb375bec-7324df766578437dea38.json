@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:53:53Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 516,
+    "completion_tokens": 52,
+    "total_tokens": 568,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 260
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "physical world",
+        "Folks who claim their AI is \"general\" even though it doesn't understand the physical world as well as a house cat sure have a very strange definition of \"general\"."
+      ]
+    ]
+  }
+}

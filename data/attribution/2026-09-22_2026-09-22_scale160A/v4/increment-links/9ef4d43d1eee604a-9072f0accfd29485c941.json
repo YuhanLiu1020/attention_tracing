@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:04:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2011,
+    "completion_tokens": 77,
+    "total_tokens": 2088,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 219
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Inference Efficiency",
+        "Shared Prefix Tree Trajectories",
+        "在推理时复用多条轨迹共享前缀以加速前向与反向计算的树结构策略。"
+      ],
+      [
+        1,
+        "NEST",
+        "ML Systems",
+        "Expert Parallelism FSDP",
+        "将专家并行与全分片数据并行结合以扩展模型训练与推理的分布式并行机制。"
+      ]
+    ]
+  }
+}

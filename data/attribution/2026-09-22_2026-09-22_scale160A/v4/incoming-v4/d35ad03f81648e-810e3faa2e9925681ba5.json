@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:53:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2001,
+    "completion_tokens": 266,
+    "total_tokens": 2267,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 721
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "using AI agents still feels very single-player",
+        "name": "Agent Output Isolation",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Right now, using AI agents still feels very single-player. They do your work, but the results are trapped in isolated chat histories and nothing compounds.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Busabase",
+        "name": "Busabase",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "The Busabase team (@Busabase4agent) is launching an open-source (MIT) database and workspace for agents to fix this.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "open-source (MIT)",
+        "name": "Open Source",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "external",
+        "evidence_quote": "The Busabase team (@Busabase4agent) is launching an open-source (MIT) database and workspace for agents to fix this.",
+        "ref": -1
+      }
+    ]
+  }
+}

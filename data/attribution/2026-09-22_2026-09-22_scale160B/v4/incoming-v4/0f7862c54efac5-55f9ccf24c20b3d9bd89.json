@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T16:05:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2240,
+    "completion_tokens": 699,
+    "total_tokens": 2939,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 960
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "Pre-training under infinite compute",
+        "name": "Pre-training under infinite compute",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "interesting paper tacking the following question: \"how do I squeeze the most generalization out of a fixed dataset?\"",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Scaling Laws",
+        "name": "Scaling Laws",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "the 5.17x improvement is based on extrapolated scaling laws",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "repeat data + stronger regularization",
+        "name": "Data Repetition Regularization",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "repeat data + stronger regularization, weight decay should be 30x larger than standard (~3 vs 0.1), this allows N (num params) -> inf and still monotonic loss",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "ensemble scaling",
+        "name": "Ensemble Scaling",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "ensemble scaling: instead of spending all compute on one larger model, train multiple independent models on the same data and average their predictions. this achieves a lower loss asymptote than parameter scaling alone",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "distillation",
+        "name": "Ensemble Distillation",
+        "sector": "reasoning",
+        "leaf": "distillation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "distillation: generate synthetic data from the ensemble and train a smaller student from scratch, retaining ~83% of the ensemble's improvement at 8x fewer parameters",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "synthetic data",
+        "name": "Synthetic Training Data",
+        "sector": "foundation",
+        "leaf": "synthetic_data",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "generate synthetic data from the ensemble and train a smaller student from scratch",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "data is the bottleneck",
+        "name": "Data Bottleneck",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "in their setup data is the bottleneck, and compute is infinite",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "overtrained",
+        "name": "Overtrained Regime",
+        "sector": "foundation",
+        "leaf": "scaling_laws",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "if number of params / inference is the constraint instead optimal TPP can go much higher (e.g. 2000 TPP), i.e. the \"overtrained\" regime",
+        "ref": -1
+      }
+    ]
+  }
+}

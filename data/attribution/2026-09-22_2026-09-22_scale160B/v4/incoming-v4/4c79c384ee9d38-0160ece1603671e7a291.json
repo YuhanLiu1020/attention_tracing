@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:58:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1906,
+    "completion_tokens": 73,
+    "total_tokens": 1979,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 242
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "economic alignment",
+        "name": "Economic Alignment",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "it's the agent bazaar and we need economic alignment",
+        "ref": -1
+      }
+    ]
+  }
+}

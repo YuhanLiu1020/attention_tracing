@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2246,
+    "completion_tokens": 227,
+    "total_tokens": 2473,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 326
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "AI Safety",
+        "AI Red Teaming",
+        "针对AI系统开展对抗性探测以发现并修复安全漏洞的评估活动。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Applications",
+        "AI-Assisted Writing",
+        "使用AI辅助文本编辑、语法修正和写作润色的应用场景。"
+      ],
+      [
+        2,
+        "NEST",
+        "AI Safety",
+        "AI Safety",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "AI Safety",
+        "AI Safety",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "AI Economics",
+        "AI Economics",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Reasoning Models",
+        "Neurosymbolic Reasoning",
+        "结合神经网络与符号推理的混合推理机制。"
+      ],
+      [
+        6,
+        "NEST",
+        "AI Economics",
+        "AI Benchmark Industry",
+        "围绕AI基准测试提供评测服务的产业与商业模式。"
+      ],
+      [
+        7,
+        "NEST",
+        "AI Economics",
+        "Task Cost Reduction",
+        "AI执行具体任务所需成本下降的经济现象。"
+      ],
+      [
+        8,
+        "NEST",
+        "AI Safety",
+        "AI Text Detection",
+        "识别和检测AI生成文本的技术与规避问题。"
+      ],
+      [
+        9,
+        "NEST",
+        "AI Economics",
+        "Private Repository Acquisition",
+        "企业收购私人代码仓库以获取训练数据或资产的行为。"
+      ]
+    ]
+  }
+}

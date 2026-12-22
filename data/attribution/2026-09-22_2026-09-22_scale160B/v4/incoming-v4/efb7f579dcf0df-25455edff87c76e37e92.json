@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:09:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2096,
+    "completion_tokens": 449,
+    "total_tokens": 2545,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 816
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "RoboTrack",
+        "name": "RoboTrack",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Introducing RoboTrack, a data suite for point tracking in robotics.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "point trackers",
+        "name": "Point Tracking Manipulation",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But we found they struggle on real-world manipulation.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "point tracking",
+        "name": "Point Tracking",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Point trackers are a sim-to-real success with many uses in robotics.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "dataset",
+        "surface": "data suite",
+        "name": "RoboTrack",
+        "sector": "robotics",
+        "leaf": "robot_data",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Introducing RoboTrack, a data suite for point tracking in robotics.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "single demo",
+        "name": "Single-Demo Robot Guidance",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "From a single demo, our trackers can guide a robot to pipette into a vial.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "FULLY OPEN",
+        "name": "Open Research",
+        "sector": "industry",
+        "leaf": "open_source",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "And of course, everything is FULLY OPEN, with code for training, data generation, and evaluation.",
+        "ref": -1
+      }
+    ]
+  }
+}

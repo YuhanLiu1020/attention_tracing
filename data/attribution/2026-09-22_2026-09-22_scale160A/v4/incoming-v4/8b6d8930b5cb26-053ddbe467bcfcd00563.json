@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T14:54:47Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2066,
+    "completion_tokens": 362,
+    "total_tokens": 2428,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 786
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI for theorem proving",
+        "name": "Theorem Proving",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The team was working on AI for theorem proving.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Llama-1",
+        "name": "Llama-1",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "So they built one. \nThat became Llama-1.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Llama-2",
+        "name": "Llama-2",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "They worked on Llama-2.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Meta",
+        "name": "Meta",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Then, the Meta leadership created a product division around Llama and moved the team there.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "company",
+        "surface": "Mistral",
+        "name": "Mistral",
+        "sector": "industry",
+        "leaf": "company_strategy",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The tech lead of the AI4Math team eventually co-founded Mistral.",
+        "ref": -1
+      }
+    ]
+  }
+}

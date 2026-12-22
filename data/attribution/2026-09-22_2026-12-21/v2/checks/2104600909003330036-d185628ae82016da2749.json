@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T10:42:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 500,
+    "completion_tokens": 81,
+    "total_tokens": 581,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 500
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Large Reasoning Model",
+        "Large Reasoning Model, the successor to LLMs that became mainstream in 2025."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "O1/O3",
+        "O1/O3 were the first major instances."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "LLMs",
+        "No one uses LLMs these days, especially not for coding."
+      ]
+    ]
+  }
+}

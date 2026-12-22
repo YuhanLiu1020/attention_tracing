@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T16:02:57Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2097,
+    "completion_tokens": 571,
+    "total_tokens": 2668,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 817
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "PyBot",
+        "name": "PyBot",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "The result is PyBot: 630k lines of Python, zero dependencies, and on par with SmolLM-360M at answering everday questions.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "DeepSeek-V4.1-Flash",
+        "name": "DeepSeek-V4.1-Flash",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Each agent was an instance of DeepSeek-V4.1-Flash that worked on different parts of the bot's conversational capabilities: understanding, answers, memory, routing, etc.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "SmolLM-360M",
+        "name": "SmolLM-360M",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "on par with SmolLM-360M at answering everday questions",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "swarm of 1,000 agents",
+        "name": "Multi-Agent Swarm Coordination",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Over one week, we challenged a swarm of 1,000 agents to build one entirely in Python: no weights, no training, just a million rules :)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "message board we built for agents",
+        "name": "Agent Message Board Coordination",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "They coordinated on a Slack-like message board we built for agents, wrote ~175k messages to each other, and merged ~8k PRs on a shared repo (which almost broke the Hub 🙈)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "no weights, no training, just a million rules",
+        "name": "Rule-Based Chatbot Construction",
+        "sector": "agents",
+        "leaf": "new",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "we challenged a swarm of 1,000 agents to build one entirely in Python: no weights, no training, just a million rules :)",
+        "ref": -1
+      }
+    ]
+  }
+}

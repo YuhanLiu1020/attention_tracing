@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:41:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1308,
+    "completion_tokens": 176,
+    "total_tokens": 1484,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 156
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "agents pushing the hard part into a helper lemma",
+        "name": "agents pushing the hard part into a helper lemma",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "It's hard to tell unfortunately, but Lean helps because you can look at the lemma's precise assumptions/guarantees.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Lean",
+        "name": "Lean",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Lean helps because you can look at the lemma's precise assumptions/guarantees.",
+        "ref": -1
+      }
+    ]
+  }
+}

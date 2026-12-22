@@ -1,0 +1,61 @@
+{
+  "unit_id": "2130001955099750847",
+  "at": "2026-12-21T06:49:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1364,
+    "completion_tokens": 249,
+    "total_tokens": 1613,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1364
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "Gumbo",
+        "name": "Gumbo",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "@JonahWYi and @yuxiangw_cs will be presenting Gumbo, a speculative decoding algorithm that uses Gumbel sampling to get better acceptance rates for high-temperature settings.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "speculative decoding",
+        "name": "speculative decoding",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "a speculative decoding algorithm that uses Gumbel sampling to get better acceptance rates for high-temperature settings",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "acceptance rates for high-temperature settings",
+        "name": "high-temperature acceptance rate",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "uses Gumbel sampling to get better acceptance rates for high-temperature settings",
+        "ref": -1
+      }
+    ]
+  }
+}

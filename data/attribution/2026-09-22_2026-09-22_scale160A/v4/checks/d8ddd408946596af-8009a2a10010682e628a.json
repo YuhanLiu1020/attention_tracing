@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:03:34Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 548,
+    "completion_tokens": 123,
+    "total_tokens": 671,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 164
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Hydra",
+        "We've released Hydra, a multi-agent system for research."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "multi-agent system for research",
+        "We've released Hydra, a multi-agent system for research."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Open-ended research",
+        "Open-ended research is the next frontier, and this was such an exciting project with Perplexity Frontier Research."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "unseen domains",
+        "Hydra can even excel on unseen domains, ranking 1st of ow-models on legal research."
+      ]
+    ]
+  }
+}

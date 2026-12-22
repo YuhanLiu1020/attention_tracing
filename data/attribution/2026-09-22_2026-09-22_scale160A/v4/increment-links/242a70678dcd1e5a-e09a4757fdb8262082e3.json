@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T16:03:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2185,
+    "completion_tokens": 231,
+    "total_tokens": 2416,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 393
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Open Research",
+        "Open Weight Models",
+        "开放权重模型的发布与共享，区别于开放研究整体透明度。"
+      ],
+      [
+        1,
+        "NEST",
+        "Open Research",
+        "AI ML Research Quality",
+        "AI/ML 研究论文的质量与严谨性，区别于研究开放共享。"
+      ],
+      [
+        2,
+        "NEST",
+        "Open Research",
+        "Open Software Platforms",
+        "面向异构数据中心的开放软件平台，区别于研究开放共享。"
+      ],
+      [
+        3,
+        "NEST",
+        "Open Research",
+        "Open Ecosystem",
+        "面向开发者的开放生态，区别于研究开放共享。"
+      ],
+      [
+        4,
+        "MERGE",
+        "Open Research",
+        "Open Research",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Machine Intelligence",
+        "Artificial Consciousness Research",
+        "人工意识研究的目标与边界，区别于通用智能性质。"
+      ],
+      [
+        6,
+        "NEST",
+        "Open Research",
+        "Open Models",
+        "开放模型在智能体运行框架中的使用，区别于研究开放共享。"
+      ],
+      [
+        7,
+        "NEST",
+        "Open Research",
+        "Fundamental Research Papers",
+        "奠基性研究论文的长期影响，区别于研究开放共享。"
+      ],
+      [
+        8,
+        "NEST",
+        "Learning Generalization",
+        "Unsupervised Translation",
+        "无监督翻译的跨语言迁移，区别于一般泛化能力。"
+      ]
+    ]
+  }
+}

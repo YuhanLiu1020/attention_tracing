@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T14:55:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 765,
+    "completion_tokens": 117,
+    "total_tokens": 882,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 381
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "abstract representations",
+        "Every field of science uses abstract representations of natural phenomena that ignore many details about the underlying state of the system."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "phenomenological models",
+        "They have phenomenological models that allow them to predict without going all the way to quantum mechanics."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "computational fluid dynamics",
+        "In fact computational fluid dynamics is entirely based on the idea of predicting in abstract representation space, and ignoring/eliminating almost all the information about the actual state of the system."
+      ]
+    ]
+  }
+}

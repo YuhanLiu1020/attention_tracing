@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T13:17:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1971,
+    "completion_tokens": 83,
+    "total_tokens": 2054,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 691
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "shared protocol",
+        "name": "Agent Communication Protocols",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "It’s not a stretch to think that somewhat more capable agents would converge on a shared protocol.",
+        "ref": -1
+      }
+    ]
+  }
+}

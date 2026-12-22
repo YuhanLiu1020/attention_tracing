@@ -1,0 +1,96 @@
+{
+  "authors": 20,
+  "posts": 678,
+  "excluded": 24,
+  "units": 596,
+  "self_threads": 45,
+  "merged": 58,
+  "contexts": 489,
+  "missing": 6,
+  "decisions": 704,
+  "candidates": 278,
+  "verdicts": {
+    "review": 113,
+    "eligible": 441,
+    "excluded": 143,
+    "proposed": 7
+  },
+  "by_kind": {
+    "model": 52,
+    "topic": 242,
+    "product": 9,
+    "problem": 65,
+    "project": 32,
+    "benchmark": 24,
+    "company": 5,
+    "paper": 2,
+    "dataset": 2
+  },
+  "v1_kind": {
+    "topic": 138,
+    "problem": 117,
+    "model": 11,
+    "product": 2,
+    "project": 3
+  },
+  "v1": {
+    "rows": 271,
+    "targets": 263,
+    "multi": 0,
+    "authors": 16
+  },
+  "v2": {
+    "rows": 433,
+    "targets": 376,
+    "multi": 5,
+    "authors": 17
+  },
+  "dimensions": {
+    "entity": {
+      "rows": 126,
+      "targets": 83,
+      "multi": 4,
+      "authors": 16
+    },
+    "concept": {
+      "rows": 311,
+      "targets": 291,
+      "multi": 2,
+      "authors": 16
+    },
+    "subsector": {
+      "rows": 208,
+      "targets": 44,
+      "multi": 32,
+      "authors": 16
+    }
+  },
+  "registry": {
+    "active": 13,
+    "candidate": 278
+  },
+  "suggestions": {
+    "RELATED": 93,
+    "CHILD": 3,
+    "SAME": 3
+  },
+  "evaluated": {
+    "v1": {
+      "tp": 8,
+      "fp": 0,
+      "tn": 14,
+      "fn": 18,
+      "exact": 21,
+      "total": 40
+    },
+    "v2": {
+      "tp": 26,
+      "fp": 0,
+      "tn": 14,
+      "fn": 0,
+      "exact": 40,
+      "total": 40
+    }
+  },
+  "estimated_usd": 0.40336
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T10:40:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1538,
+    "completion_tokens": 146,
+    "total_tokens": 1684,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 386
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pure math result",
+        "name": "pure math result",
+        "sector": "math",
+        "leaf": "math_reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Strongest pure math result out of GDM so far.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini",
+        "name": "Gemini",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We are ramping up fast with our new generation of Gemini.",
+        "ref": -1
+      }
+    ]
+  }
+}

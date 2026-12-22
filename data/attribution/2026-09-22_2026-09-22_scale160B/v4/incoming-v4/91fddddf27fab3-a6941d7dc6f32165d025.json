@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:06:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2109,
+    "completion_tokens": 171,
+    "total_tokens": 2280,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408
+    },
+    "prompt_cache_hit_tokens": 1408,
+    "prompt_cache_miss_tokens": 701
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "popular AI benchmarks don't use a proper harness",
+        "name": "Benchmark Harness Validity",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "You'd be surprised how often popular AI benchmarks don't use a proper harness, resulting in flawed scores.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "AutomationBench",
+        "name": "AutomationBench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "@xeophon  who routinely audits benchmarks, fixed AutomationBench, and it immediately saturated.",
+        "ref": -1
+      }
+    ]
+  }
+}

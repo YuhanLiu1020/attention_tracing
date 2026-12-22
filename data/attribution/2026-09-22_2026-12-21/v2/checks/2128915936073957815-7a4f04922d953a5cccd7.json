@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T10:42:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 573,
+    "completion_tokens": 188,
+    "total_tokens": 761,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 189
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "large-scale production system migration from TF to JAX using Keras 3",
+        "Special guest Kannappan is now presenting a case study on a large-scale production system migration from TF to JAX using Keras 3."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "2.6x inference speedup",
+        "Observed: 2.6x inference speedup, -80% cheaper training!"
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "custom training",
+        "The way custom training is implemented works natively across backends"
+      ],
+      [
+        3,
+        "discuss",
+        2,
+        "JAX + Keras",
+        "Insane savings for training! This is where JAX + Keras shines."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Keras 3",
+        "Special guest Kannappan is now presenting a case study on a large-scale production system migration from TF to JAX using Keras 3."
+      ]
+    ]
+  }
+}

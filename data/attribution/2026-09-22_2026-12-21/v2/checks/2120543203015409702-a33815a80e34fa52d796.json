@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T10:42:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 29,
+    "total_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 194
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "World Action Model",
+        "It’s a World Action Model (WAM)!"
+      ]
+    ]
+  }
+}

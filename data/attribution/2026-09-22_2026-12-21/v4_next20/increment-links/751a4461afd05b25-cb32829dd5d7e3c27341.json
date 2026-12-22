@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:24:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1979,
+    "completion_tokens": 37,
+    "total_tokens": 2016,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 187
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Applications",
+        "Agentic Commerce",
+        "智能体在商业交易中与人类或其他智能体协商、交互并完成交易的应用。"
+      ]
+    ]
+  }
+}

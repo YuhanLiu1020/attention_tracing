@@ -1,0 +1,2692 @@
+{
+  "seen": [
+    "2134814779600744449",
+    "2134815379587580038",
+    "2134815778209939818",
+    "2134815850905637027",
+    "2134816031965425709",
+    "2134822911441780826",
+    "2134825817549205830",
+    "2134827479261163614",
+    "2134828788932657388",
+    "2134828957120012340",
+    "2134833066594189462",
+    "2134834673574371378",
+    "2134835949410615728",
+    "2134836160895824221",
+    "2134837296142881192",
+    "2134837695193178549",
+    "2134838890515366117",
+    "2134840635882344685",
+    "2134843467822149969",
+    "2134884858786947504",
+    "2134892213016658384",
+    "2134892332013261104",
+    "2134892409586905459",
+    "2134892448921038890",
+    "2134892542361800951",
+    "2134892641389297666",
+    "2134892670694666689",
+    "2134892861892268241",
+    "2134892956083696069",
+    "2134893503771787704",
+    "2134893886057435592",
+    "2134894210184863798",
+    "2134894252106850571",
+    "2134894841477914633",
+    "2134894871538254283",
+    "2134898301380198613",
+    "2134900632683422057",
+    "2134908186574696785",
+    "2134908839346712754",
+    "2134910735079887329",
+    "2134911651556327458",
+    "2134912379884544209",
+    "2134916489593712980",
+    "2134916619558429094",
+    "2134917979536228553",
+    "2134918784079298649",
+    "2134929701135433744",
+    "2134929903770640716",
+    "2134929965355581459",
+    "2134964895905149010",
+    "2134967657699082505",
+    "2134969925391286662",
+    "2134974954227851451",
+    "2134978034969247948",
+    "2135004662331826439",
+    "2135013752055439590",
+    "2135023746087895190",
+    "2135035084017487877",
+    "2135035525962871034",
+    "2135037376934428913",
+    "2135040053911138473",
+    "2135048392019681707",
+    "2135056131060105416",
+    "2135062655173902685",
+    "2135064910271049886",
+    "2135065256313676267",
+    "2135065859672740346",
+    "2135067492976677336",
+    "2135072489416048738",
+    "2135072491613610149",
+    "2135073016099090916",
+    "2135073561186349225",
+    "2135073692346356027",
+    "2135075900777791840",
+    "2135076174254793018",
+    "2135076988218146893",
+    "2135077173988139485",
+    "2135017304492564807",
+    "2135077208733417910",
+    "2135080756661653598",
+    "2135080877390541235",
+    "2135081858430087198",
+    "2135082699782053989",
+    "2135084928614236440",
+    "2135089845878067596",
+    "2135090118860104147",
+    "2135090418362744929",
+    "2135090979610952079",
+    "2135097901185716678",
+    "2135099347897598290",
+    "2135099710675570821",
+    "2135099712646906214",
+    "2135102560851611763",
+    "2135103664398410221",
+    "2135104999051104278",
+    "2135107275480277207",
+    "2135107558968852599",
+    "2135107643983217071",
+    "2135108216891773379",
+    "2135109154750554176",
+    "2135113998052086046",
+    "2135114154663158105",
+    "2135115363155079638",
+    "2135117257256919244",
+    "2135121753777348627",
+    "2135121994727456967",
+    "2135126299647877351",
+    "2135126799281746195",
+    "2135127437268914489",
+    "2135127950311956703",
+    "2135128304642666566",
+    "2135128688085918091",
+    "2135130244411793476",
+    "2135131574366847457",
+    "2135132602193576329",
+    "2135135118096486608",
+    "2135141432121864332",
+    "2135143401725313061",
+    "2135146042756837708",
+    "2135149997712928946",
+    "2135151279718703398",
+    "2135152202142613639",
+    "2135153292296757667",
+    "2135153330313936968",
+    "2135154237181202822",
+    "2135156313919307839",
+    "2135157875236593763",
+    "2135163207509831749"
+  ],
+  "additions": [
+    {
+      "name": "Computer-Use Agents",
+      "canonical_key": "computeruseagents",
+      "concept_id": "source-inc-6745cd9f74f655fb9806c6e4",
+      "term": "Computer-Use Agents",
+      "standard": "Computer-Use Agents",
+      "parent": "Agent Applications",
+      "term_id": "prior-computeruseagents",
+      "events": [
+        {
+          "event_id": "inc-6745cd9f74f655fb9806c6e4",
+          "researcher_id": "xid_1365020011123773442",
+          "handle": "Teknium",
+          "conversation_id": "2134731864401404342",
+          "tweet_id": "2134828957120012340",
+          "created_at": "2026-12-21T01:51:01Z",
+          "available_at": "2026-12-21T01:51:01Z",
+          "url": "https://x.com/Teknium/status/2134828957120012340",
+          "surface": "computer use",
+          "evidence_quote": "TryCUA announced a largely complementary update to the engine we use to drive computer use that largely compounds these gains:",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Agent Applications",
+        "Computer-Use Agents"
+      ],
+      "retrieved": [
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Test-Time Compute"
+        },
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Robot Control"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Post-Training Methods"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "e7980550334eb2e9-95d9b283b302fff077cb",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:46Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Computer Use",
+      "canonical_key": "computeruse",
+      "concept_id": "source-inc-3cdbcea3a2b822326d0d7298",
+      "term": "Computer Use",
+      "standard": "Computer Use",
+      "parent": "Agent Applications",
+      "term_id": "prior-computeruse",
+      "events": [
+        {
+          "event_id": "inc-3cdbcea3a2b822326d0d7298",
+          "researcher_id": "xid_1365020011123773442",
+          "handle": "Teknium",
+          "conversation_id": "2135031562483994852",
+          "tweet_id": "2135035525962871034",
+          "created_at": "2026-12-21T15:31:51Z",
+          "available_at": "2026-12-21T15:31:51Z",
+          "url": "https://x.com/Teknium/status/2135035525962871034",
+          "surface": "Computer Use",
+          "evidence_quote": "First we independently sped up Hermes' Computer Use abilities in some cases as much as 3x and reduced cost on average by ~25%.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Agent Applications",
+        "Computer Use"
+      ],
+      "retrieved": [
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Test-Time Compute"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Post-Training Methods"
+        },
+        {
+          "name": "Speculative Decoding"
+        },
+        {
+          "name": "Robot Control"
+        },
+        {
+          "name": "Robot Learning"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "e7980550334eb2e9-95d9b283b302fff077cb",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:47Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Post-Training Methods",
+      "canonical_key": "posttrainingmethods",
+      "concept_id": "source-inc-dd9f4824d3ce6e4b6d6f32e6",
+      "term": "Post-Training Methods",
+      "standard": "Post-Training Methods",
+      "parent": "Post-Training Methods",
+      "term_id": "prior-posttrainingmethods",
+      "events": [
+        {
+          "event_id": "inc-dd9f4824d3ce6e4b6d6f32e6",
+          "researcher_id": "xid_855688826",
+          "handle": "sethkarten",
+          "conversation_id": "2134341239319441841",
+          "tweet_id": "2135073016099090916",
+          "created_at": "2026-12-21T18:00:49Z",
+          "available_at": "2026-12-21T18:00:49Z",
+          "url": "https://x.com/sethkarten/status/2135073016099090916",
+          "surface": "post-trained",
+          "evidence_quote": "We full post-trained from the shared base model rather than the DS 0731 checkpoint",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "MERGE",
+      "proposal": [
+        "MERGE",
+        "Post-Training Methods",
+        "Post-Training Methods"
+      ],
+      "retrieved": [
+        {
+          "name": "Post-Training Methods"
+        },
+        {
+          "name": "Model Alignment"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Model Architectures"
+        },
+        {
+          "name": "Model Compression"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "e7980550334eb2e9-95d9b283b302fff077cb",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:47Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Software Complexity",
+      "canonical_key": "softwarecomplexity",
+      "concept_id": "source-inc-910a812315b2a0f94e808e9f",
+      "term": "Software Complexity",
+      "standard": "Software Complexity",
+      "parent": "Software Engineering",
+      "term_id": "prior-softwarecomplexity",
+      "events": [
+        {
+          "event_id": "inc-910a812315b2a0f94e808e9f",
+          "researcher_id": "xid_68746721",
+          "handle": "fchollet",
+          "conversation_id": "2135076988218146893",
+          "tweet_id": "2135076988218146893",
+          "created_at": "2026-12-21T18:16:36Z",
+          "available_at": "2026-12-21T18:16:36Z",
+          "url": "https://x.com/fchollet/status/2135076988218146893",
+          "surface": "complexity",
+          "evidence_quote": "In software, complexity is very easy to add and very hard to remove.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Software Engineering",
+        "Software Complexity"
+      ],
+      "retrieved": [
+        {
+          "name": "Software Testing"
+        },
+        {
+          "name": "Software Engineering"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Speculative Decoding"
+        },
+        {
+          "name": "Post-Training Methods"
+        },
+        {
+          "name": "Test-Time Compute"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "e7980550334eb2e9-95d9b283b302fff077cb",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:48Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Simulation Generation",
+      "canonical_key": "simulationgeneration",
+      "concept_id": "source-inc-a0546647824bc8d2d3e61a1e",
+      "term": "Simulation Generation",
+      "standard": "Simulation Generation",
+      "parent": "Agent Applications",
+      "term_id": "prior-simulationgeneration",
+      "events": [
+        {
+          "event_id": "inc-a0546647824bc8d2d3e61a1e",
+          "researcher_id": "xid_51590414",
+          "handle": "nottombrown",
+          "conversation_id": "2135099347897598290",
+          "tweet_id": "2135099347897598290",
+          "created_at": "2026-12-21T19:45:27Z",
+          "available_at": "2026-12-21T19:45:27Z",
+          "url": "https://x.com/nottombrown/status/2135099347897598290",
+          "surface": "building accurate simulations",
+          "evidence_quote": "This latest gen of models is incredibly good at building accurate simulations.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Agent Applications",
+        "Simulation Generation"
+      ],
+      "retrieved": [
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Reasoning Models"
+        },
+        {
+          "name": "Robot Learning"
+        },
+        {
+          "name": "Model Alignment"
+        },
+        {
+          "name": "Reinforcement Learning"
+        },
+        {
+          "name": "Learning Generalization"
+        },
+        {
+          "name": "Model Compression"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "e7980550334eb2e9-95d9b283b302fff077cb",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:48Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Tabula Rasa Training",
+      "canonical_key": "tabularasatraining",
+      "concept_id": "source-inc-1794f0068bc0b8b17aacc37b",
+      "term": "Tabula Rasa Training",
+      "standard": "Tabula Rasa Training",
+      "parent": "Training Data",
+      "term_id": "prior-tabularasatraining",
+      "events": [
+        {
+          "event_id": "inc-1794f0068bc0b8b17aacc37b",
+          "researcher_id": "xid_855688826",
+          "handle": "sethkarten",
+          "conversation_id": "2135117513482768726",
+          "tweet_id": "2135127437268914489",
+          "created_at": "2026-12-21T21:37:04Z",
+          "available_at": "2026-12-21T21:37:04Z",
+          "url": "https://x.com/sethkarten/status/2135127437268914489",
+          "surface": "Most training is tabula rasa so it does not take a mess into account.",
+          "evidence_quote": "Most training is tabula rasa so it does not take a mess into account.",
+          "action": "discuss",
+          "kind": "problem"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Training Data",
+        "Tabula Rasa Training"
+      ],
+      "retrieved": [
+        {
+          "name": "Post-Training Methods"
+        },
+        {
+          "name": "Agent Evaluation"
+        },
+        {
+          "name": "Coding Agents"
+        },
+        {
+          "name": "Agent Harnesses"
+        },
+        {
+          "name": "Training Data"
+        },
+        {
+          "name": "Agent Applications"
+        },
+        {
+          "name": "ML Systems"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "e7980550334eb2e9-95d9b283b302fff077cb",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:49Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "KV Caching",
+      "canonical_key": "kvcaching",
+      "concept_id": "source-inc-90c1f48b8e29fc46f14955f4",
+      "term": "KV Caching",
+      "standard": "KV Caching",
+      "parent": "ML Systems",
+      "term_id": "prior-kvcaching",
+      "events": [
+        {
+          "event_id": "inc-90c1f48b8e29fc46f14955f4",
+          "researcher_id": "xid_2286218053",
+          "handle": "sh_reya",
+          "conversation_id": "2135136526011080923",
+          "tweet_id": "2135156313919307839",
+          "created_at": "2026-12-21T23:31:49Z",
+          "available_at": "2026-12-21T23:31:49Z",
+          "url": "https://x.com/sh_reya/status/2135156313919307839",
+          "surface": "KV caching",
+          "evidence_quote": "Quail is focused on developing new research techniques like KV caching and kernels for batch AI functions and multi-AI-function queries.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "ML Systems",
+        "KV Caching"
+      ],
+      "retrieved": [
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "AI Economics"
+        },
+        {
+          "name": "Fluid Intelligence"
+        },
+        {
+          "name": "Training Data"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "e7980550334eb2e9-95d9b283b302fff077cb",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:51Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Data Movement Minimization",
+      "canonical_key": "datamovementminimization",
+      "concept_id": "source-inc-e2b116f02d67fe6b6879ddda",
+      "term": "Data Movement Minimization",
+      "standard": "Data Movement Minimization",
+      "parent": "ML Systems",
+      "term_id": "prior-datamovementminimization",
+      "events": [
+        {
+          "event_id": "inc-e2b116f02d67fe6b6879ddda",
+          "researcher_id": "xid_2286218053",
+          "handle": "sh_reya",
+          "conversation_id": "2135136526011080923",
+          "tweet_id": "2135156313919307839",
+          "created_at": "2026-12-21T23:31:49Z",
+          "available_at": "2026-12-21T23:31:49Z",
+          "url": "https://x.com/sh_reya/status/2135156313919307839",
+          "surface": "minimize data movement",
+          "evidence_quote": "Ultimately we always want to (1) minimize data movement—doing processing in the query engine instead of shuttling data back and forth between the LLM and the DB",
+          "action": "discuss",
+          "kind": "problem"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "ML Systems",
+        "Data Movement Minimization"
+      ],
+      "retrieved": [
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "AI Economics"
+        },
+        {
+          "name": "Fluid Intelligence"
+        },
+        {
+          "name": "Training Data"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "e7980550334eb2e9-95d9b283b302fff077cb",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:51Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Small Decision Models",
+      "canonical_key": "smalldecisionmodels",
+      "concept_id": "source-inc-56b887c02d162d455e4bd186",
+      "term": "Small Decision Models",
+      "standard": "Small Decision Models",
+      "parent": "Inference Efficiency",
+      "term_id": "prior-smalldecisionmodels",
+      "events": [
+        {
+          "event_id": "inc-56b887c02d162d455e4bd186",
+          "researcher_id": "xid_2286218053",
+          "handle": "sh_reya",
+          "conversation_id": "2135136526011080923",
+          "tweet_id": "2135156313919307839",
+          "created_at": "2026-12-21T23:31:49Z",
+          "available_at": "2026-12-21T23:31:49Z",
+          "url": "https://x.com/sh_reya/status/2135156313919307839",
+          "surface": "small decision models",
+          "evidence_quote": "Most AI functions are simple enough that small decision models in Quail can answer them well, without invoking a frontier agent.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Inference Efficiency",
+        "Small Decision Models"
+      ],
+      "retrieved": [
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "AI Economics"
+        },
+        {
+          "name": "Fluid Intelligence"
+        },
+        {
+          "name": "Training Data"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "e7980550334eb2e9-95d9b283b302fff077cb",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:51Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Declarative Data Systems",
+      "canonical_key": "declarativedatasystems",
+      "concept_id": "source-inc-6f758952502e91aebd3e98a1",
+      "term": "Declarative Data Systems",
+      "standard": "Declarative Data Systems",
+      "parent": "ML Systems",
+      "term_id": "prior-declarativedatasystems",
+      "events": [
+        {
+          "event_id": "inc-6f758952502e91aebd3e98a1",
+          "researcher_id": "xid_2286218053",
+          "handle": "sh_reya",
+          "conversation_id": "2135136526011080923",
+          "tweet_id": "2135156313919307839",
+          "created_at": "2026-12-21T23:31:49Z",
+          "available_at": "2026-12-21T23:31:49Z",
+          "url": "https://x.com/sh_reya/status/2135156313919307839",
+          "surface": "declarative data systems",
+          "evidence_quote": "We still need declarative data systems that will output a reasonable default.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "ML Systems",
+        "Declarative Data Systems"
+      ],
+      "retrieved": [
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "AI Economics"
+        },
+        {
+          "name": "Fluid Intelligence"
+        },
+        {
+          "name": "Training Data"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "e7980550334eb2e9-95d9b283b302fff077cb",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:51Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Agents Md Workflow Preservation",
+      "canonical_key": "workflowpreservation",
+      "concept_id": "source-inc-d62275c353a9e63a8aca920f",
+      "term": "Agents Md Workflow Preservation",
+      "standard": "Workflow Preservation",
+      "parent": "Agent Harnesses",
+      "term_id": "prior-workflowpreservation",
+      "events": [
+        {
+          "event_id": "inc-d62275c353a9e63a8aca920f",
+          "researcher_id": "xid_1365020011123773442",
+          "handle": "Teknium",
+          "conversation_id": "2134739956505448473",
+          "tweet_id": "2134833066594189462",
+          "created_at": "2026-12-21T02:07:21Z",
+          "available_at": "2026-12-21T02:07:21Z",
+          "url": "https://x.com/Teknium/status/2134833066594189462",
+          "surface": "AGENTS.md",
+          "evidence_quote": "Our AGENTS.md and my own dev skill now are insistant possible existing workflows are maintained across changes as best as is possible or at least presented as needing extra consideration",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Agent Harnesses",
+        "Workflow Preservation"
+      ],
+      "retrieved": [
+        {
+          "name": "Coding Agents"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Post-Training Methods"
+        },
+        {
+          "name": "Test-Time Compute"
+        },
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Large Reasoning Models"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "db27a1388087d6e3-bd85af93e143a2792307",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:46Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Agent Delegation Plugins",
+      "canonical_key": "agentdelegationplugins",
+      "concept_id": "source-inc-6c101b1badfd83e4ac4b103d",
+      "term": "Agent Delegation Plugins",
+      "standard": "Agent Delegation Plugins",
+      "parent": "Agent Orchestration",
+      "term_id": "prior-agentdelegationplugins",
+      "events": [
+        {
+          "event_id": "inc-6c101b1badfd83e4ac4b103d",
+          "researcher_id": "xid_1365020011123773442",
+          "handle": "Teknium",
+          "conversation_id": "2134837813451329806",
+          "tweet_id": "2134894210184863798",
+          "created_at": "2026-12-21T06:10:18Z",
+          "available_at": "2026-12-21T06:10:18Z",
+          "url": "https://x.com/Teknium/status/2134894210184863798",
+          "surface": "advanced delegation plugin",
+          "evidence_quote": "I have the advanced delegation plugin with a model set for reviews, and the factory goal has it shipping prs to Hermes and i then independently review those prs as well. So far, 92% have been merged",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Agent Orchestration",
+        "Agent Delegation Plugins"
+      ],
+      "retrieved": [
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Test-Time Compute"
+        },
+        {
+          "name": "Model Alignment"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Post-Training Methods"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "db27a1388087d6e3-bd85af93e143a2792307",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:47Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Prompt Audit",
+      "canonical_key": "promptaudit",
+      "concept_id": "source-inc-bf5c6d126ea99ce4e003a6c7",
+      "term": "Prompt Audit",
+      "standard": "Prompt Audit",
+      "parent": "Context Engineering",
+      "term_id": "prior-promptaudit",
+      "events": [
+        {
+          "event_id": "inc-bf5c6d126ea99ce4e003a6c7",
+          "researcher_id": "xid_39202644",
+          "handle": "RLanceMartin",
+          "conversation_id": "2135099710675570821",
+          "tweet_id": "2135099712646906214",
+          "created_at": "2026-12-21T19:46:54Z",
+          "available_at": "2026-12-21T19:46:54Z",
+          "url": "https://x.com/RLanceMartin/status/2135099712646906214",
+          "surface": "prompt-audit",
+          "evidence_quote": "\"/doctor prompt-audit\" -- find instructions that Opus 5.6 and Sonnet 5.6 don't need anymore.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Context Engineering",
+        "Prompt Audit"
+      ],
+      "retrieved": [
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Coding Agents"
+        },
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "Post-Training Methods"
+        },
+        {
+          "name": "Test-Time Compute"
+        },
+        {
+          "name": "Open Source"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "db27a1388087d6e3-bd85af93e143a2792307",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:48Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Harness Audit",
+      "canonical_key": "harnessaudit",
+      "concept_id": "source-inc-2c60002a69ea521d49f575d9",
+      "term": "Harness Audit",
+      "standard": "Harness Audit",
+      "parent": "Agent Harnesses",
+      "term_id": "prior-harnessaudit",
+      "events": [
+        {
+          "event_id": "inc-2c60002a69ea521d49f575d9",
+          "researcher_id": "xid_39202644",
+          "handle": "RLanceMartin",
+          "conversation_id": "2135099710675570821",
+          "tweet_id": "2135099712646906214",
+          "created_at": "2026-12-21T19:46:54Z",
+          "available_at": "2026-12-21T19:46:54Z",
+          "url": "https://x.com/RLanceMartin/status/2135099712646906214",
+          "surface": "harness-audit",
+          "evidence_quote": "\"/claude-api prompt-audit\"  or \"harness-audit\" -- do the same for agents built w/ the API",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Agent Harnesses",
+        "Harness Audit"
+      ],
+      "retrieved": [
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Coding Agents"
+        },
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "Post-Training Methods"
+        },
+        {
+          "name": "Test-Time Compute"
+        },
+        {
+          "name": "Open Source"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "db27a1388087d6e3-bd85af93e143a2792307",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:48Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Generalist Gaming Agents",
+      "canonical_key": "generalistgamingagents",
+      "concept_id": "source-inc-801c7eca7011232281da45ea",
+      "term": "Generalist Gaming Agents",
+      "standard": "Generalist Gaming Agents",
+      "parent": "Agent Applications",
+      "term_id": "prior-generalistgamingagents",
+      "events": [
+        {
+          "event_id": "inc-801c7eca7011232281da45ea",
+          "researcher_id": "xid_855688826",
+          "handle": "sethkarten",
+          "conversation_id": "2135103664398410221",
+          "tweet_id": "2135103664398410221",
+          "created_at": "2026-12-21T20:02:36Z",
+          "available_at": "2026-12-21T20:02:36Z",
+          "url": "https://x.com/sethkarten/status/2135103664398410221",
+          "surface": "Generalist Gaming Agents",
+          "evidence_quote": "Massive update on Generalist Gaming Agents on Kaggle: we just crossed 3,262 teams and 36,142 submissions, which is actually insane.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Agent Applications",
+        "Generalist Gaming Agents"
+      ],
+      "retrieved": [
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Coding Agents"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Test-Time Compute"
+        },
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Agent Harnesses"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "db27a1388087d6e3-bd85af93e143a2792307",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:48Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Self-Healing Agents",
+      "canonical_key": "selfhealingagents",
+      "concept_id": "source-inc-5d0e5ff4b8efff11a03b96ee",
+      "term": "Self-Healing Agents",
+      "standard": "Self-Healing Agents",
+      "parent": "Agent Harnesses",
+      "term_id": "prior-selfhealingagents",
+      "events": [
+        {
+          "event_id": "inc-5d0e5ff4b8efff11a03b96ee",
+          "researcher_id": "xid_855688826",
+          "handle": "sethkarten",
+          "conversation_id": "2135117513482768726",
+          "tweet_id": "2135127437268914489",
+          "created_at": "2026-12-21T21:37:04Z",
+          "available_at": "2026-12-21T21:37:04Z",
+          "url": "https://x.com/sethkarten/status/2135127437268914489",
+          "surface": "self-healing agents",
+          "evidence_quote": "I like this idea of self-healing agents. During the dream cycle, they clean their setup.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Agent Harnesses",
+        "Self-Healing Agents"
+      ],
+      "retrieved": [
+        {
+          "name": "Post-Training Methods"
+        },
+        {
+          "name": "Agent Evaluation"
+        },
+        {
+          "name": "Coding Agents"
+        },
+        {
+          "name": "Agent Harnesses"
+        },
+        {
+          "name": "Training Data"
+        },
+        {
+          "name": "Agent Applications"
+        },
+        {
+          "name": "ML Systems"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "db27a1388087d6e3-bd85af93e143a2792307",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:49Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Long-Running Agent Environment Maintenance",
+      "canonical_key": "longrunningagentenvironmentmaintenance",
+      "concept_id": "source-inc-ae88ab4b1f4e0c5520a55ba3",
+      "term": "Long-Running Agent Environment Maintenance",
+      "standard": "Long-Running Agent Environment Maintenance",
+      "parent": "Agent Harnesses",
+      "term_id": "prior-longrunningagentenvironmentmaintenance",
+      "events": [
+        {
+          "event_id": "inc-ae88ab4b1f4e0c5520a55ba3",
+          "researcher_id": "xid_855688826",
+          "handle": "sethkarten",
+          "conversation_id": "2135117513482768726",
+          "tweet_id": "2135127437268914489",
+          "created_at": "2026-12-21T21:37:04Z",
+          "available_at": "2026-12-21T21:37:04Z",
+          "url": "https://x.com/sethkarten/status/2135127437268914489",
+          "surface": "For long running agent systems, it is essential to take care of one's environment",
+          "evidence_quote": "For long running agent systems, it is essential to take care of one's environment",
+          "action": "discuss",
+          "kind": "problem"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Agent Harnesses",
+        "Long-Running Agent Environment Maintenance"
+      ],
+      "retrieved": [
+        {
+          "name": "Post-Training Methods"
+        },
+        {
+          "name": "Agent Evaluation"
+        },
+        {
+          "name": "Coding Agents"
+        },
+        {
+          "name": "Agent Harnesses"
+        },
+        {
+          "name": "Training Data"
+        },
+        {
+          "name": "Agent Applications"
+        },
+        {
+          "name": "ML Systems"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "db27a1388087d6e3-bd85af93e143a2792307",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:49Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Agent-Driven Query Optimization",
+      "canonical_key": "agentdrivenqueryoptimization",
+      "concept_id": "source-inc-07c966c0a8dcbc4ee8edc827",
+      "term": "Agent-Driven Query Optimization",
+      "standard": "Agent-Driven Query Optimization",
+      "parent": "Agent Applications",
+      "term_id": "prior-agentdrivenqueryoptimization",
+      "events": [
+        {
+          "event_id": "inc-07c966c0a8dcbc4ee8edc827",
+          "researcher_id": "xid_2286218053",
+          "handle": "sh_reya",
+          "conversation_id": "2135136526011080923",
+          "tweet_id": "2135156313919307839",
+          "created_at": "2026-12-21T23:31:49Z",
+          "available_at": "2026-12-21T23:31:49Z",
+          "url": "https://x.com/sh_reya/status/2135156313919307839",
+          "surface": "agent-driven optimization",
+          "evidence_quote": "I believe this will work very well for queries that run repeatedly (where we can amortize the agent-driven optimization cost), as agents can build on our KV caching and batch LLM execution techniques.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Agent Applications",
+        "Agent-Driven Query Optimization"
+      ],
+      "retrieved": [
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "AI Economics"
+        },
+        {
+          "name": "Fluid Intelligence"
+        },
+        {
+          "name": "Training Data"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "db27a1388087d6e3-bd85af93e143a2792307",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:51Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Query Optimization Amortization",
+      "canonical_key": "queryoptimizationamortization",
+      "concept_id": "source-inc-ddd265f0925bfd20e190c707",
+      "term": "Query Optimization Amortization",
+      "standard": "Query Optimization Amortization",
+      "parent": "Agent Applications",
+      "term_id": "prior-queryoptimizationamortization",
+      "events": [
+        {
+          "event_id": "inc-ddd265f0925bfd20e190c707",
+          "researcher_id": "xid_2286218053",
+          "handle": "sh_reya",
+          "conversation_id": "2135136526011080923",
+          "tweet_id": "2135156313919307839",
+          "created_at": "2026-12-21T23:31:49Z",
+          "available_at": "2026-12-21T23:31:49Z",
+          "url": "https://x.com/sh_reya/status/2135156313919307839",
+          "surface": "can't amortize this cost",
+          "evidence_quote": "But what about when we can't amortize this cost, or when we want answers ASAP and can't wait days for agents to optimize our query?",
+          "action": "discuss",
+          "kind": "problem"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Agent Applications",
+        "Query Optimization Amortization"
+      ],
+      "retrieved": [
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "AI Economics"
+        },
+        {
+          "name": "Fluid Intelligence"
+        },
+        {
+          "name": "Training Data"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "db27a1388087d6e3-bd85af93e143a2792307",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:51Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Dependency Supply Chain Attacks",
+      "canonical_key": "dependencysupplychainattacks",
+      "concept_id": "source-inc-50508c6cffe487ad4b067a80",
+      "term": "Dependency Supply Chain Attacks",
+      "standard": "Dependency Supply Chain Attacks",
+      "parent": "Information Security",
+      "term_id": "prior-dependencysupplychainattacks",
+      "events": [
+        {
+          "event_id": "inc-50508c6cffe487ad4b067a80",
+          "researcher_id": "xid_1365020011123773442",
+          "handle": "Teknium",
+          "conversation_id": "2134842393216332204",
+          "tweet_id": "2134843467822149969",
+          "created_at": "2026-12-21T02:48:40Z",
+          "available_at": "2026-12-21T02:48:40Z",
+          "url": "https://x.com/Teknium/status/2134843467822149969",
+          "surface": "supply chain attacks",
+          "evidence_quote": "Hermes has a 3 day hold on new dependencies, to prevent supply chain attacks",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Information Security",
+        "Dependency Supply Chain Attacks"
+      ],
+      "retrieved": [
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Test-Time Compute"
+        },
+        {
+          "name": "Robot Control"
+        },
+        {
+          "name": "Post-Training Methods"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Fluid Intelligence"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "461b1012d276098e-948782478303f8d688bd",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:46Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Open Model Distribution",
+      "canonical_key": "openmodeldistribution",
+      "concept_id": "source-inc-c80d01b9bc9fa0128c5001df",
+      "term": "Open Model Distribution",
+      "standard": "Open Model Distribution",
+      "parent": "Open Research",
+      "term_id": "prior-openmodeldistribution",
+      "events": [
+        {
+          "event_id": "inc-c80d01b9bc9fa0128c5001df",
+          "researcher_id": "xid_48008938",
+          "handle": "ylecun",
+          "conversation_id": "2134926606841860117",
+          "tweet_id": "2135013752055439590",
+          "created_at": "2026-12-21T14:05:19Z",
+          "available_at": "2026-12-21T14:05:19Z",
+          "url": "https://x.com/ylecun/status/2135013752055439590",
+          "surface": "modèles ouverts",
+          "evidence_quote": "Elles interdiraient la distribution de modèles ouverts.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Open Research",
+        "Open Model Distribution"
+      ],
+      "retrieved": [
+        {
+          "name": "Information Security"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Speculative Decoding"
+        },
+        {
+          "name": "Polymorphic Inference"
+        },
+        {
+          "name": "Training Data"
+        },
+        {
+          "name": "Learning Generalization"
+        },
+        {
+          "name": "Open Source"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "461b1012d276098e-948782478303f8d688bd",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:47Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Model Plurality",
+      "canonical_key": "modelplurality",
+      "concept_id": "source-inc-cb8979f805b65a650c522922",
+      "term": "Model Plurality",
+      "standard": "Model Plurality",
+      "parent": "Machine Intelligence",
+      "term_id": "prior-modelplurality",
+      "events": [
+        {
+          "event_id": "inc-cb8979f805b65a650c522922",
+          "researcher_id": "xid_907007346546810881",
+          "handle": "gordic_aleksa",
+          "conversation_id": "2135065256313676267",
+          "tweet_id": "2135065256313676267",
+          "created_at": "2026-12-21T17:29:59Z",
+          "available_at": "2026-12-21T17:29:59Z",
+          "url": "https://x.com/gordic_aleksa/status/2135065256313676267",
+          "surface": "plurality",
+          "evidence_quote": "This is why we need plurality.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Machine Intelligence",
+        "Model Plurality"
+      ],
+      "retrieved": [
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "Open Research"
+        },
+        {
+          "name": "AI Economics"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Large Reasoning Models"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "461b1012d276098e-948782478303f8d688bd",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:47Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Symbolic World Models",
+      "canonical_key": "symbolicworldmodels",
+      "concept_id": "source-inc-4d11bf8b23fcdc4230857487",
+      "term": "Symbolic World Models",
+      "standard": "Symbolic World Models",
+      "parent": "Robot Learning",
+      "term_id": "prior-symbolicworldmodels",
+      "events": [
+        {
+          "event_id": "inc-4d11bf8b23fcdc4230857487",
+          "researcher_id": "xid_225054090",
+          "handle": "VictoriaLinML",
+          "conversation_id": "2135077173988139485",
+          "tweet_id": "2135077173988139485",
+          "created_at": "2026-12-21T18:17:20Z",
+          "available_at": "2026-12-21T18:17:20Z",
+          "url": "https://x.com/VictoriaLinML/status/2135077173988139485",
+          "surface": "symbolic-world-model approach to continual learning",
+          "evidence_quote": "@NeoCognition’s symbolic-world-model approach to continual learning help @thinkymachines’ on-device, open-weight Inkling 2 Mini reach 82% success",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Robot Learning",
+        "Symbolic World Models"
+      ],
+      "retrieved": [
+        {
+          "name": "Robot Learning"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Reinforcement Learning"
+        },
+        {
+          "name": "Model Alignment"
+        },
+        {
+          "name": "Learning Generalization"
+        },
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Reasoning Models"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "461b1012d276098e-948782478303f8d688bd",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:48Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "On-Device Inference",
+      "canonical_key": "ondeviceinference",
+      "concept_id": "source-inc-66c30ddff9fa6cf09e750dd9",
+      "term": "On-Device Inference",
+      "standard": "On-Device Inference",
+      "parent": "Edge Computing",
+      "term_id": "prior-ondeviceinference",
+      "events": [
+        {
+          "event_id": "inc-66c30ddff9fa6cf09e750dd9",
+          "researcher_id": "xid_225054090",
+          "handle": "VictoriaLinML",
+          "conversation_id": "2135077173988139485",
+          "tweet_id": "2135077173988139485",
+          "created_at": "2026-12-21T18:17:20Z",
+          "available_at": "2026-12-21T18:17:20Z",
+          "url": "https://x.com/VictoriaLinML/status/2135077173988139485",
+          "surface": "on-device",
+          "evidence_quote": "on-device, open-weight Inkling 2 Mini reach 82% success on the final phase of ApprenticeBench for a median cost of just $0.03/task.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Edge Computing",
+        "On-Device Inference"
+      ],
+      "retrieved": [
+        {
+          "name": "Robot Learning"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Reinforcement Learning"
+        },
+        {
+          "name": "Model Alignment"
+        },
+        {
+          "name": "Learning Generalization"
+        },
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Reasoning Models"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "461b1012d276098e-948782478303f8d688bd",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:48Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Open-Weight Models",
+      "canonical_key": "openweightmodels",
+      "concept_id": "source-inc-091a9d4a5e955bf7c3992da2",
+      "term": "Open-Weight Models",
+      "standard": "Open-Weight Models",
+      "parent": "Open Research",
+      "term_id": "prior-openweightmodels",
+      "events": [
+        {
+          "event_id": "inc-091a9d4a5e955bf7c3992da2",
+          "researcher_id": "xid_225054090",
+          "handle": "VictoriaLinML",
+          "conversation_id": "2135077173988139485",
+          "tweet_id": "2135077173988139485",
+          "created_at": "2026-12-21T18:17:20Z",
+          "available_at": "2026-12-21T18:17:20Z",
+          "url": "https://x.com/VictoriaLinML/status/2135077173988139485",
+          "surface": "open-weight",
+          "evidence_quote": "on-device, open-weight Inkling 2 Mini reach 82% success on the final phase of ApprenticeBench",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Open Research",
+        "Open-Weight Models"
+      ],
+      "retrieved": [
+        {
+          "name": "Robot Learning"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Reinforcement Learning"
+        },
+        {
+          "name": "Model Alignment"
+        },
+        {
+          "name": "Learning Generalization"
+        },
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Reasoning Models"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "461b1012d276098e-948782478303f8d688bd",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:48Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Open Source",
+      "canonical_key": "opensource",
+      "concept_id": "source-inc-b7bb3b2d4507905d3df6b4df",
+      "term": "Open Source",
+      "standard": "Open Source",
+      "parent": "Open Research",
+      "term_id": "prior-opensource",
+      "events": [
+        {
+          "event_id": "inc-b7bb3b2d4507905d3df6b4df",
+          "researcher_id": "xid_825088493764407298",
+          "handle": "polynoamial",
+          "conversation_id": "2135017304492564807",
+          "tweet_id": "2135017304492564807",
+          "created_at": "2026-12-21T14:19:26Z",
+          "available_at": "2026-12-21T18:17:29Z",
+          "url": "https://x.com/polynoamial/status/2135017304492564807",
+          "surface": "open source",
+          "evidence_quote": "I want to open source a world-class poker bot with the most generous license possible, so over the next couple weeks I plan to make an equally strong poker bot on my personal account and open-source the code and weights for anyone to learn from and use.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "MERGE",
+      "proposal": [
+        "MERGE",
+        "Open Research",
+        "Open Source"
+      ],
+      "retrieved": [
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Open Research"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "Test-Time Compute"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "461b1012d276098e-948782478303f8d688bd",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:48Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Open Weight Foundation Models",
+      "canonical_key": "openweightfoundationmodels",
+      "concept_id": "source-inc-8645406d74c8af184f8dc171",
+      "term": "Open Weight Foundation Models",
+      "standard": "Open Weight Foundation Models",
+      "parent": "Open Research",
+      "term_id": "prior-openweightfoundationmodels",
+      "events": [
+        {
+          "event_id": "inc-8645406d74c8af184f8dc171",
+          "researcher_id": "xid_48008938",
+          "handle": "ylecun",
+          "conversation_id": "2134852515825090567",
+          "tweet_id": "2135109154750554176",
+          "created_at": "2026-12-21T20:24:25Z",
+          "available_at": "2026-12-21T20:24:25Z",
+          "url": "https://x.com/ylecun/status/2135109154750554176",
+          "surface": "open source / open weight AI foundation models",
+          "evidence_quote": "Just promote open source / open weight AI foundation models.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Open Research",
+        "Open Weight Foundation Models"
+      ],
+      "retrieved": [
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "AI Economics"
+        },
+        {
+          "name": "Open Research"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Fluid Intelligence"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "461b1012d276098e-948782478303f8d688bd",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:48Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "LLM Paradigm Limits",
+      "canonical_key": "llmparadigmlimits",
+      "concept_id": "source-inc-c0dda2be37b3da94b47433a4",
+      "term": "LLM Paradigm Limits",
+      "standard": "LLM Paradigm Limits",
+      "parent": "Machine Intelligence",
+      "term_id": "prior-llmparadigmlimits",
+      "events": [
+        {
+          "event_id": "inc-c0dda2be37b3da94b47433a4",
+          "researcher_id": "xid_48008938",
+          "handle": "ylecun",
+          "conversation_id": "2135113630563606782",
+          "tweet_id": "2135115363155079638",
+          "created_at": "2026-12-21T20:49:05Z",
+          "available_at": "2026-12-21T20:49:05Z",
+          "url": "https://x.com/ylecun/status/2135115363155079638",
+          "surface": "LLMs",
+          "evidence_quote": "I'm not anti-LLMs.\nThey are super useful.\nI use them every day like everyone else.\nI just know they are the wrong paradigm to take us to human-level intelligence.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Machine Intelligence",
+        "LLM Paradigm Limits"
+      ],
+      "retrieved": [
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Inductive Reasoning Paradigm"
+        },
+        {
+          "name": "Fluid Intelligence"
+        },
+        {
+          "name": "Reasoning Models"
+        },
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Machine Intelligence"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "461b1012d276098e-948782478303f8d688bd",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:49Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "AI Regulation",
+      "canonical_key": "airegulation",
+      "concept_id": "source-inc-157c8766544447f7c9fc47d3",
+      "term": "AI Regulation",
+      "standard": "AI Regulation",
+      "parent": "AI Governance",
+      "term_id": "prior-airegulation",
+      "events": [
+        {
+          "event_id": "inc-157c8766544447f7c9fc47d3",
+          "researcher_id": "xid_48008938",
+          "handle": "ylecun",
+          "conversation_id": "2134926606841860117",
+          "tweet_id": "2135013752055439590",
+          "created_at": "2026-12-21T14:05:19Z",
+          "available_at": "2026-12-21T14:05:19Z",
+          "url": "https://x.com/ylecun/status/2135013752055439590",
+          "surface": "regulations",
+          "evidence_quote": "Le type de regulations que propose Amthropic ne serviront qu'à asseoir leur position dominante et leur contrôle de l'accès à l'information et à la connaissance.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "AI Governance",
+        "AI Regulation"
+      ],
+      "retrieved": [
+        {
+          "name": "Information Security"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Speculative Decoding"
+        },
+        {
+          "name": "Polymorphic Inference"
+        },
+        {
+          "name": "Training Data"
+        },
+        {
+          "name": "Learning Generalization"
+        },
+        {
+          "name": "Open Source"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "271018fde190426b-df9807d14264d09ecd4d",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:47Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "AI Research Automation",
+      "canonical_key": "airesearchautomation",
+      "concept_id": "source-inc-b4b3d58b2e54b5d4c798e7d4",
+      "term": "AI Research Automation",
+      "standard": "AI Research Automation",
+      "parent": "Recursive Self-Improvement",
+      "term_id": "prior-airesearchautomation",
+      "events": [
+        {
+          "event_id": "inc-b4b3d58b2e54b5d4c798e7d4",
+          "researcher_id": "xid_907007346546810881",
+          "handle": "gordic_aleksa",
+          "conversation_id": "2135065256313676267",
+          "tweet_id": "2135065256313676267",
+          "created_at": "2026-12-21T17:29:59Z",
+          "available_at": "2026-12-21T17:29:59Z",
+          "url": "https://x.com/gordic_aleksa/status/2135065256313676267",
+          "surface": "core AI R&D capabilities",
+          "evidence_quote": "Happy to see OpenAI making progress on core AI R&D capabilities with their new model Ada!",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Recursive Self-Improvement",
+        "AI Research Automation"
+      ],
+      "retrieved": [
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "Open Research"
+        },
+        {
+          "name": "AI Economics"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Large Reasoning Models"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "271018fde190426b-df9807d14264d09ecd4d",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:47Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "AI Democratization",
+      "canonical_key": "aidemocratization",
+      "concept_id": "source-inc-936dd5b28336ee4fceb65557",
+      "term": "AI Democratization",
+      "standard": "AI Democratization",
+      "parent": "AI Governance",
+      "term_id": "prior-aidemocratization",
+      "events": [
+        {
+          "event_id": "inc-936dd5b28336ee4fceb65557",
+          "researcher_id": "xid_907007346546810881",
+          "handle": "gordic_aleksa",
+          "conversation_id": "2135065256313676267",
+          "tweet_id": "2135065256313676267",
+          "created_at": "2026-12-21T17:29:59Z",
+          "available_at": "2026-12-21T17:29:59Z",
+          "url": "https://x.com/gordic_aleksa/status/2135065256313676267",
+          "surface": "democratize AI",
+          "evidence_quote": "We need to completely democratize AI.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "AI Governance",
+        "AI Democratization"
+      ],
+      "retrieved": [
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "Open Research"
+        },
+        {
+          "name": "AI Economics"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Large Reasoning Models"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "271018fde190426b-df9807d14264d09ecd4d",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:47Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "AI Research Automation",
+      "canonical_key": "airesearchautomation",
+      "concept_id": "source-inc-40b7e98eb6be775a51dd0c4a",
+      "term": "AI Research Automation",
+      "standard": "AI Research Automation",
+      "parent": "Recursive Self-Improvement",
+      "term_id": "prior-airesearchautomation",
+      "events": [
+        {
+          "event_id": "inc-40b7e98eb6be775a51dd0c4a",
+          "researcher_id": "xid_825088493764407298",
+          "handle": "polynoamial",
+          "conversation_id": "2135017304492564807",
+          "tweet_id": "2135017304492564807",
+          "created_at": "2026-12-21T14:19:26Z",
+          "available_at": "2026-12-21T18:17:29Z",
+          "url": "https://x.com/polynoamial/status/2135017304492564807",
+          "surface": "AI research",
+          "evidence_quote": "What surprised me most was the new model’s ability to do interesting, original AI research.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Recursive Self-Improvement",
+        "AI Research Automation"
+      ],
+      "retrieved": [
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "Open Research"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "Test-Time Compute"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "271018fde190426b-df9807d14264d09ecd4d",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:48Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "AI Market Dominance",
+      "canonical_key": "aimarketdominance",
+      "concept_id": "source-inc-5f5e676773477a97c0781b76",
+      "term": "AI Market Dominance",
+      "standard": "AI Market Dominance",
+      "parent": "AI Economics",
+      "term_id": "prior-aimarketdominance",
+      "events": [
+        {
+          "event_id": "inc-5f5e676773477a97c0781b76",
+          "researcher_id": "xid_48008938",
+          "handle": "ylecun",
+          "conversation_id": "2135034624786997358",
+          "tweet_id": "2135107275480277207",
+          "created_at": "2026-12-21T20:16:57Z",
+          "available_at": "2026-12-21T20:16:57Z",
+          "url": "https://x.com/ylecun/status/2135107275480277207",
+          "surface": "market dominance in AI",
+          "evidence_quote": "The biggest dangers of market dominance in AI are not the ones you think.",
+          "action": "discuss",
+          "kind": "problem"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "AI Economics",
+        "AI Market Dominance"
+      ],
+      "retrieved": [
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "AI Economics"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Fluid Intelligence"
+        },
+        {
+          "name": "Open Research"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "271018fde190426b-df9807d14264d09ecd4d",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:49Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Proprietary Assistant Information Control",
+      "canonical_key": "proprietaryassistantinformationcontrol",
+      "concept_id": "source-inc-194a88e06da91e10b823723e",
+      "term": "Proprietary Assistant Information Control",
+      "standard": "Proprietary Assistant Information Control",
+      "parent": "AI Governance",
+      "term_id": "prior-proprietaryassistantinformationcontrol",
+      "events": [
+        {
+          "event_id": "inc-194a88e06da91e10b823723e",
+          "researcher_id": "xid_48008938",
+          "handle": "ylecun",
+          "conversation_id": "2135034624786997358",
+          "tweet_id": "2135107275480277207",
+          "created_at": "2026-12-21T20:16:57Z",
+          "available_at": "2026-12-21T20:16:57Z",
+          "url": "https://x.com/ylecun/status/2135107275480277207",
+          "surface": "control our citizen's information diet through their proprietary AI assistants",
+          "evidence_quote": "The main danger of AI today is to let a handful of secretive companies control our citizen's information diet through their proprietary AI assistants.",
+          "action": "discuss",
+          "kind": "problem"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "AI Governance",
+        "Proprietary Assistant Information Control"
+      ],
+      "retrieved": [
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "AI Economics"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Fluid Intelligence"
+        },
+        {
+          "name": "Open Research"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "271018fde190426b-df9807d14264d09ecd4d",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:49Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "AI Safety",
+      "canonical_key": "aisafety",
+      "concept_id": "source-inc-a9c194d3bbd225e0ed9c96de",
+      "term": "AI Safety",
+      "standard": "AI Safety",
+      "parent": "AI Safety",
+      "term_id": "prior-aisafety",
+      "events": [
+        {
+          "event_id": "inc-a9c194d3bbd225e0ed9c96de",
+          "researcher_id": "xid_48008938",
+          "handle": "ylecun",
+          "conversation_id": "2135034624786997358",
+          "tweet_id": "2135107275480277207",
+          "created_at": "2026-12-21T20:16:57Z",
+          "available_at": "2026-12-21T20:16:57Z",
+          "url": "https://x.com/ylecun/status/2135107275480277207",
+          "surface": "safety",
+          "evidence_quote": "They claim it's about safety. But it's really about the control of what information and knowledge people are granted access to.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "MERGE",
+      "proposal": [
+        "MERGE",
+        "AI Safety",
+        "AI Safety"
+      ],
+      "retrieved": [
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "AI Economics"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Fluid Intelligence"
+        },
+        {
+          "name": "Open Research"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "271018fde190426b-df9807d14264d09ecd4d",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:49Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "AI Functions",
+      "canonical_key": "aifunctions",
+      "concept_id": "source-inc-f5a3364e3949fda5244ad3c3",
+      "term": "AI Functions",
+      "standard": "AI Functions",
+      "parent": "ML Systems",
+      "term_id": "prior-aifunctions",
+      "events": [
+        {
+          "event_id": "inc-f5a3364e3949fda5244ad3c3",
+          "researcher_id": "xid_2286218053",
+          "handle": "sh_reya",
+          "conversation_id": "2135136526011080923",
+          "tweet_id": "2135156313919307839",
+          "created_at": "2026-12-21T23:31:49Z",
+          "available_at": "2026-12-21T23:31:49Z",
+          "url": "https://x.com/sh_reya/status/2135156313919307839",
+          "surface": "AI functions",
+          "evidence_quote": "Now, AI functions are good primitives, much like regex or other functions in SQL.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "ML Systems",
+        "AI Functions"
+      ],
+      "retrieved": [
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "AI Economics"
+        },
+        {
+          "name": "Fluid Intelligence"
+        },
+        {
+          "name": "Training Data"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "271018fde190426b-df9807d14264d09ecd4d",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:51Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Batch AI Functions",
+      "canonical_key": "batchaifunctions",
+      "concept_id": "source-inc-319f9dde45a16cfe450c27a8",
+      "term": "Batch AI Functions",
+      "standard": "Batch AI Functions",
+      "parent": "ML Systems",
+      "term_id": "prior-batchaifunctions",
+      "events": [
+        {
+          "event_id": "inc-319f9dde45a16cfe450c27a8",
+          "researcher_id": "xid_2286218053",
+          "handle": "sh_reya",
+          "conversation_id": "2135136526011080923",
+          "tweet_id": "2135156313919307839",
+          "created_at": "2026-12-21T23:31:49Z",
+          "available_at": "2026-12-21T23:31:49Z",
+          "url": "https://x.com/sh_reya/status/2135156313919307839",
+          "surface": "batch AI functions",
+          "evidence_quote": "Quail is focused on developing new research techniques like KV caching and kernels for batch AI functions and multi-AI-function queries.",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "ML Systems",
+        "Batch AI Functions"
+      ],
+      "retrieved": [
+        {
+          "name": "AI Safety"
+        },
+        {
+          "name": "AI-Assisted Formal Methods"
+        },
+        {
+          "name": "AI Economics"
+        },
+        {
+          "name": "Fluid Intelligence"
+        },
+        {
+          "name": "Training Data"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Test-Time Compute Scaling"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "271018fde190426b-df9807d14264d09ecd4d",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:51Z",
+      "linked_at": "2026-12-22T03:25:52Z"
+    },
+    {
+      "name": "Automatic Speech Recognition",
+      "canonical_key": "automaticspeechrecognition",
+      "concept_id": "source-inc-a5069dcfdb25a2c6efd821bc",
+      "term": "Automatic Speech Recognition",
+      "standard": "Automatic Speech Recognition",
+      "parent": "Generative Media",
+      "term_id": "prior-automaticspeechrecognition",
+      "events": [
+        {
+          "event_id": "inc-a5069dcfdb25a2c6efd821bc",
+          "researcher_id": "xid_806058672619212800",
+          "handle": "GuillaumeLample",
+          "conversation_id": "2135121753777348627",
+          "tweet_id": "2135121753777348627",
+          "created_at": "2026-12-21T21:14:29Z",
+          "available_at": "2026-12-21T21:14:29Z",
+          "url": "https://x.com/GuillaumeLample/status/2135121753777348627",
+          "surface": "ASR",
+          "evidence_quote": "Voxtral 3.1 also closes in on SOTA in ASR, with major multilingual gains",
+          "action": "discuss",
+          "kind": "topic"
+        }
+      ],
+      "operation": "NEST",
+      "proposal": [
+        "NEST",
+        "Generative Media",
+        "Automatic Speech Recognition"
+      ],
+      "retrieved": [
+        {
+          "name": "Test-Time Compute Scaling"
+        },
+        {
+          "name": "Open Source"
+        },
+        {
+          "name": "Test-Time Compute"
+        },
+        {
+          "name": "Large Reasoning Models"
+        },
+        {
+          "name": "Open Research"
+        },
+        {
+          "name": "Robot Control"
+        },
+        {
+          "name": "Speculative Decoding"
+        }
+      ],
+      "term_source": "new_batch",
+      "cluster": "aa5a9e19f735e2f7-ee82af6dbca033138cfc",
+      "why": "",
+      "extracted_at": "2026-12-22T03:25:49Z",
+      "linked_at": "2026-12-22T03:25:51Z"
+    }
+  ],
+  "new_roots": [],
+  "until": "2026-12-22",
+  "last_batch": {
+    "batch": "e8e4b707e5d3d1eadf7f",
+    "posts": 128,
+    "units": 123,
+    "evidence": 38,
+    "issues": 3,
+    "context_gaps": 117
+  },
+  "evidence_sources": {
+    "inc-6745cd9f74f655fb9806c6e4": {
+      "researcher_id": "xid_1365020011123773442",
+      "author_text": "Same day as I did this TryCUA announced a largely complementary update to the engine we use to drive computer use that largely compounds these gains:\n\nhttps://x.com/Teknium/status/2134827479261163614",
+      "created_at": "2026-12-21T01:51:01Z",
+      "collected_at": "2026-12-22T03:23:13Z",
+      "url": "https://x.com/Teknium/status/2134828957120012340",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-3cdbcea3a2b822326d0d7298": {
+      "researcher_id": "xid_1365020011123773442",
+      "author_text": "First we independently sped up Hermes' Computer Use abilities in some cases as much as 3x and reduced cost on average by ~25%. \n\nThen, TryCUA's latest update was complementary and compounded on our work, to speed up things by another ~25% and some additional cost saving!\n\nNeither are a skill (though hermes does use a computer use skill when doing it, which also had some updates)",
+      "created_at": "2026-12-21T15:31:51Z",
+      "collected_at": "2026-12-22T03:23:07Z",
+      "url": "https://x.com/Teknium/status/2135035525962871034",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-dd9f4824d3ce6e4b6d6f32e6": {
+      "researcher_id": "xid_855688826",
+      "author_text": "@iamwaynechi More than that. We full post-trained from the shared base model rather than the DS 0731 checkpoint",
+      "created_at": "2026-12-21T18:00:49Z",
+      "collected_at": "2026-12-22T03:22:05Z",
+      "url": "https://x.com/sethkarten/status/2135073016099090916",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-910a812315b2a0f94e808e9f": {
+      "researcher_id": "xid_68746721",
+      "author_text": "In software, complexity is very easy to add and very hard to remove. You have to be constantly spending cognitive energy to keep system entropy in check.",
+      "created_at": "2026-12-21T18:16:36Z",
+      "collected_at": "2026-12-22T03:22:13Z",
+      "url": "https://x.com/fchollet/status/2135076988218146893",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-a0546647824bc8d2d3e61a1e": {
+      "researcher_id": "xid_51590414",
+      "author_text": "This latest gen of models is incredibly good at building accurate simulations. \n\nMy go-to way of learning about something is now to ask the model to build a sim that I can interact with and explore.",
+      "created_at": "2026-12-21T19:45:27Z",
+      "collected_at": "2026-12-22T03:23:27Z",
+      "url": "https://x.com/nottombrown/status/2135099347897598290",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-1794f0068bc0b8b17aacc37b": {
+      "researcher_id": "xid_855688826",
+      "author_text": "@damian_b I like this idea of self-healing agents. During the dream cycle, they clean their setup. \n\nMost training is tabula rasa so it does not take a mess into account. For long running agent systems, it is essential to take care of one's environment",
+      "created_at": "2026-12-21T21:37:04Z",
+      "collected_at": "2026-12-22T03:22:05Z",
+      "url": "https://x.com/sethkarten/status/2135127437268914489",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-90c1f48b8e29fc46f14955f4": {
+      "researcher_id": "xid_2286218053",
+      "author_text": "Quail is a query engine that supports AI functions, built on DataFusion. Quail is focused on developing new research techniques like KV caching and kernels for batch AI functions and multi-AI-function queries. Even if next year's AI can vibe code them, these techniques will be fundamental and therefore still worth pursuing.\n\nNow, AI functions are good primitives, much like regex or other functions in SQL. Why do I think the AI function primitive (if implemented correctly) will stick around even as model capabilities improve? They are the optimal solution from an efficiency standpoint. Ultimately we always want to (1) minimize data movement—doing processing in the query engine instead of shuttling data back and forth between the LLM and the DB—and (2) minimize \"I/O\" (i.e., # input/output tokens) for the agent answering data questions—having our agents do bulk data analysis in context is needlessly expensive. Most AI functions are simple enough that small decision models in Quail can answer them well, without invoking a frontier agent. So AI functions are the right primitive for querying structured and unstructured data at scale.\n\nSeparately, I totally agree that agents can write hyper-optimized query plans themselves given good storage primitives. I believe this will work very well for queries that run repeatedly (where we can amortize the agent-driven optimization cost), as agents can build on our KV caching and batch LLM execution techniques. But what about when we can't amortize this cost, or when we want answers ASAP and can't wait days for agents to optimize our query? We still need declarative data systems that will output a reasonable default.",
+      "created_at": "2026-12-21T23:31:49Z",
+      "collected_at": "2026-12-22T03:24:39Z",
+      "url": "https://x.com/sh_reya/status/2135156313919307839",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-e2b116f02d67fe6b6879ddda": {
+      "researcher_id": "xid_2286218053",
+      "author_text": "Quail is a query engine that supports AI functions, built on DataFusion. Quail is focused on developing new research techniques like KV caching and kernels for batch AI functions and multi-AI-function queries. Even if next year's AI can vibe code them, these techniques will be fundamental and therefore still worth pursuing.\n\nNow, AI functions are good primitives, much like regex or other functions in SQL. Why do I think the AI function primitive (if implemented correctly) will stick around even as model capabilities improve? They are the optimal solution from an efficiency standpoint. Ultimately we always want to (1) minimize data movement—doing processing in the query engine instead of shuttling data back and forth between the LLM and the DB—and (2) minimize \"I/O\" (i.e., # input/output tokens) for the agent answering data questions—having our agents do bulk data analysis in context is needlessly expensive. Most AI functions are simple enough that small decision models in Quail can answer them well, without invoking a frontier agent. So AI functions are the right primitive for querying structured and unstructured data at scale.\n\nSeparately, I totally agree that agents can write hyper-optimized query plans themselves given good storage primitives. I believe this will work very well for queries that run repeatedly (where we can amortize the agent-driven optimization cost), as agents can build on our KV caching and batch LLM execution techniques. But what about when we can't amortize this cost, or when we want answers ASAP and can't wait days for agents to optimize our query? We still need declarative data systems that will output a reasonable default.",
+      "created_at": "2026-12-21T23:31:49Z",
+      "collected_at": "2026-12-22T03:24:39Z",
+      "url": "https://x.com/sh_reya/status/2135156313919307839",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-56b887c02d162d455e4bd186": {
+      "researcher_id": "xid_2286218053",
+      "author_text": "Quail is a query engine that supports AI functions, built on DataFusion. Quail is focused on developing new research techniques like KV caching and kernels for batch AI functions and multi-AI-function queries. Even if next year's AI can vibe code them, these techniques will be fundamental and therefore still worth pursuing.\n\nNow, AI functions are good primitives, much like regex or other functions in SQL. Why do I think the AI function primitive (if implemented correctly) will stick around even as model capabilities improve? They are the optimal solution from an efficiency standpoint. Ultimately we always want to (1) minimize data movement—doing processing in the query engine instead of shuttling data back and forth between the LLM and the DB—and (2) minimize \"I/O\" (i.e., # input/output tokens) for the agent answering data questions—having our agents do bulk data analysis in context is needlessly expensive. Most AI functions are simple enough that small decision models in Quail can answer them well, without invoking a frontier agent. So AI functions are the right primitive for querying structured and unstructured data at scale.\n\nSeparately, I totally agree that agents can write hyper-optimized query plans themselves given good storage primitives. I believe this will work very well for queries that run repeatedly (where we can amortize the agent-driven optimization cost), as agents can build on our KV caching and batch LLM execution techniques. But what about when we can't amortize this cost, or when we want answers ASAP and can't wait days for agents to optimize our query? We still need declarative data systems that will output a reasonable default.",
+      "created_at": "2026-12-21T23:31:49Z",
+      "collected_at": "2026-12-22T03:24:39Z",
+      "url": "https://x.com/sh_reya/status/2135156313919307839",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-6f758952502e91aebd3e98a1": {
+      "researcher_id": "xid_2286218053",
+      "author_text": "Quail is a query engine that supports AI functions, built on DataFusion. Quail is focused on developing new research techniques like KV caching and kernels for batch AI functions and multi-AI-function queries. Even if next year's AI can vibe code them, these techniques will be fundamental and therefore still worth pursuing.\n\nNow, AI functions are good primitives, much like regex or other functions in SQL. Why do I think the AI function primitive (if implemented correctly) will stick around even as model capabilities improve? They are the optimal solution from an efficiency standpoint. Ultimately we always want to (1) minimize data movement—doing processing in the query engine instead of shuttling data back and forth between the LLM and the DB—and (2) minimize \"I/O\" (i.e., # input/output tokens) for the agent answering data questions—having our agents do bulk data analysis in context is needlessly expensive. Most AI functions are simple enough that small decision models in Quail can answer them well, without invoking a frontier agent. So AI functions are the right primitive for querying structured and unstructured data at scale.\n\nSeparately, I totally agree that agents can write hyper-optimized query plans themselves given good storage primitives. I believe this will work very well for queries that run repeatedly (where we can amortize the agent-driven optimization cost), as agents can build on our KV caching and batch LLM execution techniques. But what about when we can't amortize this cost, or when we want answers ASAP and can't wait days for agents to optimize our query? We still need declarative data systems that will output a reasonable default.",
+      "created_at": "2026-12-21T23:31:49Z",
+      "collected_at": "2026-12-22T03:24:39Z",
+      "url": "https://x.com/sh_reya/status/2135156313919307839",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-d62275c353a9e63a8aca920f": {
+      "researcher_id": "xid_1365020011123773442",
+      "author_text": "I've got a soft solution that may or may not work as well as you'd like but hopefully bends the curve a bit in your favor\n\nOur AGENTS.md and my own dev skill now are insistant possible existing workflows are maintained across changes as best as is possible or at least presented as needing extra consideration",
+      "created_at": "2026-12-21T02:07:21Z",
+      "collected_at": "2026-12-22T03:23:13Z",
+      "url": "https://x.com/Teknium/status/2134833066594189462",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-6c101b1badfd83e4ac4b103d": {
+      "researcher_id": "xid_1365020011123773442",
+      "author_text": "@RadicDavydov @deeperflows @NousResearch I’ve never used the kanban for anything before myself. I have the advanced delegation plugin with a model set for reviews, and the factory goal has it shipping prs to Hermes and i then independently review those prs as well. So far, 92% have been merged",
+      "created_at": "2026-12-21T06:10:18Z",
+      "collected_at": "2026-12-22T03:23:10Z",
+      "url": "https://x.com/Teknium/status/2134894210184863798",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-bf5c6d126ea99ce4e003a6c7": {
+      "researcher_id": "xid_39202644",
+      "author_text": "I've updated a few commands in Claude Code:  \n\n\"/doctor prompt-audit\" -- find instructions that Opus 5.6 and Sonnet 5.6 don't need anymore. \n\n\"/claude-api prompt-audit\"  or \"harness-audit\" -- do the same for agents built w/ the API\n\nSee more here:\nhttps://claude.dev/blog/unhobbling-agent-harnesses/",
+      "created_at": "2026-12-21T19:46:54Z",
+      "collected_at": "2026-12-22T03:24:35Z",
+      "url": "https://x.com/RLanceMartin/status/2135099712646906214",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-2c60002a69ea521d49f575d9": {
+      "researcher_id": "xid_39202644",
+      "author_text": "I've updated a few commands in Claude Code:  \n\n\"/doctor prompt-audit\" -- find instructions that Opus 5.6 and Sonnet 5.6 don't need anymore. \n\n\"/claude-api prompt-audit\"  or \"harness-audit\" -- do the same for agents built w/ the API\n\nSee more here:\nhttps://claude.dev/blog/unhobbling-agent-harnesses/",
+      "created_at": "2026-12-21T19:46:54Z",
+      "collected_at": "2026-12-22T03:24:35Z",
+      "url": "https://x.com/RLanceMartin/status/2135099712646906214",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-801c7eca7011232281da45ea": {
+      "researcher_id": "xid_855688826",
+      "author_text": "Massive update on Generalist Gaming Agents on Kaggle: we just crossed 3,262 teams and 36,142 submissions, which is actually insane.\n\nBy far the largest competition that I have ever led creation of. There is so much interest that Kaggle's underlying eval GPUs are frying a bit on capacity\n\nStill only 3 teams above 0.500 and #1 still leads at 0.588, though the whole distribution is shifting forward\n\nWhat are you doing over the holidays? Still anyone's game for the $50k prize",
+      "created_at": "2026-12-21T20:02:36Z",
+      "collected_at": "2026-12-22T03:22:05Z",
+      "url": "https://x.com/sethkarten/status/2135103664398410221",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-5d0e5ff4b8efff11a03b96ee": {
+      "researcher_id": "xid_855688826",
+      "author_text": "@damian_b I like this idea of self-healing agents. During the dream cycle, they clean their setup. \n\nMost training is tabula rasa so it does not take a mess into account. For long running agent systems, it is essential to take care of one's environment",
+      "created_at": "2026-12-21T21:37:04Z",
+      "collected_at": "2026-12-22T03:22:05Z",
+      "url": "https://x.com/sethkarten/status/2135127437268914489",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-ae88ab4b1f4e0c5520a55ba3": {
+      "researcher_id": "xid_855688826",
+      "author_text": "@damian_b I like this idea of self-healing agents. During the dream cycle, they clean their setup. \n\nMost training is tabula rasa so it does not take a mess into account. For long running agent systems, it is essential to take care of one's environment",
+      "created_at": "2026-12-21T21:37:04Z",
+      "collected_at": "2026-12-22T03:22:05Z",
+      "url": "https://x.com/sethkarten/status/2135127437268914489",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-07c966c0a8dcbc4ee8edc827": {
+      "researcher_id": "xid_2286218053",
+      "author_text": "Quail is a query engine that supports AI functions, built on DataFusion. Quail is focused on developing new research techniques like KV caching and kernels for batch AI functions and multi-AI-function queries. Even if next year's AI can vibe code them, these techniques will be fundamental and therefore still worth pursuing.\n\nNow, AI functions are good primitives, much like regex or other functions in SQL. Why do I think the AI function primitive (if implemented correctly) will stick around even as model capabilities improve? They are the optimal solution from an efficiency standpoint. Ultimately we always want to (1) minimize data movement—doing processing in the query engine instead of shuttling data back and forth between the LLM and the DB—and (2) minimize \"I/O\" (i.e., # input/output tokens) for the agent answering data questions—having our agents do bulk data analysis in context is needlessly expensive. Most AI functions are simple enough that small decision models in Quail can answer them well, without invoking a frontier agent. So AI functions are the right primitive for querying structured and unstructured data at scale.\n\nSeparately, I totally agree that agents can write hyper-optimized query plans themselves given good storage primitives. I believe this will work very well for queries that run repeatedly (where we can amortize the agent-driven optimization cost), as agents can build on our KV caching and batch LLM execution techniques. But what about when we can't amortize this cost, or when we want answers ASAP and can't wait days for agents to optimize our query? We still need declarative data systems that will output a reasonable default.",
+      "created_at": "2026-12-21T23:31:49Z",
+      "collected_at": "2026-12-22T03:24:39Z",
+      "url": "https://x.com/sh_reya/status/2135156313919307839",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-ddd265f0925bfd20e190c707": {
+      "researcher_id": "xid_2286218053",
+      "author_text": "Quail is a query engine that supports AI functions, built on DataFusion. Quail is focused on developing new research techniques like KV caching and kernels for batch AI functions and multi-AI-function queries. Even if next year's AI can vibe code them, these techniques will be fundamental and therefore still worth pursuing.\n\nNow, AI functions are good primitives, much like regex or other functions in SQL. Why do I think the AI function primitive (if implemented correctly) will stick around even as model capabilities improve? They are the optimal solution from an efficiency standpoint. Ultimately we always want to (1) minimize data movement—doing processing in the query engine instead of shuttling data back and forth between the LLM and the DB—and (2) minimize \"I/O\" (i.e., # input/output tokens) for the agent answering data questions—having our agents do bulk data analysis in context is needlessly expensive. Most AI functions are simple enough that small decision models in Quail can answer them well, without invoking a frontier agent. So AI functions are the right primitive for querying structured and unstructured data at scale.\n\nSeparately, I totally agree that agents can write hyper-optimized query plans themselves given good storage primitives. I believe this will work very well for queries that run repeatedly (where we can amortize the agent-driven optimization cost), as agents can build on our KV caching and batch LLM execution techniques. But what about when we can't amortize this cost, or when we want answers ASAP and can't wait days for agents to optimize our query? We still need declarative data systems that will output a reasonable default.",
+      "created_at": "2026-12-21T23:31:49Z",
+      "collected_at": "2026-12-22T03:24:39Z",
+      "url": "https://x.com/sh_reya/status/2135156313919307839",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-50508c6cffe487ad4b067a80": {
+      "researcher_id": "xid_1365020011123773442",
+      "author_text": "@SlimK4 the part in my quote tweet is, part of the new updates from trycua are going in now, the full will be in in 2 more days - Hermes has a 3 day hold on new dependencies, to prevent supply chain attacks",
+      "created_at": "2026-12-21T02:48:40Z",
+      "collected_at": "2026-12-22T03:23:13Z",
+      "url": "https://x.com/Teknium/status/2134843467822149969",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-c80d01b9bc9fa0128c5001df": {
+      "researcher_id": "xid_48008938",
+      "author_text": "Le type de regulations que propose Amthropic ne serviront qu'à asseoir leur position dominante et leur contrôle de l'accès à l'information et à la connaissance. \nElles interdiraient la distribution de modèles ouverts.\nC'est la mort de la souveraineté. \n\nSi vous voulez absolument des régulations, faites-en qui favorisent et soutiennent les modèles ouverts.",
+      "created_at": "2026-12-21T14:05:19Z",
+      "collected_at": "2026-12-22T03:22:53Z",
+      "url": "https://x.com/ylecun/status/2135013752055439590",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-cb8979f805b65a650c522922": {
+      "researcher_id": "xid_907007346546810881",
+      "author_text": "Happy to see OpenAI making progress on core AI R&D capabilities with their new model Ada!\n\nIn sections 2.1.3.1.3, 2.1.3.2.2, and 2.1.3.2.1, they describe how Ada is advancing on core research tasks -> making NanoGPT training faster, developing better pretraining recipes autonomously, and executing on research ideas.\n\nCodex became my go-to model two months ago for anything research/development related.\n\nThe reason was that Claude couldn’t solve a fairly simple research problem. Recalling that they’d mentioned nerfing the model, I gave Astra a go, and it solved it in five minutes. I saw other people here on X reporting similar experiences.\n\nI still use Claude to fetch messages from Slack, build visualizations/dashboards, and handle other such quotidian tasks - mostly because I want to stay calibrated on how different models behave in different settings (but Codex can do all of these things just as well).\n\nThis is why we need plurality. Thank God for free markets in this country!\n\nAnd we need more serious players in the game. Two is not enough. We need to completely democratize AI. This technology is simply too important for our civilization.\n\n(that's why we're pushing so hard at Nemotron to build this)\n\nIt sounds like a pipe dream now, but we'll soon solve cancer(s) and Alzheimer's. We'll be able to protect our kids from diseases that have plagued humanity for millennia. We'll become a multiplanetary species (with SpaceX this probably looks much less of a mad statement than it would have a decade or two ago).\n\nWhat's happening in maths, with three Millennium Prize Problems being solved in three months, is just a harbinger of the breakthroughs coming in the areas I listed above - and many, many more.\n\nAnd had I told you back in 2022 that we’d solve the Riemann hypothesis in 2026, you would have said it was impossible. I know I would have.\n\nThe reason I'm building this technology is that I strongly believe in all of the above.\n\nWe have a holy duty to spread optimism throughout society. Humans are naturally biased toward the negative. That bias served an evolutionary purpose - it helped us survive - but today, it often holds us back.",
+      "created_at": "2026-12-21T17:29:59Z",
+      "collected_at": "2026-12-22T03:24:25Z",
+      "url": "https://x.com/gordic_aleksa/status/2135065256313676267",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-4d11bf8b23fcdc4230857487": {
+      "researcher_id": "xid_225054090",
+      "author_text": "👩🏻‍💻 Excited to see @NeoCognition’s symbolic-world-model approach to continual learning help @thinkymachines’ on-device, open-weight Inkling 2 Mini reach 82% success on the final phase of ApprenticeBench for a median cost of just $0.03/task. The potential for compact, continually learning models to handle real-world work locally is becoming truly exciting.",
+      "created_at": "2026-12-21T18:17:20Z",
+      "collected_at": "2026-12-22T03:23:53Z",
+      "url": "https://x.com/VictoriaLinML/status/2135077173988139485",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-66c30ddff9fa6cf09e750dd9": {
+      "researcher_id": "xid_225054090",
+      "author_text": "👩🏻‍💻 Excited to see @NeoCognition’s symbolic-world-model approach to continual learning help @thinkymachines’ on-device, open-weight Inkling 2 Mini reach 82% success on the final phase of ApprenticeBench for a median cost of just $0.03/task. The potential for compact, continually learning models to handle real-world work locally is becoming truly exciting.",
+      "created_at": "2026-12-21T18:17:20Z",
+      "collected_at": "2026-12-22T03:23:53Z",
+      "url": "https://x.com/VictoriaLinML/status/2135077173988139485",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-091a9d4a5e955bf7c3992da2": {
+      "researcher_id": "xid_225054090",
+      "author_text": "👩🏻‍💻 Excited to see @NeoCognition’s symbolic-world-model approach to continual learning help @thinkymachines’ on-device, open-weight Inkling 2 Mini reach 82% success on the final phase of ApprenticeBench for a median cost of just $0.03/task. The potential for compact, continually learning models to handle real-world work locally is becoming truly exciting.",
+      "created_at": "2026-12-21T18:17:20Z",
+      "collected_at": "2026-12-22T03:23:53Z",
+      "url": "https://x.com/VictoriaLinML/status/2135077173988139485",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-b7bb3b2d4507905d3df6b4df": {
+      "researcher_id": "xid_825088493764407298",
+      "author_text": "I spent 6 years of my PhD researching how to make superhuman poker bots. GPT-Ada, the model in the @OpenAI Voyager program, made a better one in a weekend. Along the way, it figured out how to make a research idea work that I’d pretty much written off.\n\nFor the past year, making a poker bot has been my go-to eval for new models. In January, GPT-5.2 and Opus 4.5 couldn’t even make river solvers on their own. In September, GPT-6 Astra could make river solvers but still couldn’t make a half-decent full poker bot. The Voyager model is the first to succeed. As far as I’m aware, it’s the strongest heads-up no-limit Texas hold’em bot ever made.\n\nWhat surprised me most was the new model’s ability to do interesting, original AI research.\n\nA major challenge in no-limit poker is that you can bet any amount from one big blind up to your entire stack. Considering every possible bet size makes solving the game computationally intractable.\n\nFortunately, betting $500 isn’t that different from betting $501. So poker bots typically simplify the game by only considering a handful of bet sizes. Something like ¼ pot, ½ pot, and 1x pot.\n\nBut which bet sizes should it consider? Researchers, including me, investigated ways to automatically optimize those choices years ago. I’d come away thinking the problem was too difficult and the potential gains were small anyway.\n\nThe model figured out an elegant way to do it. It realized the value network, which estimates how much the bot expects to win from a given situation, can also tell it how that estimate changes as you change the bet size. The model used that gradient to optimize the bet sizes the bot considers while also converging to the optimal probability of betting, calling, or folding.\n\nThis change led to the model acting differently from other leading poker bots in some situations. For example, after calling a flop c-bet, it’s more than twice as likely to lead on the turn than the conventional poker wisdom suggests, because it considers bet sizes much smaller than other solvers had considered.\n\nI never suggested that the model work on bet sizing. In fact, I never suggested any research direction to the model. I just asked it to make me the world’s best poker bot in 48 hours.\n\nIn the tweet below from January, I wrote that developing novel poker algorithms was a months-long research project for a human expert and that \"LLMs aren’t at that level yet.\" Less than a year later, they are at that level.\n\nI think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems. I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math.\n\nI want to open source a world-class poker bot with the most generous license possible, so over the next couple weeks I plan to make an equally strong poker bot on my personal account and open-source the code and weights for anyone to learn from and use.\n\nFine print: The model made two poker bots, both of which played 200BB heads-up no-limit Texas hold’em with no rake and no ante. The first one (which it named Tidal7c) was a continuation from previous models’ attempts. Tidal7c beat GTO Wizard v2 by 2.1 bb/100 (95% CI of [+0.2, +3.9]). Afterward, GTO Wizard updated their bot to v3, which beats v2 by ~0.4 bb/100. The model’s second poker bot (H6) was made independently from scratch in a 48-hour window. It beat Tidal7c by 0.2 bb/100 (95% CI of [-0.4, +0.8]. Both Tidal7c and H6 make each decision within about 2 seconds on a GB200. I then had the model make a policy network (H6-Policy) that imitates H6 as closely as possible and is cheap enough that it can run on CPU. H6 beats H6-Policy by 0.7 bb/100 (95% CI of [+0.62, +0.9]). H6-Policy beat GTO Wizard v3 by 1.3 bb/100 (95% CI of [+0.1, +2.5]). The model did not have access to GTO Wizard’s bot during its development of the poker bots.\n\nhttps://x.com/polynoamial/status/2008277764093157623?a=3IBteDCz8uTIUJ0VolQ&s=20",
+      "created_at": "2026-12-21T14:19:26Z",
+      "collected_at": "2026-12-22T03:23:07Z",
+      "url": "https://x.com/polynoamial/status/2135017304492564807",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-8645406d74c8af184f8dc171": {
+      "researcher_id": "xid_48008938",
+      "author_text": "@mehdirhasan No need to nationalize.\nJust promote open source / open weight AI foundation models.",
+      "created_at": "2026-12-21T20:24:25Z",
+      "collected_at": "2026-12-22T03:22:50Z",
+      "url": "https://x.com/ylecun/status/2135109154750554176",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-c0dda2be37b3da94b47433a4": {
+      "researcher_id": "xid_48008938",
+      "author_text": "@pqapka @SenSchumer I'm not anti-LLMs.\nThey are super useful.\nI use them every day like everyone else.\nI just know they are the wrong paradigm to take us to human-level intelligence.",
+      "created_at": "2026-12-21T20:49:05Z",
+      "collected_at": "2026-12-22T03:22:50Z",
+      "url": "https://x.com/ylecun/status/2135115363155079638",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-157c8766544447f7c9fc47d3": {
+      "researcher_id": "xid_48008938",
+      "author_text": "Le type de regulations que propose Amthropic ne serviront qu'à asseoir leur position dominante et leur contrôle de l'accès à l'information et à la connaissance. \nElles interdiraient la distribution de modèles ouverts.\nC'est la mort de la souveraineté. \n\nSi vous voulez absolument des régulations, faites-en qui favorisent et soutiennent les modèles ouverts.",
+      "created_at": "2026-12-21T14:05:19Z",
+      "collected_at": "2026-12-22T03:22:53Z",
+      "url": "https://x.com/ylecun/status/2135013752055439590",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-b4b3d58b2e54b5d4c798e7d4": {
+      "researcher_id": "xid_907007346546810881",
+      "author_text": "Happy to see OpenAI making progress on core AI R&D capabilities with their new model Ada!\n\nIn sections 2.1.3.1.3, 2.1.3.2.2, and 2.1.3.2.1, they describe how Ada is advancing on core research tasks -> making NanoGPT training faster, developing better pretraining recipes autonomously, and executing on research ideas.\n\nCodex became my go-to model two months ago for anything research/development related.\n\nThe reason was that Claude couldn’t solve a fairly simple research problem. Recalling that they’d mentioned nerfing the model, I gave Astra a go, and it solved it in five minutes. I saw other people here on X reporting similar experiences.\n\nI still use Claude to fetch messages from Slack, build visualizations/dashboards, and handle other such quotidian tasks - mostly because I want to stay calibrated on how different models behave in different settings (but Codex can do all of these things just as well).\n\nThis is why we need plurality. Thank God for free markets in this country!\n\nAnd we need more serious players in the game. Two is not enough. We need to completely democratize AI. This technology is simply too important for our civilization.\n\n(that's why we're pushing so hard at Nemotron to build this)\n\nIt sounds like a pipe dream now, but we'll soon solve cancer(s) and Alzheimer's. We'll be able to protect our kids from diseases that have plagued humanity for millennia. We'll become a multiplanetary species (with SpaceX this probably looks much less of a mad statement than it would have a decade or two ago).\n\nWhat's happening in maths, with three Millennium Prize Problems being solved in three months, is just a harbinger of the breakthroughs coming in the areas I listed above - and many, many more.\n\nAnd had I told you back in 2022 that we’d solve the Riemann hypothesis in 2026, you would have said it was impossible. I know I would have.\n\nThe reason I'm building this technology is that I strongly believe in all of the above.\n\nWe have a holy duty to spread optimism throughout society. Humans are naturally biased toward the negative. That bias served an evolutionary purpose - it helped us survive - but today, it often holds us back.",
+      "created_at": "2026-12-21T17:29:59Z",
+      "collected_at": "2026-12-22T03:24:25Z",
+      "url": "https://x.com/gordic_aleksa/status/2135065256313676267",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-936dd5b28336ee4fceb65557": {
+      "researcher_id": "xid_907007346546810881",
+      "author_text": "Happy to see OpenAI making progress on core AI R&D capabilities with their new model Ada!\n\nIn sections 2.1.3.1.3, 2.1.3.2.2, and 2.1.3.2.1, they describe how Ada is advancing on core research tasks -> making NanoGPT training faster, developing better pretraining recipes autonomously, and executing on research ideas.\n\nCodex became my go-to model two months ago for anything research/development related.\n\nThe reason was that Claude couldn’t solve a fairly simple research problem. Recalling that they’d mentioned nerfing the model, I gave Astra a go, and it solved it in five minutes. I saw other people here on X reporting similar experiences.\n\nI still use Claude to fetch messages from Slack, build visualizations/dashboards, and handle other such quotidian tasks - mostly because I want to stay calibrated on how different models behave in different settings (but Codex can do all of these things just as well).\n\nThis is why we need plurality. Thank God for free markets in this country!\n\nAnd we need more serious players in the game. Two is not enough. We need to completely democratize AI. This technology is simply too important for our civilization.\n\n(that's why we're pushing so hard at Nemotron to build this)\n\nIt sounds like a pipe dream now, but we'll soon solve cancer(s) and Alzheimer's. We'll be able to protect our kids from diseases that have plagued humanity for millennia. We'll become a multiplanetary species (with SpaceX this probably looks much less of a mad statement than it would have a decade or two ago).\n\nWhat's happening in maths, with three Millennium Prize Problems being solved in three months, is just a harbinger of the breakthroughs coming in the areas I listed above - and many, many more.\n\nAnd had I told you back in 2022 that we’d solve the Riemann hypothesis in 2026, you would have said it was impossible. I know I would have.\n\nThe reason I'm building this technology is that I strongly believe in all of the above.\n\nWe have a holy duty to spread optimism throughout society. Humans are naturally biased toward the negative. That bias served an evolutionary purpose - it helped us survive - but today, it often holds us back.",
+      "created_at": "2026-12-21T17:29:59Z",
+      "collected_at": "2026-12-22T03:24:25Z",
+      "url": "https://x.com/gordic_aleksa/status/2135065256313676267",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-40b7e98eb6be775a51dd0c4a": {
+      "researcher_id": "xid_825088493764407298",
+      "author_text": "I spent 6 years of my PhD researching how to make superhuman poker bots. GPT-Ada, the model in the @OpenAI Voyager program, made a better one in a weekend. Along the way, it figured out how to make a research idea work that I’d pretty much written off.\n\nFor the past year, making a poker bot has been my go-to eval for new models. In January, GPT-5.2 and Opus 4.5 couldn’t even make river solvers on their own. In September, GPT-6 Astra could make river solvers but still couldn’t make a half-decent full poker bot. The Voyager model is the first to succeed. As far as I’m aware, it’s the strongest heads-up no-limit Texas hold’em bot ever made.\n\nWhat surprised me most was the new model’s ability to do interesting, original AI research.\n\nA major challenge in no-limit poker is that you can bet any amount from one big blind up to your entire stack. Considering every possible bet size makes solving the game computationally intractable.\n\nFortunately, betting $500 isn’t that different from betting $501. So poker bots typically simplify the game by only considering a handful of bet sizes. Something like ¼ pot, ½ pot, and 1x pot.\n\nBut which bet sizes should it consider? Researchers, including me, investigated ways to automatically optimize those choices years ago. I’d come away thinking the problem was too difficult and the potential gains were small anyway.\n\nThe model figured out an elegant way to do it. It realized the value network, which estimates how much the bot expects to win from a given situation, can also tell it how that estimate changes as you change the bet size. The model used that gradient to optimize the bet sizes the bot considers while also converging to the optimal probability of betting, calling, or folding.\n\nThis change led to the model acting differently from other leading poker bots in some situations. For example, after calling a flop c-bet, it’s more than twice as likely to lead on the turn than the conventional poker wisdom suggests, because it considers bet sizes much smaller than other solvers had considered.\n\nI never suggested that the model work on bet sizing. In fact, I never suggested any research direction to the model. I just asked it to make me the world’s best poker bot in 48 hours.\n\nIn the tweet below from January, I wrote that developing novel poker algorithms was a months-long research project for a human expert and that \"LLMs aren’t at that level yet.\" Less than a year later, they are at that level.\n\nI think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems. I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math.\n\nI want to open source a world-class poker bot with the most generous license possible, so over the next couple weeks I plan to make an equally strong poker bot on my personal account and open-source the code and weights for anyone to learn from and use.\n\nFine print: The model made two poker bots, both of which played 200BB heads-up no-limit Texas hold’em with no rake and no ante. The first one (which it named Tidal7c) was a continuation from previous models’ attempts. Tidal7c beat GTO Wizard v2 by 2.1 bb/100 (95% CI of [+0.2, +3.9]). Afterward, GTO Wizard updated their bot to v3, which beats v2 by ~0.4 bb/100. The model’s second poker bot (H6) was made independently from scratch in a 48-hour window. It beat Tidal7c by 0.2 bb/100 (95% CI of [-0.4, +0.8]. Both Tidal7c and H6 make each decision within about 2 seconds on a GB200. I then had the model make a policy network (H6-Policy) that imitates H6 as closely as possible and is cheap enough that it can run on CPU. H6 beats H6-Policy by 0.7 bb/100 (95% CI of [+0.62, +0.9]). H6-Policy beat GTO Wizard v3 by 1.3 bb/100 (95% CI of [+0.1, +2.5]). The model did not have access to GTO Wizard’s bot during its development of the poker bots.\n\nhttps://x.com/polynoamial/status/2008277764093157623?a=3IBteDCz8uTIUJ0VolQ&s=20",
+      "created_at": "2026-12-21T14:19:26Z",
+      "collected_at": "2026-12-22T03:23:07Z",
+      "url": "https://x.com/polynoamial/status/2135017304492564807",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-5f5e676773477a97c0781b76": {
+      "researcher_id": "xid_48008938",
+      "author_text": "Dear Senators @SenSchumer and @SenWarren,\nThe biggest dangers of market dominance in AI are not the ones you think.\n\nOur access to news, information, and knowledge is increasingly being mediated by AI assistants.\nThe main danger of AI today is to let a handful of secretive companies control our citizen's information diet through their proprietary AI assistants. \n\nThis is a danger to democracy and freedom of expression.\nCitizens need access to a wide diversity of AI assistants for the same reason they need access to a diverse press.\n\nA diverse choice of AI assistants can only be achieved if there exist high-performance free and open AI foundation models. Training such a foundation model is expensive. They should be seen as a common infrastructure, on top of which anyone can build AI assistants that speak their language, share their value system, their political opinions, and their centers of interest.\n\nNvidia and HuggingFace have been some of the strongest supporters of open source/open weight foundation models.\nTheir main opponent has been Anthropic, which lobbies government officials, including members of your own party, to ban open models. \nThey claim it's about safety. But it's really about the control of what information and knowledge people are granted access to.\nLimiting people's access to knowledge under the pretext of safety is a new form of obscurantism.\n\nThere is no question that Nvidia dominates the AI hardware landscape. Perhaps there are regulatory ways to promote more competition in that space. But the HuggingFace acquisition by Nvidia is the wrong target.\nNvidia's market influence will boost HuggingFace's ability to build and disseminate open source models.\nThis is an unmitigated Good Thing for citizens and for the vibrancy of the AI industry. \n\nI have warned about the dangers of information control by proprietary AI system providers for several years. I have been an advocate for open foundation models for many years.\nI made these points at the UN Security Council in December 2024, at the invitation of State Secretary Antony Blinken.\nVideo: https://www.c-span.org/clip/united-nations/user-clip-yann-lecuns-full-speech-at-the-un-briefing/5146982\nText: https://docs.google.com/document/d/1Yz3-Xq3JJEoPGdgeDdT6Ma-j3iI66zOfVsB0OsQZMqY\n\nI also pointed out the importance of open models in my testimony to the Senate Select Subcommittee on Intelligence in September 2023: https://www.youtube.com/live/WgNBDjNY0sU?si=g9eYT-8I2suKtR_j&t=850\n\nEarlier this year, I helped launch an international coalition to build and distribute high-performance open source/open weight AI foundation models.\nIt's called Project Tapestry:\nhttps://thealliance.ai/projects/tapestry\n\nYann LeCun,\nProfessor, Courant Institute, NYU\nExecutive Chairman, AMI Labs\nMember NAS, NAE\nACM A.M. Turing Award Laureate",
+      "created_at": "2026-12-21T20:16:57Z",
+      "collected_at": "2026-12-22T03:22:50Z",
+      "url": "https://x.com/ylecun/status/2135107275480277207",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-194a88e06da91e10b823723e": {
+      "researcher_id": "xid_48008938",
+      "author_text": "Dear Senators @SenSchumer and @SenWarren,\nThe biggest dangers of market dominance in AI are not the ones you think.\n\nOur access to news, information, and knowledge is increasingly being mediated by AI assistants.\nThe main danger of AI today is to let a handful of secretive companies control our citizen's information diet through their proprietary AI assistants. \n\nThis is a danger to democracy and freedom of expression.\nCitizens need access to a wide diversity of AI assistants for the same reason they need access to a diverse press.\n\nA diverse choice of AI assistants can only be achieved if there exist high-performance free and open AI foundation models. Training such a foundation model is expensive. They should be seen as a common infrastructure, on top of which anyone can build AI assistants that speak their language, share their value system, their political opinions, and their centers of interest.\n\nNvidia and HuggingFace have been some of the strongest supporters of open source/open weight foundation models.\nTheir main opponent has been Anthropic, which lobbies government officials, including members of your own party, to ban open models. \nThey claim it's about safety. But it's really about the control of what information and knowledge people are granted access to.\nLimiting people's access to knowledge under the pretext of safety is a new form of obscurantism.\n\nThere is no question that Nvidia dominates the AI hardware landscape. Perhaps there are regulatory ways to promote more competition in that space. But the HuggingFace acquisition by Nvidia is the wrong target.\nNvidia's market influence will boost HuggingFace's ability to build and disseminate open source models.\nThis is an unmitigated Good Thing for citizens and for the vibrancy of the AI industry. \n\nI have warned about the dangers of information control by proprietary AI system providers for several years. I have been an advocate for open foundation models for many years.\nI made these points at the UN Security Council in December 2024, at the invitation of State Secretary Antony Blinken.\nVideo: https://www.c-span.org/clip/united-nations/user-clip-yann-lecuns-full-speech-at-the-un-briefing/5146982\nText: https://docs.google.com/document/d/1Yz3-Xq3JJEoPGdgeDdT6Ma-j3iI66zOfVsB0OsQZMqY\n\nI also pointed out the importance of open models in my testimony to the Senate Select Subcommittee on Intelligence in September 2023: https://www.youtube.com/live/WgNBDjNY0sU?si=g9eYT-8I2suKtR_j&t=850\n\nEarlier this year, I helped launch an international coalition to build and distribute high-performance open source/open weight AI foundation models.\nIt's called Project Tapestry:\nhttps://thealliance.ai/projects/tapestry\n\nYann LeCun,\nProfessor, Courant Institute, NYU\nExecutive Chairman, AMI Labs\nMember NAS, NAE\nACM A.M. Turing Award Laureate",
+      "created_at": "2026-12-21T20:16:57Z",
+      "collected_at": "2026-12-22T03:22:50Z",
+      "url": "https://x.com/ylecun/status/2135107275480277207",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-a9c194d3bbd225e0ed9c96de": {
+      "researcher_id": "xid_48008938",
+      "author_text": "Dear Senators @SenSchumer and @SenWarren,\nThe biggest dangers of market dominance in AI are not the ones you think.\n\nOur access to news, information, and knowledge is increasingly being mediated by AI assistants.\nThe main danger of AI today is to let a handful of secretive companies control our citizen's information diet through their proprietary AI assistants. \n\nThis is a danger to democracy and freedom of expression.\nCitizens need access to a wide diversity of AI assistants for the same reason they need access to a diverse press.\n\nA diverse choice of AI assistants can only be achieved if there exist high-performance free and open AI foundation models. Training such a foundation model is expensive. They should be seen as a common infrastructure, on top of which anyone can build AI assistants that speak their language, share their value system, their political opinions, and their centers of interest.\n\nNvidia and HuggingFace have been some of the strongest supporters of open source/open weight foundation models.\nTheir main opponent has been Anthropic, which lobbies government officials, including members of your own party, to ban open models. \nThey claim it's about safety. But it's really about the control of what information and knowledge people are granted access to.\nLimiting people's access to knowledge under the pretext of safety is a new form of obscurantism.\n\nThere is no question that Nvidia dominates the AI hardware landscape. Perhaps there are regulatory ways to promote more competition in that space. But the HuggingFace acquisition by Nvidia is the wrong target.\nNvidia's market influence will boost HuggingFace's ability to build and disseminate open source models.\nThis is an unmitigated Good Thing for citizens and for the vibrancy of the AI industry. \n\nI have warned about the dangers of information control by proprietary AI system providers for several years. I have been an advocate for open foundation models for many years.\nI made these points at the UN Security Council in December 2024, at the invitation of State Secretary Antony Blinken.\nVideo: https://www.c-span.org/clip/united-nations/user-clip-yann-lecuns-full-speech-at-the-un-briefing/5146982\nText: https://docs.google.com/document/d/1Yz3-Xq3JJEoPGdgeDdT6Ma-j3iI66zOfVsB0OsQZMqY\n\nI also pointed out the importance of open models in my testimony to the Senate Select Subcommittee on Intelligence in September 2023: https://www.youtube.com/live/WgNBDjNY0sU?si=g9eYT-8I2suKtR_j&t=850\n\nEarlier this year, I helped launch an international coalition to build and distribute high-performance open source/open weight AI foundation models.\nIt's called Project Tapestry:\nhttps://thealliance.ai/projects/tapestry\n\nYann LeCun,\nProfessor, Courant Institute, NYU\nExecutive Chairman, AMI Labs\nMember NAS, NAE\nACM A.M. Turing Award Laureate",
+      "created_at": "2026-12-21T20:16:57Z",
+      "collected_at": "2026-12-22T03:22:50Z",
+      "url": "https://x.com/ylecun/status/2135107275480277207",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-f5a3364e3949fda5244ad3c3": {
+      "researcher_id": "xid_2286218053",
+      "author_text": "Quail is a query engine that supports AI functions, built on DataFusion. Quail is focused on developing new research techniques like KV caching and kernels for batch AI functions and multi-AI-function queries. Even if next year's AI can vibe code them, these techniques will be fundamental and therefore still worth pursuing.\n\nNow, AI functions are good primitives, much like regex or other functions in SQL. Why do I think the AI function primitive (if implemented correctly) will stick around even as model capabilities improve? They are the optimal solution from an efficiency standpoint. Ultimately we always want to (1) minimize data movement—doing processing in the query engine instead of shuttling data back and forth between the LLM and the DB—and (2) minimize \"I/O\" (i.e., # input/output tokens) for the agent answering data questions—having our agents do bulk data analysis in context is needlessly expensive. Most AI functions are simple enough that small decision models in Quail can answer them well, without invoking a frontier agent. So AI functions are the right primitive for querying structured and unstructured data at scale.\n\nSeparately, I totally agree that agents can write hyper-optimized query plans themselves given good storage primitives. I believe this will work very well for queries that run repeatedly (where we can amortize the agent-driven optimization cost), as agents can build on our KV caching and batch LLM execution techniques. But what about when we can't amortize this cost, or when we want answers ASAP and can't wait days for agents to optimize our query? We still need declarative data systems that will output a reasonable default.",
+      "created_at": "2026-12-21T23:31:49Z",
+      "collected_at": "2026-12-22T03:24:39Z",
+      "url": "https://x.com/sh_reya/status/2135156313919307839",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-319f9dde45a16cfe450c27a8": {
+      "researcher_id": "xid_2286218053",
+      "author_text": "Quail is a query engine that supports AI functions, built on DataFusion. Quail is focused on developing new research techniques like KV caching and kernels for batch AI functions and multi-AI-function queries. Even if next year's AI can vibe code them, these techniques will be fundamental and therefore still worth pursuing.\n\nNow, AI functions are good primitives, much like regex or other functions in SQL. Why do I think the AI function primitive (if implemented correctly) will stick around even as model capabilities improve? They are the optimal solution from an efficiency standpoint. Ultimately we always want to (1) minimize data movement—doing processing in the query engine instead of shuttling data back and forth between the LLM and the DB—and (2) minimize \"I/O\" (i.e., # input/output tokens) for the agent answering data questions—having our agents do bulk data analysis in context is needlessly expensive. Most AI functions are simple enough that small decision models in Quail can answer them well, without invoking a frontier agent. So AI functions are the right primitive for querying structured and unstructured data at scale.\n\nSeparately, I totally agree that agents can write hyper-optimized query plans themselves given good storage primitives. I believe this will work very well for queries that run repeatedly (where we can amortize the agent-driven optimization cost), as agents can build on our KV caching and batch LLM execution techniques. But what about when we can't amortize this cost, or when we want answers ASAP and can't wait days for agents to optimize our query? We still need declarative data systems that will output a reasonable default.",
+      "created_at": "2026-12-21T23:31:49Z",
+      "collected_at": "2026-12-22T03:24:39Z",
+      "url": "https://x.com/sh_reya/status/2135156313919307839",
+      "known_at": "2026-12-22T03:25:52Z"
+    },
+    "inc-a5069dcfdb25a2c6efd821bc": {
+      "researcher_id": "xid_806058672619212800",
+      "author_text": "Voxtral 3.1 is out ! Minor update, but major improvements :\n\n- Voxtral Mini TTS 3.1 ties for #2 on the @ArtificialAnlys Voice Arena alongside Eleven v4 (at about 1/6 of the price), just behind Qwen Audio\n- Voxtral 3.1 also closes in on SOTA in ASR, with major multilingual gains\n\nMuch more to come soon on the audio front !",
+      "created_at": "2026-12-21T21:14:29Z",
+      "collected_at": "2026-12-22T03:22:54Z",
+      "url": "https://x.com/GuillaumeLample/status/2135121753777348627",
+      "known_at": "2026-12-22T03:25:52Z"
+    }
+  }
+}

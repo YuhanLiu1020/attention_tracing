@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:36Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1949,
+    "completion_tokens": 102,
+    "total_tokens": 2051,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 669
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "manage context & capture user intent",
+        "name": "Context Engineering",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "rethinking how to manage context & capture user intent in this new agentic era, where the status quo is pretty terrible (working across many different apps w/context fragmented everywhere)!",
+        "ref": -1
+      }
+    ]
+  }
+}

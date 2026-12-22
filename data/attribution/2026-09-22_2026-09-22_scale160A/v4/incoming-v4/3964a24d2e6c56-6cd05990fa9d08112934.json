@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:21:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2011,
+    "completion_tokens": 345,
+    "total_tokens": 2356,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 731
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Weight averaging",
+        "name": "Weight Averaging",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Weight averaging and schedule-free optimizers already show very good performance.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "schedule-free optimizers",
+        "name": "Schedule-Free Optimizers",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Weight averaging and schedule-free optimizers already show very good performance.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "cooldown",
+        "name": "Learning Rate Cooldown",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "For the lr part, you may not need a cooldown at all.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "SFT data",
+        "name": "SFT Data Mixing",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "For data, holding SFT data for the end made sense when it was tiny next to the web corpus. But it isn't tiny anymore as you also mentioned it. At this point it's just another data source, and you can start mixing it in much earlier.",
+        "ref": -1
+      }
+    ]
+  }
+}

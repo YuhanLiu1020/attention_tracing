@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T15:01:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2418,
+    "completion_tokens": 751,
+    "total_tokens": 3169,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 1138
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "ParseBench",
+        "name": "ParseBench",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "ParseBench:\n\n• A test expects 310 gigawatts of solar-panel capacity when the correct value is 303.  Additionally, 73% of its chart tests ask for values that aren't printed on the chart. (4:51)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "olmOCR-bench",
+        "name": "olmOCR-bench",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "olmOCR-bench:\n\n• A model correctly preserves a line break in a document and gets penalized for it. (10:30)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "OmniDocBench",
+        "name": "OmniDocBench",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "OmniDocBench:\n\n• This benchmark uses edit distance, which penalizes a correct table written in HTML more heavily than a wrong number in Markdown. So the format matters more than the answer! (6:58)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "dots.mocr",
+        "name": "dots.mocr",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "dots.mocr ranks last among six models even though it beats the first-ranked model on content and tables.  This is an example of how overall benchmark score can hide important differences in model capabilities. (14:48)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "public benchmark scores",
+        "name": "Public Benchmark Reliability",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Should you rely on public benchmark scores when choosing a model? @VikParuchuri argues \"no\" in this talk.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "OCR benchmark scores",
+        "name": "OCR Benchmark Score Inflation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "1:54 How OCR benchmark scores improve without better OCR",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "edit distance",
+        "name": "Edit Distance Scoring Bias",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "This benchmark uses edit distance, which penalizes a correct table written in HTML more heavily than a wrong number in Markdown.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "postprocessor",
+        "name": "Output Postprocessing Score Inflation",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "A 700-line postprocessor that rewrites model output adds 1 to 2 points, more than many gaps between models. (12:12)",
+        "ref": -1
+      }
+    ]
+  }
+}

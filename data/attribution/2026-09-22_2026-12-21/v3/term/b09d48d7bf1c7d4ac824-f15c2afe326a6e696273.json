@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:31:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 282,
+    "completion_tokens": 6,
+    "total_tokens": 288,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 154
+  },
+  "decision": {
+    "term": "Software Testing"
+  }
+}

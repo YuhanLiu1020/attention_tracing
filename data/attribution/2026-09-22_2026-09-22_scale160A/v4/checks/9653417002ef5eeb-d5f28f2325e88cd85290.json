@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:22:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 919,
+    "completion_tokens": 104,
+    "total_tokens": 1023,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 535
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        3,
+        "fast-weight state",
+        "Every token applies a learning step to a fast-weight state, and you can just simply read it back."
+      ],
+      [
+        2,
+        "discuss",
+        3,
+        "delta-rule linear-attention layer",
+        "At its simplest form, it is just a delta-rule linear-attention layer."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "frozen model",
+        "They make the prompt better but the learner is still the same frozen model."
+      ]
+    ]
+  }
+}

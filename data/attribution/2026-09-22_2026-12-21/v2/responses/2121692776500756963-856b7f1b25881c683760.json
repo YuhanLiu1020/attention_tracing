@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T10:41:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1823,
+    "completion_tokens": 695,
+    "total_tokens": 2518,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 671
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "AlphaProof Code",
+        "name": "AlphaProof Code",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "AlphaProof Code agents powered by Gemini 4 Carbon wrote 6.5 million lines of formal security proofs for the Signal protocol at the machine-code level.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Carbon",
+        "name": "Gemini 4 Carbon",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "AlphaProof Code agents powered by Gemini 4 Carbon wrote 6.5 million lines of formal security proofs for the Signal protocol at the machine-code level.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "formal verification",
+        "name": "formal verification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "But formal verification is far from solved! The hard part now is specification: deciding precisely what software must guarantee.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "specification",
+        "name": "specification",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "The hard part now is specification: deciding precisely what software must guarantee.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "refinement",
+        "name": "refinement",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "our agents’ proofs combined ideas like refinement, coupling of probabilistic programs, and separation logic, all born in academic formal methods research, in alien ways.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "coupling of probabilistic programs",
+        "name": "coupling of probabilistic programs",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "our agents’ proofs combined ideas like refinement, coupling of probabilistic programs, and separation logic, all born in academic formal methods research, in alien ways.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "separation logic",
+        "name": "separation logic",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "our agents’ proofs combined ideas like refinement, coupling of probabilistic programs, and separation logic, all born in academic formal methods research, in alien ways.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "AI-accelerated formal methods",
+        "name": "AI-accelerated formal methods",
+        "sector": "math",
+        "leaf": "formal_verification",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "This new world of AI-accelerated formal methods builds on decades of research from the formal methods community.",
+        "ref": -1
+      }
+    ]
+  }
+}

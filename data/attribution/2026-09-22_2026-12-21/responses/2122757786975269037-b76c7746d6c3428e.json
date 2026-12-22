@@ -1,0 +1,47 @@
+{
+  "unit_id": "2122757786975269037",
+  "at": "2026-12-21T06:50:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1508,
+    "completion_tokens": 186,
+    "total_tokens": 1694,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 484
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "ProgramBench",
+        "name": "ProgramBench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "mixed",
+        "relation": "external",
+        "evidence_quote": "Congrats to the Qwen team on the progress on ProgramBench! (shown is the \"unofficial\" almost-resolved metric -- the main benchmark metric is still < 20% for all models!)",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "the main benchmark metric is still < 20% for all models",
+        "name": "low ProgramBench main metric",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "the main benchmark metric is still < 20% for all models!",
+        "ref": -1
+      }
+    ]
+  }
+}

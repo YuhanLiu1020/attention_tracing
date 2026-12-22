@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:05:33Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1926,
+    "completion_tokens": 84,
+    "total_tokens": 2010,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 646
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "inkling-2-small",
+        "name": "inkling-2-small",
+        "sector": "other",
+        "leaf": "new",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Guess who showed up on OpenRouter too? \nProvided for free to improve our model.",
+        "ref": -1
+      }
+    ]
+  }
+}

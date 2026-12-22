@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:09:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1974,
+    "completion_tokens": 100,
+    "total_tokens": 2074,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 694
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "mojolang.org",
+        "name": "Mojo",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Check out https://mojolang.org, it keeps going! Compiles faster than rust, better ergonomics and has a stronger type system (linear types, symbolic constraints etc).",
+        "ref": -1
+      }
+    ]
+  }
+}

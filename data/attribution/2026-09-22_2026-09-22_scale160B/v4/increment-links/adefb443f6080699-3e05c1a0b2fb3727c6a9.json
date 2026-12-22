@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1967,
+    "completion_tokens": 37,
+    "total_tokens": 2004,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 175
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Generative Media",
+        "Rtmp Streaming",
+        "通过 RTMP 协议将生成媒体帧实时推送到下游媒体服务的传输机制。"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-21T16:03:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2220,
+    "completion_tokens": 696,
+    "total_tokens": 2916,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 940
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pairwise LLM comparisons",
+        "name": "Pairwise LLM Comparisons",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Common convention is to (1) use pairwise LLM comparisons for accuracy (e.g., \"does call A show more commitment to buy than call B?\"), since cosine similarity on off-the-shelf embeddings misses nuanced criteria, and (2) use small LLMs, so it's cheap at scale.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pointwise",
+        "name": "Pointwise LLM Scoring",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Surprisingly, we find that just asking the small LLM to score each record and sorting (a \"pointwise\" approach) is just as accurate (if not more) on a few business-oriented top-k tasks, and up to 13x faster in our experiments.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "cosine similarity on off-the-shelf embeddings",
+        "name": "Embedding Similarity Retrieval",
+        "sector": "agents",
+        "leaf": "retrieval",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "cosine similarity on off-the-shelf embeddings misses nuanced criteria",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "swap the order of the two records in the prompt",
+        "name": "Prompt Order Sensitivity",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Interestingly, if you swap the order of the two records in the prompt, many small LLMs pick a different record!",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Qwen3-0.6B",
+        "name": "Qwen3-0.6B",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Qwen3-0.6B basically never picks the same one; bigger models are more consistent, but even the best one we tried (Jev) still flips on a whopping 12% of pairs in one dataset!",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Jev",
+        "name": "Jev",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "bigger models are more consistent, but even the best one we tried (Jev) still flips on a whopping 12% of pairs in one dataset!",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "project",
+        "surface": "Quail",
+        "name": "Quail",
+        "sector": "agents",
+        "leaf": "retrieval",
+        "role": "context",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "The project initially started out as \"implement a pairwise comparison-based topk operator in Quail\"... and it turned into this!",
+        "ref": -1
+      }
+    ]
+  }
+}

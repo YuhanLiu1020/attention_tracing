@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T15:23:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2108,
+    "completion_tokens": 664,
+    "total_tokens": 2772,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 828
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 4 Carbon & Hydrogen",
+        "name": "Gemini 4 Carbon & Hydrogen",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Gemini 4 Carbon & Hydrogen: deep frontier reasoning and fast everyday coding",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini Decision 1",
+        "name": "Gemini Decision 1",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Gemini Decision 1: Jev like decision model, including with audio, video and pdf support.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Managed Agents",
+        "name": "Managed Agents",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Managed Agents: Hosted Antigravity harness to build with bring your on environment",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Gemini API CLI",
+        "name": "Gemini API CLI",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Gemini API CLI: give coding agents direct terminal access to Gemini models",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "AI Studio Docs",
+        "name": "AI Studio Docs",
+        "sector": "coding",
+        "leaf": "developer_tools",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "New AI Studio Docs: Rebuilt inside AI Studio with Markdown, llms.txt, and MCP",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Gemini 3.8 TTS & Transcribe",
+        "name": "Gemini 3.8 TTS & Transcribe",
+        "sector": "creative",
+        "leaf": "audio_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Gemini 3.8 TTS & Transcribe: replicate your voice, remix voices, and voice edit text",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Genie 4",
+        "name": "Genie 4",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Genie 4 & Omni 1.2 Flash: playable real-time worlds and conversational video editing",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Omni 1.2 Flash",
+        "name": "Omni 1.2 Flash",
+        "sector": "creative",
+        "leaf": "video_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "Genie 4 & Omni 1.2 Flash: playable real-time worlds and conversational video editing",
+        "ref": -1
+      }
+    ]
+  }
+}

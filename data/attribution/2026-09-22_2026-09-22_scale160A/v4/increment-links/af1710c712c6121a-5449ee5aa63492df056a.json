@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:04:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1995,
+    "completion_tokens": 37,
+    "total_tokens": 2032,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 203
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Model Architectures",
+        "Mixture of Experts",
+        "模型内部通过稀疏专家路由在参数规模与计算量之间取舍的结构机制。"
+      ]
+    ]
+  }
+}

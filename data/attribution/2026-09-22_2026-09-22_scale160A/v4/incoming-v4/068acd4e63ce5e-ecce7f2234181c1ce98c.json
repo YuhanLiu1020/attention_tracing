@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:54:41Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2075,
+    "completion_tokens": 171,
+    "total_tokens": 2246,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 795
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "speculative decoding",
+        "name": "Speculative Decoding",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gumbo, a speculative decoding algorithm that uses Gumbel sampling to get better acceptance rates for high-temperature settings.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Gumbo",
+        "name": "Gumbo",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Gumbo, a speculative decoding algorithm that uses Gumbel sampling to get better acceptance rates for high-temperature settings.",
+        "ref": -1
+      }
+    ]
+  }
+}

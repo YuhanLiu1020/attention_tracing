@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T10:42:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 550,
+    "completion_tokens": 114,
+    "total_tokens": 664,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 166
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "build",
+        0,
+        "WildTrack3D",
+        "So we build WildTrack3D: a model that tracks any objects in 3D: their position, size and orientation, from ordinary RGB video."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "2M 3D tracking data",
+        "Try our model and 2M 3D tracking data here: https://weikaih04.github.io/wildtrack3d"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "3D tracking",
+        "3D tracking has not had that moment yet."
+      ]
+    ]
+  }
+}

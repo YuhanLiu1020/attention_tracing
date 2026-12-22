@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:59:25Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1924,
+    "completion_tokens": 68,
+    "total_tokens": 1992,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 644
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Inference efficiency",
+        "name": "Inference Efficiency",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Inference efficiency",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-21T16:04:21Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2147,
+    "completion_tokens": 226,
+    "total_tokens": 2373,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 227
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Formal Verification",
+        "Verification at Scale",
+        "大规模系统形式化验证的可扩展性边界，排除单点验证方法与证明搜索。"
+      ],
+      [
+        1,
+        "NEST",
+        "Formal Verification",
+        "Verification Cost at Scale",
+        "大规模验证的资源与成本约束，排除验证正确性机制本身。"
+      ],
+      [
+        2,
+        "NEST",
+        "Formal Verification",
+        "Specification Problem",
+        "从需求到形式规范的获取与表达问题，排除等价性判定。"
+      ],
+      [
+        3,
+        "NEST",
+        "Formal Verification",
+        "Equivalence Undecidability",
+        "程序或系统等价性判定的不可判定性边界，排除规范获取问题。"
+      ],
+      [
+        4,
+        "NEST",
+        "Formal Verification",
+        "Code Enrichment",
+        "通过推断跨过程程序规范来丰富代码语义的验证辅助技术。"
+      ],
+      [
+        5,
+        "NEST",
+        "Formal Verification",
+        "Implicit Program Specifications",
+        "在仓库规模上推断隐式程序规范以发现漏洞，排除显式规范验证。"
+      ],
+      [
+        6,
+        "NEST",
+        "Formal Verification",
+        "Cross-Procedure Program Specs",
+        "跨过程程序规范的推断与推理，排除单过程规范分析。"
+      ]
+    ]
+  }
+}

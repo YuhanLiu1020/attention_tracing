@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:22:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 545,
+    "completion_tokens": 146,
+    "total_tokens": 691,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 161
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "serve LLMs to run over every row of a dataset",
+        "Last (but not least) blog post of the semester: how do you serve LLMs to run over every row of a dataset, as fast as possible?"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Quail",
+        "We wrote up how the AI \"map\" operator in Quail gets 2.1–6.3x the throughput of a vLLM-based solution!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "vLLM",
+        "We wrote up how the AI \"map\" operator in Quail gets 2.1–6.3x the throughput of a vLLM-based solution!"
+      ]
+    ]
+  }
+}

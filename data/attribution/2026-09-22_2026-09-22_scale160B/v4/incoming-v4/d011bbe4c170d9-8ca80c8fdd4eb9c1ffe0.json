@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:09:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1975,
+    "completion_tokens": 159,
+    "total_tokens": 2134,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 695
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "PARDIG",
+        "name": "PARDIG",
+        "sector": "physics",
+        "leaf": "physics_simulation",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Last week we released PARDIG which a precipitation estimate trained to map geostationary imagery to GPM radar observations.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "precipitation estimate",
+        "name": "Precipitation Estimation",
+        "sector": "physics",
+        "leaf": "physics_simulation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "It matches ground-radar observations pretty close but is available everywhere.",
+        "ref": -1
+      }
+    ]
+  }
+}

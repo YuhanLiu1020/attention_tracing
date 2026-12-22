@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T15:24:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 694,
+    "completion_tokens": 282,
+    "total_tokens": 976,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 310
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "larger rungs",
+        "would love to see:\n1. larger rungs\n\n> if i understand correctly the largest rung is currently ~10^18 FLOPs (~4.5B tokens, ~58.6M active params (w/o lm head), ~2B total)\n\nnot sure how much actual signal there is, i'd take claims about compute efficiency at larger scales with a grain of salt, thus the scores (which are derived from compute efficiency numbers across few rungs) can't be trusted"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "benchmark score as a fn(compute)",
+        "2. benchmark score as a fn(compute)\n\n> currently they give the agents only 4 H100/H200s and 6-24 hours which is not what you'd give to a human researcher who came up with the baseline\n\nwould be nice to take one of the questions, e.g. the pretraining optimizers, and plot score on y-axis, budget on x-axis, better than point estimates"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Agent Compute Budget",
+        "currently they give the agents only 4 H100/H200s and 6-24 hours which is not what you'd give to a human researcher who came up with the baseline"
+      ]
+    ]
+  }
+}

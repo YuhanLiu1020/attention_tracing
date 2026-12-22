@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:25:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 628,
+    "completion_tokens": 150,
+    "total_tokens": 778,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 244
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini Decision 2",
+        "Today we are rolling out Gemini Decision 2 🚀 Big improvement on speed, accuracy, and multimodality! Score raw video, audio, and PDFs directly."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "AA Decision Index",
+        "AA Decision Index (79, +13 over Decision 1)"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Native support for text, images, audio, video, and PDFs",
+        "- Native support for text, images, audio, video, and PDFs"
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "lowers e2e latency ~120-170 ms",
+        "- lowers e2e latency ~120-170 ms"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-21T15:24:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 692,
+    "completion_tokens": 147,
+    "total_tokens": 839,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 308
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "preference voting",
+        "The same preference voting from post-training, applied to your own skills and prompts."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "compare outputs side by side",
+        "It's much easier to compare outputs side by side than telling your agent \"make it better.\""
+      ],
+      [
+        2,
+        "build",
+        0,
+        "Gemini 4 Neon",
+        "I now ask Gemini 4 Neon to build a tiny app to vote and leave comments."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "deep research skill",
+        "Right now i am extending the deep research skill."
+      ],
+      [
+        4,
+        "build",
+        0,
+        "tiny local app",
+        "build a tiny local app where i can compare them side by side without labels."
+      ]
+    ]
+  }
+}

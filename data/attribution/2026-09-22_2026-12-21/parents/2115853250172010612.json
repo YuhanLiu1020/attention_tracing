@@ -1,0 +1,10 @@
+{
+  "id": "2115853250172010612",
+  "uid": "1173687463790829568",
+  "handle": "realDanFu",
+  "text": "But turns out I was wrong, and there's a nice way to design the quantization algorithm to write a SIMD-friendly kernel on GPUs!\n\nMajor props to @__sylvie_l__ for pushing forward despite my skepticism, that's how the best research gets done :)\n\n3/",
+  "url": "https://x.com/realDanFu/status/2115853250172010612",
+  "parent": "2115853248733331522",
+  "created_at": "2026-10-29T17:08:20Z",
+  "collected_at": "2026-12-21T06:44:53Z"
+}

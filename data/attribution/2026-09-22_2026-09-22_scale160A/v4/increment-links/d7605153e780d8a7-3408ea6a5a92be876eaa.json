@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2263,
+    "completion_tokens": 263,
+    "total_tokens": 2526,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 343
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Context Engineering",
+        "Object Store Native Storage",
+        "面向智能体上下文与轨迹数据的对象存储原生存储引擎集成。"
+      ],
+      [
+        1,
+        "NEST",
+        "Context Engineering",
+        "Trace Data Storage",
+        "智能体轨迹数据的写入、存储与扫描机制。"
+      ],
+      [
+        2,
+        "NEST",
+        "Context Engineering",
+        "Sandbox State Storage",
+        "将沙箱运行状态纳入轨迹数据存储与恢复的机制。"
+      ],
+      [
+        3,
+        "NEST",
+        "Model Architectures",
+        "Multi-Key Retrieval",
+        "模型在长上下文中对多个键进行检索与回忆的能力。"
+      ],
+      [
+        4,
+        "NEST",
+        "Context Engineering",
+        "Retrieval-Augmented Generation",
+        "检索内容与生成模型结合以支撑问答和智能体搜索。"
+      ],
+      [
+        5,
+        "NEST",
+        "Training Data",
+        "Training Data Scale",
+        "训练数据规模及其对模型能力等级的影响。"
+      ],
+      [
+        6,
+        "NEST",
+        "Training Data",
+        "Data Management Awareness",
+        "模型对关系数据模型等数据管理原则的认知与理解。"
+      ],
+      [
+        7,
+        "NEST",
+        "Context Engineering",
+        "Cross-Session Data Management",
+        "跨多个会话的数据移动成本与数据管理意识。"
+      ],
+      [
+        8,
+        "MERGE",
+        "Training Data",
+        "Training Data",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Training Data",
+        "Automatic Code Validation",
+        "智能体生成代码并通过自动执行验证其有效性的数据生产机制。"
+      ]
+    ]
+  }
+}

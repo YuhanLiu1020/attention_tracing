@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:22:14Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 498,
+    "completion_tokens": 64,
+    "total_tokens": 562,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 242
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "reward hack",
+        "But something frozen can be an issue because the policy can easily reward hack it."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "EMA version of the policy",
+        "We used an EMA version of the policy and even then you need to tune things properly."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T15:23:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 533,
+    "completion_tokens": 81,
+    "total_tokens": 614,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 149
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Muse Ember",
+        "We launched Muse Ember, our smallest and most efficient model. It is designed for the work agents repeat all day like tool calls, coding subtasks, routing, extraction and long document parsing. It delivers more intelligence per dollar than Claude Haiku or GPT Luna."
+      ],
+      [
+        1,
+        "context"
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

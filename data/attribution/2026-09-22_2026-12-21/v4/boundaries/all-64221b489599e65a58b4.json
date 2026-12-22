@@ -1,0 +1,288 @@
+{
+  "at": "2026-12-21T11:56:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2482,
+    "completion_tokens": 1055,
+    "total_tokens": 3537,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 2482
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        0,
+        true,
+        "保留 AI Economics，排除仅讨论模型能力或治理制度的内容，归到 Capability Evaluation 或 AI Governance。"
+      ],
+      [
+        1,
+        1,
+        true,
+        "保留 AI Governance，排除模型行为风险防护，归到 AI Safety。"
+      ],
+      [
+        2,
+        2,
+        true,
+        "保留 AI Safety，排除通过训练干预对齐模型行为，归到 Model Alignment。"
+      ],
+      [
+        3,
+        3,
+        true,
+        "保留 Agent Applications，排除智能体评测方法，归到 Agent Evaluation。"
+      ],
+      [
+        4,
+        4,
+        true,
+        "保留 Agent Evaluation，排除通用模型能力度量，归到 Capability Evaluation。"
+      ],
+      [
+        5,
+        5,
+        true,
+        "保留 Agent Harnesses，排除多智能体协调调度，归到 Agent Orchestration。"
+      ],
+      [
+        6,
+        6,
+        true,
+        "保留 Agent Orchestration，排除单智能体运行框架，归到 Agent Harnesses。"
+      ],
+      [
+        7,
+        7,
+        true,
+        "保留 Bug Detection，排除软件测试基准与覆盖指标，归到 Software Testing。"
+      ],
+      [
+        8,
+        8,
+        true,
+        "保留 Capability Evaluation，排除智能体任务评测，归到 Agent Evaluation。"
+      ],
+      [
+        9,
+        9,
+        true,
+        "保留 Coding Agents，排除缺陷发现任务本身，归到 Bug Detection。"
+      ],
+      [
+        10,
+        10,
+        true,
+        "保留 Compute Infrastructure，排除推理延时与吞吐优化，归到 Inference Efficiency。"
+      ],
+      [
+        11,
+        11,
+        true,
+        "保留 Context Engineering，排除模型内部架构，归到 Model Architectures。"
+      ],
+      [
+        12,
+        12,
+        true,
+        "保留 Continual Learning，排除推理时额外计算策略，归到 Test-Time Compute。"
+      ],
+      [
+        13,
+        13,
+        true,
+        "保留 Edge Computing，排除数据中心算力供给，归到 Compute Infrastructure。"
+      ],
+      [
+        14,
+        14,
+        true,
+        "保留 Embodied Intelligence，排除实时运动控制机制，归到 Robot Control。"
+      ],
+      [
+        15,
+        15,
+        true,
+        "保留 Formal Verification，排除数学命题证明搜索，归到 Theorem Proving。"
+      ],
+      [
+        16,
+        16,
+        true,
+        "保留 Generative Media，排除跨模态联合表示学习，归到 Multimodal Learning。"
+      ],
+      [
+        17,
+        17,
+        true,
+        "保留 Inference Efficiency，排除推理时搜索采样策略，归到 Test-Time Compute。"
+      ],
+      [
+        18,
+        18,
+        true,
+        "保留 Information Security，排除模型行为安全防护，归到 AI Safety。"
+      ],
+      [
+        19,
+        19,
+        true,
+        "保留 Learning Generalization，排除跨时间持续学习，归到 Continual Learning。"
+      ],
+      [
+        20,
+        20,
+        true,
+        "保留 ML Systems，排除模型压缩与量化，归到 Model Compression。"
+      ],
+      [
+        21,
+        21,
+        true,
+        "保留 Machine Consciousness，排除通用智能性质讨论，归到 Machine Intelligence。"
+      ],
+      [
+        22,
+        22,
+        true,
+        "保留 Machine Intelligence，排除主观体验问题，归到 Machine Consciousness。"
+      ],
+      [
+        23,
+        23,
+        true,
+        "保留 Model Alignment，排除模型行为风险监测防护，归到 AI Safety。"
+      ],
+      [
+        24,
+        24,
+        true,
+        "保留 Model Architectures，排除推理效率优化，归到 Inference Efficiency。"
+      ],
+      [
+        25,
+        25,
+        true,
+        "保留 Model Compression，排除推理时计算优化，归到 Inference Efficiency。"
+      ],
+      [
+        26,
+        26,
+        true,
+        "保留 Multimodal Learning，排除图像视频音频内容生成，归到 Generative Media。"
+      ],
+      [
+        27,
+        27,
+        true,
+        "保留 Open Research，排除研发成本与投入，归到 Research Economics。"
+      ],
+      [
+        28,
+        28,
+        true,
+        "保留 Post-Training Methods，排除强化学习奖励优化方法，归到 Reinforcement Learning。"
+      ],
+      [
+        29,
+        29,
+        true,
+        "保留 Quantum Information，排除经典密码协议安全，归到 Information Security。"
+      ],
+      [
+        30,
+        30,
+        true,
+        "保留 Reasoning Models，排除推理时额外计算策略，归到 Test-Time Compute。"
+      ],
+      [
+        31,
+        31,
+        true,
+        "保留 Recursive Self-Improvement，排除跨时间持续学习，归到 Continual Learning。"
+      ],
+      [
+        32,
+        32,
+        true,
+        "保留 Reinforcement Learning，排除预训练后训练配方，归到 Post-Training Methods。"
+      ],
+      [
+        33,
+        33,
+        true,
+        "保留 Research Economics，排除 AI 产品与基础设施经济回报，归到 AI Economics。"
+      ],
+      [
+        34,
+        34,
+        true,
+        "保留 Robot Control，排除机器人技能学习，归到 Robot Learning。"
+      ],
+      [
+        35,
+        35,
+        true,
+        "保留 Robot Learning，排除实时运动控制，归到 Robot Control。"
+      ],
+      [
+        36,
+        36,
+        true,
+        "保留 Scaling Laws，排除推理时计算扩展策略，归到 Test-Time Compute。"
+      ],
+      [
+        37,
+        37,
+        true,
+        "保留 Software Engineering，排除缺陷发现任务，归到 Bug Detection。"
+      ],
+      [
+        38,
+        38,
+        true,
+        "保留 Software Testing，排除缺陷发现与定位任务，归到 Bug Detection。"
+      ],
+      [
+        39,
+        39,
+        true,
+        "保留 Spatial Perception，排除具身认知与行动能力，归到 Embodied Intelligence。"
+      ],
+      [
+        40,
+        40,
+        true,
+        "保留 Test-Time Compute，排除推理效率优化，归到 Inference Efficiency。"
+      ],
+      [
+        41,
+        41,
+        true,
+        "保留 Theorem Proving，排除形式化验证系统性质，归到 Formal Verification。"
+      ],
+      [
+        42,
+        42,
+        true,
+        "保留 Theoretical Computer Science，排除量子信息物理性质，归到 Quantum Information。"
+      ],
+      [
+        43,
+        43,
+        true,
+        "保留 Training Data，排除后训练阶段设计，归到 Post-Training Methods。"
+      ],
+      [
+        44,
+        44,
+        true,
+        "保留 World Models，排除空间几何感知，归到 Spatial Perception。"
+      ]
+    ]
+  }
+}

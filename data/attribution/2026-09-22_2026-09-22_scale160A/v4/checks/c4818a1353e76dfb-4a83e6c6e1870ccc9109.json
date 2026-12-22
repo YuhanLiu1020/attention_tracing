@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:22:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 534,
+    "completion_tokens": 114,
+    "total_tokens": 648,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 150
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SmolSwarm",
+        "Introducing SmolSwarm, a simple recipe for teaching agents to collaborate through self-distillation!"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "self-distillation",
+        "Introducing SmolSwarm, a simple recipe for teaching agents to collaborate through self-distillation!"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "4.7× fewer output tokens",
+        "On competition math, 4 trained agents achieve similar accuracy to 16 base model agents while using 4.7× fewer output tokens."
+      ]
+    ]
+  }
+}

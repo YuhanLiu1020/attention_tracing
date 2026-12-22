@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:25:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 477,
+    "completion_tokens": 76,
+    "total_tokens": 553,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 221
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Opus",
+        "Opus can't do it"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Gemini",
+        "Gemini can if you turn on the video_analyze tool"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "video_analyze tool",
+        "Gemini can if you turn on the video_analyze tool"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:55:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2000,
+    "completion_tokens": 297,
+    "total_tokens": 2297,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 720
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "ProgramBench",
+        "name": "ProgramBench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "On ProgramBench, evaluating some models now takes >$10k.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "tasks per dollar",
+        "name": "Evaluation Cost Efficiency",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Here's a ranking that looks at tasks per dollar instead",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "benchmark",
+        "surface": "ProgramBench",
+        "name": "ProgramBench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "ProgramBench tasks are extremely hard (even the best models solve < 10/200)",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "almost resolved",
+        "name": "Almost Resolved Threshold",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "this plot shows \"almost resolved\", which requires >= 95% of unit tests to pass",
+        "ref": -1
+      }
+    ]
+  }
+}

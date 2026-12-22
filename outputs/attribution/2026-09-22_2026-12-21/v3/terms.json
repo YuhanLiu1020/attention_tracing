@@ -1,0 +1,5420 @@
+[
+  {
+    "node_id": "term:7c4c9de78c15c553e855",
+    "name": "Context Compaction",
+    "parent_id": "parent:93b174ffb9e4a9be2d0b",
+    "parent": "Context Engineering",
+    "cn": "上下文工程",
+    "terms": 1,
+    "sources": 1,
+    "authors": 2,
+    "conversations": 3,
+    "records": 3,
+    "evidence": 3,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": "2026-11-02T16:57:05Z",
+    "handles": [
+      "kim__minseon",
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:b5ff14480dd47f34e3db",
+    "name": "Open Source",
+    "parent_id": "parent:c75faa1b1d51fbb45b4f",
+    "parent": "Open Research",
+    "cn": "开放研究",
+    "terms": 1,
+    "sources": 2,
+    "authors": 2,
+    "conversations": 2,
+    "records": 2,
+    "evidence": 2,
+    "status": "active",
+    "reason": "threshold",
+    "threshold_at": "2026-12-08T18:08:54Z",
+    "handles": [
+      "DrJimFan",
+      "drfeifei"
+    ]
+  },
+  {
+    "node_id": "term:02f74d140ff3729164dc",
+    "name": "Recursive Self-Improvement",
+    "parent_id": "parent:56c5d170d79fa7044453",
+    "parent": "Recursive Self-Improvement",
+    "cn": "递归自我改进",
+    "terms": 1,
+    "sources": 1,
+    "authors": 2,
+    "conversations": 2,
+    "records": 2,
+    "evidence": 3,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": "2026-12-01T18:06:10Z",
+    "handles": [
+      "BoyuanChen0",
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:add00436f8e48952ccf0",
+    "name": "Large Reasoning Models",
+    "parent_id": "parent:bc1667e2785620e8abc5",
+    "parent": "Reasoning Models",
+    "cn": "推理模型",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 4,
+    "records": 4,
+    "evidence": 7,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": "2026-10-08T16:11:46Z",
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:ff42af40e7d9466d61b9",
+    "name": "Test-time Compute Scaling",
+    "parent_id": "parent:d93ac3f64eb05395338a",
+    "parent": "Test-Time Compute",
+    "cn": "测试时计算",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 4,
+    "records": 4,
+    "evidence": 4,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": "2026-12-03T20:40:56Z",
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:e9174fcf699e8699721b",
+    "name": "Fluid Intelligence",
+    "parent_id": "parent:8c3d768957184f909edf",
+    "parent": "Machine Intelligence",
+    "cn": "机器智能",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 3,
+    "records": 3,
+    "evidence": 3,
+    "status": "active",
+    "reason": "threshold",
+    "threshold_at": "2026-11-23T19:03:55Z",
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:73131df0154b8d180198",
+    "name": "Proactive Bug Detection",
+    "parent_id": "parent:77cfb60ad22efa7f46ba",
+    "parent": "Bug Detection",
+    "cn": "缺陷发现",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 3,
+    "records": 3,
+    "evidence": 3,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": "2026-10-28T15:02:07Z",
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:1c626be829d7a5fb18e1",
+    "name": "3D Grounding",
+    "parent_id": "parent:da62f93616fbeb1c9b23",
+    "parent": "Spatial Perception",
+    "cn": "空间感知",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 2,
+    "records": 2,
+    "evidence": 2,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:38bf323cfe2b200e69ba",
+    "name": "AI-assisted formal methods",
+    "parent_id": "parent:b9237f2b022b5af1570c",
+    "parent": "Formal Verification",
+    "cn": "形式化验证",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 2,
+    "records": 2,
+    "evidence": 2,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:396d0aa3ba36a4ac5ff8",
+    "name": "Agent Scaffolding",
+    "parent_id": "parent:c7b4703b12fb44fa223b",
+    "parent": "Agent Harnesses",
+    "cn": "智能体运行框架",
+    "terms": 1,
+    "sources": 2,
+    "authors": 1,
+    "conversations": 2,
+    "records": 2,
+    "evidence": 2,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:d9ead00cf2a5c35fa72f",
+    "name": "Coding Agents",
+    "parent_id": "parent:4855500b4572f7d344e9",
+    "parent": "Coding Agents",
+    "cn": "编程智能体",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 2,
+    "records": 2,
+    "evidence": 2,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:e73068ac7eb705575b18",
+    "name": "Inductive reasoning paradigm",
+    "parent_id": "parent:77a9515d7309ffc1b511",
+    "parent": "Learning Generalization",
+    "cn": "学习与泛化",
+    "terms": 1,
+    "sources": 2,
+    "authors": 1,
+    "conversations": 2,
+    "records": 2,
+    "evidence": 4,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:fac080274f9638fb8c96",
+    "name": "Mathematical Skill Transfer",
+    "parent_id": "parent:77a9515d7309ffc1b511",
+    "parent": "Learning Generalization",
+    "cn": "学习与泛化",
+    "terms": 1,
+    "sources": 2,
+    "authors": 1,
+    "conversations": 2,
+    "records": 2,
+    "evidence": 2,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:275e11b3eb647a415490",
+    "name": "Multi-Agent Scaling",
+    "parent_id": "parent:102ef76177ccbf3d15f5",
+    "parent": "Agent Orchestration",
+    "cn": "智能体编排",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 2,
+    "records": 2,
+    "evidence": 2,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:5de403afc44f81e3498c",
+    "name": "Repository Bug Detection",
+    "parent_id": "parent:77cfb60ad22efa7f46ba",
+    "parent": "Bug Detection",
+    "cn": "缺陷发现",
+    "terms": 1,
+    "sources": 2,
+    "authors": 1,
+    "conversations": 2,
+    "records": 2,
+    "evidence": 2,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:0f0e87b8a8d7173027f0",
+    "name": "Robotic 3D Perception",
+    "parent_id": "parent:da62f93616fbeb1c9b23",
+    "parent": "Spatial Perception",
+    "cn": "空间感知",
+    "terms": 1,
+    "sources": 2,
+    "authors": 1,
+    "conversations": 2,
+    "records": 2,
+    "evidence": 2,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:4c909b6e959a3b4f807e",
+    "name": "Speculative Decoding",
+    "parent_id": "parent:b1806c066c2f5adcde09",
+    "parent": "Inference Efficiency",
+    "cn": "推理效率",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 2,
+    "records": 2,
+    "evidence": 2,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": null,
+    "handles": [
+      "realdanfu"
+    ]
+  },
+  {
+    "node_id": "term:01673940eacc048c7e86",
+    "name": "Test-Time Induction",
+    "parent_id": "parent:d93ac3f64eb05395338a",
+    "parent": "Test-Time Compute",
+    "cn": "测试时计算",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 2,
+    "records": 2,
+    "evidence": 2,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:394ec94cf2f1c1f28ded",
+    "name": "2-bit Packing",
+    "parent_id": "parent:123c8ef138a18937067a",
+    "parent": "Model Compression",
+    "cn": "模型压缩",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:f78954860aaa96192a91",
+    "name": "2D Projection",
+    "parent_id": "parent:da62f93616fbeb1c9b23",
+    "parent": "Spatial Perception",
+    "cn": "空间感知",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "BoyuanChen0"
+    ]
+  },
+  {
+    "node_id": "term:079e23b839115dc3811f",
+    "name": "3D Input Representation",
+    "parent_id": "parent:da62f93616fbeb1c9b23",
+    "parent": "Spatial Perception",
+    "cn": "空间感知",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:53e53819ec5c859ed178",
+    "name": "3D Object Tracking",
+    "parent_id": "parent:da62f93616fbeb1c9b23",
+    "parent": "Spatial Perception",
+    "cn": "空间感知",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:6661af04337e82c49aab",
+    "name": "3D Perception",
+    "parent_id": "parent:da62f93616fbeb1c9b23",
+    "parent": "Spatial Perception",
+    "cn": "空间感知",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:f28cc93b26b5120d3cd7",
+    "name": "3D Spatial Understanding",
+    "parent_id": "parent:da62f93616fbeb1c9b23",
+    "parent": "Spatial Perception",
+    "cn": "空间感知",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:f475e55727e588ab72eb",
+    "name": "AI Buildout",
+    "parent_id": "parent:a1a5fd04a178c86df3dc",
+    "parent": "AI Economics",
+    "cn": "人工智能经济",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 2,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:0947600b320a389d512d",
+    "name": "AI Capability Scaling",
+    "parent_id": "parent:dc1719f55b5777b16134",
+    "parent": "Scaling Laws",
+    "cn": "规模与扩展规律",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:b0d85ce86ad3fe7d1f0c",
+    "name": "AI Capital Expenditure",
+    "parent_id": "parent:a1a5fd04a178c86df3dc",
+    "parent": "AI Economics",
+    "cn": "人工智能经济",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:197f23485ce73c8312a7",
+    "name": "AI Progress Measurement",
+    "parent_id": "parent:a87258e44a1ef5c078b1",
+    "parent": "Capability Evaluation",
+    "cn": "模型能力评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:b0eaea55ca0d75c16463",
+    "name": "AI Safeguards",
+    "parent_id": "parent:644add8e79121a1c5e79",
+    "parent": "AI Safety",
+    "cn": "人工智能安全",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "javirandor"
+    ]
+  },
+  {
+    "node_id": "term:5e637580ebbd2003c74f",
+    "name": "AI Sentience",
+    "parent_id": "parent:9e700a2eb4543c48f726",
+    "parent": "Machine Consciousness",
+    "cn": "机器意识",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:a2047b3da3bb9788c909",
+    "name": "AI-Generated Animation",
+    "parent_id": "parent:24480ce449f2e9e76360",
+    "parent": "Generative Media",
+    "cn": "生成式媒体",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:cfbd31f91120f1adea0c",
+    "name": "Adaptive Attacker",
+    "parent_id": "parent:644add8e79121a1c5e79",
+    "parent": "AI Safety",
+    "cn": "人工智能安全",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "javirandor"
+    ]
+  },
+  {
+    "node_id": "term:c8e7535cfa74cb8b8d0a",
+    "name": "Agent Bug Fixing",
+    "parent_id": "parent:4855500b4572f7d344e9",
+    "parent": "Coding Agents",
+    "cn": "编程智能体",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:fa646284886939726f7a",
+    "name": "Agent Decision Acceleration",
+    "parent_id": "parent:e603ebae9c68a33f56af",
+    "parent": "Agent Applications",
+    "cn": "智能体应用",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:c6f190b8552c1ea41220",
+    "name": "Agent Evaluation Data",
+    "parent_id": "parent:57d6945ca8ee52bbf87d",
+    "parent": "Agent Evaluation",
+    "cn": "智能体评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:e382d11305c9c224e873",
+    "name": "Agent Harness",
+    "parent_id": "parent:c7b4703b12fb44fa223b",
+    "parent": "Agent Harnesses",
+    "cn": "智能体运行框架",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:54d52d5d9e672c7d8a20",
+    "name": "Agent Harness Dependence",
+    "parent_id": "parent:c7b4703b12fb44fa223b",
+    "parent": "Agent Harnesses",
+    "cn": "智能体运行框架",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:d3de522acf193f2d64c7",
+    "name": "Agent Harness Fragility",
+    "parent_id": "parent:c7b4703b12fb44fa223b",
+    "parent": "Agent Harnesses",
+    "cn": "智能体运行框架",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:7c22877810f26e4e2d10",
+    "name": "Agent Harness Instability",
+    "parent_id": "parent:57d6945ca8ee52bbf87d",
+    "parent": "Agent Evaluation",
+    "cn": "智能体评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:f834c7d4ad395a8d1d50",
+    "name": "Agentic Research",
+    "parent_id": "parent:e603ebae9c68a33f56af",
+    "parent": "Agent Applications",
+    "cn": "智能体应用",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:337a834e23c184fd9e9d",
+    "name": "Alignment Evaluation",
+    "parent_id": "parent:ef0eb0c0f6be1b333bde",
+    "parent": "Model Alignment",
+    "cn": "模型对齐",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "johnschulman2"
+    ]
+  },
+  {
+    "node_id": "term:c97821a5cbe49b2e1f6e",
+    "name": "Alignment Interventions",
+    "parent_id": "parent:ef0eb0c0f6be1b333bde",
+    "parent": "Model Alignment",
+    "cn": "模型对齐",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "johnschulman2"
+    ]
+  },
+  {
+    "node_id": "term:c9727de93544810af3e1",
+    "name": "Alignment Scaling",
+    "parent_id": "parent:ef0eb0c0f6be1b333bde",
+    "parent": "Model Alignment",
+    "cn": "模型对齐",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "johnschulman2"
+    ]
+  },
+  {
+    "node_id": "term:a6f93076bf425a1402d7",
+    "name": "Artificial Consciousness",
+    "parent_id": "parent:9e700a2eb4543c48f726",
+    "parent": "Machine Consciousness",
+    "cn": "机器意识",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 2,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:9239f8fb1bc0061b6058",
+    "name": "Automated Red Teaming",
+    "parent_id": "parent:644add8e79121a1c5e79",
+    "parent": "AI Safety",
+    "cn": "人工智能安全",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "javirandor"
+    ]
+  },
+  {
+    "node_id": "term:8e876db8b8f1723b17c2",
+    "name": "Automated Theorem Proving",
+    "parent_id": "parent:48a76e4e1c92dec2085e",
+    "parent": "Theorem Proving",
+    "cn": "定理证明",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:65af91f6be32d80df534",
+    "name": "Automation Bottleneck Displacement",
+    "parent_id": "parent:a1a5fd04a178c86df3dc",
+    "parent": "AI Economics",
+    "cn": "人工智能经济",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:75abb165eac305a20799",
+    "name": "Autonomous Businesses",
+    "parent_id": "parent:e603ebae9c68a33f56af",
+    "parent": "Agent Applications",
+    "cn": "智能体应用",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:fb8bf082bae13b0cdf3e",
+    "name": "Autoregressive Decoding Cascading Errors",
+    "parent_id": "parent:b1806c066c2f5adcde09",
+    "parent": "Inference Efficiency",
+    "cn": "推理效率",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:084b79b0a4b139a249db",
+    "name": "Autoregressive Sampling",
+    "parent_id": "parent:2e4f1b2b779171d449c0",
+    "parent": "Model Architectures",
+    "cn": "模型架构",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:facdb93cf4d2c7208dd4",
+    "name": "BF16 Weight Redundancy",
+    "parent_id": "parent:123c8ef138a18937067a",
+    "parent": "Model Compression",
+    "cn": "模型压缩",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "realdanfu"
+    ]
+  },
+  {
+    "node_id": "term:2e4f2ba1d7134684e539",
+    "name": "Backend-Agnostic Implementations",
+    "parent_id": "parent:e811c7c0818c5cb11665",
+    "parent": "ML Systems",
+    "cn": "机器学习系统",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:6a94c0ad3a19cdc2c2cd",
+    "name": "Box Dynamics Inference",
+    "parent_id": "parent:e391b2c2a97fffe50213",
+    "parent": "Robot Learning",
+    "cn": "机器人学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:8a1d2527067d8448a7eb",
+    "name": "Bug Detection Cost",
+    "parent_id": "parent:77cfb60ad22efa7f46ba",
+    "parent": "Bug Detection",
+    "cn": "缺陷发现",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:58b5c1aa1e0f9435d5b3",
+    "name": "Bug Detection False Positives",
+    "parent_id": "parent:77cfb60ad22efa7f46ba",
+    "parent": "Bug Detection",
+    "cn": "缺陷发现",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:57dc7a7daa350d024b6a",
+    "name": "Bug Fixing",
+    "parent_id": "parent:dd7806c6d3a20b248454",
+    "parent": "Software Engineering",
+    "cn": "软件工程",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:1b90597a9ff781666a96",
+    "name": "Bug Fixing Benchmarks",
+    "parent_id": "parent:f8553a402568ab68c735",
+    "parent": "Software Testing",
+    "cn": "软件测试与评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:161c4e74a2a22bb153b3",
+    "name": "Capabilities-Focused Reinforcement Learning",
+    "parent_id": "parent:f85d2769bba3ba882414",
+    "parent": "Reinforcement Learning",
+    "cn": "强化学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "johnschulman2"
+    ]
+  },
+  {
+    "node_id": "term:a2beb83d1148522ff115",
+    "name": "Causal Reasoning",
+    "parent_id": "parent:4d77e4266cbd4e7c24fd",
+    "parent": "Embodied Intelligence",
+    "cn": "具身智能",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:e6c85732912b8e4a0faf",
+    "name": "Closed-Loop Visuomotor Control",
+    "parent_id": "parent:a842ad6350e6aeb0bd08",
+    "parent": "Robot Control",
+    "cn": "机器人控制",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:21ad80b9d4278f5ada31",
+    "name": "Code Execution Training",
+    "parent_id": "parent:f3efd8aa5135338e14f8",
+    "parent": "Post-Training Methods",
+    "cn": "后训练方法",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:1cdf41a06b82c497ab33",
+    "name": "Cognitive Autonomy",
+    "parent_id": "parent:8c3d768957184f909edf",
+    "parent": "Machine Intelligence",
+    "cn": "机器智能",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:bb055e9904de51db5263",
+    "name": "Compositional Binding",
+    "parent_id": "parent:24480ce449f2e9e76360",
+    "parent": "Generative Media",
+    "cn": "生成式媒体",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:40dbc85c9a246e8ee0a6",
+    "name": "Compute Capacity Oversupply",
+    "parent_id": "parent:79e174062d1b3c0322f5",
+    "parent": "Compute Infrastructure",
+    "cn": "算力基础设施",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:6af1e94d9606653f32f3",
+    "name": "Compute Demand",
+    "parent_id": "parent:79e174062d1b3c0322f5",
+    "parent": "Compute Infrastructure",
+    "cn": "算力基础设施",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:11e1c53c73e2df7ff615",
+    "name": "Compute Multiplier",
+    "parent_id": "parent:dc1719f55b5777b16134",
+    "parent": "Scaling Laws",
+    "cn": "规模与扩展规律",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "kaiyinghou"
+    ]
+  },
+  {
+    "node_id": "term:f8b5b16d9d21a96528c3",
+    "name": "Computer-Use Agents",
+    "parent_id": "parent:e603ebae9c68a33f56af",
+    "parent": "Agent Applications",
+    "cn": "智能体应用",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "robertnishihara"
+    ]
+  },
+  {
+    "node_id": "term:cde18710833c33c899da",
+    "name": "Concrete Security Definitions",
+    "parent_id": "parent:f4127adc03defe383246",
+    "parent": "Information Security",
+    "cn": "信息安全",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:235b85d050ce85c10191",
+    "name": "Continual Learning",
+    "parent_id": "parent:41ed8ce5f7442d59a8a3",
+    "parent": "Continual Learning",
+    "cn": "持续学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "kaiyinghou"
+    ]
+  },
+  {
+    "node_id": "term:a556a6423b87c8b2f4d6",
+    "name": "Conversational Learning",
+    "parent_id": "parent:e603ebae9c68a33f56af",
+    "parent": "Agent Applications",
+    "cn": "智能体应用",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:27d963b9ad72210e104d",
+    "name": "Cross-Domain Robot Adaptation",
+    "parent_id": "parent:e391b2c2a97fffe50213",
+    "parent": "Robot Learning",
+    "cn": "机器人学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:f1d214f9bef28f3228c3",
+    "name": "Custom Training",
+    "parent_id": "parent:e811c7c0818c5cb11665",
+    "parent": "ML Systems",
+    "cn": "机器学习系统",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:6f14ce91b1de41a0b7d4",
+    "name": "Data Compute Scaling",
+    "parent_id": "parent:dc1719f55b5777b16134",
+    "parent": "Scaling Laws",
+    "cn": "规模与扩展规律",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:dbb11d3bbe62fc551f7d",
+    "name": "Data Efficiency Gap",
+    "parent_id": "parent:f52c4ff2732f7f3ea039",
+    "parent": "Training Data",
+    "cn": "训练数据",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:a7d8a37d889a38e2384f",
+    "name": "Datacenter Capex",
+    "parent_id": "parent:a1a5fd04a178c86df3dc",
+    "parent": "AI Economics",
+    "cn": "人工智能经济",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:dbce4f1e2e883a8c5446",
+    "name": "Dense Progress Rewards",
+    "parent_id": "parent:f85d2769bba3ba882414",
+    "parent": "Reinforcement Learning",
+    "cn": "强化学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:78184a766d639f5b6d22",
+    "name": "Deployment Friction",
+    "parent_id": "parent:79e174062d1b3c0322f5",
+    "parent": "Compute Infrastructure",
+    "cn": "算力基础设施",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:21f69fc5b15adbd985c0",
+    "name": "Discrete Reasoning",
+    "parent_id": "parent:bc1667e2785620e8abc5",
+    "parent": "Reasoning Models",
+    "cn": "推理模型",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:d779aaa3e2b487602c71",
+    "name": "Distance-Weighted Entanglement",
+    "parent_id": "parent:4bcf0866568a51cb408e",
+    "parent": "Quantum Information",
+    "cn": "量子信息",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "johnschulman2"
+    ]
+  },
+  {
+    "node_id": "term:a7059d4fd02d6f05f017",
+    "name": "ECI Measurement Scale",
+    "parent_id": "parent:a87258e44a1ef5c078b1",
+    "parent": "Capability Evaluation",
+    "cn": "模型能力评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:af4cccd5c1b1999c7ea3",
+    "name": "Edge Deployment",
+    "parent_id": "parent:c3cd30bf4352426211c7",
+    "parent": "Edge Computing",
+    "cn": "端侧计算",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:8c897385fd59549b2855",
+    "name": "Edge-Cloud Hybrid System",
+    "parent_id": "parent:c3cd30bf4352426211c7",
+    "parent": "Edge Computing",
+    "cn": "端侧计算",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:0d8ca1590c90fa36a388",
+    "name": "Educational AI Objectives",
+    "parent_id": "parent:e603ebae9c68a33f56af",
+    "parent": "Agent Applications",
+    "cn": "智能体应用",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:cc8ce347cf068e3efc95",
+    "name": "Egocentric RGB-D Perception",
+    "parent_id": "parent:da62f93616fbeb1c9b23",
+    "parent": "Spatial Perception",
+    "cn": "空间感知",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:dedb21bb58475d7a48fc",
+    "name": "Egocentric Vision",
+    "parent_id": "parent:da62f93616fbeb1c9b23",
+    "parent": "Spatial Perception",
+    "cn": "空间感知",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:7c0953c15583e2e2d0bc",
+    "name": "Egocentric Vision Reactive Catching",
+    "parent_id": "parent:a842ad6350e6aeb0bd08",
+    "parent": "Robot Control",
+    "cn": "机器人控制",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:ead92a578534b3e3d617",
+    "name": "Elliptic Curve Cryptography",
+    "parent_id": "parent:f4127adc03defe383246",
+    "parent": "Information Security",
+    "cn": "信息安全",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:18994331f5d8688e5aeb",
+    "name": "Embodied Intelligence",
+    "parent_id": "parent:4d77e4266cbd4e7c24fd",
+    "parent": "Embodied Intelligence",
+    "cn": "具身智能",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:d467eb8c1fb4cc952a24",
+    "name": "Empirical Decision Testing",
+    "parent_id": "parent:e603ebae9c68a33f56af",
+    "parent": "Agent Applications",
+    "cn": "智能体应用",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:60e020eea9ac02c10865",
+    "name": "End-to-End Model",
+    "parent_id": "parent:2e4f1b2b779171d449c0",
+    "parent": "Model Architectures",
+    "cn": "模型架构",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:fd336da09acf0f3f0466",
+    "name": "Error Rate Halving Time",
+    "parent_id": "parent:a87258e44a1ef5c078b1",
+    "parent": "Capability Evaluation",
+    "cn": "模型能力评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:009e79fd2b8ab00e7e3c",
+    "name": "Euclidean Tensor Geometry",
+    "parent_id": "parent:4bcf0866568a51cb408e",
+    "parent": "Quantum Information",
+    "cn": "量子信息",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "johnschulman2"
+    ]
+  },
+  {
+    "node_id": "term:3574788a3c8faa18b8a5",
+    "name": "Evaluation Cost Efficiency",
+    "parent_id": "parent:57d6945ca8ee52bbf87d",
+    "parent": "Agent Evaluation",
+    "cn": "智能体评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:9502957dd9018fc1fec4",
+    "name": "External Resource Injection",
+    "parent_id": "parent:a8e509dff1a4ac47a35d",
+    "parent": "Research Economics",
+    "cn": "科研效率与成本",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:f81d24d9282165e27cf9",
+    "name": "Far Transfer",
+    "parent_id": "parent:77a9515d7309ffc1b511",
+    "parent": "Learning Generalization",
+    "cn": "学习与泛化",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:e774a244a3e8e98e1fa0",
+    "name": "Formal Code Analysis Agents",
+    "parent_id": "parent:b9237f2b022b5af1570c",
+    "parent": "Formal Verification",
+    "cn": "形式化验证",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:0827b4f7fa2b4788dc67",
+    "name": "Formal Proof Assistants",
+    "parent_id": "parent:48a76e4e1c92dec2085e",
+    "parent": "Theorem Proving",
+    "cn": "定理证明",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:3eef843f3bd2280e12fa",
+    "name": "Formal Software Verification",
+    "parent_id": "parent:b9237f2b022b5af1570c",
+    "parent": "Formal Verification",
+    "cn": "形式化验证",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:945821e183d477cfe845",
+    "name": "Formal Verification",
+    "parent_id": "parent:b9237f2b022b5af1570c",
+    "parent": "Formal Verification",
+    "cn": "形式化验证",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:18e6c20d1fe08a4e5940",
+    "name": "Frontier Training Compute",
+    "parent_id": "parent:dc1719f55b5777b16134",
+    "parent": "Scaling Laws",
+    "cn": "规模与扩展规律",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:3fe1f746679b7afec34e",
+    "name": "GPT Coding Agents",
+    "parent_id": "parent:4855500b4572f7d344e9",
+    "parent": "Coding Agents",
+    "cn": "编程智能体",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:8384b2bd8da32fb26dfc",
+    "name": "GPTQ AWQ Quantization",
+    "parent_id": "parent:123c8ef138a18937067a",
+    "parent": "Model Compression",
+    "cn": "模型压缩",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:ce45c9f0c32c417b459a",
+    "name": "GPU Spot Prices",
+    "parent_id": "parent:79e174062d1b3c0322f5",
+    "parent": "Compute Infrastructure",
+    "cn": "算力基础设施",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:5ca3f4f1281d58c9c2ee",
+    "name": "General Intelligence",
+    "parent_id": "parent:8c3d768957184f909edf",
+    "parent": "Machine Intelligence",
+    "cn": "机器智能",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:bff443de00a40458b758",
+    "name": "General Reasoning Transfer",
+    "parent_id": "parent:77a9515d7309ffc1b511",
+    "parent": "Learning Generalization",
+    "cn": "学习与泛化",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:767f85bec9dadaf30668",
+    "name": "General-Purpose Agent Scaling",
+    "parent_id": "parent:102ef76177ccbf3d15f5",
+    "parent": "Agent Orchestration",
+    "cn": "智能体编排",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "kaiyinghou"
+    ]
+  },
+  {
+    "node_id": "term:7a07995d5974a3ad4cfe",
+    "name": "Generalized 3D Encoder",
+    "parent_id": "parent:da62f93616fbeb1c9b23",
+    "parent": "Spatial Perception",
+    "cn": "空间感知",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:db609070420a112bb929",
+    "name": "GitHub Account Name-Squatting",
+    "parent_id": "parent:f4127adc03defe383246",
+    "parent": "Information Security",
+    "cn": "信息安全",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:95d26d3041de1096521c",
+    "name": "Gradual Disempowerment",
+    "parent_id": "parent:644add8e79121a1c5e79",
+    "parent": "AI Safety",
+    "cn": "人工智能安全",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "tensor_rotator"
+    ]
+  },
+  {
+    "node_id": "term:c39799ddf6807997f2e8",
+    "name": "Graph Neural Libraries",
+    "parent_id": "parent:e811c7c0818c5cb11665",
+    "parent": "ML Systems",
+    "cn": "机器学习系统",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:7b719a0377b6c9d6613f",
+    "name": "Guardrail Circumvention",
+    "parent_id": "parent:644add8e79121a1c5e79",
+    "parent": "AI Safety",
+    "cn": "人工智能安全",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "johnschulman2"
+    ]
+  },
+  {
+    "node_id": "term:c86a2c0dde91f0564422",
+    "name": "Gumbel Sampling",
+    "parent_id": "parent:d93ac3f64eb05395338a",
+    "parent": "Test-Time Compute",
+    "cn": "测试时计算",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "realdanfu"
+    ]
+  },
+  {
+    "node_id": "term:da45845cda95af36b6e3",
+    "name": "HBM DRAM Production",
+    "parent_id": "parent:79e174062d1b3c0322f5",
+    "parent": "Compute Infrastructure",
+    "cn": "算力基础设施",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:0694e38946688caaa119",
+    "name": "Harness Ablation",
+    "parent_id": "parent:c7b4703b12fb44fa223b",
+    "parent": "Agent Harnesses",
+    "cn": "智能体运行框架",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:d2738994570b4bd77a37",
+    "name": "Heterogeneous Cluster Autoscaling",
+    "parent_id": "parent:79e174062d1b3c0322f5",
+    "parent": "Compute Infrastructure",
+    "cn": "算力基础设施",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "robertnishihara"
+    ]
+  },
+  {
+    "node_id": "term:88db7f37f0db9689ff70",
+    "name": "Hierarchical Robot Cognition",
+    "parent_id": "parent:4d77e4266cbd4e7c24fd",
+    "parent": "Embodied Intelligence",
+    "cn": "具身智能",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:412f6d0980cf7710618c",
+    "name": "Hierarchical Robot Control",
+    "parent_id": "parent:a842ad6350e6aeb0bd08",
+    "parent": "Robot Control",
+    "cn": "机器人控制",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:13d9d78484332134b520",
+    "name": "High-Frequency Robot Control",
+    "parent_id": "parent:a842ad6350e6aeb0bd08",
+    "parent": "Robot Control",
+    "cn": "机器人控制",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:0eaf4761211e90d0eba9",
+    "name": "High-Level Reasoning Latency",
+    "parent_id": "parent:bc1667e2785620e8abc5",
+    "parent": "Reasoning Models",
+    "cn": "推理模型",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:f8815430063d30d3da11",
+    "name": "Human Generated Data Bottleneck",
+    "parent_id": "parent:f52c4ff2732f7f3ea039",
+    "parent": "Training Data",
+    "cn": "训练数据",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:9f04181cbd70e10a5e8d",
+    "name": "Human-AI Formal Verification",
+    "parent_id": "parent:b9237f2b022b5af1570c",
+    "parent": "Formal Verification",
+    "cn": "形式化验证",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:3fa5d76a8b672841ab36",
+    "name": "Human-Guided Self-Improvement",
+    "parent_id": "parent:56c5d170d79fa7044453",
+    "parent": "Recursive Self-Improvement",
+    "cn": "递归自我改进",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "BoyuanChen0"
+    ]
+  },
+  {
+    "node_id": "term:3b280eaeae31c6f7f2ab",
+    "name": "Human-Level Generality Evaluation",
+    "parent_id": "parent:a87258e44a1ef5c078b1",
+    "parent": "Capability Evaluation",
+    "cn": "模型能力评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:00181fc84125d8764a67",
+    "name": "In-Context Safety Assessment",
+    "parent_id": "parent:644add8e79121a1c5e79",
+    "parent": "AI Safety",
+    "cn": "人工智能安全",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "javirandor"
+    ]
+  },
+  {
+    "node_id": "term:eebd078dbe25f485ebb9",
+    "name": "Inference Economics",
+    "parent_id": "parent:a1a5fd04a178c86df3dc",
+    "parent": "AI Economics",
+    "cn": "人工智能经济",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:55bc4f64f7d8516d42cf",
+    "name": "Inference Speedup",
+    "parent_id": "parent:b1806c066c2f5adcde09",
+    "parent": "Inference Efficiency",
+    "cn": "推理效率",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:4bdffe7b102ed3a57c1d",
+    "name": "Instruction Cache",
+    "parent_id": "parent:e811c7c0818c5cb11665",
+    "parent": "ML Systems",
+    "cn": "机器学习系统",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "lm_zheng"
+    ]
+  },
+  {
+    "node_id": "term:1a1a7975f7b6b81fab14",
+    "name": "Isolated Agent Chats",
+    "parent_id": "parent:93b174ffb9e4a9be2d0b",
+    "parent": "Context Engineering",
+    "cn": "上下文工程",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:9e45e44c19fbbc8185af",
+    "name": "Jagged Capability Frontier",
+    "parent_id": "parent:a87258e44a1ef5c078b1",
+    "parent": "Capability Evaluation",
+    "cn": "模型能力评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:57b0bc609876db47c57d",
+    "name": "KV Cache Memory Growth",
+    "parent_id": "parent:b1806c066c2f5adcde09",
+    "parent": "Inference Efficiency",
+    "cn": "推理效率",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "realdanfu"
+    ]
+  },
+  {
+    "node_id": "term:a64e52bb11f4fa87ac06",
+    "name": "KV Cache Streaming",
+    "parent_id": "parent:93b174ffb9e4a9be2d0b",
+    "parent": "Context Engineering",
+    "cn": "上下文工程",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "kim__minseon"
+    ]
+  },
+  {
+    "node_id": "term:53ff8654ac34c403e4f5",
+    "name": "LLM Post-Training",
+    "parent_id": "parent:f3efd8aa5135338e14f8",
+    "parent": "Post-Training Methods",
+    "cn": "后训练方法",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:9673e0af3cdf92dc3cd1",
+    "name": "LRM Code Quality",
+    "parent_id": "parent:4855500b4572f7d344e9",
+    "parent": "Coding Agents",
+    "cn": "编程智能体",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:5ef170cbce763c795dc8",
+    "name": "Large Language Models",
+    "parent_id": "parent:2e4f1b2b779171d449c0",
+    "parent": "Model Architectures",
+    "cn": "模型架构",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:d29c7037105feb2d2439",
+    "name": "Latent Token Demand",
+    "parent_id": "parent:a1a5fd04a178c86df3dc",
+    "parent": "AI Economics",
+    "cn": "人工智能经济",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:b6cce45a9e314b9907f7",
+    "name": "Lean Specs Proofs",
+    "parent_id": "parent:48a76e4e1c92dec2085e",
+    "parent": "Theorem Proving",
+    "cn": "定理证明",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:846a0ac0b2aee8b1ecf9",
+    "name": "Learning Generalization",
+    "parent_id": "parent:77a9515d7309ffc1b511",
+    "parent": "Learning Generalization",
+    "cn": "学习与泛化",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:da15b86fe0fab1a3c921",
+    "name": "Lightweight Object Grounding",
+    "parent_id": "parent:da62f93616fbeb1c9b23",
+    "parent": "Spatial Perception",
+    "cn": "空间感知",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:98c47fd2e0578ae29c19",
+    "name": "Live Throw Testing",
+    "parent_id": "parent:a842ad6350e6aeb0bd08",
+    "parent": "Robot Control",
+    "cn": "机器人控制",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:e10d6fe8b7c73901d0ba",
+    "name": "Long-Horizon Tasks",
+    "parent_id": "parent:a842ad6350e6aeb0bd08",
+    "parent": "Robot Control",
+    "cn": "机器人控制",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:48aaa38fbb346b066ddb",
+    "name": "Looped Language Models",
+    "parent_id": "parent:2e4f1b2b779171d449c0",
+    "parent": "Model Architectures",
+    "cn": "模型架构",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "realdanfu"
+    ]
+  },
+  {
+    "node_id": "term:04cdc86492d5af3295f3",
+    "name": "Lossless 12-bit Quantization",
+    "parent_id": "parent:123c8ef138a18937067a",
+    "parent": "Model Compression",
+    "cn": "模型压缩",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "realdanfu"
+    ]
+  },
+  {
+    "node_id": "term:ab35143aa3cb5b907a34",
+    "name": "Low Benchmark Scores",
+    "parent_id": "parent:57d6945ca8ee52bbf87d",
+    "parent": "Agent Evaluation",
+    "cn": "智能体评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:daf22ff892490c701ba3",
+    "name": "Low Generalization Approaches",
+    "parent_id": "parent:77a9515d7309ffc1b511",
+    "parent": "Learning Generalization",
+    "cn": "学习与泛化",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:ccc7a401e851e448be24",
+    "name": "MLX Backend",
+    "parent_id": "parent:e811c7c0818c5cb11665",
+    "parent": "ML Systems",
+    "cn": "机器学习系统",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:d71489164ae220dcfbb5",
+    "name": "Machine-Code Formal Verification",
+    "parent_id": "parent:b9237f2b022b5af1570c",
+    "parent": "Formal Verification",
+    "cn": "形式化验证",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:898fe6c5fa88096c43f5",
+    "name": "Manual Coding",
+    "parent_id": "parent:dd7806c6d3a20b248454",
+    "parent": "Software Engineering",
+    "cn": "软件工程",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:2a172fd1bcbcc01f2cd0",
+    "name": "Math Code Capability",
+    "parent_id": "parent:bc1667e2785620e8abc5",
+    "parent": "Reasoning Models",
+    "cn": "推理模型",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:a3d87457dbf1d424d483",
+    "name": "Mathematical Reasoning AI",
+    "parent_id": "parent:48a76e4e1c92dec2085e",
+    "parent": "Theorem Proving",
+    "cn": "定理证明",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:f93472c2cb4ba1b09cc5",
+    "name": "Mean-Payoff Games",
+    "parent_id": "parent:2a718a706a55c01ce041",
+    "parent": "Theoretical Computer Science",
+    "cn": "理论计算机科学",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:1556e55c0a1ac39a5ee5",
+    "name": "Mega Kernel",
+    "parent_id": "parent:b1806c066c2f5adcde09",
+    "parent": "Inference Efficiency",
+    "cn": "推理效率",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "lm_zheng"
+    ]
+  },
+  {
+    "node_id": "term:43e6e50395bb30d3d5b1",
+    "name": "Minimal Shell Harness",
+    "parent_id": "parent:c7b4703b12fb44fa223b",
+    "parent": "Agent Harnesses",
+    "cn": "智能体运行框架",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:f4a9e8c3fcafd3683fd6",
+    "name": "Model Architectures",
+    "parent_id": "parent:2e4f1b2b779171d449c0",
+    "parent": "Model Architectures",
+    "cn": "模型架构",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:12c072b49e6fba1dac96",
+    "name": "Model Integration",
+    "parent_id": "parent:2e4f1b2b779171d449c0",
+    "parent": "Model Architectures",
+    "cn": "模型架构",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "yanndubs"
+    ]
+  },
+  {
+    "node_id": "term:c34096668467b4396e05",
+    "name": "Model Interpolation",
+    "parent_id": "parent:77a9515d7309ffc1b511",
+    "parent": "Learning Generalization",
+    "cn": "学习与泛化",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:c1a3fdf85455442341d7",
+    "name": "Model Jailbreaking",
+    "parent_id": "parent:644add8e79121a1c5e79",
+    "parent": "AI Safety",
+    "cn": "人工智能安全",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "javirandor"
+    ]
+  },
+  {
+    "node_id": "term:00405dd74d95e9221b63",
+    "name": "Model Self-Retrospection",
+    "parent_id": "parent:56c5d170d79fa7044453",
+    "parent": "Recursive Self-Improvement",
+    "cn": "递归自我改进",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "kim__minseon"
+    ]
+  },
+  {
+    "node_id": "term:5901ad6edaf71e448983",
+    "name": "Model Self-Verification",
+    "parent_id": "parent:56c5d170d79fa7044453",
+    "parent": "Recursive Self-Improvement",
+    "cn": "递归自我改进",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "kim__minseon"
+    ]
+  },
+  {
+    "node_id": "term:04bc4e357d4ef584c75f",
+    "name": "Moravec Paradox",
+    "parent_id": "parent:4d77e4266cbd4e7c24fd",
+    "parent": "Embodied Intelligence",
+    "cn": "具身智能",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:60d3008d826c2ef412f5",
+    "name": "Mu-Calculus Model Checking",
+    "parent_id": "parent:b9237f2b022b5af1570c",
+    "parent": "Formal Verification",
+    "cn": "形式化验证",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:0adb73bbdb02e82f7f0f",
+    "name": "Multi-Agent Coordination",
+    "parent_id": "parent:102ef76177ccbf3d15f5",
+    "parent": "Agent Orchestration",
+    "cn": "智能体编排",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:adb8419b814926bac696",
+    "name": "Multi-Agent Systems",
+    "parent_id": "parent:102ef76177ccbf3d15f5",
+    "parent": "Agent Orchestration",
+    "cn": "智能体编排",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:0d43f33f8b1d6f2763d9",
+    "name": "Multi-Timescale Learning",
+    "parent_id": "parent:41ed8ce5f7442d59a8a3",
+    "parent": "Continual Learning",
+    "cn": "持续学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:79cd9b91412e1f551f0c",
+    "name": "Multimodal Models",
+    "parent_id": "parent:22ff91ca03c1098164a7",
+    "parent": "Multimodal Learning",
+    "cn": "多模态学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "robertnishihara"
+    ]
+  },
+  {
+    "node_id": "term:201021664f5da8c2d9e4",
+    "name": "Native 3D Flow Matching",
+    "parent_id": "parent:24480ce449f2e9e76360",
+    "parent": "Generative Media",
+    "cn": "生成式媒体",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:bc094f419ac0e30a704c",
+    "name": "Native 3D Representation",
+    "parent_id": "parent:da62f93616fbeb1c9b23",
+    "parent": "Spatial Perception",
+    "cn": "空间感知",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:24c1c23cbba163b72dd8",
+    "name": "Native 3D Understanding",
+    "parent_id": "parent:da62f93616fbeb1c9b23",
+    "parent": "Spatial Perception",
+    "cn": "空间感知",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:3cf9bdb45f5549c65d24",
+    "name": "Near Transfer",
+    "parent_id": "parent:77a9515d7309ffc1b511",
+    "parent": "Learning Generalization",
+    "cn": "学习与泛化",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:59f36d5cbe6c43a56eba",
+    "name": "Next-Token Prediction",
+    "parent_id": "parent:2e4f1b2b779171d449c0",
+    "parent": "Model Architectures",
+    "cn": "模型架构",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:c158ee06b73c317bfa91",
+    "name": "Non-Generalizing Math Skill Acquisition",
+    "parent_id": "parent:77a9515d7309ffc1b511",
+    "parent": "Learning Generalization",
+    "cn": "学习与泛化",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:ec8be5c3a9fbfe9b3a36",
+    "name": "Offline Experience Mining",
+    "parent_id": "parent:41ed8ce5f7442d59a8a3",
+    "parent": "Continual Learning",
+    "cn": "持续学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:73bcb5773d9497aa85dd",
+    "name": "Offline Monitoring",
+    "parent_id": "parent:644add8e79121a1c5e79",
+    "parent": "AI Safety",
+    "cn": "人工智能安全",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "johnschulman2"
+    ]
+  },
+  {
+    "node_id": "term:bb73d6aed1a3915d64e9",
+    "name": "Onboard Compute",
+    "parent_id": "parent:c3cd30bf4352426211c7",
+    "parent": "Edge Computing",
+    "cn": "端侧计算",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:3419e332ccfff5882817",
+    "name": "Online Model Adaptation",
+    "parent_id": "parent:8c3d768957184f909edf",
+    "parent": "Machine Intelligence",
+    "cn": "机器智能",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:2d4a50fe29ebff0846fd",
+    "name": "Online Situation Modeling",
+    "parent_id": "parent:bc1667e2785620e8abc5",
+    "parent": "Reasoning Models",
+    "cn": "推理模型",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:88a5c4e0f65ada8d768a",
+    "name": "Open Science",
+    "parent_id": "parent:c75faa1b1d51fbb45b4f",
+    "parent": "Open Research",
+    "cn": "开放研究",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "drfeifei"
+    ]
+  },
+  {
+    "node_id": "term:d48f10228a4625d80288",
+    "name": "Open VLA Release",
+    "parent_id": "parent:c75faa1b1d51fbb45b4f",
+    "parent": "Open Research",
+    "cn": "开放研究",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:113ba4788e6e769b3f49",
+    "name": "Open Vision-Language Model",
+    "parent_id": "parent:c75faa1b1d51fbb45b4f",
+    "parent": "Open Research",
+    "cn": "开放研究",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:0521b49ac2bba66a0c17",
+    "name": "Open-Source Progress",
+    "parent_id": "parent:c75faa1b1d51fbb45b4f",
+    "parent": "Open Research",
+    "cn": "开放研究",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:58b8a76e7c4a1771cd86",
+    "name": "Output Token Limit",
+    "parent_id": "parent:2e4f1b2b779171d449c0",
+    "parent": "Model Architectures",
+    "cn": "模型架构",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "kaiyinghou"
+    ]
+  },
+  {
+    "node_id": "term:0365fc2b67e33eedb968",
+    "name": "Overly Specific Tests",
+    "parent_id": "parent:f8553a402568ab68c735",
+    "parent": "Software Testing",
+    "cn": "软件测试与评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:0d4c77ce57bf27ff46ed",
+    "name": "Parity Games",
+    "parent_id": "parent:2a718a706a55c01ce041",
+    "parent": "Theoretical Computer Science",
+    "cn": "理论计算机科学",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:ec5bddc0f08774b05ee6",
+    "name": "Partial Resolution Metric",
+    "parent_id": "parent:f8553a402568ab68c735",
+    "parent": "Software Testing",
+    "cn": "软件测试与评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:511ad28c051f4df8d22d",
+    "name": "Per-Role Agent Context",
+    "parent_id": "parent:93b174ffb9e4a9be2d0b",
+    "parent": "Context Engineering",
+    "cn": "上下文工程",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:88dd6ff2174b8e594b6a",
+    "name": "Physical Task Hallucination",
+    "parent_id": "parent:4d77e4266cbd4e7c24fd",
+    "parent": "Embodied Intelligence",
+    "cn": "具身智能",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:4558f680e9c793d644c7",
+    "name": "Physical Turing Test",
+    "parent_id": "parent:4d77e4266cbd4e7c24fd",
+    "parent": "Embodied Intelligence",
+    "cn": "具身智能",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:115a90b0fd9fac3ff243",
+    "name": "Pivotal Act",
+    "parent_id": "parent:644add8e79121a1c5e79",
+    "parent": "AI Safety",
+    "cn": "人工智能安全",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "kaiyinghou"
+    ]
+  },
+  {
+    "node_id": "term:594fdf0aba52e3a9c9c5",
+    "name": "Pluggable Backend",
+    "parent_id": "parent:e811c7c0818c5cb11665",
+    "parent": "ML Systems",
+    "cn": "机器学习系统",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:532e27d256ec41943c2e",
+    "name": "Polymorphic Inference",
+    "parent_id": "parent:b1806c066c2f5adcde09",
+    "parent": "Inference Efficiency",
+    "cn": "推理效率",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": null,
+    "handles": [
+      "realdanfu"
+    ]
+  },
+  {
+    "node_id": "term:831f40fc726e688ce28d",
+    "name": "Preventable Code Bugs",
+    "parent_id": "parent:77cfb60ad22efa7f46ba",
+    "parent": "Bug Detection",
+    "cn": "缺陷发现",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:11fa4683d70a031fb53c",
+    "name": "Product Application Evaluation",
+    "parent_id": "parent:e603ebae9c68a33f56af",
+    "parent": "Agent Applications",
+    "cn": "智能体应用",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:deea7a9e5ad37578d68a",
+    "name": "Production System Migration",
+    "parent_id": "parent:e811c7c0818c5cb11665",
+    "parent": "ML Systems",
+    "cn": "机器学习系统",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:306528a16fd8a8603804",
+    "name": "Programming Cognition",
+    "parent_id": "parent:8c3d768957184f909edf",
+    "parent": "Machine Intelligence",
+    "cn": "机器智能",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:64e150cdb62249fe5303",
+    "name": "Propaganda Techniques",
+    "parent_id": "parent:644add8e79121a1c5e79",
+    "parent": "AI Safety",
+    "cn": "人工智能安全",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:e2683dbdc98696b3cacf",
+    "name": "Public AI Oversight",
+    "parent_id": "parent:3b70c0f3bdd6d764c6ca",
+    "parent": "AI Governance",
+    "cn": "人工智能治理",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "drfeifei"
+    ]
+  },
+  {
+    "node_id": "term:953044897a08dcf56b0a",
+    "name": "Quantum Entanglement",
+    "parent_id": "parent:4bcf0866568a51cb408e",
+    "parent": "Quantum Information",
+    "cn": "量子信息",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "johnschulman2"
+    ]
+  },
+  {
+    "node_id": "term:48b0df034a5bc3763b0f",
+    "name": "Question Answering Data",
+    "parent_id": "parent:f52c4ff2732f7f3ea039",
+    "parent": "Training Data",
+    "cn": "训练数据",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:058ec7ae8127ebc21138",
+    "name": "RGB-D History Representation Learning",
+    "parent_id": "parent:e391b2c2a97fffe50213",
+    "parent": "Robot Learning",
+    "cn": "机器人学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:73cbda1eaee9568e5c35",
+    "name": "ROI Analysis",
+    "parent_id": "parent:a1a5fd04a178c86df3dc",
+    "parent": "AI Economics",
+    "cn": "人工智能经济",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:4bb88bb70ba71d11fefc",
+    "name": "Reactive Visuomotor Control",
+    "parent_id": "parent:a842ad6350e6aeb0bd08",
+    "parent": "Robot Control",
+    "cn": "机器人控制",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:4726a5660bb640224992",
+    "name": "Real Robot Policy Deployment",
+    "parent_id": "parent:a842ad6350e6aeb0bd08",
+    "parent": "Robot Control",
+    "cn": "机器人控制",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:c0f39f8e9f606975d1ec",
+    "name": "Real-Time Multimodal Interaction",
+    "parent_id": "parent:22ff91ca03c1098164a7",
+    "parent": "Multimodal Learning",
+    "cn": "多模态学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "johnschulman2"
+    ]
+  },
+  {
+    "node_id": "term:faac1e9b7dfc814b4181",
+    "name": "Real-World Bug Resolution",
+    "parent_id": "parent:dd7806c6d3a20b248454",
+    "parent": "Software Engineering",
+    "cn": "软件工程",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:e72cd375cbbad600c4c6",
+    "name": "Real-World Feedback",
+    "parent_id": "parent:8c3d768957184f909edf",
+    "parent": "Machine Intelligence",
+    "cn": "机器智能",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:0433941591fa94abcb38",
+    "name": "Real-to-Sim-to-Real Data",
+    "parent_id": "parent:f52c4ff2732f7f3ea039",
+    "parent": "Training Data",
+    "cn": "训练数据",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:e337a712095d628114c9",
+    "name": "Reasoning Chain Generation",
+    "parent_id": "parent:bc1667e2785620e8abc5",
+    "parent": "Reasoning Models",
+    "cn": "推理模型",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:3746c0338745380faf21",
+    "name": "Reasoning Effort Parameter",
+    "parent_id": "parent:d93ac3f64eb05395338a",
+    "parent": "Test-Time Compute",
+    "cn": "测试时计算",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:0b43b1c02721cb271322",
+    "name": "Reasoning Model Inference Latency",
+    "parent_id": "parent:bc1667e2785620e8abc5",
+    "parent": "Reasoning Models",
+    "cn": "推理模型",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:27f6bdb4fba0e2b383cb",
+    "name": "Reasoning Performance Bottleneck",
+    "parent_id": "parent:bc1667e2785620e8abc5",
+    "parent": "Reasoning Models",
+    "cn": "推理模型",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:f59b6fec6b8ad4a36881",
+    "name": "Recursive Self-Improvement Bottleneck",
+    "parent_id": "parent:56c5d170d79fa7044453",
+    "parent": "Recursive Self-Improvement",
+    "cn": "递归自我改进",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:f6467e674b5d6fce7ae3",
+    "name": "Recursive Self-Improvement Evaluation",
+    "parent_id": "parent:56c5d170d79fa7044453",
+    "parent": "Recursive Self-Improvement",
+    "cn": "递归自我改进",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:ca10f4db9727242d9fa5",
+    "name": "Regression Test Coverage",
+    "parent_id": "parent:f8553a402568ab68c735",
+    "parent": "Software Testing",
+    "cn": "软件测试与评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:2deadc383df551bfd8ee",
+    "name": "Reinforcement Learning",
+    "parent_id": "parent:f85d2769bba3ba882414",
+    "parent": "Reinforcement Learning",
+    "cn": "强化学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "kim__minseon"
+    ]
+  },
+  {
+    "node_id": "term:78806634628ddc8f3ddb",
+    "name": "Replicable AI Researchers",
+    "parent_id": "parent:a1a5fd04a178c86df3dc",
+    "parent": "AI Economics",
+    "cn": "人工智能经济",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "tensor_rotator"
+    ]
+  },
+  {
+    "node_id": "term:9fd756c44b0fd1ec92ab",
+    "name": "Repository-Only Bug Discovery",
+    "parent_id": "parent:77cfb60ad22efa7f46ba",
+    "parent": "Bug Detection",
+    "cn": "缺陷发现",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:e7d01172e045b092c3d9",
+    "name": "Research Costs",
+    "parent_id": "parent:a8e509dff1a4ac47a35d",
+    "parent": "Research Economics",
+    "cn": "科研效率与成本",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "tensor_rotator"
+    ]
+  },
+  {
+    "node_id": "term:134c3b56205ecf46b023",
+    "name": "Research Investment",
+    "parent_id": "parent:a8e509dff1a4ac47a35d",
+    "parent": "Research Economics",
+    "cn": "科研效率与成本",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "tensor_rotator"
+    ]
+  },
+  {
+    "node_id": "term:26d80aa82809ffa6d160",
+    "name": "Research Transparency",
+    "parent_id": "parent:c75faa1b1d51fbb45b4f",
+    "parent": "Open Research",
+    "cn": "开放研究",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "johnschulman2"
+    ]
+  },
+  {
+    "node_id": "term:3741602f755af4221f85",
+    "name": "Resource Loop Closure",
+    "parent_id": "parent:a8e509dff1a4ac47a35d",
+    "parent": "Research Economics",
+    "cn": "科研效率与成本",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:11ed9aec9a2078bb612c",
+    "name": "Robot Box Catching Reliability",
+    "parent_id": "parent:a842ad6350e6aeb0bd08",
+    "parent": "Robot Control",
+    "cn": "机器人控制",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:cf30cbfb4efe78d252bd",
+    "name": "Robot Skill Library",
+    "parent_id": "parent:e391b2c2a97fffe50213",
+    "parent": "Robot Learning",
+    "cn": "机器人学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:0ac5f7cd2f23427d2846",
+    "name": "Robotic Systems",
+    "parent_id": "parent:e391b2c2a97fffe50213",
+    "parent": "Robot Learning",
+    "cn": "机器人学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "BoyuanChen0"
+    ]
+  },
+  {
+    "node_id": "term:fbaa9aefa669af82cd15",
+    "name": "Robotics Data Engine",
+    "parent_id": "parent:e391b2c2a97fffe50213",
+    "parent": "Robot Learning",
+    "cn": "机器人学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:cc78061cd01bf9b6a74e",
+    "name": "Robotics Scaling",
+    "parent_id": "parent:e391b2c2a97fffe50213",
+    "parent": "Robot Learning",
+    "cn": "机器人学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:2a7387e19b0c5d268fae",
+    "name": "Role-Based Agent Organization",
+    "parent_id": "parent:102ef76177ccbf3d15f5",
+    "parent": "Agent Orchestration",
+    "cn": "智能体编排",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:fda2fc5ccda72932c0ec",
+    "name": "Rubric Scoring",
+    "parent_id": "parent:57d6945ca8ee52bbf87d",
+    "parent": "Agent Evaluation",
+    "cn": "智能体评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:70471085f07c53262444",
+    "name": "Safety Routing",
+    "parent_id": "parent:ef0eb0c0f6be1b333bde",
+    "parent": "Model Alignment",
+    "cn": "模型对齐",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "kim__minseon"
+    ]
+  },
+  {
+    "node_id": "term:4b34315c276e1ea0cf86",
+    "name": "Sandbagging Behavior",
+    "parent_id": "parent:644add8e79121a1c5e79",
+    "parent": "AI Safety",
+    "cn": "人工智能安全",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "johnschulman2"
+    ]
+  },
+  {
+    "node_id": "term:aeeb1446b1f4f8df40c9",
+    "name": "Scalable Methods",
+    "parent_id": "parent:dc1719f55b5777b16134",
+    "parent": "Scaling Laws",
+    "cn": "规模与扩展规律",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:c6746f737ce32237c079",
+    "name": "Scale-Dependent Efficiency Gains",
+    "parent_id": "parent:dc1719f55b5777b16134",
+    "parent": "Scaling Laws",
+    "cn": "规模与扩展规律",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "kaiyinghou"
+    ]
+  },
+  {
+    "node_id": "term:aa64dce9791cf9f63525",
+    "name": "Scaling Curves",
+    "parent_id": "parent:dc1719f55b5777b16134",
+    "parent": "Scaling Laws",
+    "cn": "规模与扩展规律",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:8f86537ffd86291a32bb",
+    "name": "Search-Guided Sampling",
+    "parent_id": "parent:d93ac3f64eb05395338a",
+    "parent": "Test-Time Compute",
+    "cn": "测试时计算",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:87fff8fe7533a4e745ea",
+    "name": "Secp256k1 Curve",
+    "parent_id": "parent:f4127adc03defe383246",
+    "parent": "Information Security",
+    "cn": "信息安全",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:92fb0871e442f1ea4a07",
+    "name": "Separation Logic",
+    "parent_id": "parent:b9237f2b022b5af1570c",
+    "parent": "Formal Verification",
+    "cn": "形式化验证",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:84074351a865c1e71c22",
+    "name": "Single Agent Performance",
+    "parent_id": "parent:57d6945ca8ee52bbf87d",
+    "parent": "Agent Evaluation",
+    "cn": "智能体评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:1fc5adc8c9e9f30802f4",
+    "name": "Software Engineering",
+    "parent_id": "parent:dd7806c6d3a20b248454",
+    "parent": "Software Engineering",
+    "cn": "软件工程",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:4dad6e92e26bd98bd68b",
+    "name": "Software Engineering Automation",
+    "parent_id": "parent:dd7806c6d3a20b248454",
+    "parent": "Software Engineering",
+    "cn": "软件工程",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:10bcad8b4bb42b1d6fae",
+    "name": "Software Specification",
+    "parent_id": "parent:b9237f2b022b5af1570c",
+    "parent": "Formal Verification",
+    "cn": "形式化验证",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:a96ff47c86cc0d6a3849",
+    "name": "Spatial Intelligence",
+    "parent_id": "parent:da62f93616fbeb1c9b23",
+    "parent": "Spatial Perception",
+    "cn": "空间感知",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:ef3a2c6772f054200714",
+    "name": "Spatial Reasoning",
+    "parent_id": "parent:da62f93616fbeb1c9b23",
+    "parent": "Spatial Perception",
+    "cn": "空间感知",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:21139ee263baee6e24b7",
+    "name": "Spatial Transfer Failure",
+    "parent_id": "parent:77a9515d7309ffc1b511",
+    "parent": "Learning Generalization",
+    "cn": "学习与泛化",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:8b79239e2ef4b15cc759",
+    "name": "Specification Loopholes",
+    "parent_id": "parent:b9237f2b022b5af1570c",
+    "parent": "Formal Verification",
+    "cn": "形式化验证",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:37736cb5cb7d84e48675",
+    "name": "Static Input-Output Programs",
+    "parent_id": "parent:2e4f1b2b779171d449c0",
+    "parent": "Model Architectures",
+    "cn": "模型架构",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:085b748fc90cd670c0af",
+    "name": "Subagent Orchestration",
+    "parent_id": "parent:102ef76177ccbf3d15f5",
+    "parent": "Agent Orchestration",
+    "cn": "智能体编排",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:7f6979e6b4d72329e71c",
+    "name": "Supplementary Appendix Material",
+    "parent_id": "parent:c75faa1b1d51fbb45b4f",
+    "parent": "Open Research",
+    "cn": "开放研究",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:990e39ce1a6964d39cbd",
+    "name": "Symbol Grounding",
+    "parent_id": "parent:8c3d768957184f909edf",
+    "parent": "Machine Intelligence",
+    "cn": "机器智能",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:bb112305b1702f31dc67",
+    "name": "Symbolic Affinity",
+    "parent_id": "parent:8c3d768957184f909edf",
+    "parent": "Machine Intelligence",
+    "cn": "机器智能",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:479ebbabdc4519adfcf6",
+    "name": "Symbolic Learning",
+    "parent_id": "parent:77a9515d7309ffc1b511",
+    "parent": "Learning Generalization",
+    "cn": "学习与泛化",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:b64a677e07811e5bedea",
+    "name": "Symbolic Tool Use",
+    "parent_id": "parent:c7b4703b12fb44fa223b",
+    "parent": "Agent Harnesses",
+    "cn": "智能体运行框架",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:e5b2cc34bb16e9a728a0",
+    "name": "TLS 1.3 Client Verification",
+    "parent_id": "parent:b9237f2b022b5af1570c",
+    "parent": "Formal Verification",
+    "cn": "形式化验证",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "swarat"
+    ]
+  },
+  {
+    "node_id": "term:ca1cfb38dd9607c0d9e7",
+    "name": "Tactile Sensing",
+    "parent_id": "parent:e391b2c2a97fffe50213",
+    "parent": "Robot Learning",
+    "cn": "机器人学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "BoyuanChen0"
+    ]
+  },
+  {
+    "node_id": "term:a59734ec2c17ab5f8309",
+    "name": "Ternary Dense Layers",
+    "parent_id": "parent:123c8ef138a18937067a",
+    "parent": "Model Compression",
+    "cn": "模型压缩",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:d8235eaf439d6f428136",
+    "name": "Test Set Regression",
+    "parent_id": "parent:f8553a402568ab68c735",
+    "parent": "Software Testing",
+    "cn": "软件测试与评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:b969e3f700434706247d",
+    "name": "Test-Time Compute",
+    "parent_id": "parent:d93ac3f64eb05395338a",
+    "parent": "Test-Time Compute",
+    "cn": "测试时计算",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:512864441801ed37e56d",
+    "name": "Test-Time Search",
+    "parent_id": "parent:d93ac3f64eb05395338a",
+    "parent": "Test-Time Compute",
+    "cn": "测试时计算",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:683b702a2cf728b3e0dd",
+    "name": "Theorem Proving",
+    "parent_id": "parent:48a76e4e1c92dec2085e",
+    "parent": "Theorem Proving",
+    "cn": "定理证明",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:68d26b170b4aa1136991",
+    "name": "Tiered Model Access",
+    "parent_id": "parent:3b70c0f3bdd6d764c6ca",
+    "parent": "AI Governance",
+    "cn": "人工智能治理",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "drfeifei"
+    ]
+  },
+  {
+    "node_id": "term:8f3a7204cfd27c08fe1a",
+    "name": "Timestamped Video Captioning",
+    "parent_id": "parent:e391b2c2a97fffe50213",
+    "parent": "Robot Learning",
+    "cn": "机器人学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:fc6e454a0093a1712946",
+    "name": "Token Efficiency",
+    "parent_id": "parent:b1806c066c2f5adcde09",
+    "parent": "Inference Efficiency",
+    "cn": "推理效率",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "tensor_rotator"
+    ]
+  },
+  {
+    "node_id": "term:0f9aee362b00a52349dc",
+    "name": "Token Spending ROI",
+    "parent_id": "parent:a1a5fd04a178c86df3dc",
+    "parent": "AI Economics",
+    "cn": "人工智能经济",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:c9e3eea8c12fb134af8c",
+    "name": "Training Data Contamination",
+    "parent_id": "parent:f52c4ff2732f7f3ea039",
+    "parent": "Training Data",
+    "cn": "训练数据",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:bf234ba92a12d0a444ea",
+    "name": "Training Inference Comparison",
+    "parent_id": "parent:e811c7c0818c5cb11665",
+    "parent": "ML Systems",
+    "cn": "机器学习系统",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:374892e14fdf11d65a6c",
+    "name": "Training Inference Compute Share",
+    "parent_id": "parent:a1a5fd04a178c86df3dc",
+    "parent": "AI Economics",
+    "cn": "人工智能经济",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:20d5b27daa1a02d25e63",
+    "name": "Training Stage Comparison",
+    "parent_id": "parent:f3efd8aa5135338e14f8",
+    "parent": "Post-Training Methods",
+    "cn": "后训练方法",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:57c0252e466ae64d82b4",
+    "name": "Transductive Inductive Paradigm Shift",
+    "parent_id": "parent:77a9515d7309ffc1b511",
+    "parent": "Learning Generalization",
+    "cn": "学习与泛化",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:605a0ea37c8813c27ff6",
+    "name": "Transformer Architecture",
+    "parent_id": "parent:2e4f1b2b779171d449c0",
+    "parent": "Model Architectures",
+    "cn": "模型架构",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "active",
+    "reason": "seed",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:d05e7eca966cfacb27b9",
+    "name": "Typo Recovery",
+    "parent_id": "parent:57d6945ca8ee52bbf87d",
+    "parent": "Agent Evaluation",
+    "cn": "智能体评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:d592662bffbcfabf44fb",
+    "name": "Ultra-Low-Bit Quantization",
+    "parent_id": "parent:123c8ef138a18937067a",
+    "parent": "Model Compression",
+    "cn": "模型压缩",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:ffe2983e23a5caa59ff5",
+    "name": "Unified Robot Cognition",
+    "parent_id": "parent:4d77e4266cbd4e7c24fd",
+    "parent": "Embodied Intelligence",
+    "cn": "具身智能",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:543fdbb00067016beac1",
+    "name": "Unit Testing",
+    "parent_id": "parent:f8553a402568ab68c735",
+    "parent": "Software Testing",
+    "cn": "软件测试与评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:4dfba15ca149e374393a",
+    "name": "Unsafe Model Knowledge Retention",
+    "parent_id": "parent:ef0eb0c0f6be1b333bde",
+    "parent": "Model Alignment",
+    "cn": "模型对齐",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "kim__minseon"
+    ]
+  },
+  {
+    "node_id": "term:9a79fa15d523a5fe0068",
+    "name": "Upstream Validated Bugs",
+    "parent_id": "parent:77cfb60ad22efa7f46ba",
+    "parent": "Bug Detection",
+    "cn": "缺陷发现",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:7b357b7c4962fb752b06",
+    "name": "VLA Architecture Choices",
+    "parent_id": "parent:e391b2c2a97fffe50213",
+    "parent": "Robot Learning",
+    "cn": "机器人学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:9f7e1db50f298f555daa",
+    "name": "VLA Visual Training",
+    "parent_id": "parent:e391b2c2a97fffe50213",
+    "parent": "Robot Learning",
+    "cn": "机器人学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:531cbe54cdf6c28b1d4e",
+    "name": "Verifiable Reward Learning",
+    "parent_id": "parent:f85d2769bba3ba882414",
+    "parent": "Reinforcement Learning",
+    "cn": "强化学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:31de2ac03e181e9d4cb5",
+    "name": "Visible Tests",
+    "parent_id": "parent:f8553a402568ab68c735",
+    "parent": "Software Testing",
+    "cn": "软件测试与评测",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "klieret"
+    ]
+  },
+  {
+    "node_id": "term:1aff9a740e7771e9f61e",
+    "name": "Vision-Based Motion Planning",
+    "parent_id": "parent:a842ad6350e6aeb0bd08",
+    "parent": "Robot Control",
+    "cn": "机器人控制",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:8b6a002a55dde7d76476",
+    "name": "Visually Grounded Whole-Body Control",
+    "parent_id": "parent:a842ad6350e6aeb0bd08",
+    "parent": "Robot Control",
+    "cn": "机器人控制",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:225cd2d5e6a300b6fc1c",
+    "name": "Vulnerable Cryptocurrency Wallets",
+    "parent_id": "parent:f4127adc03defe383246",
+    "parent": "Information Security",
+    "cn": "信息安全",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "fchollet"
+    ]
+  },
+  {
+    "node_id": "term:b4452b46850552f3a3a1",
+    "name": "Whole-Body Catching Reinforcement Learning",
+    "parent_id": "parent:a842ad6350e6aeb0bd08",
+    "parent": "Robot Control",
+    "cn": "机器人控制",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:b0d3cec73bbbf1b988d9",
+    "name": "Whole-Body Humanoid Catching",
+    "parent_id": "parent:a842ad6350e6aeb0bd08",
+    "parent": "Robot Control",
+    "cn": "机器人控制",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  },
+  {
+    "node_id": "term:ee8dbecd308d14493ebb",
+    "name": "Whole-Body Intelligence",
+    "parent_id": "parent:4d77e4266cbd4e7c24fd",
+    "parent": "Embodied Intelligence",
+    "cn": "具身智能",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:5a83240567f605140d0a",
+    "name": "World Action Model",
+    "parent_id": "parent:6b37aa05121fc7f7d6a6",
+    "parent": "World Models",
+    "cn": "世界模型",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "DrJimFan"
+    ]
+  },
+  {
+    "node_id": "term:449f4bedc717ac7a3722",
+    "name": "World Models",
+    "parent_id": "parent:6b37aa05121fc7f7d6a6",
+    "parent": "World Models",
+    "cn": "世界模型",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "drfeifei"
+    ]
+  },
+  {
+    "node_id": "term:437616e19b779d929f7a",
+    "name": "Zero Reward Rollouts",
+    "parent_id": "parent:e391b2c2a97fffe50213",
+    "parent": "Robot Learning",
+    "cn": "机器人学习",
+    "terms": 1,
+    "sources": 1,
+    "authors": 1,
+    "conversations": 1,
+    "records": 1,
+    "evidence": 1,
+    "status": "candidate",
+    "reason": "pending",
+    "threshold_at": null,
+    "handles": [
+      "weikaih04"
+    ]
+  }
+]

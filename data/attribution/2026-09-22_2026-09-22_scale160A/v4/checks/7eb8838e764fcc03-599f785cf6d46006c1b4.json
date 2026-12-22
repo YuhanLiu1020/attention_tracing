@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-21T14:55:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 619,
+    "completion_tokens": 48,
+    "total_tokens": 667,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 235
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "context"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "FAIR",
+        "In 2013, I joined Facebook and created FAIR (while remaining at NYU part time)."
+      ],
+      [
+        2,
+        "context"
+      ]
+    ]
+  }
+}

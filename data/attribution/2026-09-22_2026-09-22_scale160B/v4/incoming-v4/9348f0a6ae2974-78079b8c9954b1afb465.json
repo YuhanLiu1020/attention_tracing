@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:05:40Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1942,
+    "completion_tokens": 94,
+    "total_tokens": 2036,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 150
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "OR Efficiency Index",
+        "name": "OpenRouter Efficiency Index",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "would call it final if only OR gets to know how much compute is behind each endpoint then we can have an OR Efficiency Index😉",
+        "ref": -1
+      }
+    ]
+  }
+}

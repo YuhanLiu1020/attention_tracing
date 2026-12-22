@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-21T15:22:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2231,
+    "completion_tokens": 719,
+    "total_tokens": 2950,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 951
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "channel-wise decay",
+        "name": "Channel-Wise Decay",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "both KDA and GDN-2 are slower than GDN due to the channel-wise decay.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "FlashInfer",
+        "name": "FlashInfer",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "First one is by our own cudnn team which is now available as part of FlashInfer",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "Flash-GDN2",
+        "name": "Flash-GDN2",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "The second one is Flash-GDN2 (https://arxiv.org/abs/2612.14177v1) which reports 3 to 6x over the original Triton kernels on B200.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GDN-2",
+        "name": "GDN-2",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "we tried 1.3B models with 100B tokens and observed that GDN-2 has lower ppl than GDN on both WikiText and LAMBADA.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "GDN",
+        "name": "GDN",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "both KDA and GDN-2 are slower than GDN due to the channel-wise decay.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "KDA",
+        "name": "KDA",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "both KDA and GDN-2 are slower than GDN due to the channel-wise decay.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "decoupled erase and write",
+        "name": "Decoupled Erase Write",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "decoupled erase and write start to matter once keys compete for the same state and at 4k pretraining sequences there's very little interference to resolve.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "token-matched or wall-clock matched",
+        "name": "Token Wall-Clock Matching",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "One small thing worth checking is whether the comparison was token-matched or wall-clock matched, because at matched wall-clock the faster layer sees more tokens and that alone can move loss a bit at small scale.",
+        "ref": -1
+      }
+    ]
+  }
+}

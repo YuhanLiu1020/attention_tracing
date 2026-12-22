@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:58:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 524,
+    "completion_tokens": 54,
+    "total_tokens": 578,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 140
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "error analysis",
+        "Use regular error analysis to find new problems."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "gold\" eval dataset becomes stale",
+        "What should you do when your \"gold\" eval dataset becomes stale?"
+      ]
+    ]
+  }
+}

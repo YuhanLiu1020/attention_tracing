@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:22:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1950,
+    "completion_tokens": 163,
+    "total_tokens": 2113,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 670
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "optimization the activation with gradient descent",
+        "name": "Activation Gradient Optimization",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "What does optimization the activation with gradient descent mean?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pseudo gradient",
+        "name": "Pseudo Gradient Updates",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Do you mean take N steps on the acts and then try to update the weights using the final direction as a pseudo gradient?",
+        "ref": -1
+      }
+    ]
+  }
+}

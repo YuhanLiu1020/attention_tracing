@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:40:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1306,
+    "completion_tokens": 296,
+    "total_tokens": 1602,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 154
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "BLIP-3D",
+        "name": "BLIP-3D",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "Introducing BLIP-3D: a fully open unified native 3D generator achieving open-source SOTA across Image-to-3D, Text-to-3D, and Multi-view-to-3D — released with weights, training code, 1.92M training-ready assets.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "unified native 3D generation",
+        "name": "unified native 3D generation",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Geometry lives in dense pixels; semantics and materials live in language. Unified 3D generation requires both.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "dataset",
+        "surface": "1.92M training-ready assets",
+        "name": "1.92M training-ready assets",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "released with weights, training code, 1.92M training-ready assets.",
+        "ref": -1
+      }
+    ]
+  }
+}

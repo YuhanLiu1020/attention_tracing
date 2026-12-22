@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:06:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2254,
+    "completion_tokens": 179,
+    "total_tokens": 2433,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 334
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Orchestration",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Search Coordination",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Idea Basin Over-Exploitation",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Policy Diversity",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Combinatorial Complexity",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Orchestration",
+        "Massively Multi-Agent Systems",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Orchestration",
+        "Stalled Worker Cancellation",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Orchestration",
+        "Decision Model Subagent",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Mechanism Design",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Harnesses",
+        "Continual Harness Refinement",
+        ""
+      ]
+    ]
+  }
+}

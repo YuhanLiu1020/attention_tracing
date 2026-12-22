@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:07:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 533,
+    "completion_tokens": 44,
+    "total_tokens": 577,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 149
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AI-native query engines",
+        "She’s not only writing about the future of data analytics, but is cooking new projects like AI-native query engines and more."
+      ]
+    ]
+  }
+}

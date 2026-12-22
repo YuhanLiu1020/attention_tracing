@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Open Research",
+    "cn": "开放研究"
+  },
+  {
+    "name": "Model Architectures",
+    "cn": "模型架构"
+  },
+  {
+    "name": "AI Safety",
+    "cn": "人工智能安全"
+  },
+  {
+    "name": "Inference Efficiency",
+    "cn": "推理效率"
+  },
+  {
+    "name": "Recursive Self-Improvement",
+    "cn": "递归自我改进"
+  },
+  {
+    "name": "Reinforcement Learning",
+    "cn": "强化学习"
+  },
+  {
+    "name": "Test-Time Compute",
+    "cn": "测试时计算"
+  },
+  {
+    "name": "Agent Applications",
+    "cn": "智能体应用"
+  },
+  {
+    "name": "Robot Learning",
+    "cn": "机器人学习"
+  },
+  {
+    "name": "Agent Orchestration",
+    "cn": "智能体编排"
+  },
+  {
+    "name": "Agent Evaluation",
+    "cn": "智能体评测"
+  },
+  {
+    "name": "Coding Agents",
+    "cn": "编程智能体"
+  },
+  {
+    "name": "Context Engineering",
+    "cn": "上下文工程"
+  },
+  {
+    "name": "Embodied Intelligence",
+    "cn": "具身智能"
+  },
+  {
+    "name": "Training Data",
+    "cn": "训练数据"
+  },
+  {
+    "name": "Information Security",
+    "cn": "信息安全"
+  },
+  {
+    "name": "Spatial Perception",
+    "cn": "空间感知"
+  },
+  {
+    "name": "Learning Generalization",
+    "cn": "学习与泛化"
+  },
+  {
+    "name": "Reasoning Models",
+    "cn": "推理模型"
+  },
+  {
+    "name": "Robot Control",
+    "cn": "机器人控制"
+  },
+  {
+    "name": "Bug Detection",
+    "cn": "缺陷发现"
+  },
+  {
+    "name": "AI Economics",
+    "cn": "人工智能经济"
+  },
+  {
+    "name": "Agent Harnesses",
+    "cn": "智能体运行框架"
+  },
+  {
+    "name": "ML Systems",
+    "cn": "机器学习系统"
+  },
+  {
+    "name": "Software Testing",
+    "cn": "软件测试与评测"
+  },
+  {
+    "name": "Scaling Laws",
+    "cn": "规模与扩展规律"
+  },
+  {
+    "name": "Software Engineering",
+    "cn": "软件工程"
+  },
+  {
+    "name": "Theorem Proving",
+    "cn": "定理证明"
+  },
+  {
+    "name": "Compute Infrastructure",
+    "cn": "算力基础设施"
+  },
+  {
+    "name": "Continual Learning",
+    "cn": "持续学习"
+  },
+  {
+    "name": "Edge Computing",
+    "cn": "端侧计算"
+  },
+  {
+    "name": "Generative Media",
+    "cn": "生成式媒体"
+  },
+  {
+    "name": "Model Alignment",
+    "cn": "模型对齐"
+  },
+  {
+    "name": "Model Compression",
+    "cn": "模型压缩"
+  },
+  {
+    "name": "Multimodal Learning",
+    "cn": "多模态学习"
+  },
+  {
+    "name": "Research Economics",
+    "cn": "科研效率与成本"
+  },
+  {
+    "name": "World Models",
+    "cn": "世界模型"
+  },
+  {
+    "name": "Machine Intelligence",
+    "cn": "机器智能"
+  },
+  {
+    "name": "Formal Verification",
+    "cn": "形式化验证"
+  },
+  {
+    "name": "Capability Evaluation",
+    "cn": "模型能力评测"
+  },
+  {
+    "name": "Post-Training Methods",
+    "cn": "后训练方法"
+  },
+  {
+    "name": "Machine Consciousness",
+    "cn": "机器意识"
+  },
+  {
+    "name": "AI Governance",
+    "cn": "人工智能治理"
+  },
+  {
+    "name": "Quantum Information",
+    "cn": "量子信息"
+  },
+  {
+    "name": "Theoretical Computer Science",
+    "cn": "理论计算机科学"
+  }
+]

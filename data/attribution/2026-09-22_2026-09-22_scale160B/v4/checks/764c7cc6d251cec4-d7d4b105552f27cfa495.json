@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:24:12Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 480,
+    "completion_tokens": 39,
+    "total_tokens": 519,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 224
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Inkling 2 Mini",
+        "RL on Inkling 2 Mini, writing verified Rust from scratch"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:58:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 587,
+    "completion_tokens": 115,
+    "total_tokens": 702,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 203
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "AI writing",
+        "Also AI writing is often takes **much** longer to read and understand because of its low information density, unnecessary poetry, literary devices, lack of transitions etc. so it’s a negative externality bourne by the person consuming the writing"
+      ],
+      [
+        1,
+        "discuss",
+        1,
+        "agent",
+        "“Oh the agent made this mistake” no motherfucker, you made the mistake!  Which is an endemic trait of people who love slop cannons and I can’t understand why"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:42:51Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 520,
+    "completion_tokens": 83,
+    "total_tokens": 603,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 136
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "luna xhigh",
+        "when we initially launched, luna xhigh would've been my recommendation because it was so cheap for its performance."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Gemini 4",
+        "Now Gemini 4 seems to be top (we haven't updated the leaderboard yet, but they reported up to 13.5%)"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T16:05:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1970,
+    "completion_tokens": 178,
+    "total_tokens": 2148,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 690
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Decision models",
+        "name": "Decision models",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Decision models remind me of the golden 2020 BERT era. If you were in AI back then, you must give it a try!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "experimental checkpoint",
+        "name": "experimental checkpoint",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "This is an experimental checkpoint you can test for free today. We'll work hard to improve quality, latency, and add new features over time!",
+        "ref": -1
+      }
+    ]
+  }
+}

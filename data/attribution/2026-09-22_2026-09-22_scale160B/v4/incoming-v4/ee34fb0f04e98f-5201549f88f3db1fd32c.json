@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T15:06:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2062,
+    "completion_tokens": 431,
+    "total_tokens": 2493,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 782
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "Holes and distortions everywhere",
+        "name": "3D Scan Geometry Defects",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Holes and distortions everywhere: that was my first impression when I tried ScanNet, Habitat, etc. for my previous projects.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "dataset",
+        "surface": "ScanNet",
+        "name": "ScanNet",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "that was my first impression when I tried ScanNet, Habitat, etc. for my previous projects.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Habitat",
+        "name": "Habitat",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "that was my first impression when I tried ScanNet, Habitat, etc. for my previous projects.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "poor transfer",
+        "name": "Simulation Transfer Gap",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "For years, thousands of navigation and 3D papers have built on them and shown poor transfer.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Complete3D",
+        "name": "Complete3D",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We're taking our first step with Complete3D. Put in an imperfectly scanned 3D room, and Complete3D completes and fixes its structure and geometry while following the original layout.",
+        "ref": -1
+      }
+    ]
+  }
+}

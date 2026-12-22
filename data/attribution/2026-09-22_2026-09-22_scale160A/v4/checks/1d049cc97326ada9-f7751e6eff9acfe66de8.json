@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T14:53:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 475,
+    "completion_tokens": 60,
+    "total_tokens": 535,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 219
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "FrogNano-4B-2609",
+        "It is here now ! Enjoy our 4B model 🐸\nhttps://huggingface.co/microsoft/FrogNano-4B-2609"
+      ]
+    ]
+  }
+}

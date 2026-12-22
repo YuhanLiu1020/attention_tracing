@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:38Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2429,
+    "completion_tokens": 274,
+    "total_tokens": 2703,
+    "prompt_tokens_details": {
+      "cached_tokens": 2176
+    },
+    "prompt_cache_hit_tokens": 2176,
+    "prompt_cache_miss_tokens": 253
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Machine Intelligence",
+        "Moravec Paradox",
+        "机器在符号任务上强而在物理世界任务上弱的悖论性能力差异。"
+      ],
+      [
+        1,
+        "NEST",
+        "Spatial Perception",
+        "World State Representation",
+        "为预测而构造世界状态表示并忽略不可预测信息。"
+      ],
+      [
+        2,
+        "NEST",
+        "Spatial Perception",
+        "Microscopic Simulation Intractability",
+        "微观粒子级物理模拟在计算上不可行的限制。"
+      ],
+      [
+        3,
+        "NEST",
+        "Inference Efficiency",
+        "Expert Parallelism Size",
+        "推理阶段按 prefill 与 decode 分别配置专家并行规模。"
+      ],
+      [
+        4,
+        "NEST",
+        "Embodied Intelligence",
+        "Physical World Complexity",
+        "物理世界的复杂性与杂乱性对具身智能的挑战。"
+      ],
+      [
+        5,
+        "NEST",
+        "Machine Intelligence",
+        "Machine Consciousness",
+        "关于计算系统是否具有意识的主张与论证。"
+      ],
+      [
+        6,
+        "NEST",
+        "Machine Intelligence",
+        "Static Input-Output Programs",
+        "缺乏信息整合等意识相关属性的静态输入输出程序。"
+      ],
+      [
+        7,
+        "NEST",
+        "Spatial Perception",
+        "World Models",
+        "用于真实世界预测的内部世界模型。"
+      ],
+      [
+        8,
+        "NEST",
+        "AI Economics",
+        "Training Inference Cost Ratio",
+        "训练与推理成本占比及其随规模变化的关系。"
+      ],
+      [
+        9,
+        "NEST",
+        "Research Economics",
+        "Scientific Progress Bottlenecks",
+        "科学进步受何种资源或人力因素制约的判断。"
+      ]
+    ]
+  }
+}

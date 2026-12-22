@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T13:22:44Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2194,
+    "completion_tokens": 228,
+    "total_tokens": 2422,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 402
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Training Data",
+        "Benchmark Training Contamination",
+        "评测数据被训练数据污染，需通过许可或声明约束训练使用。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Evaluation",
+        "Eval Content Filter Scoring",
+        "评测中内容过滤触发应计入得分以反映真实使用场景。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmark Overfitting",
+        "模型过度优化通用基准分数，需针对具体任务尾部风险进行评测。"
+      ],
+      [
+        3,
+        "NEST",
+        "Training Data",
+        "Benchmark Contamination",
+        "开放基准进入训练集导致评测污染。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Roguelike Benchmark Design",
+        "基准采用随机生成且半私有或私有的设计以防泄漏。"
+      ],
+      [
+        5,
+        "NEST",
+        "Open Research",
+        "Open Benchmark Release",
+        "通过开放基准发布促进模型能力学习。"
+      ],
+      [
+        6,
+        "NEST",
+        "Training Data",
+        "Semi-Private Benchmark Leakage",
+        "半私有基准的任务提示泄漏可生成大量合成变体。"
+      ],
+      [
+        7,
+        "NEST",
+        "Capability Evaluation",
+        "Human Performance Ceiling",
+        "以人类表现作为能力上限的评测假设及其突破。"
+      ]
+    ]
+  }
+}

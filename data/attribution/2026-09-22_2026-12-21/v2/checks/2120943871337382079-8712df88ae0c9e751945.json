@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T10:42:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 481,
+    "completion_tokens": 60,
+    "total_tokens": 541,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 225
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SWE-sweep",
+        "Congrats to the Gemini team for killing it with their SWE-sweep scores: 13.5% (next best model is Astra with 9.5%)"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:07:09Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 512,
+    "completion_tokens": 120,
+    "total_tokens": 632,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 256
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "System 1 is the fast model (jev)",
+        "System 1 is the fast model (jev)"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "System 2 is the slow reasoning model (LLMs)",
+        "System 2 is the slow reasoning model (LLMs)"
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Decision models are not used by default, but you can ask your agent to run a decision model subagent.",
+        "Decision models are not used by default, but you can ask your agent to run a decision model subagent."
+      ]
+    ]
+  }
+}

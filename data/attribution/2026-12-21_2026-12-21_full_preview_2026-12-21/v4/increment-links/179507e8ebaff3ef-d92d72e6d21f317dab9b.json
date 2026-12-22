@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T17:02:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2184,
+    "completion_tokens": 135,
+    "total_tokens": 2319,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 264
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "MERGE",
+        "Open Research",
+        "Open Source",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "AI Governance",
+        "AI Regulation",
+        "对人工智能研发、部署与使用进行法律和政策约束的治理制度。"
+      ],
+      [
+        2,
+        "NEST",
+        "Reinforcement Learning",
+        "Value Network Gradient",
+        "利用价值网络估计对动作或参数变化的梯度以指导决策优化的方法。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Applications",
+        "AI Research Automation",
+        "智能体自主开展人工智能研究任务的应用。"
+      ],
+      [
+        4,
+        "MERGE",
+        "Open Research",
+        "Open Source",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Applications",
+        "Computer Use",
+        "智能体通过图形界面操作计算机完成任务的通用能力。"
+      ]
+    ]
+  }
+}

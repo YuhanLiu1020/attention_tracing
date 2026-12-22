@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T16:06:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2211,
+    "completion_tokens": 246,
+    "total_tokens": 2457,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 291
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Post-Training Methods",
+        "Local Supervised Decomposition",
+        "将长序列计算分解为多个独立局部监督学习问题的训练方法。"
+      ],
+      [
+        1,
+        "NEST",
+        "Model Architectures",
+        "Dynamic Byte Chunking",
+        "按动态字节块切分输入以替代固定分词器的序列建模机制。"
+      ],
+      [
+        2,
+        "NEST",
+        "Model Architectures",
+        "H Net",
+        "以分层网络结构组织信息表示与计算路径的模型架构。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmark Grader Narrowness",
+        "评测评分器因判定范围过窄而误判正确行为的评测缺陷。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmark Grader Ambiguity",
+        "评测评分器因判定标准含糊而误判合理答案的评测缺陷。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmark Harness Quality",
+        "评测运行框架本身质量不足影响评测结果的评测缺陷。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Evaluation",
+        "Benchmark Format Overfitting",
+        "评测过度检验输出格式而非答案内容的评测缺陷。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Evaluation",
+        "Arbitrary Benchmark Score Weighting",
+        "将多个低质量基准以任意权重合并为单一分数的评测做法。"
+      ]
+    ]
+  }
+}

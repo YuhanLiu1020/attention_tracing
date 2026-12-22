@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T15:00:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2025,
+    "completion_tokens": 510,
+    "total_tokens": 2535,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 745
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "SWE-sweep",
+        "name": "SWE-sweep",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Updated SWE-sweep leaderboard sees OpenAI and Anthropic models double the number of bugs found, while halving costs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Astra",
+        "name": "Astra",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "Astra is the best model, but still finds less than 10% of all real-world bugs tested.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Luna 5.6",
+        "name": "Luna 5.6",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "On the Pareto frontier: Luna 5.6, Opus 5.5, Astra 6",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Opus 5.5",
+        "name": "Opus 5.5",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "On the Pareto frontier: Luna 5.6, Opus 5.5, Astra 6",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "model",
+        "surface": "Astra 6",
+        "name": "Astra 6",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "On the Pareto frontier: Luna 5.6, Opus 5.5, Astra 6",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "model",
+        "surface": "Astra 6",
+        "name": "Astra 6",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Astra 6 significantly outperforms all other models and gets closer than any other model to fully solving all bugs for one repository.",
+        "ref": -1
+      }
+    ]
+  }
+}

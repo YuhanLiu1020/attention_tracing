@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T15:07:17Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 548,
+    "completion_tokens": 132,
+    "total_tokens": 680,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 164
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "how to input 3D information into VLMs",
+        "One thing we debate when builing Molmo 3 is how to input 3D information into VLMs."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "native 3D representations",
+        "For most of daily tasks, 2D video is often enough, but sometimes we still need native 3D representations."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "larger scale, generealized 3d encoder",
+        "And we do need a larger scale, generealized 3d encoder for points, meshes and 3DGS."
+      ]
+    ]
+  }
+}

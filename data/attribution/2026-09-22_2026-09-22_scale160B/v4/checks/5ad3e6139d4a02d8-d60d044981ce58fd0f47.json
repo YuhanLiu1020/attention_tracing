@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:05:43Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 741,
+    "completion_tokens": 325,
+    "total_tokens": 1066,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 229
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GR00T 2",
+        "Introducing GR00T 2: our most advanced, open System One model for robotics. It runs entirely on your robot’s onboard compute, fully untethered, and you own every weight of it."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Long-horizon tasks",
+        "Long-horizon tasks: dexterous manipulation and whole-body control chained over 20+ steps and 5+ minutes, such as performing chemistry lab experiments or assembling model airplanes end to end."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "X-Adapt",
+        "X-Adapt: adapting from easy data sources (human wearables and simulation) and deploying zero-shot to diverse real robots."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Unified Cognition",
+        "Unified Cognition: native integrations with frontier agents for advanced physical reasoning, robust error recovery, and safety monitoring."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "open-source",
+        "It's an open-source buffet! We are releasing not only the model weights and X-Adapt recipes (coming December), but also our agentic framework, simulation engine, annotation engine, hardware design, and even training data (100K hours, that's ~11 yrs of experience), all available today!"
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "training data",
+        "We are releasing not only the model weights and X-Adapt recipes (coming December), but also our agentic framework, simulation engine, annotation engine, hardware design, and even training data (100K hours, that's ~11 yrs of experience), all available today!"
+      ]
+    ]
+  }
+}

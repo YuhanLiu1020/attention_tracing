@@ -1,0 +1,61 @@
+{
+  "unit_id": "2107997468671852922",
+  "at": "2026-12-21T06:49:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1451,
+    "completion_tokens": 293,
+    "total_tokens": 1744,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 171
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "learning formal logic and algorithmic structures through computer programming",
+        "name": "skill transfer from programming training",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "The prevailing hypothesis was that learning formal logic and algorithmic structures through computer programming would act as a form of mental gymnastics that could upgrade general reasoning, planning, and novel problem-solving abilities. But foundational research, followed by subsequent meta-analyses, demonstrated that this does not happen.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "intensive mathematical training",
+        "name": "skill transfer from math training",
+        "sector": "math",
+        "leaf": "math_reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "Similarly, intensive mathematical training improves mathematical deduction and structural mapping, but does not increase an individual's baseline rate of skill acquisition in unrelated fields.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "General intelligence",
+        "name": "general intelligence as trainable skill",
+        "sector": "reasoning",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "external",
+        "evidence_quote": "General intelligence seems to be a fundamental property of the brain rather than a skill you can train.",
+        "ref": -1
+      }
+    ]
+  }
+}

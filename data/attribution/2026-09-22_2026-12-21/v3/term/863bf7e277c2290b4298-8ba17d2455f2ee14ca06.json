@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-21T11:32:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 425,
+    "completion_tokens": 11,
+    "total_tokens": 436,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 169
+  },
+  "decision": {
+    "term": "Lossless 12-bit Quantization"
+  }
+}

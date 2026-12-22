@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:01:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1933,
+    "completion_tokens": 94,
+    "total_tokens": 2027,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 653
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "benchmark",
+        "surface": "SWE-sweep",
+        "name": "SWE-sweep",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "SWE-sweep is the least saturated benchmark on the model card. New SoTA is 9.6%!",
+        "ref": -1
+      }
+    ]
+  }
+}

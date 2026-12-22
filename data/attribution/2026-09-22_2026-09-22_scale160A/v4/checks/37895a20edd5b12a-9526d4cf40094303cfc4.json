@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-21T14:55:04Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 584,
+    "completion_tokens": 95,
+    "total_tokens": 679,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 200
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "convolutional nets",
+        "Most of them use a technology I invented (convolutional nets)."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Automatic Emergency Braking Systems",
+        "Automatic Emergency Braking Systems already save millions of lives by reducing frontal collisions by 40%."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "automatic mammography screening",
+        "Same for automatic mammography screening."
+      ],
+      [
+        3,
+        "unclear"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-21T10:47:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1403,
+    "completion_tokens": 101,
+    "total_tokens": 1504,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 763
+  },
+  "decision": {
+    "edges": [
+      [
+        1,
+        4,
+        "RELATED"
+      ],
+      [
+        7,
+        9,
+        "RELATED"
+      ],
+      [
+        9,
+        25,
+        "RELATED"
+      ],
+      [
+        9,
+        28,
+        "RELATED"
+      ],
+      [
+        11,
+        13,
+        "RELATED"
+      ],
+      [
+        14,
+        15,
+        "RELATED"
+      ],
+      [
+        18,
+        23,
+        "RELATED"
+      ],
+      [
+        18,
+        24,
+        "RELATED"
+      ],
+      [
+        21,
+        23,
+        "RELATED"
+      ],
+      [
+        21,
+        29,
+        "RELATED"
+      ],
+      [
+        23,
+        24,
+        "RELATED"
+      ],
+      [
+        25,
+        28,
+        "RELATED"
+      ]
+    ]
+  }
+}

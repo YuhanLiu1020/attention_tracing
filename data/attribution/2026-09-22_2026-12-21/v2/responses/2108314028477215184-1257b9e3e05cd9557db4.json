@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1326,
+    "completion_tokens": 109,
+    "total_tokens": 1435,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 174
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "training vs inference",
+        "name": "training vs inference compute share",
+        "sector": "infra",
+        "leaf": "datacenters",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "the share of training vs inference is roughly constant (at ~60% vs ~40%, it fluctuates a bit), so removing inference from the calculation doesn't change the fit, it's only a multiplicative constant",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:23:00Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1958,
+    "completion_tokens": 175,
+    "total_tokens": 2133,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 678
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "Velcro neuron",
+        "name": "Neuron ablation effects",
+        "sector": "safety",
+        "leaf": "interpretability",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "find a place where the Velcro neuron is high, ablate that instance, and look at KL later in the document. It usually changes things only much later, but not really a lot.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "Velcro neuron",
+        "name": "Neuron load bearing",
+        "sector": "safety",
+        "leaf": "interpretability",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "I feel like this neuron is actually not....load bearing.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T10:41:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1385,
+    "completion_tokens": 91,
+    "total_tokens": 1476,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 233
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "automated theorem proving",
+        "name": "automated theorem proving",
+        "sector": "math",
+        "leaf": "theorem_proving",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "I appreciate automated theorem proving probably more than the average person, but the below is ridiculously ignorant -- pure engagement farming.",
+        "ref": -1
+      }
+    ]
+  }
+}

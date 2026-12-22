@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-21T15:08:49Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 532,
+    "completion_tokens": 170,
+    "total_tokens": 702,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 148
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Argon",
+        "We’re doubling the context window for Argon, Carbon, and Hydrogen in Antigravity."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Carbon",
+        "We’re doubling the context window for Argon, Carbon, and Hydrogen in Antigravity."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Hydrogen",
+        "We’re doubling the context window for Argon, Carbon, and Hydrogen in Antigravity."
+      ],
+      [
+        3,
+        "context"
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "context window",
+        "We’re doubling the context window for Argon, Carbon, and Hydrogen in Antigravity."
+      ],
+      [
+        5,
+        "discuss",
+        0,
+        "compaction",
+        "Lots of work to make this happen but you should now see compaction go down by 3.5x per user turn!"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:24:11Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 449,
+    "completion_tokens": 26,
+    "total_tokens": 475,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 193
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "question",
+        0,
+        "Gemini 4 Neon",
+        "How does Gemini 4 Neon perform?"
+      ]
+    ]
+  }
+}

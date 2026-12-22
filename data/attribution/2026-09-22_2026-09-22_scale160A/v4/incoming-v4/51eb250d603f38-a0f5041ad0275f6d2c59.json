@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T15:21:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1996,
+    "completion_tokens": 87,
+    "total_tokens": 2083,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 716
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "Skill.md",
+        "name": "Skill.md",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "what should we should put in our Skill.md file, so AIs can answer questions accurately + provide the most helpful follow ups.",
+        "ref": -1
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:23:28Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 473,
+    "completion_tokens": 44,
+    "total_tokens": 517,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 217
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "DSQA",
+        "DSQA is literally testing whose page parser is better and can make model not needing to write code parsing the 1985 fisher stats PDF"
+      ]
+    ]
+  }
+}

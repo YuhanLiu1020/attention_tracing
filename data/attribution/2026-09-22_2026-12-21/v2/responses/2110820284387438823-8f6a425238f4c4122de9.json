@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T10:41:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1284,
+    "completion_tokens": 248,
+    "total_tokens": 1532,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 260
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "mistyping",
+        "name": "typo recovery",
+        "sector": "agents",
+        "leaf": "agent_evaluation",
+        "role": "focus",
+        "action": "question",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Also, it seems like it didn’t recover after mistyping “Robotics” as “roobotixs.”",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "end-to-end model",
+        "name": "end-to-end model",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Is it an end-to-end model, or a pipeline with OCR and a motion planner?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pipeline with OCR and a motion planner",
+        "name": "OCR and motion planner pipeline",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Is it an end-to-end model, or a pipeline with OCR and a motion planner?",
+        "ref": -1
+      }
+    ]
+  }
+}

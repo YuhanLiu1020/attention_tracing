@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T13:21:23Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 645,
+    "completion_tokens": 98,
+    "total_tokens": 743,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 261
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        3,
+        "SGLang",
+        "Against this stronger baseline, SGLang matches or exceeds DeepInfer’s prefill performance."
+      ],
+      [
+        1,
+        "experiment",
+        2,
+        "DeepInfer",
+        "We reran DeepInfer on both B300 and GB300."
+      ],
+      [
+        2,
+        "discuss",
+        1,
+        "prefill comparisons",
+        "We’ve seen prefill comparisons that put GB300 results alongside DeepInfer’s published B300 numbers."
+      ]
+    ]
+  }
+}

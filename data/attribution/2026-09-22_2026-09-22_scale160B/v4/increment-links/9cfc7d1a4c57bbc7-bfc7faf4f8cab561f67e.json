@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T16:07:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1978,
+    "completion_tokens": 33,
+    "total_tokens": 2011,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 186
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Theorem Proving",
+        "Prime Factorization Uniqueness",
+        "数学命题中素数分解唯一性的证明构造与论证。"
+      ]
+    ]
+  }
+}

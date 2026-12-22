@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:24Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2273,
+    "completion_tokens": 162,
+    "total_tokens": 2435,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 353
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "MERGE",
+        "Open Research",
+        "Open Research",
+        ""
+      ],
+      [
+        1,
+        "NEST",
+        "Open Research",
+        "Open Models",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Embodied Intelligence",
+        "LLM Physical World Limitations",
+        ""
+      ],
+      [
+        3,
+        "NEST",
+        "Embodied Intelligence",
+        "Continuous Noisy Physical Inputs",
+        ""
+      ],
+      [
+        4,
+        "NEST",
+        "Embodied Intelligence",
+        "Autonomous Driving Systems",
+        ""
+      ],
+      [
+        5,
+        "NEST",
+        "Spatial Perception",
+        "Video Understanding Systems",
+        ""
+      ],
+      [
+        6,
+        "NEST",
+        "Spatial Perception",
+        "LLM Video Understanding",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Robot Learning",
+        "Simulation RL Learning",
+        ""
+      ],
+      [
+        8,
+        "NEST",
+        "Open Research",
+        "LLM Research Activity",
+        ""
+      ],
+      [
+        9,
+        "NEST",
+        "Embodied Intelligence",
+        "LLM-Based Autonomous Driving",
+        ""
+      ]
+    ]
+  }
+}

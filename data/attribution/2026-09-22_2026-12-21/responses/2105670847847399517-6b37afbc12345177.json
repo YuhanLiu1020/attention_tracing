@@ -1,0 +1,89 @@
+{
+  "unit_id": "2105670847847399517",
+  "at": "2026-12-21T06:50:03Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1381,
+    "completion_tokens": 388,
+    "total_tokens": 1769,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 357
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "paper",
+        "surface": "our paper",
+        "name": "SWE-sweep",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "See our paper to learn more about",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "how agents read a lot of files and yet fix few bugs",
+        "name": "agent bug-fixing efficiency",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "how agents read a lot of files and yet fix few bugs",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "test time compute scaling",
+        "name": "test-time compute scaling",
+        "sector": "reasoning",
+        "leaf": "reasoning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "how much we can gain with simple test time compute scaling",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "project",
+        "surface": "SWE-sweep",
+        "name": "SWE-sweep",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "SWE-sweep is a joint effort across Meta FAIR, Meta TBD, Stanford, Harvard, UW",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "project",
+        "surface": "swe-sweep",
+        "name": "SWE-sweep",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "own",
+        "evidence_quote": "GitHub (MIT licensed open-source): https://github.com/facebookresearch/swe-sweep",
+        "ref": -1
+      }
+    ]
+  }
+}

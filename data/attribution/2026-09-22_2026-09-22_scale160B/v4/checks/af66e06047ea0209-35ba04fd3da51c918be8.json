@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T15:07:20Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 502,
+    "completion_tokens": 76,
+    "total_tokens": 578,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 246
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "π₁",
+        "π₁ is out 🤖! It's a huge step up in capabilities - autonomy over much longer task horizons, some of the most dexterous tasks I've seen a robot do (check out the wire harnessing), and much stronger 0-shot generalization to new embodiments!"
+      ],
+      [
+        1,
+        "context"
+      ]
+    ]
+  }
+}

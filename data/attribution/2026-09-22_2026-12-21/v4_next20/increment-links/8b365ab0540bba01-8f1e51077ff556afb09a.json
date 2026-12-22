@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T13:22:45Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2225,
+    "completion_tokens": 294,
+    "total_tokens": 2519,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 433
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Agent Orchestration",
+        "Agent Reputation Systems",
+        "多智能体系统中基于历史行为评价与信任信号协调智能体协作的机制。"
+      ],
+      [
+        1,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Communication",
+        "多个智能体之间消息传递与信息交换的协调机制。"
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Systems",
+        "多个智能体分工协作完成任务的系统组织方式。"
+      ],
+      [
+        3,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Systems",
+        "多个智能体分工协作完成任务的系统组织方式。"
+      ],
+      [
+        4,
+        "NEST",
+        "Agent Orchestration",
+        "Cooperative Multiagent Systems",
+        "多个智能体以合作目标进行分工与协调的系统。"
+      ],
+      [
+        5,
+        "NEST",
+        "Agent Orchestration",
+        "Long-Running Agent Institutions",
+        "跨长期时间尺度持续运行并协调多个智能体的组织化系统。"
+      ],
+      [
+        6,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Search Coordination",
+        "多个智能体在搜索过程中协调探索与利用的机制。"
+      ],
+      [
+        7,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Policy Diversity",
+        "多智能体训练中维持策略差异以避免同质化的机制。"
+      ],
+      [
+        8,
+        "NEST",
+        "Agent Orchestration",
+        "Multi-Agent Combinatorial Complexity",
+        "多智能体系统组合复杂度与协调扩展性的问题。"
+      ],
+      [
+        9,
+        "NEST",
+        "Agent Orchestration",
+        "Massively Multi-Agent Systems",
+        "大规模智能体数量下的协调、调度与扩展机制。"
+      ]
+    ]
+  }
+}

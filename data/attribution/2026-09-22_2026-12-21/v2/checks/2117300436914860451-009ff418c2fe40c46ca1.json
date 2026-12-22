@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-21T10:42:48Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 492,
+    "completion_tokens": 62,
+    "total_tokens": 554,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 236
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "unclear"
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "All other more complex agents are constantly evolving, so you can never quite compare model performance over time etc.",
+        "All other more complex agents are constantly evolving, so you can never quite compare model performance over time etc."
+      ]
+    ]
+  }
+}

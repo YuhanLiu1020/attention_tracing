@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T14:54:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2060,
+    "completion_tokens": 278,
+    "total_tokens": 2338,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 780
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "human-level intelligence",
+        "name": "Human-Level Intelligence",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But they're not a path towards human-level intelligence.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "self-driving cars that can learn to drive in 20 hours of practice",
+        "name": "Sample-Efficient Driving Learning",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "We certainly don't have self-driving cars that can learn to drive in 20 hours of practice like any teenager.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "a robot can clean your house, maintain your garden, cook your dinner, or fix your leaky bathroom",
+        "name": "Household Robot Manipulation",
+        "sector": "robotics",
+        "leaf": "embodied_agents",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Let's talk again when a robot can clean your house, maintain your garden, cook your dinner, or fix your leaky bathroom.",
+        "ref": -1
+      }
+    ]
+  }
+}

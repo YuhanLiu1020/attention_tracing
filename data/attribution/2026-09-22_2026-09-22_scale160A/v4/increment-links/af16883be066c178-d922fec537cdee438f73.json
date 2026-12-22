@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T16:04:13Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2203,
+    "completion_tokens": 240,
+    "total_tokens": 2443,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 283
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "NEST",
+        "Compute Infrastructure",
+        "General-Purpose GPUs",
+        "面向通用并行计算而非专用加速器的 GPU 硬件类别。"
+      ],
+      [
+        1,
+        "MERGE",
+        "Open Research",
+        "Open Source",
+        ""
+      ],
+      [
+        2,
+        "NEST",
+        "Agent Applications",
+        "AI Agents",
+        "以智能体自主完成工程与知识工作的应用形态。"
+      ],
+      [
+        3,
+        "NEST",
+        "Software Engineering",
+        "SQL AI Functions",
+        "在 SQL 查询语言中嵌入 AI 函数调用的扩展机制。"
+      ],
+      [
+        4,
+        "NEST",
+        "Software Engineering",
+        "AI Function Indexing",
+        "对 SQL 中 AI 函数调用进行索引与查询优化的机制。"
+      ],
+      [
+        5,
+        "NEST",
+        "Open Research",
+        "Information Release Transparency",
+        "研究机构对信息发布内容与时机保持明确公开的做法。"
+      ],
+      [
+        6,
+        "MERGE",
+        "AI Safety",
+        "AI Safety",
+        ""
+      ],
+      [
+        7,
+        "NEST",
+        "Open Research",
+        "Open Models",
+        "模型权重与使用条件公开可获取的模型发布形态。"
+      ],
+      [
+        8,
+        "NEST",
+        "AI Governance",
+        "AI Sovereignty",
+        "国家或地区对 AI 能力与基础设施自主掌控的治理诉求。"
+      ],
+      [
+        9,
+        "NEST",
+        "Machine Intelligence",
+        "Human-Level AI",
+        "达到人类水平通用智能的能力目标。"
+      ]
+    ]
+  }
+}

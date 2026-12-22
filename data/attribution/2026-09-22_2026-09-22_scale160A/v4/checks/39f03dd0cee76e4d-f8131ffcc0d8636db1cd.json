@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T14:53:56Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 542,
+    "completion_tokens": 106,
+    "total_tokens": 648,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 158
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "SGLang",
+        "Today: inference across all four hardwares with SGLang, plus RL on NVIDIA with Miles."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Miles",
+        "Today: inference across all four hardwares with SGLang, plus RL on NVIDIA with Miles."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "TPU",
+        "For the first time, we have model day-0 support on TPU, with optimized performance ready and battle-tested for production."
+      ]
+    ]
+  }
+}

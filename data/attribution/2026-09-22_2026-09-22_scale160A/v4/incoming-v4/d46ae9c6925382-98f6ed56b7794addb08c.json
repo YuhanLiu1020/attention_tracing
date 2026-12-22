@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T14:53:39Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1951,
+    "completion_tokens": 82,
+    "total_tokens": 2033,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 671
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "RSI bottleneck",
+        "name": "Recursive Self-Improvement",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "the fact that this needs to be done is a potential RSI bottleneck",
+        "ref": -1
+      }
+    ]
+  }
+}

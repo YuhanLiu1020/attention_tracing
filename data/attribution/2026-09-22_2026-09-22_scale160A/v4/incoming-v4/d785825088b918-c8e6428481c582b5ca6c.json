@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-21T16:03:15Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1944,
+    "completion_tokens": 88,
+    "total_tokens": 2032,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 664
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "benchmaxxing",
+        "name": "Benchmark Optimization",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Getting the best result on a benchmark without training on domain relevant data is the opposite of benchmaxxing.",
+        "ref": -1
+      }
+    ]
+  }
+}

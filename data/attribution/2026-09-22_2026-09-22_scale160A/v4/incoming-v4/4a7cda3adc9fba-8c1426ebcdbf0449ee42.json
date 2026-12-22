@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:22:37Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2009,
+    "completion_tokens": 364,
+    "total_tokens": 2373,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 729
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "Muse Glimmer 1.5",
+        "name": "Muse Glimmer 1.5",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We made some Unsloth quants for Muse Glimmer 1.5 - UD-Q4_K_XL is a 99.9% lossless conversion of INT4 QAT & NVFP4 is exact minus embds",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "INT4 QAT",
+        "name": "INT4 QAT",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "UD-Q4_K_XL is a 99.9% lossless conversion of INT4 QAT",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "NVFP4",
+        "name": "NVFP4",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "NVFP4 is exact minus embds",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "llama.cpp's Q4_K",
+        "name": "Q4_K quantization format",
+        "sector": "infra",
+        "leaf": "compilers",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "llama.cpp's Q4_K stores d*sc*q - (dmin*m) & () isn't precise, so we had to argmin search it",
+        "ref": -1
+      }
+    ]
+  }
+}

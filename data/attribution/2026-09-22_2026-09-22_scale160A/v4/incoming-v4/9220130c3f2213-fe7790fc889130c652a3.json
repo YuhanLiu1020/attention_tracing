@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:21:54Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1958,
+    "completion_tokens": 157,
+    "total_tokens": 2115,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 678
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "#paperclip",
+        "name": "paperclip",
+        "sector": "agents",
+        "leaf": "retrieval",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We built it to turn millions of papers into a virtual file system easy for agents to research.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "virtual file system",
+        "name": "Virtual File System",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We built it to turn millions of papers into a virtual file system easy for agents to research.",
+        "ref": -1
+      }
+    ]
+  }
+}

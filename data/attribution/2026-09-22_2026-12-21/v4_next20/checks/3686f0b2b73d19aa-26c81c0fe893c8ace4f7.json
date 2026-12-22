@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-21T13:21:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 626,
+    "completion_tokens": 65,
+    "total_tokens": 691,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 242
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "GG Agents",
+        "Introducing a new competition: GG Agents\n\nGeneralist Gaming Agents evaluates an agent's ability to play real-time games, leveraging continual learning across private unseen games"
+      ],
+      [
+        1,
+        "unclear"
+      ],
+      [
+        2,
+        "context"
+      ],
+      [
+        3,
+        "context"
+      ]
+    ]
+  }
+}

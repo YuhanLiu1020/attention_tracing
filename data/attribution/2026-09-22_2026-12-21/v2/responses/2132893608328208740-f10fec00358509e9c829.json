@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-21T10:40:59Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1573,
+    "completion_tokens": 591,
+    "total_tokens": 2164,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "prompt_cache_hit_tokens": 1152,
+    "prompt_cache_miss_tokens": 421
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "broad automation",
+        "name": "broad automation",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "So far, the early version of broad automation definitely seems to be a bigger deal (commodified mid-tier SWE has had a bigger impact on the world than superhuman maths proving).",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "scientific breakthroughs",
+        "name": "scientific breakthroughs",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "mixed",
+        "relation": "unknown",
+        "evidence_quote": "There's an open question whether the most signifcant impacts of AI will come from scientific breakthroughs or from broad automation.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "learning-by-doing",
+        "name": "learning-by-doing",
+        "sector": "industry",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Historically, a key driver of technological progress has been learning learning-by-doing, experience curves, capital accumulation, new manufacturing processes, etc.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "LLM's intelligence",
+        "name": "LLM intelligence",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Surely this is a function of LLM's intelligence? First automate the drudgery, and next develop novel insights?",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "problem",
+        "surface": "R&D is expensive",
+        "name": "R&D cost",
+        "sector": "industry",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Right now R&D is expensive, because humans are dumb and need swarms/organizations to figure stuff out.",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "cheap replicable von Neumanns",
+        "name": "cheap replicable AI researchers",
+        "sector": "foundation",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "But soon we'll have cheap replicable von Neumanns at our disposal",
+        "ref": -1
+      },
+      {
+        "part": 2,
+        "kind": "topic",
+        "surface": "R&D",
+        "name": "R&D",
+        "sector": "industry",
+        "leaf": "new",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "What is the value of R&D over time in the last century? I would be surprised if it's not an increasing share of the economy",
+        "ref": -1
+      }
+    ]
+  }
+}

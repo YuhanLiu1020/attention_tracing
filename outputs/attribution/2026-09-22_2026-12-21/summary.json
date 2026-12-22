@@ -1,0 +1,41 @@
+{
+  "authors": 20,
+  "posts": 678,
+  "excluded": 24,
+  "units": 596,
+  "self_threads": 45,
+  "merged": 58,
+  "contexts": 489,
+  "missing": 6,
+  "no_targets": 382,
+  "decisions": 612,
+  "verdicts": {
+    "review": 141,
+    "excluded": 159,
+    "eligible": 271,
+    "proposed": 41
+  },
+  "deduplicated": 0,
+  "mapped": 271,
+  "researchers_mapped": 16,
+  "unique_targets": 263,
+  "by_kind": {
+    "topic": 138,
+    "problem": 117,
+    "model": 11,
+    "product": 2,
+    "project": 3
+  },
+  "by_action": {
+    "discuss": 240,
+    "build": 8,
+    "question": 17,
+    "experiment": 3,
+    "adopt": 3
+  },
+  "topic_mappings": 178,
+  "candidates": 40,
+  "model": "deepseek-flash",
+  "version": "r1",
+  "alias_version": "r2"
+}

@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T15:22:55Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1940,
+    "completion_tokens": 141,
+    "total_tokens": 2081,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 660
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "delete a context",
+        "name": "Context Deletion",
+        "sector": "agents",
+        "leaf": "context_engineering",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Is it enough to delete a context?",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "deleting lora weights",
+        "name": "LoRA Weight Deletion",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "question",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "How about deleting lora weights?",
+        "ref": -1
+      }
+    ]
+  }
+}

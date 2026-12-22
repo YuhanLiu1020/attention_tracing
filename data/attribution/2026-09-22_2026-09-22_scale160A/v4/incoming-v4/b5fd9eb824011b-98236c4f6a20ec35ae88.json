@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:09:05Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1982,
+    "completion_tokens": 249,
+    "total_tokens": 2231,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 702
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "agents",
+        "name": "Agent Applications",
+        "sector": "agents",
+        "leaf": "agent_applications",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "At @NVIDIAAI, we spent 100K API credits to find out.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "product",
+        "surface": "Codex",
+        "name": "Codex",
+        "sector": "coding",
+        "leaf": "coding_agents",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "an agent (e.g., Codex w/ tools) was able to achieve SOTA on 15 out of 16 benchmarks across point tracking, 6D pose estimation, optical flow, human motion, and more!",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "computer vision tasks",
+        "name": "Computer Vision Tasks",
+        "sector": "creative",
+        "leaf": "image_generation",
+        "role": "focus",
+        "action": "experiment",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Are agents taking over computer vision tasks too?",
+        "ref": -1
+      }
+    ]
+  }
+}

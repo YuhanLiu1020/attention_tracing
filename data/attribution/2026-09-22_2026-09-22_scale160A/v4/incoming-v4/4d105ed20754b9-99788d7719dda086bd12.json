@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T14:53:42Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1979,
+    "completion_tokens": 332,
+    "total_tokens": 2311,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 699
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "auto-regressive prediction of discrete tokens",
+        "name": "Autoregressive Discrete Token Prediction",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "My critique is entirely directed at auto-regressive prediction of discrete tokens.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "limiting inference to a search in the space discrete token sequences",
+        "name": "Discrete Token Sequence Search",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Also at limiting inference to a search in the space discrete token sequences.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "using generative models with discrete tokens to model real-world signals",
+        "name": "Discrete Token Modeling of Real-World Signals",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Also at using generative models with discrete tokens to model real-world signals.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "explicit world models",
+        "name": "Explicit World Models",
+        "sector": "robotics",
+        "leaf": "world_models",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Also at not having explicit world models that enable real planning/reasoning.",
+        "ref": -1
+      }
+    ]
+  }
+}

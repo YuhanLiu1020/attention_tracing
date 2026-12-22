@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:08:58Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2015,
+    "completion_tokens": 252,
+    "total_tokens": 2267,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 735
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "miss rate improvement",
+        "name": "Cache Miss Rate Reduction",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Every incremental % is worth more since the miss rate improvement is what determines the input cost reduction.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "more capacity (less eviction over longer duration)",
+        "name": "Cache Capacity Eviction",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Good chunk of the improvement here is more capacity (less eviction over longer duration) and better routing",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "better routing",
+        "name": "Request Routing",
+        "sector": "infra",
+        "leaf": "inference_engine",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "Good chunk of the improvement here is more capacity (less eviction over longer duration) and better routing",
+        "ref": -1
+      }
+    ]
+  }
+}

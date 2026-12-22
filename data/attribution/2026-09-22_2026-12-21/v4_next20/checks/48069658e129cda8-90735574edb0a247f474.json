@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T13:21:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 455,
+    "completion_tokens": 38,
+    "total_tokens": 493,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 199
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "phishing email",
+        "This phishing email made it past Gmail’s filters, but my dot caught it and warned me."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-21T14:54:50Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2038,
+    "completion_tokens": 520,
+    "total_tokens": 2558,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 758
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "video understanding systems",
+        "name": "Video Understanding Systems",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The best video understanding systems today are JEPAs, not LLMs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "JEPAs",
+        "name": "JEPA",
+        "sector": "foundation",
+        "leaf": "architectures",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "The best video understanding systems today are JEPAs, not LLMs.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "shoehorn video understanding into an LLM base system",
+        "name": "LLM Video Understanding",
+        "sector": "foundation",
+        "leaf": "multimodal",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "You can shoehorn video understanding into an LLM base system with a few tricks: boltong dedicated encoders that turn images and video into token sequences, supervised training, etc. \nIn the end it's super expensive and doesn't work that well.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "brute-force learning through RL in simulation",
+        "name": "Simulation RL Learning",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "For robotics, you can do brute-force learning through RL in simulation. But that only works for simple tasks that you can easily and efficiently simulate.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL training",
+        "name": "Reinforcement Learning",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Humans don't need millions of hours of RL training to learn new tasks.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "LLMs are missing something big about human intelligence",
+        "name": "Human Intelligence Gap",
+        "sector": "foundation",
+        "leaf": "model_evaluation",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "So obviously, LLMs are missing something big about human intelligence.",
+        "ref": -1
+      }
+    ]
+  }
+}

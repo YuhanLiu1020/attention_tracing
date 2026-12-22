@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-21T15:25:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 922,
+    "completion_tokens": 388,
+    "total_tokens": 1310,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 538
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Gemini Live Duplex 1",
+        "Today we shipped Gemini Live Duplex 1 and Gemini Live 1. Duplex 1 is our first full-duplex audio-visual model, so it sees, listens, and talks at once."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "Gemini Live 1",
+        "Today we shipped Gemini Live Duplex 1 and Gemini Live 1."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Artificial Analysis Speech-to-Speech Index",
+        "Ranks #1 on the Artificial Analysis Speech-to-Speech Index."
+      ],
+      [
+        3,
+        "discuss",
+        1,
+        "Gemini Live API",
+        "We rebuild the Gemini Live API on Interactions. It brings native WebRTC for browsers and mobile apps plus WebSockets for backends onto one unified API, giving you one interaction lifecycle for full-duplex peers, turn-based voice agents, and async tools going forward."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "full-duplex audio-visual model",
+        "Duplex 1 is our first full-duplex audio-visual model, so it sees, listens, and talks at once."
+      ],
+      [
+        5,
+        "discuss",
+        1,
+        "Turn-based models and streaming breaks the moment two sides overlap.",
+        "Turn-based models and streaming breaks the moment two sides overlap."
+      ],
+      [
+        6,
+        "discuss",
+        3,
+        "echoCancellation",
+        "WebRTC for client apps with echoCancellation to stop playback from triggering false barge-ins."
+      ],
+      [
+        7,
+        "discuss",
+        3,
+        "stream zero-PCM silence every 100 to 500 ms",
+        "On WebSockets with Duplex 1, stream zero-PCM silence every 100 to 500 ms and keep playback buffers near 250 ms."
+      ],
+      [
+        8,
+        "discuss",
+        3,
+        "manual VAD",
+        "Use gemini-live-1 for 70+ languages, mid-session text turns, manual VAD, or with partner SDKs."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>历史帖子 · Attention Tracing</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f4;color:#152f34;font:14px/1.55 system-ui,-apple-system,"PingFang SC",sans-serif}main{max-width:1380px;margin:auto;padding:32px 4vw}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{font:12px Menlo,monospace;letter-spacing:1px;color:#26665b}h1{font-size:28px;margin:18px 0 4px}p{margin:6px 0;color:#536b69}#chart{display:flex;gap:2px;align-items:flex-end;height:91px;margin:18px 0 0;background:#ecf1ed;border-bottom:1px solid #95b4ae}#chart button{flex:1;border:0;padding:0;min-width:1px;background:#358777;border-radius:2px 2px 0 0}#chart button:hover,#chart .sel{background:#cc792a}.axis{font:11px Menlo,monospace;color:#5d7874;margin:6px 0 24px}select,button,input{font:inherit;color:inherit;background:white;padding:8px 11px;border:1px solid #c8d5ce;border-radius:6px;max-width:100%}button{cursor:pointer}button:disabled{opacity:.45;cursor:auto}.bar{justify-content:flex-start;margin-bottom:12px}.bar input{flex:1;min-width:135px}.green{background:#165c51;color:white;border-color:#165c51}a{text-decoration:none;color:#146859}a:hover{text-decoration:underline}table{border-collapse:collapse;width:100%;background:white;text-align:left}th{font-size:12px;background:#e5eeea;color:#466861;position:sticky;top:0}td,th{vertical-align:top;padding:11px 13px;border-bottom:1px solid #e7ece8;min-width:95px}td:first-child,td:nth-child(2){min-width:145px}td:nth-child(4){white-space:pre-wrap;overflow-wrap:anywhere;min-width:265px}tr:hover td{background:#f7fbf9}small{color:#5f7873;display:block}section{border:1px solid #d1dcd6;overflow:auto;border-radius:8px;max-height:52vh}#nav{margin-top:12px}summary{cursor:pointer;color:#235c50}details{margin:14px 0}#audit td:nth-child(4){min-width:80px}
+</style></head>
+<body><main><header><span>ATTENTION TRACING　/　POSTS</span><span id="version"></span></header>
+<h1>历史帖子</h1><p id="intro"></p><p id="note"></p>
+<details><summary>查看各账号的采集进度与原始时间范围</summary>
+<section><table id="audit"><thead><tr><th>账号</th><th>翻页状态</th><th>请求页数</th><th>帖子数</th><th>窗口内最早发帖</th><th>窗口内最近发帖</th></tr></thead><tbody id="progress"></tbody></table></section></details>
+<div id="chart" aria-label="按 UTC 发帖日统计，点击日期可筛选"></div><div class="row axis"><span id="start"></span><span>每日采集到的本人帖子 · UTC</span><span id="end"></span></div>
+<div class="row bar"><select id="who" aria-label="研究者"><option value="">全部研究者</option></select>
+<select id="type" aria-label="帖子类型"><option value="">全部类型</option></select>
+<select id="split" aria-label="作者分组"><option value="">全部分组</option></select>
+<input id="term" type="search" placeholder="搜索帖子或 ID" aria-label="搜索帖子或 ID"><button id="reset">重置</button><button class="green" id="save">导出筛选结果</button></div>
+<section id="list"><table><thead><tr><th>发帖时间 · UTC</th><th>研究者</th><th>类型</th><th>作者正文</th><th>原始来源</th></tr></thead><tbody id="rows"></tbody></table></section>
+<div class="row" id="nav"><b id="total"></b><div><button id="prev">上一页</button>　<button id="next">下一页</button></div></div>
+</main><script type="application/json" id="data">HISTORY_DATA</script><script>
+const $=id=>document.getElementById(id),{posts,coverage,summary:s,days}=JSON.parse($('data').textContent), types={original:'原创',reply:'回复',quote:'引用'}, splits={development:'开发',validation:'验证',test:'留出测试',external:'后续入组'},states={crossed_start:'已越过起点',timeline_end:'接口返回到末页',empty:'空响应',held:'暂停',page_cap:'页数上限',cursor_loop:'游标重复',interrupted:'请求中断',incomplete_cache:'缓存未完成',repeated_page:'重复页',needs_review:'待复核'};
+const el=(t,m)=>{let a=document.createElement(t);a.textContent=m;return a},link=(url,t)=>{let a=el('a',t);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a},date=v=>v?v.slice(0,19).replace('T',' '):'—';
+function row(id,...values){const r=$(id).insertRow();for(let v of values){let c=r.insertCell();if(Array.isArray(v))c.append(...v);else c.append(v)}}
+$('version').textContent='名单版本 '+s.panel_version;$('start').textContent=days[0];$('end').textContent=days.at(-1);
+$('intro').textContent=s.members+' 名观测者中 '+s.authors_with_posts+' 人有记录，共 '+s.unique_posts+' 条。按发帖时间倒序，点击日柱可筛选当天。';
+$('note').textContent=(s.outcomes.crossed_start||0)+' 个账号已翻到窗口起点之前。公开接口可能漏帖，空白日期只表示没有采到记录。纯转发及对话中他人的发言未计入。';
+for(let p of coverage){$('who').add(new Option('@'+p.handle+' · '+p.posts,p.handle));row('progress',link('https://x.com/'+p.handle,'@'+p.handle),states[p.outcome]||p.outcome,p.pages,p.posts,date(p.oldest_post),date(p.latest_post))}
+for(let [k,v] of Object.entries(types))$('type').add(new Option(v,k));
+for(let [k,v] of Object.entries(splits))$('split').add(new Option(v,k));
+let day='',page=0,filtered=[],size=40;
+function show(){
+ let q=$('term').value.trim().toLowerCase(),rows=posts.filter(p=>(!$('who').value||$('who').value===p.handle)&&(!$('type').value||$('type').value===p.post_type)&&(!$('split').value||$('split').value===p.split)&&(!q||p.author_text.toLowerCase().includes(q)||p.tweet_id.includes(q)));
+ let counts={};for(let p of rows){let d=p.created_at.slice(0,10);counts[d]=(counts[d]||0)+1}
+ $('chart').replaceChildren();let peak=Math.max(1,...Object.values(counts));
+ for(let d of days){let n=counts[d]||0,b=el('button','');b.style.height=Math.max(2,Math.round(n/peak*88))+'px';b.title=d+' · '+n+' 条';b.setAttribute('aria-label',b.title);if(day===d)b.className='sel';b.onclick=()=>{day=d===day?'':d;page=0;show()};$('chart').append(b)}
+ filtered=rows.filter(p=>!day||p.created_at.startsWith(day)).reverse();$('rows').replaceChildren();
+ for(let p of filtered.slice(page*size,(page+1)*size)){let t=el('span',date(p.created_at));t.title='首次采集 UTC '+date(p.collected_at);row('rows',t,[link('https://x.com/'+p.handle,'@'+p.handle),el('small',splits[p.split]||'')],types[p.post_type],p.author_text||p.article_title||'（无正文）',link(p.url,'原帖 ↗'))}
+ $('total').textContent=day+'　'+filtered.length+' 条 · '+(page+1)+' / '+Math.max(1,Math.ceil(filtered.length/size))+' 页';$('prev').disabled=!page;$('next').disabled=(page+1)*size>=filtered.length;$('save').disabled=!filtered.length;$('list').scrollTop=0;
+}
+const fields=['term','who','type','split'];for(let k of fields)$(k).oninput=()=>{page=0;show()};
+$('reset').onclick=()=>{for(let k of fields)$(k).value='';page=0;day='';show()};$('next').onclick=()=>{page++;show()};$('prev').onclick=()=>{page--;show()};
+$('save').onclick=()=>{let url=URL.createObjectURL(new Blob([JSON.stringify(filtered,null,2)],{type:'application/json'}));let a=link(url,'');a.download='posts.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),4000)};
+show()
+</script></body></html>

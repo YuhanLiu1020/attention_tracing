@@ -1,0 +1,602 @@
+[
+  {
+    "id": "x_andreamadotto",
+    "handle": "AndreaMadotto",
+    "name": "Andrea Madotto",
+    "x_url": "https://x.com/AndreaMadotto",
+    "listed_affiliation": "Thinking Machines Lab",
+    "listed_role": "Member of Technical Staff",
+    "track": "agents",
+    "focus": "图形界面操作智能体",
+    "profile_url": "https://andreamad8.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/thinkingmachines",
+      "https://andreamad8.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_danielrjiang",
+    "handle": "danielrjiang",
+    "name": "Daniel Jiang",
+    "x_url": "https://x.com/danielrjiang",
+    "listed_affiliation": "Google DeepMind",
+    "listed_role": "Staff Research Scientist",
+    "track": "agents",
+    "focus": "编程智能体后训练",
+    "profile_url": "https://danielrjiang.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/deepmind",
+      "https://danielrjiang.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_bansalg_",
+    "handle": "bansalg_",
+    "name": "Gagan Bansal",
+    "x_url": "https://x.com/bansalg_",
+    "listed_affiliation": "Meta AI (FAIR & Superintelligence Labs)",
+    "listed_role": "Staff Research Scientist",
+    "track": "agents",
+    "focus": "AutoGen 和多智能体协作",
+    "profile_url": "https://bansal.sh/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/meta",
+      "https://bansal.sh/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_jihoontack",
+    "handle": "jihoontack",
+    "name": "Jihoon Tack",
+    "x_url": "https://x.com/jihoontack",
+    "listed_affiliation": "Microsoft Research",
+    "listed_role": "Senior Researcher",
+    "track": "agents",
+    "focus": "人机协作与长程任务",
+    "profile_url": "https://jihoontack.github.io",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/msr",
+      "https://jihoontack.github.io"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_junshernchan",
+    "handle": "junshernchan",
+    "name": "Jun Shern Chan",
+    "x_url": "https://x.com/junshernchan",
+    "listed_affiliation": "Anthropic",
+    "listed_role": "Member of Technical Staff",
+    "track": "agents",
+    "focus": "智能体复现机器学习研究的能力评测",
+    "profile_url": "https://junshern.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/anthropic/page/2",
+      "https://junshern.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_klieret",
+    "handle": "klieret",
+    "name": "Kilian Lieret",
+    "x_url": "https://x.com/klieret",
+    "listed_affiliation": "Meta AI (FAIR & Superintelligence Labs)",
+    "listed_role": "Staff AI Research Scientist",
+    "track": "agents",
+    "focus": "代码仓库智能体与 SWE 系列评测",
+    "profile_url": "https://www.lieret.net/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/meta",
+      "https://www.lieret.net/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_rlancemartin",
+    "handle": "RLanceMartin",
+    "name": "Lance Martin",
+    "x_url": "https://x.com/RLanceMartin",
+    "listed_affiliation": "Anthropic",
+    "listed_role": "Member of Technical Staff",
+    "track": "agents",
+    "focus": "智能体设计模式与上下文工程",
+    "profile_url": "https://rlancemartin.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/anthropic/page/2",
+      "https://rlancemartin.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_sethkarten",
+    "handle": "sethkarten",
+    "name": "Seth Karten",
+    "x_url": "https://x.com/sethkarten",
+    "listed_affiliation": "Prime Intellect",
+    "listed_role": null,
+    "track": "agents",
+    "focus": "多智能体强化学习与评测",
+    "profile_url": "https://sethkarten.ai/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/primeintellect",
+      "https://sethkarten.ai/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_shuai_bai_",
+    "handle": "shuai_bai_",
+    "name": "Shuai Bai",
+    "x_url": "https://x.com/shuai_bai_",
+    "listed_affiliation": "Qwen (Alibaba)",
+    "listed_role": null,
+    "track": "agents",
+    "focus": "多模态智能体",
+    "profile_url": "https://shuaibai623.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/qwen",
+      "https://shuaibai623.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_weiliu99",
+    "handle": "WeiLiu99",
+    "name": "Wei Liu",
+    "x_url": "https://x.com/WeiLiu99",
+    "listed_affiliation": "DeepSeek",
+    "listed_role": null,
+    "track": "agents",
+    "focus": "编程智能体与代码任务",
+    "profile_url": "https://vpeterv.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/deepseek",
+      "https://vpeterv.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_tensor_rotator",
+    "handle": "tensor_rotator",
+    "name": "Alek Dimitriev",
+    "x_url": "https://x.com/tensor_rotator",
+    "listed_affiliation": "Anthropic",
+    "listed_role": "Member of Technical Staff",
+    "track": "infra",
+    "focus": "Claude 推理性能",
+    "profile_url": "https://alekdimi.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/anthropic",
+      "https://alekdimi.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_aurickq",
+    "handle": "aurickq",
+    "name": "Aurick Qiao",
+    "x_url": "https://x.com/aurickq",
+    "listed_affiliation": "Thinking Machines Lab",
+    "listed_role": null,
+    "track": "infra",
+    "focus": "Arctic Inference 与稀疏模型训练",
+    "profile_url": "https://aurick.net/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/thinkingmachines",
+      "https://aurick.net/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_baizhou_zh83925",
+    "handle": "baizhou_zh83925",
+    "name": "Baizhou Zhang",
+    "x_url": "https://x.com/baizhou_zh83925",
+    "listed_affiliation": "RadixArk",
+    "listed_role": "Member of Technical Staff",
+    "track": "infra",
+    "focus": "SGLang 与模型推理基础设施",
+    "profile_url": "https://fridge003.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/radixark",
+      "https://fridge003.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_ben_athi",
+    "handle": "ben_athi",
+    "name": "Ben Athiwaratkun",
+    "x_url": "https://x.com/ben_athi",
+    "listed_affiliation": "Together AI",
+    "listed_role": "Senior Director of Research",
+    "track": "infra",
+    "focus": "推测解码与量化",
+    "profile_url": "https://benathi.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/togetherai",
+      "https://benathi.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_realdanfu",
+    "handle": "realdanfu",
+    "name": "Dan Fu",
+    "x_url": "https://x.com/realdanfu",
+    "listed_affiliation": "Together AI",
+    "listed_role": "Founding SVP of Research",
+    "track": "infra",
+    "focus": "GPU 内核与推理优化",
+    "profile_url": "https://danfu.org/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/togetherai",
+      "https://danfu.org/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_irfansharifm",
+    "handle": "irfansharifm",
+    "name": "Irfan Sharif",
+    "x_url": "https://x.com/irfansharifm",
+    "listed_affiliation": "Cursor (Anysphere)",
+    "listed_role": null,
+    "track": "infra",
+    "focus": "编程助手推理系统与 GPU 基础设施",
+    "profile_url": "https://irfansharif.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/cursor",
+      "https://irfansharif.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_pcmonk",
+    "handle": "pcmonk",
+    "name": "Philip Monk",
+    "x_url": "https://x.com/pcmonk",
+    "listed_affiliation": "NVIDIA Nemotron Research",
+    "listed_role": "AI Infrastructure Engineer",
+    "track": "infra",
+    "focus": "大规模训练与推理基础设施",
+    "profile_url": "https://pcmonk.me/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/nvidianemotron",
+      "https://pcmonk.me/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_seiji_________",
+    "handle": "seiji_________",
+    "name": "Seiji Eicher",
+    "x_url": "https://x.com/seiji_________",
+    "listed_affiliation": "Anyscale",
+    "listed_role": "Software Engineer",
+    "track": "infra",
+    "focus": "分布式推理与 Ray",
+    "profile_url": "https://eicher.sh/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/anyscale",
+      "https://eicher.sh/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_woosuk_k",
+    "handle": "woosuk_k",
+    "name": "Woosuk Kwon",
+    "x_url": "https://x.com/woosuk_k",
+    "listed_affiliation": "Inferact",
+    "listed_role": "Co-Founder and CTO",
+    "track": "infra",
+    "focus": "vLLM 推理引擎",
+    "profile_url": "https://woosuk.me/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/inferact",
+      "https://woosuk.me/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_xuting_liu_",
+    "handle": "xuting_liu_",
+    "name": "Xuting Liu",
+    "x_url": "https://x.com/xuting_liu_",
+    "listed_affiliation": "Inferact",
+    "listed_role": "Member of Technical Staff",
+    "track": "infra",
+    "focus": "vLLM 的 TPU 支持",
+    "profile_url": "https://xutingl.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/inferact",
+      "https://xutingl.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_ashehper",
+    "handle": "ashehper",
+    "name": "Ali Shehper",
+    "x_url": "https://x.com/ashehper",
+    "listed_affiliation": "NVIDIA Nemotron Research",
+    "listed_role": "Senior Research Scientist",
+    "track": "training",
+    "focus": "数学推理强化学习",
+    "profile_url": "https://shehper.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/nvidianemotron",
+      "https://shehper.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_arthurconmy",
+    "handle": "ArthurConmy",
+    "name": "Arthur Conmy",
+    "x_url": "https://x.com/ArthurConmy",
+    "listed_affiliation": "Anthropic",
+    "listed_role": "Member of Technical Staff",
+    "track": "training",
+    "focus": "后训练与模型对齐",
+    "profile_url": "https://arthurconmy.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/anthropic",
+      "https://arthurconmy.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_kalpeshk2011",
+    "handle": "kalpeshk2011",
+    "name": "Kalpesh Krishna",
+    "x_url": "https://x.com/kalpeshk2011",
+    "listed_affiliation": "Google DeepMind",
+    "listed_role": "Staff Research Scientist",
+    "track": "training",
+    "focus": "监督微调、RLHF 与模型评测",
+    "profile_url": "https://martiansideofthemoon.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/deepmind/page/2",
+      "https://martiansideofthemoon.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_longtonylian",
+    "handle": "LongTonyLian",
+    "name": "Long (Tony) Lian",
+    "x_url": "https://x.com/LongTonyLian",
+    "listed_affiliation": "Thinking Machines Lab",
+    "listed_role": "Member of Technical Staff",
+    "track": "training",
+    "focus": "多模态模型后训练和多智能体强化学习",
+    "profile_url": "https://tonylian.com/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/thinkingmachines",
+      "https://tonylian.com/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_qingfeng_lan",
+    "handle": "qingfeng_lan",
+    "name": "Qingfeng Lan",
+    "x_url": "https://x.com/qingfeng_lan",
+    "listed_affiliation": "Qwen (Alibaba)",
+    "listed_role": "Researcher, Qwen Team",
+    "track": "training",
+    "focus": "强化学习与持续学习",
+    "profile_url": "https://lancelqf.github.io/about/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/qwen",
+      "https://lancelqf.github.io/about/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_qingyangwu1",
+    "handle": "qingyangwu1",
+    "name": "Qingyang Wu",
+    "x_url": "https://x.com/qingyangwu1",
+    "listed_affiliation": "Together AI",
+    "listed_role": "AI Researcher",
+    "track": "training",
+    "focus": "代码模型后训练与强化学习",
+    "profile_url": "https://qywu.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/togetherai",
+      "https://qywu.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_ychennlp",
+    "handle": "ychenNLP",
+    "name": "Yang Chen",
+    "x_url": "https://x.com/ychenNLP",
+    "listed_affiliation": "NVIDIA Nemotron Research",
+    "listed_role": "Senior Research Scientist",
+    "track": "training",
+    "focus": "大语言模型后训练",
+    "profile_url": "https://edchengg.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/nvidianemotron",
+      "https://edchengg.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_yanndubs",
+    "handle": "yanndubs",
+    "name": "Yann Dubois",
+    "x_url": "https://x.com/yanndubs",
+    "listed_affiliation": "OpenAI",
+    "listed_role": "Research Scientist",
+    "track": "training",
+    "focus": "编程及推理模型后训练",
+    "profile_url": "https://yanndubs.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/openai/page/4",
+      "https://yanndubs.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_zexuanzhong",
+    "handle": "ZexuanZhong",
+    "name": "Zexuan Zhong",
+    "x_url": "https://x.com/ZexuanZhong",
+    "listed_affiliation": "Meta AI (FAIR & Superintelligence Labs)",
+    "listed_role": "AI Research Scientist",
+    "track": "training",
+    "focus": "后训练与强化学习",
+    "profile_url": "https://zexuan.me",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/meta",
+      "https://zexuan.me"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  },
+  {
+    "id": "x_zebgou",
+    "handle": "zebgou",
+    "name": "Zhibin Gou",
+    "x_url": "https://x.com/zebgou",
+    "listed_affiliation": "DeepSeek",
+    "listed_role": "Researcher",
+    "track": "training",
+    "focus": "语言模型推理与强化学习",
+    "profile_url": "https://zubingou.github.io/",
+    "identity_evidence": "homepage_link",
+    "source_urls": [
+      "https://crawlora.net/ai-researchers-index/lab/deepseek",
+      "https://zubingou.github.io/"
+    ],
+    "priority": "A",
+    "status": "candidate",
+    "activity_status": "not_checked",
+    "as_of": "2026-12-21"
+  }
+]

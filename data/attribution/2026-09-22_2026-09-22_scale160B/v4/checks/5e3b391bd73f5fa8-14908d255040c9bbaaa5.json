@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:07:10Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 478,
+    "completion_tokens": 64,
+    "total_tokens": 542,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 222
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "benchmarks disclose conflicts of interests",
+        "Should benchmarks disclose conflicts of interests?    Ex: data, environments, consulting etc. sold to help people hill climb on the same benchmarks\n\nI think yes, they should.  But it's a hard question!"
+      ]
+    ]
+  }
+}

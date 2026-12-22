@@ -1,0 +1,103 @@
+{
+  "unit_id": "2122443987835629764",
+  "at": "2026-12-21T06:50:08Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1400,
+    "completion_tokens": 554,
+    "total_tokens": 1954,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 376
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "Reflex",
+        "name": "Reflex",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "build",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "📦 Reflex received the Best Paper Award at the RoboLetics 3.0 workshop! We used egocentric vision  to track thrown boxes and coordinate a humanoid’s whole body to catch them in about a second.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "egocentric vision",
+        "name": "egocentric vision",
+        "sector": "robotics",
+        "leaf": "robot_data",
+        "role": "focus",
+        "action": "adopt",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We used egocentric vision  to track thrown boxes and coordinate a humanoid’s whole body to catch them in about a second.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "track thrown boxes",
+        "name": "thrown object tracking",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We used egocentric vision  to track thrown boxes and coordinate a humanoid’s whole body to catch them in about a second.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "coordinate a humanoid’s whole body",
+        "name": "whole-body humanoid control",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "own",
+        "evidence_quote": "We used egocentric vision  to track thrown boxes and coordinate a humanoid’s whole body to catch them in about a second.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "model",
+        "surface": "MolmoAct2",
+        "name": "MolmoAct2",
+        "sector": "robotics",
+        "leaf": "robot_learning",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "🤖 MolmoAct2 also received the Best Paper Award at the TAG (G2A) workshop. It’s an open model that connects spatial reasoning to continuous robot actions for real-world tasks.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "spatial reasoning",
+        "name": "spatial reasoning",
+        "sector": "robotics",
+        "leaf": "spatial_intelligence",
+        "role": "focus",
+        "action": "mention",
+        "stance": "positive",
+        "relation": "external",
+        "evidence_quote": "It’s an open model that connects spatial reasoning to continuous robot actions for real-world tasks.",
+        "ref": -1
+      }
+    ]
+  }
+}

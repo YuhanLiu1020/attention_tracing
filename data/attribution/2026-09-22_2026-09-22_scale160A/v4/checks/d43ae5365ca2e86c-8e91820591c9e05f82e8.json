@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T14:55:07Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 504,
+    "completion_tokens": 100,
+    "total_tokens": 604,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 248
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "robots in real time",
+        "If models can operate computers in real time, they can operate robots in real time."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "speed of GPT models",
+        "Contrary to conventional wisdom, robotics will NOT be bottlenecked by the speed of GPT models."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "operate computers in real time",
+        "If models can operate computers in real time, they can operate robots in real time."
+      ]
+    ]
+  }
+}

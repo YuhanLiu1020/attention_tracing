@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-21T15:22:01Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2204,
+    "completion_tokens": 330,
+    "total_tokens": 2534,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 924
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "pretraining mix",
+        "name": "Pretraining Data Mixture",
+        "sector": "foundation",
+        "leaf": "pretraining",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "RL works depends heavily on the pretraining mix, and targeted data helps more than scale.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RL",
+        "name": "Reinforcement Learning",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "When RL is applied straight to base checkpoints it improves both pass @ 1 and pass @ k up to 32.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "SFT",
+        "name": "Supervised Fine-Tuning",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "But the collapse you mention seems to be from SFT.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "pass @ k",
+        "name": "Pass@k Diversity Collapse",
+        "sector": "reasoning",
+        "leaf": "reinforcement_learning",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "If RL just keep increasing the probability onto the solution the model already preferred, you lose the other valid ones and pass @ k drops.",
+        "ref": -1
+      }
+    ]
+  }
+}

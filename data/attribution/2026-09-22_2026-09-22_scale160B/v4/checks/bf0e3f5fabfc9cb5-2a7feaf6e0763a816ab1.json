@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-21T15:23:30Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 457,
+    "completion_tokens": 29,
+    "total_tokens": 486,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 201
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "ASI",
+        "Whether or not we can control ASI is heavily up for debate."
+      ]
+    ]
+  }
+}

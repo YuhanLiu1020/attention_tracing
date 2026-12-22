@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-21T16:06:16Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 599,
+    "completion_tokens": 134,
+    "total_tokens": 733,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 215
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "v2 small model",
+        "Our v2 small model is here."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "NVFP4",
+        "Entirely pre-mid-post trained in NVFP4."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Post-training",
+        "Post-training was 17 million rollouts over 9 days."
+      ],
+      [
+        3,
+        "discuss",
+        0,
+        "Tinker",
+        "Available to train and fine-tune on Tinker right now."
+      ],
+      [
+        4,
+        "discuss",
+        0,
+        "Open weights",
+        "Open weights next week after external safety testing is fully complete (cant skimp on that)."
+      ],
+      [
+        5,
+        "context"
+      ]
+    ]
+  }
+}

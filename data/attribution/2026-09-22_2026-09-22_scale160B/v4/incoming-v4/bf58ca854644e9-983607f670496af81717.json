@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-21T14:58:27Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1925,
+    "completion_tokens": 146,
+    "total_tokens": 2071,
+    "prompt_tokens_details": {
+      "cached_tokens": 1791
+    },
+    "prompt_cache_hit_tokens": 1791,
+    "prompt_cache_miss_tokens": 134
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "RSI",
+        "name": "Recursive Self-Improvement",
+        "sector": "reasoning",
+        "leaf": "post_training",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "MACHINE.md is all you need for RSI",
+        "ref": -1
+      },
+      {
+        "part": 1,
+        "kind": "topic",
+        "surface": "CRUDable",
+        "name": "Agent Applications",
+        "sector": "agents",
+        "leaf": "orchestration",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "Your agent can make them. They are CRUDable",
+        "ref": -1
+      }
+    ]
+  }
+}

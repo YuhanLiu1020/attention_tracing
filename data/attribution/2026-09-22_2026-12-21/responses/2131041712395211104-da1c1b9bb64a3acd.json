@@ -1,0 +1,61 @@
+{
+  "unit_id": "2131041712395211104",
+  "at": "2026-12-21T06:50:26Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1272,
+    "completion_tokens": 253,
+    "total_tokens": 1525,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "prompt_cache_hit_tokens": 1024,
+    "prompt_cache_miss_tokens": 248
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "project",
+        "surface": "compression_bench",
+        "name": "compression_bench",
+        "sector": "coding",
+        "leaf": "software_evaluation",
+        "role": "focus",
+        "action": "mention",
+        "stance": "neutral",
+        "relation": "unknown",
+        "evidence_quote": "compression_bench contains 10 tasks like that.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "lossless (!) compression of wikipedia, Qwen weights, Beethoven's symphonies",
+        "name": "lossless compression",
+        "sector": "coding",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "Try to create a lossless (!) compression of wikipedia, Qwen weights, Beethoven's symphonies etc.",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "problem",
+        "surface": "LMs can’t even catch up to the best known solution",
+        "name": "LM compression performance gap",
+        "sector": "coding",
+        "leaf": "new",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "On datasets like Wikipedia, LMs can’t even catch up to the best known solution.",
+        "ref": -1
+      }
+    ]
+  }
+}

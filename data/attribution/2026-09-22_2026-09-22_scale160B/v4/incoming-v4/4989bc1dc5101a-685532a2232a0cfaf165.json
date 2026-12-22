@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-21T15:24:46Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2008,
+    "completion_tokens": 272,
+    "total_tokens": 2280,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "prompt_cache_hit_tokens": 1280,
+    "prompt_cache_miss_tokens": 728
+  },
+  "decision": {
+    "targets": [
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "high quality math data",
+        "name": "Synthetic Math Data",
+        "sector": "foundation",
+        "leaf": "synthetic_data",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "positive",
+        "relation": "unknown",
+        "evidence_quote": "gpt 7 will help you generate high quality math data not a math phd",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "postdocs/phds/experts collecting data for different verticals",
+        "name": "Expert Data Collection",
+        "sector": "foundation",
+        "leaf": "data_quality",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "once you have superintelligence why do you need postdocs/phds/experts collecting data for different verticals when you have silicon minds",
+        "ref": -1
+      },
+      {
+        "part": 0,
+        "kind": "topic",
+        "surface": "$100M ARR",
+        "name": "ARR Reporting",
+        "sector": "industry",
+        "leaf": "commercialization",
+        "role": "focus",
+        "action": "discuss",
+        "stance": "critical",
+        "relation": "unknown",
+        "evidence_quote": "\"doing over $100M\" is often, in practice, a one time $8M contract and then they call it $100M ARR :p",
+        "ref": -1
+      }
+    ]
+  }
+}

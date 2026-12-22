@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-21T16:06:19Z",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 739,
+    "completion_tokens": 136,
+    "total_tokens": 875,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 355
+  },
+  "decision": {
+    "rows": [
+      [
+        0,
+        "discuss",
+        0,
+        "Google Workspace MCP servers",
+        "Google Workspace MCP servers and gwscli are GA today. No Enterprise plan or billing card needed with the new 1-click Personal mode setup."
+      ],
+      [
+        1,
+        "discuss",
+        0,
+        "gwscli",
+        "Google Workspace MCP servers and gwscli are GA today. No Enterprise plan or billing card needed with the new 1-click Personal mode setup."
+      ],
+      [
+        2,
+        "discuss",
+        0,
+        "Google Cloud",
+        "You still have to go through Google Cloud, which is not optimal, but it is much better than the old OAuth consent screen and app review flow."
+      ]
+    ]
+  }
+}
